@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.holomorphic-germ)　·　[Chinese page (authoritative)](./def.holomorphic-germ.md)
 
-## Statement · **draft**
-Fix $p\in\mathbb C$. Consider all holomorphic function elements having $p\in D$, denoted $(f,D)$. If there is, about $p$, an open neighborhood $V\subset D\cap E$ such that $f|_V=g|_V$, we say that $(f,D)$ and $(g,E)$ are equivalent at $p$. The equivalence classes of all such elements are called holomorphic function germs at $p$.
+## Statement · **reviewed**
+Fix $p\in\mathbb C$. Consider all holomorphic function elements with $p\in D$, written $(f,D)$. If there exists an open neighborhood of $p$, written $V\subset D\cap E$, on which $f|_V=g|_V$, then $(f,D)$ and $(g,E)$ are said to be equivalent at $p$. The equivalence classes of all such elements are called holomorphic function germs at $p$.
 
 > continued in nodes/def.holomorphic-germ.en.3.md

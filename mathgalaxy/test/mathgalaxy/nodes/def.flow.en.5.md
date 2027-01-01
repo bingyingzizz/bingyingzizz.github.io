@@ -8,7 +8,7 @@ See `thm.flow-local` for the local formula for adding times. For an arbitrarily 
 
 - [dep.mf2-vf-flow](../proofs/dep.mf2-vf-flow.en.md) · definition (reviewed)
 
-- [dep.q25-r2-flow-curve](../proofs/dep.q25-r2-flow-curve.en.md) · definition (draft)
+- [dep.q25-r2-flow-curve](../proofs/dep.q25-r2-flow-curve.en.md) · definition (reviewed)
 
 
 Cite: `def.flow` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

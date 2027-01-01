@@ -1,4 +1,4 @@
-# dep.zh45-09 · definition · draft translation
+# dep.zh45-09 · definition · reviewed translation
 
 def.borel used by prop.nbv-atom
 

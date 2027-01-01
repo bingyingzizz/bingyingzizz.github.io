@@ -1,4 +1,4 @@
-# dep.positive-negative-null-jordan-decomposition · definition · draft translation
+# dep.positive-negative-null-jordan-decomposition · definition · reviewed translation
 
 def.positive-negative-null used by thm.jordan-decomposition
 

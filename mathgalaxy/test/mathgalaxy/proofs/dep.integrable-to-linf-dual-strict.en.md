@@ -1,4 +1,4 @@
-# dep.integrable-to-linf-dual-strict · definition · draft translation
+# dep.integrable-to-linf-dual-strict · definition · reviewed translation
 
 def.integrable used by ex.linf-dual-strict
 

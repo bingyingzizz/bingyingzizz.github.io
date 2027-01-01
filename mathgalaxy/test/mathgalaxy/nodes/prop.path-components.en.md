@@ -2,12 +2,12 @@
 English entry · root `../`
 [in graph](../#n=prop.path-components)　·　[Chinese page (authoritative)](./prop.path-components.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 18 · proposition · cluster The Fundamental Group (`topology.fg`) · Topology
 names: `Path components as maximal path-connected subspaces` (short) · `Path-reachability equivalence and maximality of path components` (full)
 
-## Statement · **draft**
+## Statement · **reviewed**
 In a topological space $X$, the existence of a path between two points defines an equivalence relation. Its equivalence classes are precisely the nonempty maximal path-connected subspaces.
 
 ## Incoming relations and proofs

@@ -1,4 +1,4 @@
-# dep.cg28-category-of-topological-spaces-to-compactly-generated · definition · draft translation
+# dep.cg28-category-of-topological-spaces-to-compactly-generated · definition · reviewed translation
 
 def.category-of-topological-spaces used by def.compactly-generated
 

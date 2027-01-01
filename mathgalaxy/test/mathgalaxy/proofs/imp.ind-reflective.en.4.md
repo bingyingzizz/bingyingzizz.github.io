@@ -1,7 +1,7 @@
-# imp.ind-reflective · implication · draft translation
+# imp.ind-reflective · implication · reviewed translation
 
-**Reflector and adjunction.** Set $F(Y)=L_Y$. For $\varphi:Y\to Z$, the bijection gives a unique $F(\varphi):L_Y\to L_Z$ satisfying $i(F(\varphi))\circ\eta_Y=\eta_Z\circ\varphi$. The identity satisfies this equation when $\varphi=1_Y$. If $\psi:Z\to W$, then
-$$i(F(\psi)F(\varphi))\eta_Y=i(F(\psi))\eta_Z\varphi=\eta_W\psi\varphi.$$
-By uniqueness, $F(1_Y)=1_{L_Y}$ and $F(\psi\varphi)=F(\psi)F(\varphi)$, so $F$ is a functor.
+For any $X\in\mathcal C$, the index category of the target is $\mathbf 1$, so a morphism $Y\to iX$ is exactly an element of $\varprojlim_{j}\operatorname{Hom}_{\mathcal C}(Y_j,X)$, that is, a cocone with vertex $X$, written $(g_j)$. By the composition formula, $i(v)\circ\eta_Y=(v\lambda_j)_j$. By the universal property of colimits in `def.limit`, there is exactly one $v:L_Y\to X$ with $v\lambda_j=g_j$ (for all $j$). Therefore
+$$\operatorname{Hom}_{\mathcal C}(L_Y,X)\longrightarrow\operatorname{Hom}_{\operatorname{Ind}(\mathcal C)}(Y,iX),\qquad v\longmapsto i(v)\circ\eta_Y$$
+is a bijection.
 
 > continued in proofs/imp.ind-reflective.en.5.md

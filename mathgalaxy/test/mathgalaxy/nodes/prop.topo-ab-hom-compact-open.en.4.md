@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [dep.cond69-hausdorff-to-topo-ab-hom-compact-open](../proofs/dep.cond69-hausdorff-to-topo-ab-hom-compact-open.en.md) · definition (draft)
 
-- [imp.topo-ab-hom-compact-open](../proofs/imp.topo-ab-hom-compact-open.en.md) · implication (draft)
+- [imp.topo-ab-hom-compact-open](../proofs/imp.topo-ab-hom-compact-open.en.md) · implication (reviewed)
 
 
 Cite: `prop.topo-ab-hom-compact-open` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

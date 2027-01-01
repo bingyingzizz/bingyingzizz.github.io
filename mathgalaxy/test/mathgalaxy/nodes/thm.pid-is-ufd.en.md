@@ -11,11 +11,11 @@ Every principal ideal domain is a unique factorization domain.
 
 ## Incoming relations and proofs
 
-- [def-link.pid-pid-is-ufd](../proofs/def-link.pid-pid-is-ufd.en.md) · definition (draft)
+- [def-link.pid-pid-is-ufd](../proofs/def-link.pid-pid-is-ufd.en.md) · definition (reviewed)
 
-- [def-link.ufd-pid-is-ufd](../proofs/def-link.ufd-pid-is-ufd.en.md) · definition (draft)
+- [def-link.ufd-pid-is-ufd](../proofs/def-link.ufd-pid-is-ufd.en.md) · definition (reviewed)
 
-- [imp.pid-is-ufd](../proofs/imp.pid-is-ufd.en.md) · implication (draft)
+- [imp.pid-is-ufd](../proofs/imp.pid-is-ufd.en.md) · implication (reviewed)
 
 
 Cite: `thm.pid-is-ufd` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

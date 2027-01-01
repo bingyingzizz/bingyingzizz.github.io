@@ -8,6 +8,6 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.formal-derivative-to-irreducible-frobenius-form](../proofs/dep.formal-derivative-to-irreducible-frobenius-form.en.md) · definition (draft)
+- [dep.formal-derivative-to-irreducible-frobenius-form](../proofs/dep.formal-derivative-to-irreducible-frobenius-form.en.md) · definition (reviewed)
 
 > continued in nodes/thm.irreducible-frobenius-form.en.3.md

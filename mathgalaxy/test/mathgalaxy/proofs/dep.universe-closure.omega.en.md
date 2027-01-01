@@ -1,4 +1,4 @@
-# dep.universe-closure.omega · definition · draft translation
+# dep.universe-closure.omega · definition · reviewed translation
 
 def.omega used by prop.universe-closure
 

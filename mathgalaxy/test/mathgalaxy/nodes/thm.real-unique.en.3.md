@@ -6,9 +6,9 @@ Completeness is essential. The fields $\mathbb{Q}$ and $\mathbb{Q}(\sqrt{2})\sub
 
 ## Incoming relations and proofs
 
-- [def-link.real-real-unique](../proofs/def-link.real-real-unique.en.md) · definition (draft)
+- [def-link.real-real-unique](../proofs/def-link.real-real-unique.en.md) · definition (reviewed)
 
-- [def-link.bound-real-unique](../proofs/def-link.bound-real-unique.en.md) · definition (draft)
+- [def-link.bound-real-unique](../proofs/def-link.bound-real-unique.en.md) · definition (reviewed)
 
 - [dep.ordered-unique](../proofs/dep.ordered-unique.en.md) · definition (reviewed)
 

@@ -1,4 +1,4 @@
-# dep.ktri-kcat · definition · draft translation
+# dep.ktri-kcat · definition · reviewed translation
 
 def.homotopy-category used by prop.homotopy-category-triangulated
 

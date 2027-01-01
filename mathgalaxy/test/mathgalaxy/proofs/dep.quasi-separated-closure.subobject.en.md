@@ -1,4 +1,4 @@
-# dep.quasi-separated-closure.subobject · definition · draft translation
+# dep.quasi-separated-closure.subobject · definition · reviewed translation
 
 def.subobject used by prop.quasi-separated-closure
 

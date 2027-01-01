@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.mobius-biholomorphic)　·　[Chinese page (authoritative)](./prop.mobius-biholomorphic.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Conversely, the only biholomorphic automorphisms of the sphere are Möbius transformations; see `thm.sphere-automorphisms`.
 
 ## Incoming relations and proofs

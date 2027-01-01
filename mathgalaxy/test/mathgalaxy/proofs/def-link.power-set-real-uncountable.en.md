@@ -1,4 +1,4 @@
-# def-link.power-set-real-uncountable · definition · draft translation
+# def-link.power-set-real-uncountable · definition · reviewed translation
 
 def.power-set used by thm.real-uncountable
 

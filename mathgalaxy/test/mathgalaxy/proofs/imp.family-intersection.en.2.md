@@ -1,4 +1,4 @@
-# imp.family-intersection · implication · draft translation
+# imp.family-intersection · implication · reviewed translation
 
 **Greatest common subset.** By the membership condition, $C$ is a subset of every $A\in\mathcal A$. If $D$ is also a subset of each member, every $x\in D$ belongs to each member, so $D\subseteq C$.
 

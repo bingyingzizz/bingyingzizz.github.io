@@ -1,4 +1,4 @@
-# dep.topos-in-cond-topos · definition · draft translation
+# dep.topos-in-cond-topos · definition · reviewed translation
 
 def.topos used by thm.cond-topos
 

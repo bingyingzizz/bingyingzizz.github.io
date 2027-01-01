@@ -1,4 +1,4 @@
-# def-link.prop.borel-half-open-generated-sigma · definition · draft translation
+# def-link.prop.borel-half-open-generated-sigma · definition · reviewed translation
 
 def.generated-sigma used by prop.borel-half-open
 

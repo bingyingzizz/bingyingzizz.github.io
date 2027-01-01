@@ -2,12 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.lq-in-lp-plus-lr)　·　[Chinese page (authoritative)](./prop.lq-in-lp-plus-lr.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement draft · notes reviewed · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 29 · proposition · cluster L^p Spaces (`analysis.lp`) · Functions of a Real Variable / Mathematical Analysis
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $(X,\mathcal M,\mu)$ be a measure space and $0 < p < q < r \le \infty$. All the spaces below are taken over this measure space. Then
 
 $$L^q \subseteq L^p + L^r$$

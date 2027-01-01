@@ -4,8 +4,8 @@ English entry · root `../`
 
 - [dep.effective-equivalence-to-chaus-closed-equivalence](../proofs/dep.effective-equivalence-to-chaus-closed-equivalence.en.md) · definition (draft)
 
-- [dep.quotient-topology-to-chaus-closed-equivalence](../proofs/dep.quotient-topology-to-chaus-closed-equivalence.en.md) · definition (draft)
+- [dep.quotient-topology-to-chaus-closed-equivalence](../proofs/dep.quotient-topology-to-chaus-closed-equivalence.en.md) · definition (reviewed)
 
-- [dep.fibered-product-to-chaus-closed-equivalence](../proofs/dep.fibered-product-to-chaus-closed-equivalence.en.md) · definition (draft)
+- [dep.fibered-product-to-chaus-closed-equivalence](../proofs/dep.fibered-product-to-chaus-closed-equivalence.en.md) · definition (reviewed)
 
 > continued in nodes/prop.chaus-closed-equivalence.en.6.md

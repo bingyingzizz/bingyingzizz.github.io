@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.pontryagin-van-kampen)　·　[Chinese page (authoritative)](./thm.pontryagin-van-kampen.md)
 
-- [dep.pontryagin-van-kampen-locally-compact-space](../proofs/dep.pontryagin-van-kampen-locally-compact-space.en.md) · definition (draft)
+- [dep.pontryagin-van-kampen-locally-compact-space](../proofs/dep.pontryagin-van-kampen-locally-compact-space.en.md) · definition (reviewed)
 
 - [dep.pontryagin-van-kampen-hausdorff](../proofs/dep.pontryagin-van-kampen-hausdorff.en.md) · definition (draft)
 

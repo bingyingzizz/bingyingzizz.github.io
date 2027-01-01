@@ -1,4 +1,4 @@
-# imp.lc-ab-preabelian · implication · draft translation
+# imp.lc-ab-preabelian · implication · reviewed translation
 
 thm.tykhonov + def.locally-compact-space + def.abelian-category + def.pre-abelian-category + prop.abhaus-strict-exact ⇒ prop.lc-ab-preabelian
 

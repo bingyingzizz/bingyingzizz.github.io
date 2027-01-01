@@ -2,6 +2,6 @@
 English entry · root `../`
 [in graph](../#n=def.projective-dimension)　·　[Chinese page (authoritative)](./def.projective-dimension.md)
 
-ring.
+te ring.
 
 > continued in nodes/def.projective-dimension.en.5.md

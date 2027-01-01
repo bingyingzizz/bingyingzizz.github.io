@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.subspace-for-subspace-chain-union](../proofs/dep.subspace-for-subspace-chain-union.en.md) · definition (draft)
 
-- [dep.vector-space-for-subspace-chain-union](../proofs/dep.vector-space-for-subspace-chain-union.en.md) · definition (draft)
+- [dep.vector-space-for-subspace-chain-union](../proofs/dep.vector-space-for-subspace-chain-union.en.md) · definition (reviewed)
 
 - [dep.union-inter-for-subspace-chain-union](../proofs/dep.union-inter-for-subspace-chain-union.en.md) · definition (draft)
 

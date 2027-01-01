@@ -1,4 +1,4 @@
-# def-link.int-domain-ideal-isomorphism-scalar · definition · draft translation
+# def-link.int-domain-ideal-isomorphism-scalar · definition · reviewed translation
 
 def.int-domain used by prop.ideal-isomorphism-scalar
 

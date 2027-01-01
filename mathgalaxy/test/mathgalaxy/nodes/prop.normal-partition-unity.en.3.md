@@ -2,18 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.normal-partition-unity)　·　[Chinese page (authoritative)](./prop.normal-partition-unity.md)
 
-- [def-link.pcpu-normal](../proofs/def-link.pcpu-normal.en.md) · definition (draft)
+## Notes · **draft**
+To prove normality, it suffices to consider covers by two open sets. The hypothesis $T_1$ cannot be omitted. In a space of at least two points with the indiscrete topology, every open cover contains the entire space as a member. Assign the constant function $1$ to this member and zero to all others, giving a subordinate partition of unity. But the space does not satisfy $T_1$, hence is not normal under the convention used here.
 
-- [dep.normal-pou-t1](../proofs/dep.normal-pou-t1.en.md) · definition (draft)
+## Incoming relations and proofs
 
-- [dep.normal-pou-locally-finite](../proofs/dep.normal-pou-locally-finite.en.md) · definition (draft)
-
-- [dep.normal-pou-partition](../proofs/dep.normal-pou-partition.en.md) · definition (draft)
-
-- [imp.pcpu-urysohn](../proofs/imp.pcpu-urysohn.en.md) · implication (draft)
-
-- [dep.open-cover-normal-pou](../proofs/dep.open-cover-normal-pou.en.md) · definition (draft)
-
-
-Cite: `prop.normal-partition-unity` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/prop.normal-partition-unity.en.4.md

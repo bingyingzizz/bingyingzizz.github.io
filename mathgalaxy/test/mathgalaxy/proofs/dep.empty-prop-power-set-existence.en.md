@@ -1,4 +1,4 @@
-# dep.empty-prop-power-set-existence · definition · draft translation
+# dep.empty-prop-power-set-existence · definition · reviewed translation
 
 def.empty used by prop.power-set-existence
 

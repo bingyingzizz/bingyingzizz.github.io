@@ -1,4 +1,4 @@
-# dep.lp46-36 · definition · draft translation
+# dep.lp46-36 · definition · reviewed translation
 
 def.bounded-operator used by thm.riesz-representation-lp
 

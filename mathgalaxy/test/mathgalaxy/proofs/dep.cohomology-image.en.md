@@ -1,4 +1,4 @@
-# dep.cohomology-image · definition · draft translation
+# dep.cohomology-image · definition · reviewed translation
 
 def.image used by def.cohomology
 

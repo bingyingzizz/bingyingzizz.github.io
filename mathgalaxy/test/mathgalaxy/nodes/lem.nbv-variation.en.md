@@ -2,12 +2,11 @@
 English entry · root `../`
 [in graph](../#n=lem.nbv-variation)　·　[Chinese page (authoritative)](./lem.nbv-variation.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement draft · notes reviewed · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 22 · lemma · cluster Bounded Variation and Absolute Continuity (`analysis.bv`) · Functions of a Real Variable / Mathematical Analysis
 
-## Statement · **draft**
+## Statement · **reviewed**
 Suppose $F \in BV$. Then
 
 - $T_F(-\infty) = 0$;

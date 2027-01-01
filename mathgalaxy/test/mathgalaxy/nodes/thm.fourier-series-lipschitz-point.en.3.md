@@ -2,12 +2,9 @@
 English entry · root `../`
 [in graph](../#n=thm.fourier-series-lipschitz-point)　·　[Chinese page (authoritative)](./thm.fourier-series-lipschitz-point.md)
 
-- [dep.riemann-integrable-to-fourier-series-lipschitz-point](../proofs/dep.riemann-integrable-to-fourier-series-lipschitz-point.en.md) · definition (draft)
+## Notes · **reviewed**
+Only the function values at nearby points are compared with the value at the specified point. Since the function is bounded over a period, when $|t|\ge\delta$ the absolute difference quotient is at most $2\sup|f|/\delta$, so enlarging the constant makes the inequality valid for all $t$. Differentiability at the point implies this condition. The converse fails: $f(t)=|t|$ (periodically extended) is not differentiable at $t_0=0$ but satisfies it.
 
-- [def-link.series-fourier-series-lipschitz-point](../proofs/def-link.series-fourier-series-lipschitz-point.en.md) · definition (reviewed)
+## Incoming relations and proofs
 
-- [imp.fourier-series-lipschitz-point](../proofs/imp.fourier-series-lipschitz-point.en.md) · implication (draft)
-
-
-Cite: `thm.fourier-series-lipschitz-point` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/thm.fourier-series-lipschitz-point.en.4.md

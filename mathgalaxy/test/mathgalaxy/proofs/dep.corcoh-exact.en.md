@@ -1,4 +1,4 @@
-# dep.corcoh-exact · definition · draft translation
+# dep.corcoh-exact · definition · reviewed translation
 
 def.exact-sequence used by cor.cohomology-cohomological-functor
 

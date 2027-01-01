@@ -1,4 +1,4 @@
-# dep.final-initial-to-saft · definition · draft translation
+# dep.final-initial-to-saft · definition · reviewed translation
 
 def.final-initial used by thm.saft
 

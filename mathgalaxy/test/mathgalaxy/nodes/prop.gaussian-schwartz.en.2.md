@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.gaussian-schwartz-exp](../proofs/dep.gaussian-schwartz-exp.en.md) · definition (draft)
 
-- [def-link.schwartz-space-gaussian-schwartz](../proofs/def-link.schwartz-space-gaussian-schwartz.en.md) · definition (draft)
+- [def-link.schwartz-space-gaussian-schwartz](../proofs/def-link.schwartz-space-gaussian-schwartz.en.md) · definition (reviewed)
 
 - [imp.gaussian-schwartz](../proofs/imp.gaussian-schwartz.en.md) · implication (reviewed)
 

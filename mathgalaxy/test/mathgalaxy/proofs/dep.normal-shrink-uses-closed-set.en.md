@@ -1,4 +1,4 @@
-# dep.normal-shrink-uses-closed-set · definition · draft translation
+# dep.normal-shrink-uses-closed-set · definition · reviewed translation
 
 def.closed-set used by prop.normal-shrink
 

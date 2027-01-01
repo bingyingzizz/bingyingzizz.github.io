@@ -1,4 +1,4 @@
-# def-link.poset-to-total-order-embedding · definition · draft translation
+# def-link.poset-to-total-order-embedding · definition · reviewed translation
 
 def.poset used by prop.total-order-embedding
 

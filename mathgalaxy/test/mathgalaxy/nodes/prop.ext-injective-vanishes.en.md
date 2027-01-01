@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.ext-injective-vanishes)　·　[Chinese page (authoritative)](./prop.ext-injective-vanishes.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 29 · proposition · cluster Complexes and Distinguished Triangles (`hom.complex`) · Homological Algebra
 names: `Ext with an injective target` (short) · `Ext groups with an injective target can be nonzero only in degree zero` (full)

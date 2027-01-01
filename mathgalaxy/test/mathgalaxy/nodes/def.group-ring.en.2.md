@@ -4,7 +4,7 @@ English entry · root `../`
 
 $$\Bigl(\sum_{g} a_{g} g\Bigr)\Bigl(\sum_{h} b_{h} h\Bigr) := \sum_{g,h}\, a_{g} b_{h}\, (gh) .$$
 
-## Notes · **draft**
+## Notes · **reviewed**
 As a module over the coefficient ring, the group ring has the group elements as a basis, so each element has only finitely many nonzero coefficients. For extending a group action to a group-ring action, see `prop.group-ring-action`. For the relation between inversion and the opposite ring, see `prop.group-ring-inversion`.
 
 ## Incoming relations and proofs

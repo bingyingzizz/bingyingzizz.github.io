@@ -1,4 +1,4 @@
-# dep.cond70-def-k-bounded-exact-to-lem-banach-chaus-cech-bound · definition · draft translation
+# dep.cond70-def-k-bounded-exact-to-lem-banach-chaus-cech-bound · definition · reviewed translation
 
 def.k-bounded-exact used by lem.banach-chaus-cech-bound
 

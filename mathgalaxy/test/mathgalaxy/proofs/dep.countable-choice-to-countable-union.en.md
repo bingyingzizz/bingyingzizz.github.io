@@ -1,4 +1,4 @@
-# dep.countable-choice-to-countable-union · definition · draft translation
+# dep.countable-choice-to-countable-union · definition · reviewed translation
 
 def.countable-choice used by prop.countable-union
 

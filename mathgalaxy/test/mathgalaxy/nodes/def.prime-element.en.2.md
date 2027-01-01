@@ -6,11 +6,11 @@ English entry · root `../`
 
 - [dep.r104-principal-ideal-for-prime-element](../proofs/dep.r104-principal-ideal-for-prime-element.en.md) · definition (draft)
 
-- [dep.r104-int-domain-for-prime-element](../proofs/dep.r104-int-domain-for-prime-element.en.md) · definition (draft)
+- [dep.r104-int-domain-for-prime-element](../proofs/dep.r104-int-domain-for-prime-element.en.md) · definition (reviewed)
 
-- [dep.r104-ring-unit-for-prime-element](../proofs/dep.r104-ring-unit-for-prime-element.en.md) · definition (draft)
+- [dep.r104-ring-unit-for-prime-element](../proofs/dep.r104-ring-unit-for-prime-element.en.md) · definition (reviewed)
 
-- [dep.r104-domain-divisibility-for-prime-element](../proofs/dep.r104-domain-divisibility-for-prime-element.en.md) · definition (draft)
+- [dep.r104-domain-divisibility-for-prime-element](../proofs/dep.r104-domain-divisibility-for-prime-element.en.md) · definition (reviewed)
 
 - [dep.r104-prime-ideal-for-prime-element](../proofs/dep.r104-prime-ideal-for-prime-element.en.md) · definition (draft)
 

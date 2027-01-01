@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.exterior-derivative-laws)　·　[Chinese page (authoritative)](./prop.exterior-derivative-laws.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 32 · proposition · cluster Moving Frames and Structure Equations (`diffgeom.frame`) · Differential Geometry
 

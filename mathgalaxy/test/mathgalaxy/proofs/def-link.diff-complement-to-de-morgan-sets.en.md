@@ -1,4 +1,4 @@
-# def-link.diff-complement-to-de-morgan-sets · definition · draft translation
+# def-link.diff-complement-to-de-morgan-sets · definition · reviewed translation
 
 def.diff-complement used by prop.de-morgan-sets
 

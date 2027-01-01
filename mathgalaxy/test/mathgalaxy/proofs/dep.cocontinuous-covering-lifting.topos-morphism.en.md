@@ -1,4 +1,4 @@
-# dep.cocontinuous-covering-lifting.topos-morphism · definition · draft translation
+# dep.cocontinuous-covering-lifting.topos-morphism · definition · reviewed translation
 
 def.topos-morphism used by prop.cocontinuous-covering-lifting
 

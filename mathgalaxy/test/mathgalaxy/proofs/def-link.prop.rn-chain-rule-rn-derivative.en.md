@@ -1,4 +1,4 @@
-# def-link.prop.rn-chain-rule-rn-derivative · definition · draft translation
+# def-link.prop.rn-chain-rule-rn-derivative · definition · reviewed translation
 
 def.rn-derivative used by prop.rn-chain-rule
 

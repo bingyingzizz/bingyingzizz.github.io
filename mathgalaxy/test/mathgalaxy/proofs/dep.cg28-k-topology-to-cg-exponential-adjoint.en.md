@@ -1,4 +1,4 @@
-# dep.cg28-k-topology-to-cg-exponential-adjoint · definition · draft translation
+# dep.cg28-k-topology-to-cg-exponential-adjoint · definition · reviewed translation
 
 def.k-topology used by cor.cg-exponential-adjoint
 

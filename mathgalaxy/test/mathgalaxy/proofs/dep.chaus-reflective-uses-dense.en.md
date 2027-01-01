@@ -1,4 +1,4 @@
-# dep.chaus-reflective-uses-dense · definition · draft translation
+# dep.chaus-reflective-uses-dense · definition · reviewed translation
 
 def.closed-set used by prop.chaus-reflective
 

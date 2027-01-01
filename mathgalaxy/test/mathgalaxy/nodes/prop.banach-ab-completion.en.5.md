@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.banach-ab-completion)　·　[Chinese page (authoritative)](./prop.banach-ab-completion.md)
 
-- [dep.banach-ab-group-to-banach-ab-completion](../proofs/dep.banach-ab-group-to-banach-ab-completion.en.md) · definition (draft)
+- [dep.banach-ab-group-to-banach-ab-completion](../proofs/dep.banach-ab-group-to-banach-ab-completion.en.md) · definition (reviewed)
 
 - [dep.group-hom-to-banach-ab-completion](../proofs/dep.group-hom-to-banach-ab-completion.en.md) · definition (draft)
 

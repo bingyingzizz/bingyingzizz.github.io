@@ -1,6 +1,6 @@
 # imp.sheaf-epi-universal-regular · implication · draft translation
 
-prop.sheaf-epi-regular + prop.sheaf-colimits-universal + def.universal-regular-epi + def.regular-epi + def.coequalizer ⇒ prop.sheaf-epi-universal-regular
+prop.sheaf-epi-regular + prop.sheaf-colimits-universal + def.universal-regular-epi + def.regular-epi + def.equalizer ⇒ prop.sheaf-epi-universal-regular
 
 Stability of regular epimorphisms under pullback by universality of colimits
 

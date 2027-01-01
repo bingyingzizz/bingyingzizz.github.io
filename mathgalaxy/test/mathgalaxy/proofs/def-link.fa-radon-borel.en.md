@@ -1,4 +1,4 @@
-# def-link.fa-radon-borel · definition · draft translation
+# def-link.fa-radon-borel · definition · reviewed translation
 
 def.borel used by def.radon-measure
 

@@ -1,4 +1,4 @@
-# def-link.prop.generated-classes-minimal-monotone-class · definition · draft translation
+# def-link.prop.generated-classes-minimal-monotone-class · definition · reviewed translation
 
 def.monotone-class used by prop.generated-classes-minimal
 

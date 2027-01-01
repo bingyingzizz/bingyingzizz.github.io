@@ -1,4 +1,4 @@
-# dep.omega-natarith · definition · draft translation
+# dep.omega-natarith · definition · reviewed translation
 
 def.omega used by def.nat-arith
 

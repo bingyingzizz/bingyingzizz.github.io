@@ -1,4 +1,4 @@
-# dep.kappa-compactly-generated-in-cond-internal-hom · definition · draft translation
+# dep.kappa-compactly-generated-in-cond-internal-hom · definition · reviewed translation
 
 def.kappa-compactly-generated used by prop.cond-internal-hom
 

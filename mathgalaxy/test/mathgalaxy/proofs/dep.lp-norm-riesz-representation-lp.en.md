@@ -1,4 +1,4 @@
-# dep.lp-norm-riesz-representation-lp · definition · draft translation
+# dep.lp-norm-riesz-representation-lp · definition · reviewed translation
 
 def.lp-norm used by thm.riesz-representation-lp
 

@@ -1,4 +1,4 @@
-# dep.spectral-abelian · definition · draft translation
+# dep.spectral-abelian · definition · reviewed translation
 
 def.abelian-category used by def.spectral-sequence
 

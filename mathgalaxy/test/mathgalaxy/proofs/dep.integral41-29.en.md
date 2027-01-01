@@ -1,4 +1,4 @@
-# dep.integral41-29 · definition · draft translation
+# dep.integral41-29 · definition · reviewed translation
 
 def.integral-nonneg used by def.integral-real
 

@@ -1,4 +1,4 @@
-# def-link.series-taylor-series-remainder · definition · draft translation
+# def-link.series-taylor-series-remainder · definition · reviewed translation
 
 def.series used by def.taylor-series-remainder
 

@@ -1,4 +1,4 @@
-# dep.semisimple-representation-for-semisimple-subquotient · definition · draft translation
+# dep.semisimple-representation-for-semisimple-subquotient · definition · reviewed translation
 
 def.semisimple-representation used by prop.semisimple-subquotient
 

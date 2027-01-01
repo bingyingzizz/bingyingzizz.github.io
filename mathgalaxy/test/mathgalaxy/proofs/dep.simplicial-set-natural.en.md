@@ -1,4 +1,4 @@
-# dep.simplicial-set-natural · definition · draft translation
+# dep.simplicial-set-natural · definition · reviewed translation
 
 def.natural-transformation used by def.simplicial-set
 

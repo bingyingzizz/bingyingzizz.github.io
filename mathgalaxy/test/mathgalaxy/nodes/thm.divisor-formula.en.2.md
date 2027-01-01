@@ -5,7 +5,7 @@ English entry · root `../`
 $$\tau(n) = \prod_{i=1}^{r} (e_{i} + 1), \qquad \sigma(n) = \prod_{i=1}^{r} \frac{p_{i}^{\,e_{i}+1} - 1}{p_{i} - 1} .$$
 Both functions are multiplicative, but neither is completely multiplicative.
 
-## Notes · **draft**
+## Notes · **reviewed**
 For example, $12=2^2\cdot3$, so $\tau(12)=3\cdot2=6$ and $\sigma(12)=(1+2+4)(1+3)=28$.
 
 ## Incoming relations and proofs

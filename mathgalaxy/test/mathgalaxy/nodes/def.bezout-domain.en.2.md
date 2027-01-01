@@ -4,7 +4,7 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.finitely-generated-ideal-for-bezout-domain](../proofs/dep.finitely-generated-ideal-for-bezout-domain.en.md) · definition (draft)
+- [dep.finitely-generated-ideal-for-bezout-domain](../proofs/dep.finitely-generated-ideal-for-bezout-domain.en.md) · definition (reviewed)
 
 - [e133.definition](../proofs/e133.definition.en.md) · definition (reviewed)
 

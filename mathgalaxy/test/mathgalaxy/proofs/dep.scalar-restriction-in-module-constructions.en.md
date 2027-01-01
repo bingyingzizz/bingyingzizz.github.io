@@ -1,4 +1,4 @@
-# dep.scalar-restriction-in-module-constructions · definition · draft translation
+# dep.scalar-restriction-in-module-constructions · definition · reviewed translation
 
 def.scalar-restriction used by def.module-constructions
 

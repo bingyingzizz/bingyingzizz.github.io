@@ -1,4 +1,4 @@
-# dep.borel-local-finite-neighborhood · definition · draft translation
+# dep.borel-local-finite-neighborhood · definition · reviewed translation
 
 def.neighborhood-basis used by prop.borel-local-finite
 

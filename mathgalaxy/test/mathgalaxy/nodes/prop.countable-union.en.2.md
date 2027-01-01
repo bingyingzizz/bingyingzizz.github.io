@@ -7,9 +7,9 @@ Countable choice is used only to choose simultaneously an injection into $\mathb
 
 ## Incoming relations and proofs
 
-- [def-link.prop.countable-union-union-inter](../proofs/def-link.prop.countable-union-union-inter.en.md) · definition (draft)
+- [def-link.prop.countable-union-union-inter](../proofs/def-link.prop.countable-union-union-inter.en.md) · definition (reviewed)
 
-- [def-link.prop.countable-union-countable](../proofs/def-link.prop.countable-union-countable.en.md) · definition (draft)
+- [def-link.prop.countable-union-countable](../proofs/def-link.prop.countable-union-countable.en.md) · definition (reviewed)
 
 - [imp.countable-union](../proofs/imp.countable-union.en.md) · implication (draft)
 

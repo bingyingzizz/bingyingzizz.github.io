@@ -1,4 +1,4 @@
-# dep.derivative-ftc-lebesgue · definition · draft translation
+# dep.derivative-ftc-lebesgue · definition · reviewed translation
 
 def.derivative used by thm.ftc-lebesgue
 

@@ -15,7 +15,7 @@ layer 16 · 定义 · 模的张量积与标量限制 · 同调代数
 ## 它能推出什么 / 谁在用它
 - …另有出边，续页见 [第 10 页](./def.tensor-module.10.md)
 
-## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative
+## English abstract · reviewed by Diamond independent mathematical reviewer /root/en_f_first (2026-12-30) · Chinese is authoritative
 > English abstract 续见 [第 5 页](./def.tensor-module.5.md)
 
 > 参考文献与外部资料 [第 18 页](./def.tensor-module.18.md)

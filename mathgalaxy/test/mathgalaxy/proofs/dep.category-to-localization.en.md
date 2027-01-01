@@ -1,4 +1,4 @@
-# dep.category-to-localization · definition · draft translation
+# dep.category-to-localization · definition · reviewed translation
 
 def.category used by def.localization
 

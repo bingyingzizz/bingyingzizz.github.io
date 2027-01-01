@@ -1,4 +1,4 @@
-# dep.zh45-13 · definition · draft translation
+# dep.zh45-13 · definition · reviewed translation
 
 def.derivative used by prop.nbv-derivative
 

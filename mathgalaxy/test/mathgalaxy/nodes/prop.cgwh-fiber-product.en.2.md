@@ -7,8 +7,8 @@ The fiber product is the coincidence set of the two induced maps on $S\times S^\
 
 ## Incoming relations and proofs
 
-- [dep.cg28-chaus-to-cgwh-fiber-product](../proofs/dep.cg28-chaus-to-cgwh-fiber-product.en.md) · definition (draft)
+- [dep.cg28-chaus-to-cgwh-fiber-product](../proofs/dep.cg28-chaus-to-cgwh-fiber-product.en.md) · definition (reviewed)
 
-- [dep.cg28-continuous-map-to-cgwh-fiber-product](../proofs/dep.cg28-continuous-map-to-cgwh-fiber-product.en.md) · definition (draft)
+- [dep.cg28-continuous-map-to-cgwh-fiber-product](../proofs/dep.cg28-continuous-map-to-cgwh-fiber-product.en.md) · definition (reviewed)
 
 > continued in nodes/prop.cgwh-fiber-product.en.3.md

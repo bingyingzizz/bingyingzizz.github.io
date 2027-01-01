@@ -2,13 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.planar-runge-exhaustion)　·　[Chinese page (authoritative)](./prop.planar-runge-exhaustion.md)
 
-## Notes · **draft**
-Some of the $K_n$ may be empty; the open set need not be connected. The additional property of this exhaustion allows `prop.runge-domain-rational-approximation` to be applied to each $K_n$.
+## Notes · **reviewed**
+Some of the $K_n$ are allowed to be empty, and the open set need not be connected. The extra condition on this exhaustion permits the application of `prop.runge-domain-rational-approximation` to each $K_n$.
 
 ## Incoming relations and proofs
 
-- [imp.q23-runge-exhaustion](../proofs/imp.q23-runge-exhaustion.en.md) · implication (draft)
-
-- [dep.q23-runge-exhaustion-compact](../proofs/dep.q23-runge-exhaustion-compact.en.md) · definition (draft)
+- [imp.q23-runge-exhaustion](../proofs/imp.q23-runge-exhaustion.en.md) · implication (reviewed)
 
 > continued in nodes/prop.planar-runge-exhaustion.en.5.md

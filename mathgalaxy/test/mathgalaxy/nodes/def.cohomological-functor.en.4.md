@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [dep.cohomological-additive-functor](../proofs/dep.cohomological-additive-functor.en.md) · definition (draft)
 
-- [dep.q1516.triangulated-category.def.cohomological-functor](../proofs/dep.q1516.triangulated-category.def.cohomological-functor.en.md) · definition (draft)
+- [dep.q1516.triangulated-category.def.cohomological-functor](../proofs/dep.q1516.triangulated-category.def.cohomological-functor.en.md) · definition (reviewed)
 
 - [def-dep.cohomology-functor](../proofs/def-dep.cohomology-functor.en.md) · definition (draft)
 

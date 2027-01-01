@@ -1,7 +1,7 @@
-# dep.isolated-singularity-to-residue · definition · draft translation
+# dep.isolated-singularity-to-residue · definition · reviewed translation
 
 def.isolated-singularity used by def.residue
 
-A punctured disk containing no other singularity can be chosen near an isolated singularity.
+An isolated singularity admits a punctured disk about it that contains no other singularity.
 
 [Chinese original](./dep.isolated-singularity-to-residue.md)

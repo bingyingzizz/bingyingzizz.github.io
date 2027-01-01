@@ -2,8 +2,6 @@
 English entry · root `../`
 [in graph](../#n=thm.solid-derived)　·　[Chinese page (authoritative)](./thm.solid-derived.md)
 
-A complex $C$ is solid if and only if all $H^i(C)$ are solid abelian groups.
-
 The inclusion has a left adjoint
 
 $$C \longmapsto C^{L\blacksquare} : D(\operatorname{Cond}(\mathbf{Ab})) \longrightarrow D(\mathbf{Solid}),$$

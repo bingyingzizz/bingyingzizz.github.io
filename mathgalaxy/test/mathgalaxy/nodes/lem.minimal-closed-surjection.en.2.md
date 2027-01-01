@@ -7,7 +7,7 @@ Minimal here means that no proper subset can retain both closedness and surjecti
 
 ## Incoming relations and proofs
 
-- [dep.minimal-closed-uses-chaus](../proofs/dep.minimal-closed-uses-chaus.en.md) · definition (draft)
+- [dep.minimal-closed-uses-chaus](../proofs/dep.minimal-closed-uses-chaus.en.md) · definition (reviewed)
 
 - [imp.zorn-minimal-closed](../proofs/imp.zorn-minimal-closed.en.md) · implication (draft)
 

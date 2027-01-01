@@ -1,5 +1,7 @@
 # imp.sylow · implication · draft translation
 
-**Next let $P$ act.** $P$ fixes itself. If it also fixes $S\in\operatorname{Syl}_p(G)$, then $P\le N_G(S)$. Note that $S$ and $P$ are still Sylow subgroups in $N_G(S)$, since both have order $p^a$ and the order of the normalizer divides $|G|$. Apply conjugacy of Sylow subgroups in $N_G(S)$ to conclude that $P$ and $S$ are conjugate. But $S$ is normal in $N_G(S)$, so necessarily $P=S$. There is thus only one fixed point, and the fixed-point congruence gives $n_p\equiv1\pmod p$.
+**First let $G$ act.** Conjugation preserves subgroup order, so $g\cdot S=gSg^{-1}$ defines an action of $G$ on $\operatorname{Syl}_p(G)$. By conjugacy of Sylow subgroups, all Sylow $p$-subgroups form a single orbit under conjugation. The stabilizer of $P$ is precisely the normalizer $N_G(P)$. The orbit–stabilizer theorem gives $n_p=[G:N_G(P)]$. By Lagrange's theorem,
+$$m=[G:P]=[G:N_G(P)]\,[N_G(P):P],$$
+so $n_p\mid m$. By the defining maximality of the normalizer, $n_p=1$ is equivalent to normality of $P$.
 
 > continued in proofs/imp.sylow.en.3.md

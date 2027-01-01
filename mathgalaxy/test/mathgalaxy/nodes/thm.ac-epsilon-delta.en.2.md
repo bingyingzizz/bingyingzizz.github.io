@@ -9,6 +9,6 @@ Upgrade 'zero on null sets' to the quantitative property 'small value on a set o
 
 ## Incoming relations and proofs
 
-- [def-link.thm.ac-epsilon-delta-absolute-continuity](../proofs/def-link.thm.ac-epsilon-delta-absolute-continuity.en.md) · definition (draft)
+- [def-link.thm.ac-epsilon-delta-absolute-continuity](../proofs/def-link.thm.ac-epsilon-delta-absolute-continuity.en.md) · definition (reviewed)
 
 > continued in nodes/thm.ac-epsilon-delta.en.3.md

@@ -1,4 +1,4 @@
-# dep.rework30-factorial-taylor-series-remainder · definition · draft translation
+# dep.rework30-factorial-taylor-series-remainder · definition · reviewed translation
 
 def.factorial used by def.taylor-series-remainder
 

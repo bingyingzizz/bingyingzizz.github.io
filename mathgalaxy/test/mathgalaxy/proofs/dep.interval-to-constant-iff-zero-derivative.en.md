@@ -1,4 +1,4 @@
-# dep.interval-to-constant-iff-zero-derivative · definition · draft translation
+# dep.interval-to-constant-iff-zero-derivative · definition · reviewed translation
 
 def.interval used by cor.constant-iff-zero-derivative
 

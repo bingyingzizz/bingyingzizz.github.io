@@ -1,4 +1,4 @@
-# dep.kan-examples.unit · definition · draft translation
+# dep.kan-examples.unit · definition · reviewed translation
 
 def.adjunction-unit used by ex.kan-extension
 

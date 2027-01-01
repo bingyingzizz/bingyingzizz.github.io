@@ -1,4 +1,4 @@
-# def-link.irreducible-element-prime-irreducible-domain · definition · draft translation
+# def-link.irreducible-element-prime-irreducible-domain · definition · reviewed translation
 
 def.irreducible-element used by prop.prime-irreducible-domain
 

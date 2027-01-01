@@ -2,12 +2,11 @@
 English entry · root `../`
 [in graph](../#n=thm.mu-sum)　·　[Chinese page (authoritative)](./thm.mu-sum.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement draft · notes reviewed · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 21 · theorem · cluster Arithmetic Functions and Distribution of Primes (`number.functions`) · Number Theory
 
-## Statement · **draft**
+## Statement · **reviewed**
 For $n \ge 1$,
 
 $$\sum_{d \mid n} \mu(d) = \begin{cases} 1, & n = 1, \\ 0, & n > 1 . \end{cases}$$

@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.stonean-surjection-section)　·　[Chinese page (authoritative)](./prop.stonean-surjection-section.md)
 
-- [dep.stonean-surjection-section-uses-chaus](../proofs/dep.stonean-surjection-section-uses-chaus.en.md) · definition (draft)
+- [dep.stonean-surjection-section-uses-chaus](../proofs/dep.stonean-surjection-section-uses-chaus.en.md) · definition (reviewed)
 
-- [dep.stonean-surjection-section-uses-homeomorphism](../proofs/dep.stonean-surjection-section-uses-homeomorphism.en.md) · definition (draft)
+- [dep.stonean-surjection-section-uses-homeomorphism](../proofs/dep.stonean-surjection-section-uses-homeomorphism.en.md) · definition (reviewed)
 
 - [dep.stonean-surjection-section-uses-section](../proofs/dep.stonean-surjection-section-uses-section.en.md) · definition (draft)
 

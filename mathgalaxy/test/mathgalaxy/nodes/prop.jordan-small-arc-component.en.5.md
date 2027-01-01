@@ -2,8 +2,8 @@
 English entry · root `../`
 [in graph](../#n=prop.jordan-small-arc-component)　·　[Chinese page (authoritative)](./prop.jordan-small-arc-component.md)
 
-## Notes · **draft**
-The Jordan boundary and endpoint hypotheses cannot be omitted. It is explicitly assumed here that removing the arc leaves exactly two connected components. In applications this is verified directly by the corresponding separation in the disk. No assertion is made that every short arc cuts off a domain of vanishing diameter.
+## Notes · **reviewed**
+The assumptions on the Jordan boundary and on the endpoints of the arc are essential. Here removing the arc is explicitly assumed to leave exactly two connected components; in applications this is checked directly using the corresponding division of the disk. We are not claiming that an arbitrary short arc bounds a region of vanishing diameter.
 
 ## Incoming relations and proofs
 

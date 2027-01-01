@@ -7,7 +7,7 @@ The geometric morphism goes in the same direction as $g$. Its inverse image func
 
 ## Incoming relations and proofs
 
-- [dep.induced-topos-morphism.presheaf-cat](../proofs/dep.induced-topos-morphism.presheaf-cat.en.md) · definition (draft)
+- [dep.induced-topos-morphism.presheaf-cat](../proofs/dep.induced-topos-morphism.presheaf-cat.en.md) · definition (reviewed)
 
 - [dep.induced-topos-morphism.adjoint](../proofs/dep.induced-topos-morphism.adjoint.en.md) · definition (draft)
 

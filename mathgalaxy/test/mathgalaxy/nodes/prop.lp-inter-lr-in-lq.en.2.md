@@ -9,7 +9,7 @@ This estimate expresses logarithmic convexity in the reciprocal exponent. Even w
 
 ## Incoming relations and proofs
 
-- [imp.lp-holder-interpolation](../proofs/imp.lp-holder-interpolation.en.md) · implication (draft)
+- [imp.lp-holder-interpolation](../proofs/imp.lp-holder-interpolation.en.md) · implication (reviewed)
 
 - [def-link.lp-norm-interpolation](../proofs/def-link.lp-norm-interpolation.en.md) · definition (reviewed)
 

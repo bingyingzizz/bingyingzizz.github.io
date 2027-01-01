@@ -1,4 +1,4 @@
-# dep.cofinal-colimit-cone · definition · draft translation
+# dep.cofinal-colimit-cone · definition · reviewed translation
 
 def.cone used by thm.cofinal-colimit
 

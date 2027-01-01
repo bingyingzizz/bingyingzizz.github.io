@@ -1,4 +1,4 @@
-# dep.adjunction-universal-arrows-adjoint · definition · draft translation
+# dep.adjunction-universal-arrows-adjoint · definition · reviewed translation
 
 def.adjoint used by prop.adjunction-universal-arrows
 

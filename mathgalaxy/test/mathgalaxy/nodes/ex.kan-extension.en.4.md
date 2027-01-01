@@ -9,6 +9,6 @@ Together: **colimits and right adjoints can both be expressed by Kan extensions*
 
 ## Incoming relations and proofs
 
-- [dep.kan-examples.unit](../proofs/dep.kan-examples.unit.en.md) · definition (draft)
+- [dep.kan-examples.unit](../proofs/dep.kan-examples.unit.en.md) · definition (reviewed)
 
 > continued in nodes/ex.kan-extension.en.5.md

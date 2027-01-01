@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.prufer-realizations-divisible)　·　[Chinese page (authoritative)](./prop.prufer-realizations-divisible.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 39 · proposition · cluster Injective Modules and Divisible Groups (`hom.injective`) · Homological Algebra
 

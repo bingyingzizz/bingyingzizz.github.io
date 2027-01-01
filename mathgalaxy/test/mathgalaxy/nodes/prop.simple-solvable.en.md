@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.simple-solvable)　·　[Chinese page (authoritative)](./prop.simple-solvable.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 22 · proposition · cluster Composition Series and Solvable Groups (`algebra.solvable`) · Abstract Algebra
 
-## Statement · **draft**
+## Statement · **reviewed**
 For a simple group $G$, solvability, commutativity, and being a cyclic group of prime order are equivalent.
 
 ## Incoming relations and proofs

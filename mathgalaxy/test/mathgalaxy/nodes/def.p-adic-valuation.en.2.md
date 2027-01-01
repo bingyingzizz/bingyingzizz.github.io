@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.p-adic-valuation)　·　[Chinese page (authoritative)](./def.p-adic-valuation.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 For a nonzero fraction $u/v$, use `thm.fundamental-arithmetic` to factor the powers of $p$ out of the numerator and denominator; the difference of their exponents is $m$. If $u/v=u'/v'$, comparing the exponents in $uv'=u'v$ of the prime $p$ shows that the difference is independent of the representation. For multiplicative and additive estimates, see `lem.valuation-laws`.
 
 ## Incoming relations and proofs

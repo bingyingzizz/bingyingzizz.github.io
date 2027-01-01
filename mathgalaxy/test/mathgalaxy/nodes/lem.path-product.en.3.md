@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=lem.path-product)　·　[Chinese page (authoritative)](./lem.path-product.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Changing the parenthesization of the same sequence of paths changes the parameterization; strict associativity holds only after taking path homotopy classes.
 
 The first four assertions are exactly the groupoid axioms, yielding the fundamental groupoid with all points as objects; see `def.fundamental-groupoid`. Taking only closed paths with the same basepoint yields the fundamental group; see `prop.pi1-group`.

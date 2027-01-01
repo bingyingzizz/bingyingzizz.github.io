@@ -1,7 +1,7 @@
-# dep.q23-circle-area-integrable · definition · draft translation
+# dep.q23-circle-area-integrable · definition · reviewed translation
 
 def.integral-over-set used by prop.circle-to-area-mean
 
-The conclusion is an area integral over the disk.
+The conclusion involves integration over the area of the disk.
 
 [Chinese original](./dep.q23-circle-area-integrable.md)

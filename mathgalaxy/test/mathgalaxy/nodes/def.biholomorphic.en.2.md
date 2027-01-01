@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.biholomorphic)　·　[Chinese page (authoritative)](./def.biholomorphic.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 If one assumes only holomorphicity and injectivity, the target must be restricted to the image; see `prop.univalent-inverse` for the proof.
 
 ## Incoming relations and proofs

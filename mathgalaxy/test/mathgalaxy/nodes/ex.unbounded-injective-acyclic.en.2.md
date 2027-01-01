@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=ex.unbounded-injective-acyclic)　·　[Chinese page (authoritative)](./ex.unbounded-injective-acyclic.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $k$ be a field and $R=k[\varepsilon]/(\varepsilon^2)$. Take $I^n=R$ in every integer degree with differential given by multiplication by $\varepsilon$. This complex is degreewise injective and acyclic, but its identity map is not homotopic to zero. In particular, $0\to I$ is a quasi-isomorphism but not a homotopy equivalence.
 
 ## Incoming relations and proofs

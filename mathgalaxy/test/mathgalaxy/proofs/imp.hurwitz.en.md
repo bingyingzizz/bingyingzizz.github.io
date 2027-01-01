@@ -2,7 +2,7 @@
 
 thm.rouche + thm.weierstrass-convergence + prop.zero-isolated + thm.evt ⇒ thm.hurwitz
 
-Use Rouché's theorem around isolated zeros to compare their counts
+Compare zero counts by applying Rouché's theorem near isolated zeros
 
 By the Weierstrass convergence theorem the limit function $f$ is holomorphic. Suppose $f$ is not identically zero and $f(z_0)=0$. Construct the following inside any prescribed neighborhood of $z_0$.
 

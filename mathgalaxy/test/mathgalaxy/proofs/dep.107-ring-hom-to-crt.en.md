@@ -2,6 +2,6 @@
 
 def.ring-hom used by thm.crt
 
-The map taking residues for all the moduli preserves the ring operations and is bijective; if the product modulus is greater than one, it is a ring homomorphism.
+The map taking residue classes modulo all the given moduli preserves the ring operations and is bijective.
 
 [Chinese original](./dep.107-ring-hom-to-crt.md)

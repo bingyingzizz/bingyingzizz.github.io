@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.prime-number-theorem)　·　[Chinese page (authoritative)](./thm.prime-number-theorem.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement reviewed · notes draft · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 48 · theorem · cluster Arithmetic Functions and Distribution of Primes (`number.functions`) · Number Theory
 

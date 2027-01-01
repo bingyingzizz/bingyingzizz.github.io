@@ -1,4 +1,4 @@
-# dep.qitri-kcat · definition · draft translation
+# dep.qitri-kcat · definition · reviewed translation
 
 def.homotopy-category used by prop.quasi-iso-triangle
 

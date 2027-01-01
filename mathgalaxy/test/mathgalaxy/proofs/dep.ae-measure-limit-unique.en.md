@@ -1,4 +1,4 @@
-# dep.ae-measure-limit-unique · definition · draft translation
+# dep.ae-measure-limit-unique · definition · reviewed translation
 
 def.ae used by prop.measure-limit-unique
 

@@ -4,9 +4,9 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.set-effective-quotient.category-of-sets](../proofs/dep.set-effective-quotient.category-of-sets.en.md) · definition (draft)
+- [dep.set-effective-quotient.category-of-sets](../proofs/dep.set-effective-quotient.category-of-sets.en.md) · definition (reviewed)
 
-- [dep.set-effective-quotient.regular-epi](../proofs/dep.set-effective-quotient.regular-epi.en.md) · definition (draft)
+- [dep.set-effective-quotient.regular-epi](../proofs/dep.set-effective-quotient.regular-epi.en.md) · definition (reviewed)
 
 - [dep.set-effective-quotient.coequalizer](../proofs/dep.set-effective-quotient.coequalizer.en.md) · definition (draft)
 

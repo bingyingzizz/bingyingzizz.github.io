@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.relative-homology)　·　[Chinese page (authoritative)](./def.relative-homology.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 For example, a path with both endpoints in $A$ is a relative cycle, even with distinct endpoints. Their difference is exactly the starting point for computing the connecting homomorphism in `thm.long-exact-pair`.
 
 ## Incoming relations and proofs

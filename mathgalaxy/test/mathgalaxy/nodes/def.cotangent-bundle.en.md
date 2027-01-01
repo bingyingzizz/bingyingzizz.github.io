@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=def.cotangent-bundle)　·　[Chinese page (authoritative)](./def.cotangent-bundle.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement draft · notes reviewed · name derived
 
 layer 28 · definition · cluster Manifolds and Vector Bundles (`diffgeom.manifold`) · Differential Geometry
 

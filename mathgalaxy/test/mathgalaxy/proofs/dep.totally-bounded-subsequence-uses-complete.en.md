@@ -1,4 +1,4 @@
-# dep.totally-bounded-subsequence-uses-complete · definition · draft translation
+# dep.totally-bounded-subsequence-uses-complete · definition · reviewed translation
 
 def.complete used by prop.totally-bounded-subsequence
 

@@ -7,6 +7,6 @@ The indexing category in (6) is interpreted in a larger universe. In (2) a famil
 
 ## Incoming relations and proofs
 
-- [dep.cg28-chaus-to-cg-equivalent-conditions](../proofs/dep.cg28-chaus-to-cg-equivalent-conditions.en.md) · definition (draft)
+- [dep.cg28-chaus-to-cg-equivalent-conditions](../proofs/dep.cg28-chaus-to-cg-equivalent-conditions.en.md) · definition (reviewed)
 
 > continued in nodes/prop.cg-equivalent-conditions.en.5.md

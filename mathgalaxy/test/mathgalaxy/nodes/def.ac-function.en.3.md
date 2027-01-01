@@ -4,7 +4,7 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.sym-complex-def-ac-function](../proofs/dep.sym-complex-def-ac-function.en.md) · definition (draft)
+- [dep.sym-complex-def-ac-function](../proofs/dep.sym-complex-def-ac-function.en.md) · definition (reviewed)
 
 - [dep.interval-bv](../proofs/dep.interval-bv.en.md) · definition (reviewed)
 

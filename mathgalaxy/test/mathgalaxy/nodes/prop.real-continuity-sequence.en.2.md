@@ -4,9 +4,9 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.function-limit-for-real-continuity-sequence](../proofs/dep.function-limit-for-real-continuity-sequence.en.md) · definition (draft)
+- [dep.function-limit-for-real-continuity-sequence](../proofs/dep.function-limit-for-real-continuity-sequence.en.md) · definition (reviewed)
 
-- [def-link.metric-continuity-real-continuity-sequence](../proofs/def-link.metric-continuity-real-continuity-sequence.en.md) · definition (draft)
+- [def-link.metric-continuity-real-continuity-sequence](../proofs/def-link.metric-continuity-real-continuity-sequence.en.md) · definition (reviewed)
 
 - [imp.real-continuity-sequence](../proofs/imp.real-continuity-sequence.en.md) · implication (draft)
 

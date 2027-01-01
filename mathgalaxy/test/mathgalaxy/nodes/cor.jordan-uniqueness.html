@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 A 的特征多项式在底域分裂。对每个特征值 λ 记 dk=dimker(A-λ I)^k ， d0=0 。对每个整数 k≥1 ，对应于 λ 的大小至少为 k 的 Jordan 块有 dk-dk-1 个，大小恰为 k 的有 2dk-dk-1-dk+1 个。两个特征多项式均分裂的矩阵相似，当且仅当各特征值对应的块大… · English: uniqueness of the Jordan form">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/cor.jordan-uniqueness.html">
 <link rel="alternate" type="text/markdown" href="cor.jordan-uniqueness.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="cor.jordan-uniqueness.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="cor.jordan-uniqueness.en.html">
 <link rel="alternate" hreflang="zh-CN" href="cor.jordan-uniqueness.html">
 <link rel="alternate" hreflang="x-default" href="cor.jordan-uniqueness.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/cor.jordan-uniqueness.html#concept","name":"Jordan 型的唯一性","alternateName":"uniqueness of the Jordan form","description":"设 A 的特征多项式在底域分裂。对每个特征值 λ 记 dk=dimker(A-λ I)^k ， d0=0 。对每个整数 k≥1 ，对应于 λ 的大小至少为 k 的 Jordan 块有 dk-dk-1 个，大小恰为 k 的有 2dk-dk-1-dk+1 个。两个特征多项式均分裂的矩阵相似，当且仅当各特征值对应的块大…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/cor.jordan-uniqueness.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"推论, 线性代数, 谱, 标准形"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"特征值与 Jordan 型","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.spectral.html"},{"@type":"ListItem","position":4,"name":"Jordan 型的唯一性","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/cor.jordan-uniqueness.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#E08A3C">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="cor.jordan-uniqueness.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.spectral.html">特征值与 Jordan 型</a><span class="sep">›</span><span aria-current="page">Jordan 型的唯一性</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="cor.jordan-uniqueness.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>Jordan 型的唯一性<span class="en" lang="en">uniqueness of the Jordan form</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=cor.jordan-uniqueness">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="cor.jordan-uniqueness.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">Jordan 块的唯一性与计数</p>
     <ul class="facts"><li>推论</li><li>依赖深度 layer 34</li><li>抽象代数</li><li>特征值与 Jordan 型</li></ul>
@@ -69,7 +77,7 @@
   <div class="edge-line"><span class="edge-head"><a href="thm.jordan-canonical-form.html">Jordan 标准形</a>、<a href="thm.change-of-basis.html">基变换与相似</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.jordan-uniqueness.html" title="证明页（独立网页）">证明页 ↗</a></div>
   <div class="edge-title">逐块计算核维数的相邻差</div>
 <div data-conclusion="cor.jordan-uniqueness"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$A$</span> 的<a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式">特征多项式</a>在底域分裂。对每个<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a> <span class="mx">$\lambda$</span> 记 <span class="mx">$d_k=\dim\ker(A-\lambda I)^k$</span>，<span class="mx">$d_0=0$</span>。对每个<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$k\ge1$</span>，对应于 <span class="mx">$\lambda$</span> 的大小至少为 <span class="mx">$k$</span> 的 <a class="pn-xlink" data-xlink="def.jordan-block" href="def.jordan-block.html" title="Jordan 块">Jordan 块</a>有 <span class="mx">$d_k-d_{k-1}$</span> 个，大小恰为 <span class="mx">$k$</span> 的有 <span class="mx">$2d_k-d_{k-1}-d_{k+1}$</span> 个。两个特征多项式均分裂的矩阵<a class="pn-xlink" data-xlink="def.similarity" href="def.similarity.html" title="相似">相似</a>，当且仅当各特征值对应的块大小与重数都相同。</p></div></div>
-  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="thm.jordan-canonical-form" href="thm.jordan-canonical-form.html" title="Jordan 标准形">Jordan 标准形定理</a>选取分块基。换基时 <span class="mx">$(A-\lambda I)^k$</span> 也按同一矩阵共轭，故它的核经坐标变换同构，维数不变。</p><p>在大小为 <span class="mx">$s$</span> 的 <a class="pn-xlink" data-xlink="def.jordan-block" href="def.jordan-block.html" title="Jordan 块"><span class="mx">$J_s(\lambda)$</span></a> 中，减去 <span class="mx">$\lambda I$</span> 就是沿链向前移一位，故第 <span class="mx">$k$</span> 次幂的核由前 <span class="mx">$\min(k,s)$</span> 个向量张成。其他<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>的块减去 <span class="mx">$\lambda I$</span> 后<a class="pn-xlink" data-xlink="def.triangular-matrix" href="def.triangular-matrix.html" title="三角矩阵">上三角</a>且对角元非零，从最后一行向上回代可知核为零，各次幂也无核。各块独立，所以 <span class="mx">$d_k-d_{k-1}$</span> 恰好数出 <span class="mx">$s\ge k$</span> 的块。再减去下一项差就得到大小恰为 <span class="mx">$k$</span> 的块数。</p><p><a class="pn-xlink" data-xlink="def.similarity" href="def.similarity.html" title="相似">相似矩阵</a>的这些计数相同。反之，块数据相同时重排各链即可得到同一矩阵，由<a class="pn-xlink" data-xlink="thm.change-of-basis" href="thm.change-of-basis.html" title="基变换与相似">换基定理</a>得原矩阵<a class="pn-xlink" data-xlink="def.similarity" href="def.similarity.html" title="相似">相似</a>。</p></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="thm.jordan-canonical-form" href="thm.jordan-canonical-form.html" title="Jordan 标准形">Jordan 标准形定理</a>选取分块基。换基时 <span class="mx">$(A-\lambda I)^k$</span> 也按同一矩阵共轭，故它的核经坐标变换同构，维数不变。</p><p>在大小为 <span class="mx">$s$</span> 的 <a class="pn-xlink" data-xlink="def.jordan-block" href="def.jordan-block.html" title="Jordan 块"><span class="mx">$J_s(\lambda)$</span></a> 中，减去 <span class="mx">$\lambda I$</span> 就是沿链向前移一位，故第 <span class="mx">$k$</span> 次幂的核由前 <span class="mx">$\min(k,s)$</span> 个向量张成。其他<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>的块减去 <span class="mx">$\lambda I$</span> 后<a class="pn-xlink" data-xlink="def.triangular-matrix" href="def.triangular-matrix.html" title="三角矩阵">上三角</a>且对角元非零，从最后一行向上回代可知核为零，各次幂也无核。各块独立，所以 <span class="mx">$d_k-d_{k-1}$</span> 恰好数出 <span class="mx">$s\ge k$</span> 的块。再减去下一项差就得到大小恰为 <span class="mx">$k$</span> 的块数。</p><p><a class="pn-xlink" data-xlink="def.similarity" href="def.similarity.html" title="相似">相似矩阵</a>的这些计数相同。反之，块数据相同时重排各链即可得到同一矩阵，由<a class="pn-xlink" data-xlink="thm.change-of-basis" href="thm.change-of-basis.html" title="基变换与相似">换基定理</a>得原矩阵<a class="pn-xlink" data-xlink="def.similarity" href="def.similarity.html" title="相似">相似</a>。</p></div><figure data-mg-figure="F-092" data-v5-figure="imp.jordan-uniqueness" style="margin:1em auto;max-width:440px;overflow-wrap:anywhere"><img loading="lazy" decoding="async" width="400" height="256" style="display:block;background:#f8fbfd;border-radius:10px;width:100%;height:auto" src="../../assets/mg-original-imp-jordan-uniqueness.svg" alt="三列方格高度为 4、3、1，从下到上各行分别有 3、2、2、1 格。"><figcaption style="margin-top:.55em;line-height:1.6;font-size:.94em"><span lang="zh-CN">固定一个特征值，取大小为 4、3、1 的三个 Jordan 块。第 k 行数出长度至少为 k 的链。由下往上读得核维数的增量 3、2、2、1，再补一个 0。用每项减去下一项，得到大小恰为 1、2、3、4 的块数 1、0、1、1。</span><small style="display:block;margin-top:.5em">MathGalaxy · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></small></figcaption></figure>
   <div class="edge-note"><p>核维数的一阶差分给出大小至少为 <span class="mx">$k$</span> 的块数。相邻两个这样的计数之差给出大小恰为 <span class="mx">$k$</span> 的块数。</p></div>
 </li></ul>
 <h3 class="kind-h">定义引用 <span class="n">4</span></h3>
@@ -111,14 +119,14 @@
       <a href="../browse/algebra.spectral.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="cor.jordan-uniqueness.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="cor.jordan-uniqueness.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>cor.jordan-uniqueness</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

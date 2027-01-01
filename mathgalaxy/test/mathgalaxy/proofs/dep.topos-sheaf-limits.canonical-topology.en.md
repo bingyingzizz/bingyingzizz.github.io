@@ -1,4 +1,4 @@
-# dep.topos-sheaf-limits.canonical-topology · definition · draft translation
+# dep.topos-sheaf-limits.canonical-topology · definition · reviewed translation
 
 def.canonical-topology used by prop.topos-sheaf-limits
 

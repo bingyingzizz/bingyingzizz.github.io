@@ -1,4 +1,4 @@
-# dep.union-inter-to-at-most-countable-criteria · definition · draft translation
+# dep.union-inter-to-at-most-countable-criteria · definition · reviewed translation
 
 def.union-inter used by prop.at-most-countable-criteria
 

@@ -1,4 +1,4 @@
-# dep.group-representation-for-group-algebra-representation · definition · draft translation
+# dep.group-representation-for-group-algebra-representation · definition · reviewed translation
 
 def.group-representation used by prop.group-algebra-representation
 

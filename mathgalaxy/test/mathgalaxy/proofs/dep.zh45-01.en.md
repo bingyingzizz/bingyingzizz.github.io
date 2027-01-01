@@ -1,4 +1,4 @@
-# dep.zh45-01 · definition · draft translation
+# dep.zh45-01 · definition · reviewed translation
 
 def.bounded-variation used by prop.bv-oscillation
 

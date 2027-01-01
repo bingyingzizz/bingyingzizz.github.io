@@ -1,4 +1,4 @@
-# def-link.characteristic-irreducible-frobenius-form · definition · draft translation
+# def-link.characteristic-irreducible-frobenius-form · definition · reviewed translation
 
 def.characteristic used by thm.irreducible-frobenius-form
 

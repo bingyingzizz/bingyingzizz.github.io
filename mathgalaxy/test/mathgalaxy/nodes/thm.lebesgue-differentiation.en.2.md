@@ -9,6 +9,6 @@ At a point of continuity, averages over shrinking balls converge to the value of
 
 - [dep.diff-ldt-ae](../proofs/dep.diff-ldt-ae.en.md) · definition (draft)
 
-- [def-link.fa-average-diff](../proofs/def-link.fa-average-diff.en.md) · definition (draft)
+- [def-link.fa-average-diff](../proofs/def-link.fa-average-diff.en.md) · definition (reviewed)
 
 > continued in nodes/thm.lebesgue-differentiation.en.3.md

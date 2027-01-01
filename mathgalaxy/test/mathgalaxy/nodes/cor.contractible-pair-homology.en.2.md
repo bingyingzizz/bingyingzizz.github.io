@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=cor.contractible-pair-homology)　·　[Chinese page (authoritative)](./cor.contractible-pair-homology.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $X$ be contractible and $A\subseteq X$ nonempty. Then $H_0(X,A)=0$, and for each $p\ge1$ the connecting homomorphism gives an isomorphism
 $$\partial_*:H_p(X,A)\xrightarrow{\ \sim\ }\widetilde H_{p-1}(A).$$
 

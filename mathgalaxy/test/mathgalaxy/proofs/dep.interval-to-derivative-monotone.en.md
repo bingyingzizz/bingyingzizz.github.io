@@ -1,4 +1,4 @@
-# dep.interval-to-derivative-monotone · definition · draft translation
+# dep.interval-to-derivative-monotone · definition · reviewed translation
 
 def.interval used by prop.derivative-monotone
 

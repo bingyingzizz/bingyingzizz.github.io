@@ -1,5 +1,5 @@
-# imp.condensed-criterion · implication · draft translation
+# imp.condensed-criterion · implication · reviewed translation
 
-e quotient by a closed equivalence relation remains compact Hausdorff and the original relation is its kernel pair. Conversely, combine any finite jointly surjective family into $T=\coprod_i S_i\twoheadrightarrow S$. Since $T\times_S T=\coprod_{i,j}(S_i\times_S S_j)$, expand the equalizer for the surjection using the finite coproduct condition to obtain the sheaf condition for the original family.
+ap with closed kernel pair; conversely, the quotient by a closed equivalence relation is again compact Hausdorff, and its kernel pair is the original relation. In the other direction, any finite jointly surjective family can be combined into $T=\coprod_i S_i\twoheadrightarrow S$. Since $T\times_S T=\coprod_{i,j}(S_i\times_S S_j)$, expanding the equalizer for the surjection by the finite-coproduct condition gives the sheaf condition for the original family.
 
 [Chinese original](./imp.condensed-criterion.md)

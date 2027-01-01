@@ -2,6 +2,6 @@
 
 def.simplicial-map used by prop.branched-cover-triangulation
 
-After triangulation, the projection must be determined linearly on each simplex by the vertex map.
+After triangulation, the projection must be affine on each simplex, determined by its action on the vertices.
 
 [Chinese original](./dep.simplicial-map-branched-triangulation.md)

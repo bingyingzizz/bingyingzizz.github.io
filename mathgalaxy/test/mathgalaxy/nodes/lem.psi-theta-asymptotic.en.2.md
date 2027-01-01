@@ -2,11 +2,6 @@
 English entry · root `../`
 [in graph](../#n=lem.psi-theta-asymptotic)　·　[Chinese page (authoritative)](./lem.psi-theta-asymptotic.md)
 
-## Notes · **draft**
-The key is first to use `lem.primorial-bound` to obtain $\theta(y)=O(y)$, then sum over the different exponents.
-
-## Incoming relations and proofs
-
 - [dep.lem-psi-theta-asymptotic-prime-counting](../proofs/dep.lem-psi-theta-asymptotic-prime-counting.en.md) · definition (draft)
 
 - [imp.pnt-lemma2](../proofs/imp.pnt-lemma2.en.md) · implication (draft)

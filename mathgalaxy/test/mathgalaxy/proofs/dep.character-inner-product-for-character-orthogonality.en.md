@@ -2,6 +2,6 @@
 
 def.character-inner-product used by thm.character-orthogonality
 
-The pairing is one for isomorphic representations and zero otherwise.
+For irreducible representations, the character pairing is one if they are isomorphic and zero otherwise.
 
 [Chinese original](./dep.character-inner-product-for-character-orthogonality.md)

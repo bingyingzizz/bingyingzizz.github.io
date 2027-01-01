@@ -3,6 +3,6 @@
 
 ## 为什么成立（入边，证明在 proofs/）（续）
 - [`def.free-abelian-sheaf`](../nodes/def.free-abelian-sheaf.md) 自由阿贝尔群层：用到了定义 自由阿贝尔群层　[proofs/dep.internal-hom-representation-free-abelian-sheaf.md](../proofs/dep.internal-hom-representation-free-abelian-sheaf.md)
-- [`def.equalizer`](../nodes/def.equalizer.md) 等化子：用到了定义 等化子　[proofs/dep.internal-hom-representation-equalizer.md](../proofs/dep.internal-hom-representation-equalizer.md)
+- [`def.equalizer`](../nodes/def.equalizer.md) 等化子 / 余等化子：用到了定义 等化子 / 余等化子　[proofs/dep.internal-hom-representation-equalizer.md](../proofs/dep.internal-hom-representation-equalizer.md)
 
 > 续见 [nodes/prop.internal-hom-representation.5.md](./prop.internal-hom-representation.5.md)

@@ -1,4 +1,4 @@
-# dep.dual-banach-linf-dual-strict · definition · draft translation
+# dep.dual-banach-linf-dual-strict · definition · reviewed translation
 
 def.dual-banach used by ex.linf-dual-strict
 

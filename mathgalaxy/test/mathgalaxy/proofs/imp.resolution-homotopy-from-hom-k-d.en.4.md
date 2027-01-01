@@ -1,7 +1,7 @@
-# imp.resolution-homotopy-from-hom-k-d · implication (derived) · draft translation
+# imp.resolution-homotopy-from-hom-k-d · implication (derived) · reviewed translation
 
-**Unique lifts to homotopy classes.** Write the localization functor of `def.derived-category` as $L:\mathbf K(\mathcal A)\to D(\mathcal A)$, and set $\bar p=L([p])$ and $\bar q=L([q])$. Both are invertible. Thus, in the derived category, the identity of the common $M[0]$ determines precisely the maps
+**Unique lifts as homotopy classes.** Denote the localization functor of `def.derived-category` by $L:\mathbf K(\mathcal A)\to D(\mathcal A)$ and write $\bar p=L([p])$, $\bar q=L([q])$. Both maps are invertible. In the derived category, the identity of the common object $M[0]$ therefore determines exactly
 $$\bar f=\bar q^{-1}\bar p:L(P^\bullet)\to L(Q^\bullet),\qquad \bar g=\bar p^{-1}\bar q:L(Q^\bullet)\to L(P^\bullet).$$
-By the bounded-above projective-source version of `prop.hom-k-eq-hom-d`, each of these maps has a unique preimage homotopy class, respectively $[f]$ and $[g]$. Choose any chain-map representatives $f,g$. Since $L([qf])=\bar p$, applying in
+The bounded-above projective-source version of `prop.hom-k-eq-hom-d` gives a unique preimage homotopy class for each of these morphisms, namely $[f]$, $[g]$ respectively. Pick arbitrary cochain-map representatives $f,g$. Since 
 
 > continued in proofs/imp.resolution-homotopy-from-hom-k-d.en.5.md

@@ -7,6 +7,6 @@ On an open set $U$ the direct image takes the set of morphisms over $X$. The inv
 
 ## Incoming relations and proofs
 
-- [dep.cond-slice-topos-morphism-uses-sheaf](../proofs/dep.cond-slice-topos-morphism-uses-sheaf.en.md) · definition (draft)
+- [dep.cond-slice-topos-morphism-uses-sheaf](../proofs/dep.cond-slice-topos-morphism-uses-sheaf.en.md) · definition (reviewed)
 
 > continued in nodes/prop.cond-slice-topos-morphism.en.4.md

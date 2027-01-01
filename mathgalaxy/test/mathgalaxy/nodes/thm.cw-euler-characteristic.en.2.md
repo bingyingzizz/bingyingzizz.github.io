@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.cw-euler-characteristic)　·　[Chinese page (authoritative)](./thm.cw-euler-characteristic.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $X$ be a finite CW complex, and $c_p$ the number of cells of dimension $p$. Each homology rank $\operatorname{rank}H_p(X;\mathbb Z)$ is finite, with only finitely many nonzero ranks, and
 $$\sum_p(-1)^pc_p=\sum_p(-1)^p\operatorname{rank}H_p(X;\mathbb Z).$$
 Hence the left-hand side depends only on the homotopy type of $X$.

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.discrete-cond-rhom-constant)　·　[Chinese page (authoritative)](./prop.discrete-cond-rhom-constant.md)
 
-- [dep.72-right-derived-functor-to-discrete-cond-rhom-constant](../proofs/dep.72-right-derived-functor-to-discrete-cond-rhom-constant.en.md) · definition (draft)
+- [dep.72-right-derived-functor-to-discrete-cond-rhom-constant](../proofs/dep.72-right-derived-functor-to-discrete-cond-rhom-constant.en.md) · definition (reviewed)
 
 - [dep.discrete-cond-rhom-constant-uses-derived-category](../proofs/dep.discrete-cond-rhom-constant-uses-derived-category.en.md) · definition (draft)
 

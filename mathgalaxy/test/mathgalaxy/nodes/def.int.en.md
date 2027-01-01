@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=def.int)　·　[Chinese page (authoritative)](./def.int.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: abstract draft · statement reviewed · notes draft · name derived
 
 layer 15 · definition · cluster Constructing the Number Systems (`set.numbers`) · Set Theory
 

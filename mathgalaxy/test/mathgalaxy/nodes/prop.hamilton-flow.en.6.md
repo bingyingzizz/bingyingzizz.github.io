@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.hamilton-flow)　·　[Chinese page (authoritative)](./prop.hamilton-flow.md)
 
-- [imp.hamilton-flow](../proofs/imp.hamilton-flow.en.md) · implication (draft)
+- [imp.hamilton-flow](../proofs/imp.hamilton-flow.en.md) · implication (reviewed)
 
-- [dep.q25-r2-hamilton-curve](../proofs/dep.q25-r2-hamilton-curve.en.md) · definition (draft)
+- [dep.q25-r2-hamilton-curve](../proofs/dep.q25-r2-hamilton-curve.en.md) · definition (reviewed)
 
 - [dep.gap-hamiltonian-vector-field-volume-form](../proofs/dep.gap-hamiltonian-vector-field-volume-form.en.md) · definition (reviewed)
 

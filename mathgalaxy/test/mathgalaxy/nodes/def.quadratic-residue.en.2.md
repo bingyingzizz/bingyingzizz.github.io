@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.quadratic-residue)　·　[Chinese page (authoritative)](./def.quadratic-residue.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Nonzero squares constitute exactly half of the nonzero residue classes; see `prop.quadratic-residue-count`. In extending the question of solvability of square congruences to odd composite moduli, a value of positive one for `def.jacobi-symbol` does not guarantee a solution.
 
 ## Incoming relations and proofs

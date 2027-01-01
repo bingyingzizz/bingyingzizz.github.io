@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.group-average-acyclic)　·　[Chinese page (authoritative)](./prop.group-average-acyclic.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $G$ be finite, and $R$ a commutative unital ring such that $|G|$ is invertible in $R$. Then taking invariants is an exact functor, and for any left $R[G]$-module $M$ and $n>0$ one has $H^n(G,M)=0$.
 
 ## Notes · **draft**

@@ -1,4 +1,4 @@
-# dep.lp46-scope-03 · definition · draft translation
+# dep.lp46-scope-03 · definition · reviewed translation
 
 def.measure used by thm.lp-banach
 

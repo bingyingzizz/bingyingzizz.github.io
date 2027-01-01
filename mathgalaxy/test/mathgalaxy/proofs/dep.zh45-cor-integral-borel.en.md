@@ -1,4 +1,4 @@
-# dep.zh45-cor-integral-borel · definition · draft translation
+# dep.zh45-cor-integral-borel · definition · reviewed translation
 
 def.borel used by cor.integral-is-ac-nbv
 

@@ -1,4 +1,4 @@
-# imp.direct-sum-representation-universal · implication · draft translation
+# imp.direct-sum-representation-universal · implication · reviewed translation
 
 def.direct-sum-representation + def.representation-morphism ⇒ prop.direct-sum-representation-universal
 

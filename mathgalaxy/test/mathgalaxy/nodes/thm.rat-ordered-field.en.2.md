@@ -11,6 +11,6 @@ Before comparing fractions by cross multiplication, make both denominators posit
 
 ## Incoming relations and proofs
 
-- [def-link.thm.rat-ordered-field-rat](../proofs/def-link.thm.rat-ordered-field-rat.en.md) · definition (draft)
+- [def-link.thm.rat-ordered-field-rat](../proofs/def-link.thm.rat-ordered-field-rat.en.md) · definition (reviewed)
 
 > continued in nodes/thm.rat-ordered-field.en.3.md

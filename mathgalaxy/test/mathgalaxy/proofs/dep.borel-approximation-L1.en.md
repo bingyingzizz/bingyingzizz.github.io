@@ -1,4 +1,4 @@
-# dep.borel-approximation-L1 · definition · draft translation
+# dep.borel-approximation-L1 · definition · reviewed translation
 
 def.borel used by thm.approximation-L1
 

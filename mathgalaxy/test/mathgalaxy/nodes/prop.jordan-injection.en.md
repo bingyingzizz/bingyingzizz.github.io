@@ -7,7 +7,7 @@ English entry · root `../`
 layer 29 · proposition · cluster Topological Spaces and Basic Constructions (`topology.general`) · Topology
 
 ## Statement · **draft**
-A subset $C$ of the plane is a Jordan curve if and only if there exists an injection that is continuous $\gamma:S^1\to\mathbb R^2$ with image $C$.
+A subset $C$ of the plane is a Jordan curve if and only if there exists a continuous injection $\gamma:S^1\to\mathbb R^2$ whose image is $C$.
 
 ## Incoming relations and proofs
 

@@ -1,4 +1,4 @@
-# dep.left-adjoint-unique.natural · definition · draft translation
+# dep.left-adjoint-unique.natural · definition · reviewed translation
 
 def.natural-transformation used by prop.left-adjoint-unique
 

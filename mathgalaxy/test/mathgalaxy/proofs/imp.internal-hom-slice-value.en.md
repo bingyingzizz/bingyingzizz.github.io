@@ -1,4 +1,4 @@
-# imp.internal-hom-slice-value · implication · draft translation
+# imp.internal-hom-slice-value · implication · reviewed translation
 
 prop.abelian-sheaf-tensor-construction + prop.slice-shriek-projection + prop.abelian-slice-adjunction + prop.free-abelian-sheaf-adjunction + prop.topos-morphism-abelian-adjunction ⇒ prop.internal-hom-slice-value
 

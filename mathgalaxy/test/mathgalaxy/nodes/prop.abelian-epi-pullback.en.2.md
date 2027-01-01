@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.abelian-epi-pullback)　·　[Chinese page (authoritative)](./prop.abelian-epi-pullback.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 In an abelian category, the pullback of an epimorphism $e:E\to Y$ along any morphism $f:T\to Y$ is still epic; that is, the canonical projection
 $$E\times_Y T\longrightarrow T$$
 is an epimorphism. Dually, the pushout of a monomorphism $i:X\to A$ along any morphism $u:X\to B$ is still monic, i.e. the canonical arrow $B\to A\amalg_X B$ is a monomorphism.

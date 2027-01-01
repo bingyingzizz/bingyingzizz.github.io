@@ -1,4 +1,4 @@
-# dep.condensation-in-weak-hausdorff-qseparated · definition · draft translation
+# dep.condensation-in-weak-hausdorff-qseparated · definition · reviewed translation
 
 def.condensation used by lem.weak-hausdorff-qseparated
 

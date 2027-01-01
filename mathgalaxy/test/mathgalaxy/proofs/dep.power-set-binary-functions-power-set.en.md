@@ -1,4 +1,4 @@
-# dep.power-set-binary-functions-power-set · definition · draft translation
+# dep.power-set-binary-functions-power-set · definition · reviewed translation
 
 def.power-set used by prop.power-set-binary-functions
 

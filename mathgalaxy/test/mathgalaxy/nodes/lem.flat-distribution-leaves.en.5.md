@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [imp.flat-distribution-leaves](../proofs/imp.flat-distribution-leaves.en.md) · implication (draft)
 
-- [dep.q25-flat-imm](../proofs/dep.q25-flat-imm.en.md) · definition (draft)
+- [dep.q25-flat-imm](../proofs/dep.q25-flat-imm.en.md) · definition (reviewed)
 
 
 Cite: `lem.flat-distribution-leaves` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

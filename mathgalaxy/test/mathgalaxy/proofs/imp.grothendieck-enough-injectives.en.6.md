@@ -1,5 +1,5 @@
-# imp.grothendieck-enough-injectives · implication · draft translation
+# imp.grothendieck-enough-injectives · implication · reviewed translation
 
-pushout stability of monomorphisms ensures that the map out of $M_\alpha$ in the pushout remains monic. Every $a$ extends to $G$ after this step. At a limit stage take the colimit. Fixing an earlier stage, take the filtered colimit of the monomorphisms from it to all successive stages in the cofinal interval starting there; AB5 guarantees that the structure map is still monic.
+product morphism is monic, and by the pushout stability of monomorphisms the morphism out of $M_\alpha$ in the pushout is still monic. After this step every $a$ extends to $G$. At limit steps take the colimit. Fixing an earlier stage, on the cofinal interval starting at that stage take the filtered colimit of its monomorphisms into the later stages; AB5 guarantees that this structure map is still monic.
 
 > continued in proofs/imp.grothendieck-enough-injectives.en.7.md

@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.scalar-extension)　·　[Chinese page (authoritative)](./def.scalar-extension.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement reviewed · notes draft · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 17 · definition · cluster Tensor Products and Scalar Restriction (`hom.module`) · Homological Algebra
 

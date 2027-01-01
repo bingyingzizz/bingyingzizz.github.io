@@ -9,6 +9,6 @@ An epimorphism of sheaves initially gives only local lifts. For a finite cover o
 
 - [dep.enough-projectives-in-cond-projectives](../proofs/dep.enough-projectives-in-cond-projectives.en.md) · definition (draft)
 
-- [dep.generator-in-cond-projectives](../proofs/dep.generator-in-cond-projectives.en.md) · definition (draft)
+- [dep.generator-in-cond-projectives](../proofs/dep.generator-in-cond-projectives.en.md) · definition (reviewed)
 
 > continued in nodes/prop.cond-projectives.en.4.md

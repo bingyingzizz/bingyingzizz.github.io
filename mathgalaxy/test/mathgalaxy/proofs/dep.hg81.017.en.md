@@ -1,4 +1,4 @@
-# dep.hg81.017 · definition · draft translation
+# dep.hg81.017 · definition · reviewed translation
 
 def.abelian-group used by prop.h2-trivial-coefficients
 

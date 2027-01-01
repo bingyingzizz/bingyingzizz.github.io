@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=thm.poisson-formula)　·　[Chinese page (authoritative)](./thm.poisson-formula.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 44 · theorem · cluster Harmonic Functions (`analysis.harmonic`) · Complex Analysis
 
-## Statement · **draft**
+## Statement · **reviewed**
 The values of a harmonic function inside a disk are determined by its values on the boundary circle and are weighted averages of those values, with the Poisson kernel as weight.
 
 Suppose $u$ is harmonic on the open disk $B(0, R)$. Then for $0 < r < R$ and $|z| < r$,

@@ -1,4 +1,4 @@
-# def-link.simple-module-schur-lemma-simple-modules · definition · draft translation
+# def-link.simple-module-schur-lemma-simple-modules · definition · reviewed translation
 
 def.simple-module used by thm.schur-lemma-simple-modules
 

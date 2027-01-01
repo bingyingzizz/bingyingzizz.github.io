@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=thm.adic-structure-sheaf)　·　[Chinese page (authoritative)](./thm.adic-structure-sheaf.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement draft · notes reviewed · name derived
 
 layer 31 · theorem · cluster Adic Spaces (`analytic.adic`) · Analytic Spaces
 

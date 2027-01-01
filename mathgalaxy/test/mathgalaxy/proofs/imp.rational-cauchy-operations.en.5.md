@@ -1,9 +1,9 @@
-# imp.rational-cauchy-operations · implication · draft translation
+# imp.rational-cauchy-operations · implication · reviewed translation
 
-Suppose $x'\sim x$. Then eventually $|x_n-x'_n|<\delta/2$. Thus in the first case we eventually have $x'_n>\delta/2$, and in the second case we eventually have $x'_n<-\delta/2$. Hence $x'$ falls into the same case as $x$.
+Let $x'\sim x$; then from some index on, $|x_n-x'_n|<\delta/2$. Hence in the first case eventually $x'_n>\delta/2$, and in the second case eventually $x'_n<-\delta/2$, so $x'$ falls into the same case as $x$.
 
-**Part 4.** When $m,n\ge N$, we have $|x_m|,|x_n|\ge\delta$, so
+**Item 4.** For $m,n\ge N$ we have $|x_m|,|x_n|\ge\delta$, so
 $$|z_m-z_n|=\frac{|x_n-x_m|}{|x_m|\,|x_n|}\le\frac{|x_m-x_n|}{\delta^2}.$$
-The Cauchy condition for $x$ implies that $(z_n)$ is Cauchy. For $n\ge N$ we have $x_nz_n=1$, so the difference between $xz$ and the constant sequence $(1,1,1,\ldots)$ is zero from index $N$ onward and is therefore a null sequence. ∎
+By the Cauchy condition for $x$, $(z_n)$ is a Cauchy sequence. For $n\ge N$, $x_nz_n=1$, so the difference between $xz$ and the constant sequence $(1,1,1,\ldots)$ is zero from the $N$-th term on, and hence is a null sequence. ∎
 
 [Chinese original](./imp.rational-cauchy-operations.md)

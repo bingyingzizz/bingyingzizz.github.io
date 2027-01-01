@@ -1,4 +1,4 @@
-# dep.zh45-21 · definition · draft translation
+# dep.zh45-21 · definition · reviewed translation
 
 def.derivative used by prop.monotone-integral-derivative
 

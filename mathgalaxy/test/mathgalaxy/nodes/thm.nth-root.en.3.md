@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.nth-root)　·　[Chinese page (authoritative)](./thm.nth-root.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $K$ be a complete ordered field, meaning every nonempty subset bounded above has a supremum. Let $a\ge0$ and let $n$ be a positive integer. Then there exists a unique $b\ge0$ such that
 
 $$b^n=a.$$

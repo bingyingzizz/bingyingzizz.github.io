@@ -1,4 +1,4 @@
-# def-link.union-inter-to-de-morgan-sets · definition · draft translation
+# def-link.union-inter-to-de-morgan-sets · definition · reviewed translation
 
 def.union-inter used by prop.de-morgan-sets
 

@@ -1,4 +1,4 @@
-# dep.totally-disconnected-stone-space · definition · draft translation
+# dep.totally-disconnected-stone-space · definition · reviewed translation
 
 def.totally-disconnected used by def.stone-space
 

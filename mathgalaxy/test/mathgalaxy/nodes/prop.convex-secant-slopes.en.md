@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=prop.convex-secant-slopes)　·　[Chinese page (authoritative)](./prop.convex-secant-slopes.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement draft · notes reviewed · name derived
 
 layer 22 · proposition · cluster Mean Value Theorems and Taylor (`analysis.mvt`) · Mathematical Analysis
 names: `Convexity: secant slopes` (short) · `Secant-slope criterion for convex functions` (full)

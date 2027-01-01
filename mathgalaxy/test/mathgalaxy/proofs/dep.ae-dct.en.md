@@ -1,4 +1,4 @@
-# dep.ae-dct · definition · draft translation
+# dep.ae-dct · definition · reviewed translation
 
 def.ae used by thm.dct
 

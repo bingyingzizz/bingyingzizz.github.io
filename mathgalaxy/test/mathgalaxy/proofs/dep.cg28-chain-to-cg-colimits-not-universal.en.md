@@ -1,4 +1,4 @@
-# dep.cg28-chain-to-cg-colimits-not-universal · definition · draft translation
+# dep.cg28-chain-to-cg-colimits-not-universal · definition · reviewed translation
 
 def.chain used by ex.cg-colimits-not-universal
 

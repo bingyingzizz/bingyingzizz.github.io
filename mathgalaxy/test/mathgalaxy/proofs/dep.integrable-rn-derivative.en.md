@@ -1,4 +1,4 @@
-# dep.integrable-rn-derivative · definition · draft translation
+# dep.integrable-rn-derivative · definition · reviewed translation
 
 def.integrable used by def.rn-derivative
 

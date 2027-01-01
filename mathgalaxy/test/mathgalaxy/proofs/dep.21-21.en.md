@@ -1,4 +1,4 @@
-# dep.21-21 · definition · draft translation
+# dep.21-21 · definition · reviewed translation
 
 def.ring-center used by prop.module-category-center
 

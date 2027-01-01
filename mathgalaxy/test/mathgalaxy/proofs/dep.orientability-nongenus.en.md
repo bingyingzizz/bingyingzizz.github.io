@@ -2,6 +2,6 @@
 
 def.topological-orientability used by def.nonorientable-genus
 
-The absence of an oriented atlas is required for the genus measured by the number of projective planes.
+The surface must be nonorientable for its genus to be measured by the number of real projective-plane summands.
 
 [Chinese original](./dep.orientability-nongenus.md)

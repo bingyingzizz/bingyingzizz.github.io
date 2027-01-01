@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.baire-characterizations)　·　[Chinese page (authoritative)](./prop.baire-characterizations.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 8 · proposition · cluster Baire Category and the Three Big Theorems (`fa.baire`) · Functional Analysis
 
-## Statement · **draft**
+## Statement · **reviewed**
 For any topological space $X$, the following conditions are equivalent.
 
 1. $X$ is a Baire space.

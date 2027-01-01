@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.chebyshev-estimate)　·　[Chinese page (authoritative)](./thm.chebyshev-estimate.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 These estimates determine the order of growth of the prime-counting function, but not an asymptotic equivalent. The lower bound compares the size of the central binomial coefficient with the contributions of its prime factors; see `lem.central-binomial-valuation`. The upper bound first estimates the sum of the logarithms of the primes; see `lem.primorial-bound`.
 
 ## Incoming relations and proofs

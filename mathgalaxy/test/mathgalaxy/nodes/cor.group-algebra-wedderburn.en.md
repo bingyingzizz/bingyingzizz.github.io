@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=cor.group-algebra-wedderburn)　·　[Chinese page (authoritative)](./cor.group-algebra-wedderburn.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 25 · corollary · cluster Group and Algebra Representations (`algebra.representation`) · Abstract Algebra
 names: `Group algebra split` (short) · `Wedderburn Decomposition of a Group Algebra` (full)

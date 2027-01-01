@@ -1,4 +1,4 @@
-# dep.tonelli-product-sigma · definition · draft translation
+# dep.tonelli-product-sigma · definition · reviewed translation
 
 def.product-sigma used by thm.tonelli
 

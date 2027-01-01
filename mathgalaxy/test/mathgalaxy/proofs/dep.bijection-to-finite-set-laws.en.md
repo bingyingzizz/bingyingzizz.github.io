@@ -1,4 +1,4 @@
-# dep.bijection-to-finite-set-laws · definition · draft translation
+# dep.bijection-to-finite-set-laws · definition · reviewed translation
 
 def.bijection used by prop.finite-set-laws
 

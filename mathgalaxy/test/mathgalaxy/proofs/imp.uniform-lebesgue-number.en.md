@@ -4,9 +4,9 @@ lem.lebesgue-number + def.metric-continuity + def.uniform-continuity + cor.heine
 
 Choosing a uniform scale from an open cover
 
-Given $\varepsilon>0$, continuity ensures that every $x\in X$ has an open neighbourhood $U_x$ in which $\rho(f(y),f(x))<\varepsilon/2$. For the cover $\{U_x:x\in X\}$, apply `lem.lebesgue-number` to obtain $\delta>0$.
+Fix $\varepsilon>0$. By continuity, each $x\in X$ has an open neighborhood $U_x$ on which $\rho(f(y),f(x))<\varepsilon/2$. Apply to the cover $\{U_x:x\in X\}$ the result `lem.lebesgue-number` to obtain $\delta>0$.
 
-If $d(y,z)<\delta$, the diameter of the set $\{y,z\}$ is less than $\delta$, so $y,z$ belong to a common $U_x$. Hence
+If $d(y,z)<\delta$, the two-point set $\{y,z\}$ has diameter less than $\delta$. Thus $y,z$ both belong to some $U_x$. Consequently,
 $$\rho(f(y),f(z))\le \rho(f(y),f(x))+\rho(f(x),f(z))<\varepsilon.$$
 This $\delta$ was fixed before choosing $y,z$.
 

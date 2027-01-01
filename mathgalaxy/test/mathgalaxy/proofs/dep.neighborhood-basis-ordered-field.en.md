@@ -1,4 +1,4 @@
-# dep.neighborhood-basis-ordered-field · definition · draft translation
+# dep.neighborhood-basis-ordered-field · definition · reviewed translation
 
 def.neighborhood-basis used by prop.ordered-field-neighborhood-basis
 

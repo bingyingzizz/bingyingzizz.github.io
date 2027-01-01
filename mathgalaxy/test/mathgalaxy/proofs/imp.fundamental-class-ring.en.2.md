@@ -1,4 +1,4 @@
-# imp.fundamental-class-ring · implication · draft translation
+# imp.fundamental-class-ring · implication · reviewed translation
 
 **Subtract finitely many members.** For $C,B_1,\ldots,B_n\in\mathfrak{E}$, first prove $C\setminus(B_1\cup\cdots\cup B_n)\in\mathfrak{A}$. Induct on $n$. For $n=0$ the expression is simply $C$. Suppose $C\setminus(B_1\cup\cdots\cup B_n)=\bigsqcup_kD_k$ is a finite disjoint union and $D_k\in\mathfrak{E}$. Then
 $$C\setminus(B_1\cup\cdots\cup B_{n+1})=\bigsqcup_k\,(D_k\setminus B_{n+1}).$$

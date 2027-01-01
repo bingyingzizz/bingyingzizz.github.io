@@ -1,5 +1,5 @@
-# imp.free-flat · implication · draft translation
+# imp.free-flat · implication · reviewed translation
 
-he opposite ring.
+racts of zero groups, hence also zero. The right-module case applies the same argument over the opposite ring.
 
 [Chinese original](./imp.free-flat.md)

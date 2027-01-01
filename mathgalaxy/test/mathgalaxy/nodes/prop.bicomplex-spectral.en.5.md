@@ -4,9 +4,9 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.q1516.total-complex.prop.bicomplex-spectral](../proofs/dep.q1516.total-complex.prop.bicomplex-spectral.en.md) · definition (draft)
+- [dep.q1516.total-complex.prop.bicomplex-spectral](../proofs/dep.q1516.total-complex.prop.bicomplex-spectral.en.md) · definition (reviewed)
 
-- [dep.q1516.spectral-sequence-convergence.prop.bicomplex-spectral](../proofs/dep.q1516.spectral-sequence-convergence.prop.bicomplex-spectral.en.md) · definition (draft)
+- [dep.q1516.spectral-sequence-convergence.prop.bicomplex-spectral](../proofs/dep.q1516.spectral-sequence-convergence.prop.bicomplex-spectral.en.md) · definition (reviewed)
 
 - [def-link.bic-ss](../proofs/def-link.bic-ss.en.md) · definition (reviewed)
 

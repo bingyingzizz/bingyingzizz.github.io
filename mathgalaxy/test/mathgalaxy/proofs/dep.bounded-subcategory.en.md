@@ -1,4 +1,4 @@
-# dep.bounded-subcategory · definition · draft translation
+# dep.bounded-subcategory · definition · reviewed translation
 
 def.subcategory used by def.bounded-complex
 

@@ -1,4 +1,4 @@
-# dep.vector-space-for-subspace-criterion · definition · draft translation
+# dep.vector-space-for-subspace-criterion · definition · reviewed translation
 
 def.vector-space used by prop.subspace-criterion
 

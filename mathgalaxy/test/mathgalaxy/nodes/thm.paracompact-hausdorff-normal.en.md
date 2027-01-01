@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.paracompact-hausdorff-normal)　·　[Chinese page (authoritative)](./thm.paracompact-hausdorff-normal.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement reviewed · notes draft · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 11 · theorem · cluster Paracompact Spaces and Partitions of Unity (`topology.paracompact`) · Topology
 names: `Paracompact Is Normal` (short) · `Paracompact Hausdorff Spaces Are Normal` (full)

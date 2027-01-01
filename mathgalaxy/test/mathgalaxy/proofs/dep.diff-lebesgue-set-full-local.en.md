@@ -1,4 +1,4 @@
-# dep.diff-lebesgue-set-full-local · definition · draft translation
+# dep.diff-lebesgue-set-full-local · definition · reviewed translation
 
 def.locally-integrable used by thm.lebesgue-set-full
 

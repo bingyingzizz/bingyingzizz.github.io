@@ -2,8 +2,15 @@
 English entry · root `../`
 [in graph](../#n=def.cochain-complex)　·　[Chinese page (authoritative)](./def.cochain-complex.md)
 
-## Statement · **reviewed**
-Let $\mathcal{C}$ be an additive category. A **cochain complex** is a (long) sequence $K$ in $\mathcal{C}$ (see `def.sequence-of-morphisms`) such that $d^{n} \circ d^{n-1} = 0$ for every $n$. The map $d$ is called the **differential**.
-The same complex may be written with chain indices by setting $K_n=K^{-n}$ and $d_n=d^{-n}:K_n\to K_{n-1}$. This reindexing preserves the direction of the morphisms.
+## Notes · **reviewed**
+For morphisms of complexes commuting with the differentials, see `def.category-of-complexes`. For complexes that are nonzero only within a range bounded on one or both sides, see `def.bounded-complex`.
+
+For example, the alternating sum of the face maps of a (semi-)simplicial object gives a chain complex; see `prop.simplicial-to-chain`.
+
+## Incoming relations and proofs
+
+- [def-dep.cochain-sequence](../proofs/def-dep.cochain-sequence.en.md) · definition (reviewed)
+
+- [dep.cochain-additive](../proofs/dep.cochain-additive.en.md) · definition (reviewed)
 
 > continued in nodes/def.cochain-complex.en.3.md

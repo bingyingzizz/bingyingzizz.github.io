@@ -1,4 +1,4 @@
-# dep.cg28-equalizer-to-weak-hausdorff-k-closed · definition · draft translation
+# dep.cg28-equalizer-to-weak-hausdorff-k-closed · definition · reviewed translation
 
 def.equalizer used by prop.weak-hausdorff-k-closed
 

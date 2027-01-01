@@ -1,4 +1,4 @@
-# dep.integral41-open-box-interval · definition · draft translation
+# dep.integral41-open-box-interval · definition · reviewed translation
 
 def.interval used by thm.approximation-L1
 

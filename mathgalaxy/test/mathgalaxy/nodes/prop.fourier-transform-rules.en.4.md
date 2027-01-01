@@ -6,6 +6,6 @@ In every rule the function **being transformed** belongs to $\mathcal S(\mathbb 
 
 ## Incoming relations and proofs
 
-- [def-link.fourier-transform-schwartz-fourier-transform-rules](../proofs/def-link.fourier-transform-schwartz-fourier-transform-rules.en.md) · definition (draft)
+- [def-link.fourier-transform-schwartz-fourier-transform-rules](../proofs/def-link.fourier-transform-schwartz-fourier-transform-rules.en.md) · definition (reviewed)
 
 > continued in nodes/prop.fourier-transform-rules.en.5.md

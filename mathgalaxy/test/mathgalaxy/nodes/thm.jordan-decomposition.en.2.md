@@ -13,6 +13,6 @@ The sum of the positive and negative variations equals the total variation defin
 
 ## Incoming relations and proofs
 
-- [dep.positive-negative-null-jordan-decomposition](../proofs/dep.positive-negative-null-jordan-decomposition.en.md) · definition (draft)
+- [dep.positive-negative-null-jordan-decomposition](../proofs/dep.positive-negative-null-jordan-decomposition.en.md) · definition (reviewed)
 
 > continued in nodes/thm.jordan-decomposition.en.3.md

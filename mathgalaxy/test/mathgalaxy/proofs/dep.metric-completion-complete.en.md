@@ -1,4 +1,4 @@
-# dep.metric-completion-complete · definition · draft translation
+# dep.metric-completion-complete · definition · reviewed translation
 
 def.complete used by def.metric-completion
 

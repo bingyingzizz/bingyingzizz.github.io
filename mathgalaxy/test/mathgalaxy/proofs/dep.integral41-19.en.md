@@ -1,4 +1,4 @@
-# dep.integral41-19 · definition · draft translation
+# dep.integral41-19 · definition · reviewed translation
 
 def.measure used by thm.dct
 

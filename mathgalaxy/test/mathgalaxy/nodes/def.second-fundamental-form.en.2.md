@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.second-fundamental-form)　·　[Chinese page (authoritative)](./def.second-fundamental-form.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $r:U\to\mathbb R^3$ be a branch of a regular parametrized surface, let $n$ be the chosen unit normal, and let $W$ be the `def.weingarten-map`. The **second fundamental form** is the bilinear form
 $$II(\xi,\eta)=-\langle\mathrm dr(\xi),\mathrm dn(\eta)\rangle
 =\langle \mathrm dr(\xi),W(\mathrm dr(\eta))\rangle.$$

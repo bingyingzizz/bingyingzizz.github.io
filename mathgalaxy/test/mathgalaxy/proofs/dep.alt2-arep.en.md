@@ -1,4 +1,4 @@
-# dep.alt2-arep · definition · draft translation
+# dep.alt2-arep · definition · reviewed translation
 
 def.g-module used by def.exterior-power-representation
 

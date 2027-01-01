@@ -1,4 +1,4 @@
-# def-link.field-extension-artin-fixed-field-degree · definition · draft translation
+# def-link.field-extension-artin-fixed-field-degree · definition · reviewed translation
 
 def.field-extension used by thm.artin-fixed-field-degree
 

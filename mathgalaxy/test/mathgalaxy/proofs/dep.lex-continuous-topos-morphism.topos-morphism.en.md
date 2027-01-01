@@ -1,4 +1,4 @@
-# dep.lex-continuous-topos-morphism.topos-morphism · definition · draft translation
+# dep.lex-continuous-topos-morphism.topos-morphism · definition · reviewed translation
 
 def.topos-morphism used by prop.lex-continuous-topos-morphism
 

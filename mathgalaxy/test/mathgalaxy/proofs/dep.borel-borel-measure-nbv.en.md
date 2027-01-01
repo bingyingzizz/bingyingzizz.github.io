@@ -1,4 +1,4 @@
-# dep.borel-borel-measure-nbv · definition · draft translation
+# dep.borel-borel-measure-nbv · definition · reviewed translation
 
 def.borel used by thm.borel-measure-nbv
 

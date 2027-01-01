@@ -1,4 +1,4 @@
-# dep.hom-functor-category-of-sets-hom-functor · definition · draft translation
+# dep.hom-functor-category-of-sets-hom-functor · definition · reviewed translation
 
 def.category-of-sets used by def.hom-functor
 

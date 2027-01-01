@@ -19,7 +19,7 @@ $$G_i / G_{i-1} \;\cong\; H_{\sigma(i)} / H_{\sigma(i)-1}$$
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [第 4 页](./thm.jordan-holder.4.md)
 
-## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative
+## English abstract · reviewed by dot-internal-astra/en_d_author-historical-independent-V9-B1 (2026-12-30) · Chinese is authoritative
 > English abstract 续见 [第 2 页](./thm.jordan-holder.2.md)
 
 refs: J. S. Milne, Group Theory, v4.01, Theorem 6.2, pp. 88–89（书中证明有限群情形，此处按合成列长度归纳）

@@ -1,4 +1,4 @@
-# dep.measure-space-bounded-functional-gives-lq · definition · draft translation
+# dep.measure-space-bounded-functional-gives-lq · definition · reviewed translation
 
 def.semifinite-measure used by prop.bounded-functional-gives-lq
 

@@ -1,4 +1,4 @@
-# dep.pretopos-factorization.strict-morphism · definition · draft translation
+# dep.pretopos-factorization.strict-morphism · definition · reviewed translation
 
 def.strict-morphism used by prop.pretopos-factorization
 

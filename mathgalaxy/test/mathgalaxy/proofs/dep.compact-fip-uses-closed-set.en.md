@@ -1,4 +1,4 @@
-# dep.compact-fip-uses-closed-set · definition · draft translation
+# dep.compact-fip-uses-closed-set · definition · reviewed translation
 
 def.closed-set used by prop.compact-fip
 

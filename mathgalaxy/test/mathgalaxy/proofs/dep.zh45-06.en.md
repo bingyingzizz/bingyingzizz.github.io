@@ -1,4 +1,4 @@
-# dep.zh45-06 · definition · draft translation
+# dep.zh45-06 · definition · reviewed translation
 
 def.nbv used by prop.nbv-atom
 

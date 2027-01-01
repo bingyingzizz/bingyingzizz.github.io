@@ -1,4 +1,4 @@
-# dep.cond70-def-bounded-seminormed-ab-hom-to-prop-k-bounded-exact-filtered-colimit · definition · draft translation
+# dep.cond70-def-bounded-seminormed-ab-hom-to-prop-k-bounded-exact-filtered-colimit · definition · reviewed translation
 
 def.bounded-seminormed-ab-hom used by prop.k-bounded-exact-filtered-colimit
 

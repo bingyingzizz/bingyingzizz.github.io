@@ -1,4 +1,4 @@
-# dep.condensation-in-cond-epi-open-surjective · definition · draft translation
+# dep.condensation-in-cond-epi-open-surjective · definition · reviewed translation
 
 def.condensation used by prop.cond-epi-open-surjective
 

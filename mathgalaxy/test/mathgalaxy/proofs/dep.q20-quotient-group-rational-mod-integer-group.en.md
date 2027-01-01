@@ -1,7 +1,7 @@
-# dep.q20-quotient-group-rational-mod-integer-group · definition · draft translation
+# dep.q20-quotient-group-rational-mod-integer-group · definition · reviewed translation
 
 def.quotient-group used by def.rational-mod-integer-group
 
-Quotient the additive group of rationals by the subgroup of integers.
+Form the quotient of the additive group of rationals by its subgroup of integers.
 
 [Chinese original](./dep.q20-quotient-group-rational-mod-integer-group.md)

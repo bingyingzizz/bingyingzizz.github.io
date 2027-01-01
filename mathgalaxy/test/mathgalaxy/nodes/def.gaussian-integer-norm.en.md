@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.gaussian-integer-norm)　·　[Chinese page (authoritative)](./def.gaussian-integer-norm.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 20 · definition · cluster Integral Domains and Factorisation (`algebra.rings`) · Abstract Algebra
 
-## Statement · **draft**
+## Statement · **reviewed**
 The Gaussian integer ring, with coefficients in the ordinary integers, is $\mathbb Z[i]=\{a+bi:a,b\in\mathbb Z\}\subset\mathbb C$. For $z=a+bi$, the norm $N:\mathbb Z[i]\to\mathbb Z_{\ge0}$ is defined by $N(z)=z\bar z=a^2+b^2$, where $\bar z$ denotes complex conjugation.
 
 ## Incoming relations and proofs

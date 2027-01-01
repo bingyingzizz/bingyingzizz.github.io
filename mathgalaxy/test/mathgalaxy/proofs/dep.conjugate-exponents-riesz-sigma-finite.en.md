@@ -1,4 +1,4 @@
-# dep.conjugate-exponents-riesz-sigma-finite · definition · draft translation
+# dep.conjugate-exponents-riesz-sigma-finite · definition · reviewed translation
 
 def.conjugate-exponents used by thm.riesz-sigma-finite
 

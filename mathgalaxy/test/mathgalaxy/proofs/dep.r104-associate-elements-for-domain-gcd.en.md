@@ -1,4 +1,4 @@
-# dep.r104-associate-elements-for-domain-gcd · definition · draft translation
+# dep.r104-associate-elements-for-domain-gcd · definition · reviewed translation
 
 def.associate-elements used by def.domain-gcd
 

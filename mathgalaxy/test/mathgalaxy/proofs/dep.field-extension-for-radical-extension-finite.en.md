@@ -1,4 +1,4 @@
-# dep.field-extension-for-radical-extension-finite · definition · draft translation
+# dep.field-extension-for-radical-extension-finite · definition · reviewed translation
 
 def.field-extension used by prop.radical-extension-finite
 

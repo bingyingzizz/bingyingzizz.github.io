@@ -11,6 +11,6 @@ names: `Jacobson criterion` (short) · `Semisimplicity via the Jacobson Radical`
 A nonzero finite-dimensional unital associative $F$-algebra $A$ is semisimple if and only if $J(A)=0$.
 
 ## Notes · **draft**
-The quotient algebra obtained by first factoring out the radical is always semisimple, see `cor.jacobson-quotient`.
+For a finite-dimensional unital associative algebra, the quotient by its Jacobson radical is semisimple; see `cor.jacobson-quotient`.
 
 > continued in nodes/thm.jacobson-criterion.en.2.md

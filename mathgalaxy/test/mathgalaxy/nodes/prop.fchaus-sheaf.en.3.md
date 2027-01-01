@@ -4,7 +4,7 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.sheaf-in-fchaus-sheaf](../proofs/dep.sheaf-in-fchaus-sheaf.en.md) · definition (draft)
+- [dep.sheaf-in-fchaus-sheaf](../proofs/dep.sheaf-in-fchaus-sheaf.en.md) · definition (reviewed)
 
 - [imp.fchaus-sheaf](../proofs/imp.fchaus-sheaf.en.md) · implication (reviewed)
 

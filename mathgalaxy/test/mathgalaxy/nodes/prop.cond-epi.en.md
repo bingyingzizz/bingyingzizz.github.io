@@ -9,6 +9,6 @@ layer 34 · proposition · cluster Condensed Sets (`cond.set`) · Condensed Math
 names: `Epimorphisms` (short) · `Epimorphisms of Condensed Sets` (full)
 
 ## Statement · **draft**
-A morphism of condensed sets $X \to Y$ is epic $\iff$ for every **free** compact Hausdorff space within the fixed cardinality bound $\kappa$, say $F$, the map $X(F) \to Y(F)$ is surjective.
+A morphism of condensed sets $X \to Y$ is an epimorphism $\iff$ for every **free** compact Hausdorff space $F$ whose underlying set has cardinality strictly less than the fixed bound $\kappa$, the map $X(F) \to Y(F)$ is surjective.
 
 > continued in nodes/prop.cond-epi.en.2.md

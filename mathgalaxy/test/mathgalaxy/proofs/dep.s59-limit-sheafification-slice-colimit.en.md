@@ -1,4 +1,4 @@
-# dep.s59-limit-sheafification-slice-colimit · definition · draft translation
+# dep.s59-limit-sheafification-slice-colimit · definition · reviewed translation
 
 def.limit used by prop.sheafification-slice-colimit
 

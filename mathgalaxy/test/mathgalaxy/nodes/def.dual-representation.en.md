@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.dual-representation)　·　[Chinese page (authoritative)](./def.dual-representation.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 12 · definition · cluster Group and Algebra Representations (`algebra.representation`) · Abstract Algebra
 names: `Dual rep` (short) · `Dual Representation` (full)

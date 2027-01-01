@@ -1,4 +1,4 @@
-# def-link.quotient-set-to-quotient-factorization · definition · draft translation
+# def-link.quotient-set-to-quotient-factorization · definition · reviewed translation
 
 def.quotient-set used by prop.quotient-factorization
 

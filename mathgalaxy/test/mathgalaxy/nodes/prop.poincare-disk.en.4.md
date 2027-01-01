@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.poincare-disk)　·　[Chinese page (authoritative)](./prop.poincare-disk.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The boundary circle is not part of the hyperbolic plane. The hyperbolic distance from the origin to $z$ is $\log((1+|z|)/(1-|z|))$, which tends to infinity as $|z|\to1$.
 
 A biholomorphic automorphism of the unit disk moves one endpoint to the origin, reducing the shortest path between two points to a radial segment.

@@ -1,4 +1,4 @@
-# dep.cartesian-product-to-finite-set-laws · definition · draft translation
+# dep.cartesian-product-to-finite-set-laws · definition · reviewed translation
 
 def.cartesian-product used by prop.finite-set-laws
 

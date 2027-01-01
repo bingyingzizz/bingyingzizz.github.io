@@ -1,4 +1,4 @@
-# def-link.thm.hahn-decomposition-signed-measure · definition · draft translation
+# def-link.thm.hahn-decomposition-signed-measure · definition · reviewed translation
 
 def.signed-measure used by thm.hahn-decomposition
 

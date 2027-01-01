@@ -4,9 +4,9 @@ English entry · root `../`
 
 - [dep.limit-ordinal-to-ordinal-successor-limit](../proofs/dep.limit-ordinal-to-ordinal-successor-limit.en.md) · definition (draft)
 
-- [dep.union-inter-to-ordinal-successor-limit](../proofs/dep.union-inter-to-ordinal-successor-limit.en.md) · definition (draft)
+- [dep.union-inter-to-ordinal-successor-limit](../proofs/dep.union-inter-to-ordinal-successor-limit.en.md) · definition (reviewed)
 
-- [dep.bound-to-ordinal-successor-limit](../proofs/dep.bound-to-ordinal-successor-limit.en.md) · definition (draft)
+- [dep.bound-to-ordinal-successor-limit](../proofs/dep.bound-to-ordinal-successor-limit.en.md) · definition (reviewed)
 
 - [imp.ordinal-successor-limit](../proofs/imp.ordinal-successor-limit.en.md) · implication (draft)
 

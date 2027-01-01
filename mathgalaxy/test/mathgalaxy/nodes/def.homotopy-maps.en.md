@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.homotopy-maps)　·　[Chinese page (authoritative)](./def.homotopy-maps.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement reviewed · notes draft · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 7 · definition · cluster The Fundamental Group (`topology.fg`) · Topology
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.topological-bundle-operations)　·　[Chinese page (authoritative)](./def.topological-bundle-operations.md)
 
-## Statement · **draft**
-Let $E,E'$ be topological vector bundles over $M$ with the same scalar field $\mathbb K$, of ranks $k,l$ respectively. Perform linear algebra operations on the fibers at each $p\in M$ to define the fibers of the following bundles.
+## Statement · **reviewed**
+Let $E,E'$ be topological vector bundles on $M$ over the same scalar field $\mathbb K$, with respective ranks $k,l$. At each point $p\in M$, use the linear algebra of the two fibers to prescribe the fibers of the following bundles.
 
 > continued in nodes/def.topological-bundle-operations.en.3.md

@@ -1,4 +1,4 @@
-# dep.diff-rn-measure · definition · draft translation
+# dep.diff-rn-measure · definition · reviewed translation
 
 def.lebesgue-measure-euclidean used by thm.rn-pointwise
 

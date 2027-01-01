@@ -1,4 +1,4 @@
-# dep.s59-filtered-category-stalk · definition · draft translation
+# dep.s59-filtered-category-stalk · definition · reviewed translation
 
 def.filtered-category used by def.stalk
 

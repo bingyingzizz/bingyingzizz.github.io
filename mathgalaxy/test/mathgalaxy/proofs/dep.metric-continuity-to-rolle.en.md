@@ -1,4 +1,4 @@
-# dep.metric-continuity-to-rolle · definition · draft translation
+# dep.metric-continuity-to-rolle · definition · reviewed translation
 
 def.metric-continuity used by thm.rolle
 

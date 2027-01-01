@@ -1,4 +1,4 @@
-# dep.s59-slice-category-sheafification-slice-colimit · definition · draft translation
+# dep.s59-slice-category-sheafification-slice-colimit · definition · reviewed translation
 
 def.slice-category used by prop.sheafification-slice-colimit
 

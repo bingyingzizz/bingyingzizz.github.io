@@ -1,4 +1,4 @@
-# dep.total-separation-uses-chaus · definition · draft translation
+# dep.total-separation-uses-chaus · definition · reviewed translation
 
 def.chaus used by prop.total-separation
 

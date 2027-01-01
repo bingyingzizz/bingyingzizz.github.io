@@ -1,4 +1,4 @@
-# dep.cg28-product-to-cg-limits-colimits · definition · draft translation
+# dep.cg28-product-to-cg-limits-colimits · definition · reviewed translation
 
 def.product used by prop.cg-limits-colimits
 

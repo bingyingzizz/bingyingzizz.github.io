@@ -9,8 +9,8 @@ The restriction between two open sets containing $x$ is the identity. Restrictio
 
 ## Incoming relations and proofs
 
-- [dep.s59-stalk-topos-morphism-point](../proofs/dep.s59-stalk-topos-morphism-point.en.md) · definition (draft)
+- [dep.s59-stalk-topos-morphism-point](../proofs/dep.s59-stalk-topos-morphism-point.en.md) · definition (reviewed)
 
-- [dep.topmorpt-skyscraper-set](../proofs/dep.topmorpt-skyscraper-set.en.md) · definition (draft)
+- [dep.topmorpt-skyscraper-set](../proofs/dep.topmorpt-skyscraper-set.en.md) · definition (reviewed)
 
 > continued in nodes/prop.topos-morphism-point.en.3.md

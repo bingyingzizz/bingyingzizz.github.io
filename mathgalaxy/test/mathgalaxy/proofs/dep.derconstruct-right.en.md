@@ -1,4 +1,4 @@
-# dep.derconstruct-right · definition · draft translation
+# dep.derconstruct-right · definition · reviewed translation
 
 def.right-derived-functor used by prop.right-derived-construction
 

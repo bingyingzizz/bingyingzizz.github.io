@@ -1,4 +1,4 @@
-# dep.topology-open-map · definition · draft translation
+# dep.topology-open-map · definition · reviewed translation
 
 def.topology used by def.open-map
 

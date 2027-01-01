@@ -2,6 +2,8 @@
 English entry · root `../`
 [in graph](../#n=thm.lie-hom-integration)　·　[Chinese page (authoritative)](./thm.lie-hom-integration.md)
 
+- [dep.lieg-integration-hom](../proofs/dep.lieg-integration-hom.en.md) · definition (reviewed)
+
 - [dep.lieg-integration-smooth](../proofs/dep.lieg-integration-smooth.en.md) · definition (reviewed)
 
 - [dep.lieg-integration-algebra](../proofs/dep.lieg-integration-algebra.en.md) · definition (reviewed)

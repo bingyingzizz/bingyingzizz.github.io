@@ -1,4 +1,4 @@
-# dep.21-03 · definition · draft translation
+# dep.21-03 · definition · reviewed translation
 
 def.subrepresentation used by def.direct-sum-representation
 

@@ -3,7 +3,7 @@
 layer 17 · 定义 · 代数表示与结构分解 · 抽象代数
 [在星图里打开](../#n=def.quotient-ralgebra)　·　[节点索引](../index.md)
 
-一般概念 · [余等化子](./def.coequalizer.md)
+一般概念 · [等化子 / 余等化子](./def.equalizer.md)
 相关性质与结果 · [商代数的良定义与泛性质](./prop.quotient-ralgebra-universal.md)
 
 设 $R$ 是含幺交换环，$A$ 是 $R$-代数，$I$ 是 $A$ 的双边理想。在商模 $A/I$ 上规定乘法

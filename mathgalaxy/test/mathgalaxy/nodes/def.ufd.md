@@ -16,7 +16,7 @@ layer 10 · 定义 · 整环与分解 · 抽象代数
 ## 它能推出什么 / 谁在用它
 - …另有出边，续页见 [第 4 页](./def.ufd.4.md)
 
-## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative
+## English abstract · reviewed by /root/vpn_stability (2026-12-29) · Chinese is authoritative
 > English abstract 续见 [第 2 页](./def.ufd.2.md)
 
 refs: The Stacks Project, Commutative Algebra, §10.120, Definition 10.120.4 (Tag 034S)

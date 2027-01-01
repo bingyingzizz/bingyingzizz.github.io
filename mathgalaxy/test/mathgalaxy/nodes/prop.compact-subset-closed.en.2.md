@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.compact-subset-closed)　·　[Chinese page (authoritative)](./prop.compact-subset-closed.md)
 
-- [dep.compact-subset-closed-uses-metric-space](../proofs/dep.compact-subset-closed-uses-metric-space.en.md) · definition (draft)
+- [dep.compact-subset-closed-uses-metric-space](../proofs/dep.compact-subset-closed-uses-metric-space.en.md) · definition (reviewed)
 
 - [def-link.compact-closed](../proofs/def-link.compact-closed.en.md) · definition (reviewed)
 

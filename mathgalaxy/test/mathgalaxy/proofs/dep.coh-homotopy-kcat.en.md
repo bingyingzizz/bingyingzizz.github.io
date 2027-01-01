@@ -1,4 +1,4 @@
-# dep.coh-homotopy-kcat · definition · draft translation
+# dep.coh-homotopy-kcat · definition · reviewed translation
 
 def.homotopy-category used by prop.cohomology-on-homotopy
 

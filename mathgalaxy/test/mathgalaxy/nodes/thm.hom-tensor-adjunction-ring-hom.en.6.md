@@ -7,6 +7,6 @@ Taking $N=S$ makes $M\otimes_RS$ extension of scalars. Using $\operatorname{Hom}
 
 ## Incoming relations and proofs
 
-- [def-link.tensor-module-hom-tensor-adjunction-ring-hom](../proofs/def-link.tensor-module-hom-tensor-adjunction-ring-hom.en.md) · definition (draft)
+- [def-link.tensor-module-hom-tensor-adjunction-ring-hom](../proofs/def-link.tensor-module-hom-tensor-adjunction-ring-hom.en.md) · definition (reviewed)
 
 > continued in nodes/thm.hom-tensor-adjunction-ring-hom.en.7.md

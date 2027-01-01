@@ -1,4 +1,4 @@
-# dep.hom-k-eq-hom-d-projective-object · definition · draft translation
+# dep.hom-k-eq-hom-d-projective-object · definition · reviewed translation
 
 def.projective-object used by prop.hom-k-eq-hom-d
 

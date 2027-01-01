@@ -7,7 +7,4 @@ English entry · root `../`
 layer 21 · proposition · cluster Paracompact Spaces and Partitions of Unity (`topology.paracompact`) · Topology
 names: `Normality and partitions of unity` (short) · `Locally finite open covers of normal spaces and partitions of unity` (full)
 
-## Statement · **draft**
-Let $X$ be a $T_1$ space. Then $X$ is a `def.normal-space` if and only if every locally finite open cover admits a subordinate `def.partition-of-unity`.
-
 > continued in nodes/prop.normal-partition-unity.en.2.md

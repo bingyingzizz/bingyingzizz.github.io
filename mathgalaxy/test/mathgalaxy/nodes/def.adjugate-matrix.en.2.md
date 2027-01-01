@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.adjugate-matrix)　·　[Chinese page (authoritative)](./def.adjugate-matrix.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 With the convention that the empty determinant is $1$, if $A=[a]$, then $\operatorname{adj}(A)=[1]$. The classical adjugate is constructed from minors and differs from conjugate transposition of a complex matrix $A^\dagger$.
 
 ## Incoming relations and proofs

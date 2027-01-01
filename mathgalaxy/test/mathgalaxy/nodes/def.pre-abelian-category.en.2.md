@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.pre-abelian-category)　·　[Chinese page (authoritative)](./def.pre-abelian-category.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 For testing preabelianness via finite limits and finite colimits, see `prop.pre-abelian-finite-limits`. Preabelianness does not yet imply abelianness or guarantee that the canonical comparison morphism from the cokernel of the kernel to the kernel of the cokernel is an isomorphism; the additional condition is given in `prop.abelian-category-criteria`.
 
 ## Incoming relations and proofs

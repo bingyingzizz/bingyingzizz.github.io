@@ -1,4 +1,4 @@
-# dep.natural-transformation-to-adjoint · definition · draft translation
+# dep.natural-transformation-to-adjoint · definition · reviewed translation
 
 def.natural-transformation used by def.adjoint
 

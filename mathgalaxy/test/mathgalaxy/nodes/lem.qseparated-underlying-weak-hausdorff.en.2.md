@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.gap-qseparated-underlying-weak-hausdorff-condensed-set](../proofs/dep.gap-qseparated-underlying-weak-hausdorff-condensed-set.en.md) · definition (reviewed)
 
-- [imp.qseparated-underlying-weak-hausdorff](../proofs/imp.qseparated-underlying-weak-hausdorff.en.md) · implication (draft)
+- [imp.qseparated-underlying-weak-hausdorff](../proofs/imp.qseparated-underlying-weak-hausdorff.en.md) · implication (reviewed)
 
 - [def-dep.qsuwh-wh](../proofs/def-dep.qsuwh-wh.en.md) · definition (reviewed)
 

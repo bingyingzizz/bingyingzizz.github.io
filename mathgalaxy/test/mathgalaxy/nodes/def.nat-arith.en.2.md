@@ -7,7 +7,7 @@ The recursion formulas determine a unique pair of binary operations; see `prop.n
 
 ## Incoming relations and proofs
 
-- [dep.omega-natarith](../proofs/dep.omega-natarith.en.md) · definition (draft)
+- [dep.omega-natarith](../proofs/dep.omega-natarith.en.md) · definition (reviewed)
 
 
 Cite: `def.nat-arith` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

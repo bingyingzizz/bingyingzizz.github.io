@@ -11,6 +11,6 @@ Let $K/F$ be a finite extension. An extension field $L/K$ is called a **normal c
 
 ## Incoming relations and proofs
 
-- [def-link.normal-extension-normal-closure](../proofs/def-link.normal-extension-normal-closure.en.md) · definition (draft)
+- [def-link.normal-extension-normal-closure](../proofs/def-link.normal-extension-normal-closure.en.md) · definition (reviewed)
 
 > continued in nodes/def.normal-closure.en.2.md

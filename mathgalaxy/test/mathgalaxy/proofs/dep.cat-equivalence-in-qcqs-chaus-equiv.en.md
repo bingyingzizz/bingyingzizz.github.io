@@ -1,4 +1,4 @@
-# dep.cat-equivalence-in-qcqs-chaus-equiv · definition · draft translation
+# dep.cat-equivalence-in-qcqs-chaus-equiv · definition · reviewed translation
 
 def.cat-equivalence used by thm.qcqs-chaus-equiv
 

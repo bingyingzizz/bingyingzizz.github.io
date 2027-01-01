@@ -2,6 +2,6 @@
 English entry · root `../`
 [in graph](../#n=thm.group-cohomology-long-exact)　·　[Chinese page (authoritative)](./thm.group-cohomology-long-exact.md)
 
-on class can be obtained along $B\to C$ if and only if its connecting image in $H^3(G,A)$ vanishes.
+nsion class can be obtained along $B\to C$ if and only if its connecting image in $H^3(G,A)$ vanishes.
 
 > continued in nodes/thm.group-cohomology-long-exact.en.5.md

@@ -1,4 +1,4 @@
-# dep.integrable-maximal-theorem · definition · draft translation
+# dep.integrable-maximal-theorem · definition · reviewed translation
 
 def.integrable used by thm.maximal-theorem
 

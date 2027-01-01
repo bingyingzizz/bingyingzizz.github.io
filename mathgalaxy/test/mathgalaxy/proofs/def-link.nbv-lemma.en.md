@@ -1,4 +1,4 @@
-# def-link.nbv-lemma · definition · draft translation
+# def-link.nbv-lemma · definition · reviewed translation
 
 def.nbv used by lem.nbv-variation
 

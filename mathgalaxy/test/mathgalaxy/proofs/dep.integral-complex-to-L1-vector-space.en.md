@@ -1,4 +1,4 @@
-# dep.integral-complex-to-L1-vector-space · definition · draft translation
+# dep.integral-complex-to-L1-vector-space · definition · reviewed translation
 
 def.integral-complex used by prop.L1-vector-space
 

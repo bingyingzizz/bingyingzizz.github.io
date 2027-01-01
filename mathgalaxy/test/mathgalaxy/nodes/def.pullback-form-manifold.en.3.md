@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.pullback-form-manifold)　·　[Chinese page (authoritative)](./def.pullback-form-manifold.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The differential `def.differential-map` sends vectors at the source point to the target point, and then the form at the target point is evaluated. For smoothness, composition, and compatibility with the exterior derivative, see `prop.pullback-form-manifold`.
 
 ## Incoming relations and proofs

@@ -3,10 +3,8 @@ English entry · root `../`
 [in graph](../#n=prop.condab-generated)　·　[Chinese page (authoritative)](./prop.condab-generated.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement draft · notes reviewed · name derived
 
 layer 37 · proposition · cluster Condensed Abelian Groups (`cond.ab`) · Condensed Mathematics
-
-## Statement · **draft**
-Fix the test-space bound in `def.condensed-set`. The family of free condensed abelian groups $\mathbb Z[F]$ corresponding to a small skeleton of free compact Hausdorff spaces within the bound forms a family of **finitely presented projective generators** of $\mathrm{CondAb}$. In particular this category has enough projective objects.
 
 > continued in nodes/prop.condab-generated.en.2.md

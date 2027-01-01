@@ -7,7 +7,7 @@ The totality of the domain's order cannot be omitted. A bijection from a two-ele
 
 ## Incoming relations and proofs
 
-- [def-link.bijection-to-total-order-embedding](../proofs/def-link.bijection-to-total-order-embedding.en.md) · definition (draft)
+- [def-link.bijection-to-total-order-embedding](../proofs/def-link.bijection-to-total-order-embedding.en.md) · definition (reviewed)
 
 - [def-link.order-iso-to-total-order-embedding](../proofs/def-link.order-iso-to-total-order-embedding.en.md) · definition (draft)
 

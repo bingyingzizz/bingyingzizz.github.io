@@ -1,4 +1,4 @@
-# dep.simplex-factorization-category · definition · draft translation
+# dep.simplex-factorization-category · definition · reviewed translation
 
 def.simplex-category used by prop.simplex-factorization
 

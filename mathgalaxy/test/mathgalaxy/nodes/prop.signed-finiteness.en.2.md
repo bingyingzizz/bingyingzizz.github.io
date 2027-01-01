@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.signed-finiteness)　·　[Chinese page (authoritative)](./prop.signed-finiteness.md)
 
-- [dep.signed-measure-signed-finiteness](../proofs/dep.signed-measure-signed-finiteness.en.md) · definition (draft)
+- [dep.signed-measure-signed-finiteness](../proofs/dep.signed-measure-signed-finiteness.en.md) · definition (reviewed)
 
 - [dep.tv-signed-finiteness](../proofs/dep.tv-signed-finiteness.en.md) · definition (draft)
 

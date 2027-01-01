@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=ex.ab-of-categories)　·　[Chinese page (authoritative)](./ex.ab-of-categories.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 27 · example · cluster Algebraic Structures in a Category (`cat.algebra`) · Category Theory / Abstract Algebra
 

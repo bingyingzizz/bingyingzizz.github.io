@@ -2,6 +2,6 @@
 English entry · root `../`
 [in graph](../#n=prop.cech-fixed-sieve-comparison)　·　[Chinese page (authoritative)](./prop.cech-fixed-sieve-comparison.md)
 
-If $\mathfrak X'$ refines $\mathfrak X$ and the sieves they generate satisfy $R'\subseteq R$, the isomorphism identifies the homomorphism induced by a refinement map with the restriction $H^n(R,M)\to H^n(R',M)$ given by inclusion of sieves, independently of the chosen refinement map.
+e $n$th right derived functor of $\operatorname{Hom}(R,-)$ by $H^n(R,-)$. For $n\ge0$ there is a natural isomorphism
 
 > continued in nodes/prop.cech-fixed-sieve-comparison.en.4.md

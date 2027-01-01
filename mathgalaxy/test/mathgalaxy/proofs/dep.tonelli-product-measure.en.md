@@ -1,4 +1,4 @@
-# dep.tonelli-product-measure · definition · draft translation
+# dep.tonelli-product-measure · definition · reviewed translation
 
 def.product-measure used by thm.tonelli
 

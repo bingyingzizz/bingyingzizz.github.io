@@ -1,4 +1,4 @@
-# imp.triangle · implication · draft translation
+# imp.triangle · implication · reviewed translation
 
 prop.abs-properties + prop.order-rules + thm.induction ⇒ thm.triangle
 

@@ -1,4 +1,4 @@
-# dep.lp46-22 · definition · draft translation
+# dep.lp46-22 · definition · reviewed translation
 
 def.quasi-norm used by def.lp-norm
 

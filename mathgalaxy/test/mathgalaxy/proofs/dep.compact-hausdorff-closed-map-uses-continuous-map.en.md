@@ -1,4 +1,4 @@
-# dep.compact-hausdorff-closed-map-uses-continuous-map · definition · draft translation
+# dep.compact-hausdorff-closed-map-uses-continuous-map · definition · reviewed translation
 
 def.continuous-map used by prop.compact-hausdorff-closed-map
 

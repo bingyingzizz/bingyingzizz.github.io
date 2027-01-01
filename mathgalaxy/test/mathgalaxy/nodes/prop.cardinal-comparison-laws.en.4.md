@@ -4,9 +4,9 @@ English entry · root `../`
 
 - [dep.cardinal-to-cardinal-comparison-laws](../proofs/dep.cardinal-to-cardinal-comparison-laws.en.md) · definition (draft)
 
-- [dep.equinumerous-to-cardinal-comparison-laws](../proofs/dep.equinumerous-to-cardinal-comparison-laws.en.md) · definition (draft)
+- [dep.equinumerous-to-cardinal-comparison-laws](../proofs/dep.equinumerous-to-cardinal-comparison-laws.en.md) · definition (reviewed)
 
-- [dep.power-set-to-cardinal-comparison-laws](../proofs/dep.power-set-to-cardinal-comparison-laws.en.md) · definition (draft)
+- [dep.power-set-to-cardinal-comparison-laws](../proofs/dep.power-set-to-cardinal-comparison-laws.en.md) · definition (reviewed)
 
 - [imp.cardinal-comparison-laws](../proofs/imp.cardinal-comparison-laws.en.md) · implication (draft)
 

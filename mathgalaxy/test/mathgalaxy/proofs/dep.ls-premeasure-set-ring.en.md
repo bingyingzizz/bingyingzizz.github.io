@@ -1,4 +1,4 @@
-# dep.ls-premeasure-set-ring · definition · draft translation
+# dep.ls-premeasure-set-ring · definition · reviewed translation
 
 def.set-ring used by prop.ls-premeasure
 

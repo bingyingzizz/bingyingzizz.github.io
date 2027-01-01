@@ -1,4 +1,4 @@
-# dep.abcrit-base · definition · draft translation
+# dep.abcrit-base · definition · reviewed translation
 
 def.pre-abelian-category used by prop.abelian-category-criteria
 

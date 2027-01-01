@@ -10,6 +10,6 @@ Disjointness and universality are distinct conditions. For universality, see `de
 
 ## Incoming relations and proofs
 
-- [dep.s59-product-universal-colimit](../proofs/dep.s59-product-universal-colimit.en.md) · definition (draft)
+- [dep.s59-product-universal-colimit](../proofs/dep.s59-product-universal-colimit.en.md) · definition (reviewed)
 
 > continued in nodes/def.disjoint-coproduct.en.3.md

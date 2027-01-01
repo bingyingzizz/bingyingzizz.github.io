@@ -1,4 +1,4 @@
-# dep.cg28-net-to-sequential-space · definition · draft translation
+# dep.cg28-net-to-sequential-space · definition · reviewed translation
 
 def.topological-convergence used by def.sequential-space
 

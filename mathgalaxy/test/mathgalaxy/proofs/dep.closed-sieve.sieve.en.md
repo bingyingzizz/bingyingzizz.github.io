@@ -1,4 +1,4 @@
-# dep.closed-sieve.sieve · definition · draft translation
+# dep.closed-sieve.sieve · definition · reviewed translation
 
 def.sieve used by def.closed-sieve
 

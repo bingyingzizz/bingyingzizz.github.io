@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 S 为投射有限集， C(S,mathbb Z) 为从 S 到离散群 mathbb Z 的连续函数组成的阿贝尔群。对阿贝尔群 A ，称群同态 μ:C(S,mathbb Z)⟶ A 为 S 上的 A 值测度，记全体为 M(S,A)=Hommathbb Z(C(S,mathbb Z),A) 。当 A=mathbb… · English: integer-valued measures">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.cond-measure.html">
 <link rel="alternate" type="text/markdown" href="def.cond-measure.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.cond-measure.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="def.cond-measure.en.html">
 <link rel="alternate" hreflang="zh-CN" href="def.cond-measure.html">
 <link rel="alternate" hreflang="x-default" href="def.cond-measure.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.cond-measure.html#concept","name":"整值测度","alternateName":"integer-valued measures","description":"设 S 为投射有限集， C(S,mathbb Z) 为从 S 到离散群 mathbb Z 的连续函数组成的阿贝尔群。对阿贝尔群 A ，称群同态 μ:C(S,mathbb Z)⟶ A 为 S 上的 A 值测度，记全体为 M(S,A)=Hommathbb Z(C(S,mathbb Z),A) 。当 A=mathbb…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.cond-measure.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.cond-measure","keywords":"定义, 凝聚态, 测度, 固态"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"凝聚态数学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#condensed"},{"@type":"ListItem","position":3,"name":"固态阿贝尔群","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/cond.solid.html"},{"@type":"ListItem","position":4,"name":"整值测度","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.cond-measure.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#1F8A70">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.cond-measure.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#condensed">凝聚态数学</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/cond.solid.html">固态阿贝尔群</a><span class="sep">›</span><span aria-current="page">整值测度</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.cond-measure.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>整值测度<span class="en" lang="en">integer-valued measures</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=def.cond-measure">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="def.cond-measure.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">整值测度 <span class="mx">$M(S,\mathbb{Z})$</span></p>
     <ul class="facts"><li>定义</li><li>依赖深度 layer 14</li><li>凝聚态数学</li><li>固态阿贝尔群</li></ul>
@@ -58,10 +66,10 @@
     <p>设 <span class="mx">$S$</span> 为<a class="pn-xlink" data-xlink="def.profinite" href="def.profinite.html" title="投射有限空间">投射有限集</a>，<span class="mx">$C(S,\mathbb Z)$</span> 为从 <span class="mx">$S$</span> 到离散群 <a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ"><span class="mx">$\mathbb Z$</span></a> 的<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续函数</a>组成的<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>。对阿贝尔群 <span class="mx">$A$</span>，称<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a></p><div class="mx mx-d">$$\mu:C(S,\mathbb Z)\longrightarrow A$$</div><p>为 <span class="mx">$S$</span> 上的 <strong><span class="mx">$A$</span> 值测度</strong>，记全体为 <span class="mx">$M(S,A)=\operatorname{Hom}_{\mathbb Z}(C(S,\mathbb Z),A)$</span>。当 <span class="mx">$A=\mathbb Z$</span> 时称为整值测度。</p>
   </section>
 
-  
+<figure data-mg-figure="F-190" data-v5-figure="def.cond-measure" style="margin:1em auto;max-width:440px;overflow-wrap:anywhere"><img loading="lazy" decoding="async" width="400" height="243" style="display:block;background:#f8fbfd;border-radius:10px;width:100%;height:auto" src="../../assets/mg-original-def-cond-measure.svg" alt="树的根 S 标质量 5，两个分支 U、V 标 2 和 3；叶 −1、3、1、2 向上相加。"><figcaption style="margin-top:.55em;line-height:1.6;font-size:.94em"><span lang="zh-CN">把紧开闭集 S 分为 U 和 V，再各分成两块。圆内是示性函数在同态下的像。沿树向上相加，−1 + 3 = 2，1 + 2 = 3，最后得到 5。整值测度允许负权重。</span><small style="display:block;margin-top:.5em">MathGalaxy · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></small></figcaption></figure>  
 <section class="sec notes"><h2>说明</h2><p>每个 <span class="mx">$f\in C(S,\mathbb Z)$</span> 都有有限像。把 <span class="mx">$\mu(1_U)$</span> 记为<a class="pn-xlink" data-xlink="def.clopen" href="def.clopen.html" title="闭开集">开闭集</a> <span class="mx">$U$</span> 的质量，则</p><div class="mx mx-d">$$\mu(f)=\sum_{a\in f(S)}a\,\mu(1_{f^{-1}(a)}).$$</div><p>这只用到开闭集上的有限可加性。对有限集 <span class="mx">$S$</span>，单点质量便给出 <span class="mx">$M(S,A)\cong A^S$</span>。对一般的 <span class="mx">$S$</span>，可以记录每个有限开闭分划上各块的质量，要求细分以后相加能还原原来的质量。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$S$</span> be a <a class="pn-xlink" data-xlink="def.profinite" href="def.profinite.en.html" title="profinite space">profinite set</a>, and <span class="mx">$C(S,\mathbb Z)$</span> the <a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.en.html" title="abelian group">abelian group</a> of <a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.en.html" title="continuous map">continuous functions</a> from <span class="mx">$S$</span> to the discrete group <a class="pn-xlink" data-xlink="def.int" href="def.int.en.html" title="integers"><span class="mx">$\mathbb Z$</span></a>. For an abelian group <span class="mx">$A$</span>, a <a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.en.html" title="group homomorphism">group homomorphism</a></p><div class="mx mx-d">$$\mu:C(S,\mathbb Z)\longrightarrow A$$</div><p>is called on <span class="mx">$S$</span> an <strong><span class="mx">$A$</span>-valued measure</strong>, and the group of all such measures is denoted <span class="mx">$M(S,A)=\operatorname{Hom}_{\mathbb Z}(C(S,\mathbb Z),A)$</span>. When <span class="mx">$A=\mathbb Z$</span>, it is called an integer-valued measure.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>Every <span class="mx">$f\in C(S,\mathbb Z)$</span> has finite image. Writing <span class="mx">$\mu(1_U)$</span> for the mass of the clopen set <span class="mx">$U$</span>, we have</p><div class="mx mx-d">$$\mu(f)=\sum_{a\in f(S)}a\,\mu(1_{f^{-1}(a)}).$$</div><p>This uses only finite additivity on clopen sets. For finite <span class="mx">$S$</span>, the masses of singletons give <span class="mx">$M(S,A)\cong A^S$</span>. For general <span class="mx">$S$</span> one can record the mass of each piece of every finite clopen partition, requiring the masses after refinement to sum to the original masses.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$S$</span> be a projective <a class="pn-xlink" data-xlink="def.profinite" href="def.profinite.en.html" title="profinite space">profinite set</a>, and <span class="mx">$C(S,\mathbb Z)$</span> the <a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.en.html" title="abelian group">abelian group</a> of <a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.en.html" title="continuous map">continuous functions</a> from <span class="mx">$S$</span> to the discrete group <a class="pn-xlink" data-xlink="def.int" href="def.int.en.html" title="integers"><span class="mx">$\mathbb Z$</span></a>. For an abelian group <span class="mx">$A$</span>, a <a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.en.html" title="group homomorphism">group homomorphism</a></p><div class="mx mx-d">$$\mu:C(S,\mathbb Z)\longrightarrow A$$</div><p>is called an <strong><span class="mx">$A$</span>-valued measure</strong> on <span class="mx">$S$</span>, and the group of all such measures is denoted <span class="mx">$M(S,A)=\operatorname{Hom}_{\mathbb Z}(C(S,\mathbb Z),A)$</span>. When <span class="mx">$A=\mathbb Z$</span>, it is called an integer-valued measure.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>Every <span class="mx">$f\in C(S,\mathbb Z)$</span> has finite image. Writing <span class="mx">$\mu(1_U)$</span> for the mass of the clopen set <span class="mx">$U$</span>, we have</p><div class="mx mx-d">$$\mu(f)=\sum_{a\in f(S)}a\,\mu(1_{f^{-1}(a)}).$$</div><p>This uses only finite additivity on clopen sets. For finite <span class="mx">$S$</span>, the masses of singletons give <span class="mx">$M(S,A)\cong A^S$</span>. For general <span class="mx">$S$</span> one can record the mass of each piece of every finite clopen partition, requiring the masses after refinement to sum to the original masses.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">定义引用 <span class="n">3</span></h3>
 <ul class="edges"><li class="edge" data-kind="definition" id="e-dep.csz-free-cond-measure">
@@ -110,14 +118,14 @@
       <a href="../browse/cond.solid.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="def.cond-measure.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="def.cond-measure.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>def.cond-measure</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

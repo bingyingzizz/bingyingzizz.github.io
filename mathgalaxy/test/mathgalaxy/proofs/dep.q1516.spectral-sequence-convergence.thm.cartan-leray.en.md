@@ -1,7 +1,7 @@
-# dep.q1516.spectral-sequence-convergence.thm.cartan-leray · definition · draft translation
+# dep.q1516.spectral-sequence-convergence.thm.cartan-leray · definition · reviewed translation
 
 def.spectral-sequence-convergence used by thm.cartan-leray
 
-Convergence identifies the stable terms with the filtration's graded pieces of the target.
+Convergence identifies the stable terms with the graded pieces of the target filtration.
 
 [Chinese original](./dep.q1516.spectral-sequence-convergence.thm.cartan-leray.md)

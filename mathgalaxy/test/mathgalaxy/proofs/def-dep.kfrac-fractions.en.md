@@ -2,7 +2,7 @@
 
 def.right-calculus-of-fractions + prop.quasi-iso-cone-acyclic + thm.long-exact + cor.cohomology-cohomological-functor ⇒ prop.k-calculus-fractions
 
-Construct a common refinement using a shifted cone, then check cancellation using the cone of a cone
+Construct a common refinement with a shifted cone, then verify the cancellation condition with the cone of a cone
 
 Quasi-isomorphisms contain identities and are closed under composition. By `prop.quasi-iso-cone-acyclic`, a map is a quasi-isomorphism if and only if its cone is acyclic.
 

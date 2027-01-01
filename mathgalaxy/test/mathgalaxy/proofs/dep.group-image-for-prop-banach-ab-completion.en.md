@@ -1,4 +1,4 @@
-# dep.group-image-for-prop-banach-ab-completion · definition · draft translation
+# dep.group-image-for-prop-banach-ab-completion · definition · reviewed translation
 
 def.group-image used by prop.banach-ab-completion
 

@@ -1,4 +1,4 @@
-# dep.lp46-scope-01 · definition · draft translation
+# dep.lp46-scope-01 · definition · reviewed translation
 
 def.measure used by prop.essential-bound
 

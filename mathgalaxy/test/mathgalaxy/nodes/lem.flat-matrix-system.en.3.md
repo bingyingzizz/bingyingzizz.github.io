@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=lem.flat-matrix-system)　·　[Chinese page (authoritative)](./lem.flat-matrix-system.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The initial value need not be square or invertible. In `thm.fundamental-theorem-surfaces`, the first three columns record the frame and the fourth records the position; the desired matrix has three rows and four columns.
 
 ## Incoming relations and proofs

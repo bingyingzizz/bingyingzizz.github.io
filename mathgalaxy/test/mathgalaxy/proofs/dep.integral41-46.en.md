@@ -1,4 +1,4 @@
-# dep.integral41-46 · definition · draft translation
+# dep.integral41-46 · definition · reviewed translation
 
 def.integral-real used by def.integral-signed-measure
 

@@ -2,9 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.residue-sum-sphere)　·　[Chinese page (authoritative)](./prop.residue-sum-sphere.md)
 
+- [imp.residue-sum-sphere](../proofs/imp.residue-sum-sphere.en.md) · implication (draft)
+
 - [dep.residue-to-residue-sum-sphere](../proofs/dep.residue-to-residue-sum-sphere.en.md) · definition (draft)
 
-- [dep.holomorphic-to-residue-sum-sphere](../proofs/dep.holomorphic-to-residue-sum-sphere.en.md) · definition (draft)
+- [dep.holomorphic-to-residue-sum-sphere](../proofs/dep.holomorphic-to-residue-sum-sphere.en.md) · definition (reviewed)
 
 - [dep.riemann-sphere-to-residue-sum-sphere](../proofs/dep.riemann-sphere-to-residue-sum-sphere.en.md) · definition (draft)
 

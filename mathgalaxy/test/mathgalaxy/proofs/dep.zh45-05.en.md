@@ -1,4 +1,4 @@
-# dep.zh45-05 · definition · draft translation
+# dep.zh45-05 · definition · reviewed translation
 
 def.metric-continuity used by prop.nbv-atom
 

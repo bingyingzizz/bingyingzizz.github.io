@@ -1,7 +1,7 @@
-# def-link.residue-theorem · definition · draft translation
+# def-link.residue-theorem · definition · reviewed translation
 
 def.residue used by thm.residue
 
-Integrate counterclockwise around each excised circle to obtain $2\pi i$ times its residue.
+Integration around each removed circle in the counterclockwise direction yields its residue multiplied by $2\pi i$.
 
 [Chinese original](./def-link.residue-theorem.md)

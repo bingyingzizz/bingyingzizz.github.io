@@ -11,6 +11,4 @@ The proof here checks closures of open sets directly. The converse uses projecti
 
 - [dep.stonean-free-retract-uses-stonean-space](../proofs/dep.stonean-free-retract-uses-stonean-space.en.md) · definition (draft)
 
-- [dep.stonean-free-retract-uses-free](../proofs/dep.stonean-free-retract-uses-free.en.md) · definition (draft)
-
 > continued in nodes/prop.stonean-free-retract.en.3.md

@@ -1,4 +1,4 @@
-# dep.radical-extension-to-prime-radical-step · definition · draft translation
+# dep.radical-extension-to-prime-radical-step · definition · reviewed translation
 
 def.radical-step used by lem.prime-radical-step
 

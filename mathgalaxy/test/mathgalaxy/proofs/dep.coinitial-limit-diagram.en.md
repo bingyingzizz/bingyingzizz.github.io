@@ -1,4 +1,4 @@
-# dep.coinitial-limit-diagram · definition · draft translation
+# dep.coinitial-limit-diagram · definition · reviewed translation
 
 def.commutative-diagram used by thm.coinitial-limit
 

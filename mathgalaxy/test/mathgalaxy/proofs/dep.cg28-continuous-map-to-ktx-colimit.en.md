@@ -1,4 +1,4 @@
-# dep.cg28-continuous-map-to-ktx-colimit · definition · draft translation
+# dep.cg28-continuous-map-to-ktx-colimit · definition · reviewed translation
 
 def.continuous-map used by prop.ktx-colimit
 

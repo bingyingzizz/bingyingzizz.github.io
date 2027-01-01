@@ -1,4 +1,4 @@
-# dep.union-inter-ax-found · definition · draft translation
+# dep.union-inter-ax-found · definition · reviewed translation
 
 def.union-inter used by ax.found
 

@@ -1,4 +1,4 @@
-# def-link.fa-rn-signed-measure · definition · draft translation
+# def-link.fa-rn-signed-measure · definition · reviewed translation
 
 def.signed-measure used by def.rn-derivative
 

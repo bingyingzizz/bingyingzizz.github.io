@@ -2,6 +2,6 @@
 
 def.matrix used by def.row-echelon-form
 
-The row echelon form of a matrix is determined by the positions of nonzero rows and the relative positions of their first nonzero entries.
+Whether a matrix is in row echelon form is determined by the positions of its nonzero rows and the relative positions of their leading nonzero entries.
 
 [Chinese original](./dep.rref-matrix.md)

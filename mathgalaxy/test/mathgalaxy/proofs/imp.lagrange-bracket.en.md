@@ -1,4 +1,4 @@
-# imp.lagrange-bracket · implication · draft translation
+# imp.lagrange-bracket · implication · reviewed translation
 
 prop.poisson-laws + thm.darboux + def.lagrange-bracket + prop.differential-chain-rule ⇒ prop.lagrange-poisson-matrices
 

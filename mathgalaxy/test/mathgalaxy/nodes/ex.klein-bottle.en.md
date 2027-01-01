@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=ex.klein-bottle)　·　[Chinese page (authoritative)](./ex.klein-bottle.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement draft · notes reviewed · name derived
 
 layer 22 · example · cluster Surfaces: connected sum and genus (`topology.surfaces`) · Topology
 

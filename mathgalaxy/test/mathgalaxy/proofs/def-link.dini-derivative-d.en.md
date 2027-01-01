@@ -1,4 +1,4 @@
-# def-link.dini-derivative-d · definition · draft translation
+# def-link.dini-derivative-d · definition · reviewed translation
 
 def.derivative used by def.dini-derivative
 

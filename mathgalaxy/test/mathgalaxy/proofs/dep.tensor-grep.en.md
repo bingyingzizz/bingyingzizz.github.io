@@ -1,4 +1,4 @@
-# dep.tensor-grep · definition · draft translation
+# dep.tensor-grep · definition · reviewed translation
 
 def.g-module used by def.tensor-representation
 

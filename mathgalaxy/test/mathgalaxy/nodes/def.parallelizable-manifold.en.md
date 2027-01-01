@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.parallelizable-manifold)　·　[Chinese page (authoritative)](./def.parallelizable-manifold.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 29 · definition · cluster Manifolds and Vector Bundles (`diffgeom.manifold`) · Differential Geometry
 names: `Parallelizable manifold` (short) · `A parallelizable manifold is a smooth manifold with trivial tangent bundle` (full)

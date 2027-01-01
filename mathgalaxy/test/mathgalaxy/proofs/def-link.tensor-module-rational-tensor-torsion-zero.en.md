@@ -1,4 +1,4 @@
-# def-link.tensor-module-rational-tensor-torsion-zero · definition · draft translation
+# def-link.tensor-module-rational-tensor-torsion-zero · definition · reviewed translation
 
 def.tensor-module used by ex.rational-tensor-torsion-zero
 

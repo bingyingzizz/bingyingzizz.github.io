@@ -1,4 +1,4 @@
-# def-link.division-ring-matrix-division-ring-column-module · definition · draft translation
+# def-link.division-ring-matrix-division-ring-column-module · definition · reviewed translation
 
 def.division-ring used by prop.matrix-division-ring-column-module
 

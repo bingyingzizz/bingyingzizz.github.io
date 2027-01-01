@@ -2,7 +2,7 @@
 
 thm.compactness + def.satisfaction ⇒ cor.finiteness-not-first-order
 
-Adjoin sentences asserting at least $n$ elements and apply compactness
+Add the sentences “there are at least $n$ elements” and apply compactness
 
 For $n\ge2$ put
 $$\theta_n=\exists x_1\cdots\exists x_n\,\bigwedge_{1\le i<j\le n}\neg(x_i=x_j).$$

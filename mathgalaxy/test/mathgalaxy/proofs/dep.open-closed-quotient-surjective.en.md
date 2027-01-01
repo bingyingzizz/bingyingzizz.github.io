@@ -1,4 +1,4 @@
-# dep.open-closed-quotient-surjective · definition · draft translation
+# dep.open-closed-quotient-surjective · definition · reviewed translation
 
 def.bijection used by prop.open-or-closed-surjection-quotient
 

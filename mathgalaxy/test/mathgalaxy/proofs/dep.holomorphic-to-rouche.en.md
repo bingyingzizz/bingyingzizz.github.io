@@ -1,7 +1,7 @@
-# dep.holomorphic-to-rouche · definition · draft translation
+# dep.holomorphic-to-rouche · definition · reviewed translation
 
 def.holomorphic used by thm.rouche
 
-The compared functions are holomorphic on the curve and its interior, so no pole terms appear in the count.
+The functions being compared are holomorphic on the contour and throughout its interior; consequently, poles contribute nothing to the count.
 
 [Chinese original](./dep.holomorphic-to-rouche.md)

@@ -1,7 +1,7 @@
-# dep.number-function-to-harmonic · definition · draft translation
+# dep.number-function-to-harmonic · definition · reviewed translation
 
 def.number-function used by def.harmonic
 
-Harmonicity is defined for real-valued functions $u$; for a complex-valued function consider the real and imaginary parts separately.
+The definition of harmonicity concerns real-valued functions such as $u$; a complex-valued function must be handled through its real and imaginary parts.
 
 [Chinese original](./dep.number-function-to-harmonic.md)

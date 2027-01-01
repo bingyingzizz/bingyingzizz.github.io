@@ -1,4 +1,4 @@
-# def-link.module-module-constructions · definition · draft translation
+# def-link.module-module-constructions · definition · reviewed translation
 
 def.module used by def.module-constructions
 

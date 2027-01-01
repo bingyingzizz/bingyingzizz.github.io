@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.comaximal-product-equals-intersection)　·　[Chinese page (authoritative)](./prop.comaximal-product-equals-intersection.md)
 
-- [def-link.comaximal-comaximal-product-equals-intersection](../proofs/def-link.comaximal-comaximal-product-equals-intersection.en.md) · definition (draft)
+- [def-link.comaximal-comaximal-product-equals-intersection](../proofs/def-link.comaximal-comaximal-product-equals-intersection.en.md) · definition (reviewed)
 
 - [imp.comaximal-product-equals-intersection](../proofs/imp.comaximal-product-equals-intersection.en.md) · implication (draft)
 

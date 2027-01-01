@@ -11,6 +11,6 @@ To verify the splitting criterion, divide each covering set $E$ into $E\cap A$ a
 
 ## Incoming relations and proofs
 
-- [dep.generated-sigma-caratheodory-extension](../proofs/dep.generated-sigma-caratheodory-extension.en.md) · definition (draft)
+- [dep.generated-sigma-caratheodory-extension](../proofs/dep.generated-sigma-caratheodory-extension.en.md) · definition (reviewed)
 
 > continued in nodes/prop.caratheodory-extension.en.3.md

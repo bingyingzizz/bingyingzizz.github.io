@@ -6,9 +6,9 @@ English entry · root `../`
 
 - [dep.cond-cat-topos](../proofs/dep.cond-cat-topos.en.md) · definition (draft)
 
-- [imp.cond-topos](../proofs/imp.cond-topos.en.md) · implication (draft)
+- [imp.cond-topos](../proofs/imp.cond-topos.en.md) · implication (reviewed)
 
-- [dep.topos-in-cond-topos](../proofs/dep.topos-in-cond-topos.en.md) · definition (draft)
+- [dep.topos-in-cond-topos](../proofs/dep.topos-in-cond-topos.en.md) · definition (reviewed)
 
 - [def-dep.condensed-topos](../proofs/def-dep.condensed-topos.en.md) · definition (reviewed)
 

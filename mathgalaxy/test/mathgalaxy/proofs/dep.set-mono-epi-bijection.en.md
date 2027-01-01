@@ -1,4 +1,4 @@
-# dep.set-mono-epi-bijection · definition · draft translation
+# dep.set-mono-epi-bijection · definition · reviewed translation
 
 def.bijection used by prop.set-mono-epi
 

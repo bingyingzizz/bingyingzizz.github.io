@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock data-node="thm.hahn-decomposition">
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock data-node="thm.hahn-decomposition">
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 ν 是 (X, M) 上的符号测度。则存在 P, N ∈ M 使 P ∪ N = X, P ∩ N = ∅, 其中 P 是正集、 N 是负集。 若 P', N' 是另一对这样的集合，则 P △ P' = N △ N' 是 ν 零集。 · English: Hahn decomposition">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.hahn-decomposition.html">
 <link rel="alternate" type="text/markdown" href="thm.hahn-decomposition.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.hahn-decomposition.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="thm.hahn-decomposition.en.html">
 <link rel="alternate" hreflang="zh-CN" href="thm.hahn-decomposition.html">
 <link rel="alternate" hreflang="x-default" href="thm.hahn-decomposition.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.hahn-decomposition.html#concept","name":"Hahn 分解定理","alternateName":"Hahn decomposition","description":"设 ν 是 (X, M) 上的符号测度。则存在 P, N ∈ M 使 P ∪ N = X, P ∩ N = ∅, 其中 P 是正集、 N 是负集。 若 P', N' 是另一对这样的集合，则 P △ P' = N △ N' 是 ν 零集。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.hahn-decomposition.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"定理, Hahn 分解, 正集, 负集"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"实变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure"},{"@type":"ListItem","position":3,"name":"符号测度与分解","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.signed.html"},{"@type":"ListItem","position":4,"name":"Hahn 分解定理","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.hahn-decomposition.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 <link rel="stylesheet" href="../../people/art.css"><link rel="stylesheet" href="../../people/panel.css"><script defer src="../../people/art.js"></script><script defer src="../../people/panel.js"></script></head>
 <body class="node-page" style="--rc:#1C86B0">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.hahn-decomposition.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure">实变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.signed.html">符号测度与分解</a><span class="sep">›</span><span aria-current="page">Hahn 分解定理</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.hahn-decomposition.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head hd">
     <h1>Hahn 分解定理<span class="en" lang="en">Hahn decomposition</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=thm.hahn-decomposition">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="thm.hahn-decomposition.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     
     <ul class="facts"><li>定理</li><li>依赖深度 layer 27</li><li>实变函数</li><li>数学分析</li><li>符号测度与分解</li></ul>
@@ -58,7 +66,7 @@
     <p>设 <span class="mx">$\nu$</span> 是 <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数"><span class="mx">$(X, \mathcal{M})$</span></a> 上的<a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a>。则存在 <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数"><span class="mx">$P, N \in \mathcal{M}$</span></a> 使</p><div class="mx mx-d">$$P \cup N = X, \quad  P \cap N = \emptyset, $$</div><p>其中 <strong><span class="mx">$P$</span> 是<a class="pn-xlink" data-xlink="def.positive-negative-null" href="def.positive-negative-null.html" title="正集 / 负集 / 零集">正集</a>、<span class="mx">$N$</span> 是<a class="pn-xlink" data-xlink="def.positive-negative-null" href="def.positive-negative-null.html" title="正集 / 负集 / 零集">负集</a></strong>。</p><p>若 <span class="mx">$P', N'$</span> 是另一对这样的集合，则 <a class="pn-xlink" data-xlink="def.diff-complement" href="def.diff-complement.html" title="差集与补集"><span class="mx">$P \triangle  P' = N \triangle  N'$</span></a> 是 <span class="mx">$\nu$</span><a class="pn-xlink" data-xlink="def.positive-negative-null" href="def.positive-negative-null.html" title="正集 / 负集 / 零集">零集</a>。</p>
   </section>
 
-  
+<figure data-mg-figure="F-151" data-v5-figure="thm.hahn-decomposition" style="margin:1em auto;max-width:440px;overflow-wrap:anywhere"><img loading="lazy" decoding="async" width="400" height="232" style="display:block;background:#f8fbfd;border-radius:10px;width:100%;height:auto" src="../../assets/mg-r3-thm-hahn-decomposition.svg" alt="五个方格中质量依次为 2,1,0,−1,−3；上下两图的正负分界分别在 0 的两边，只有零质量格改变归属。"><figcaption style="margin-top:.55em;line-height:1.6;font-size:.94em"><span lang="zh-CN">五点上的数是带符号的质量。深色竖线分隔正集和负集。把质量为零的中点从正集移到负集，仍是 Hahn 分解，因为该单点集的每个子集都为零测集。</span><small style="display:block;margin-top:.5em">MathGalaxy · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></small></figcaption></figure>  
 <section class="sec notes"><h2>说明</h2><p>分解在<a class="pn-xlink" data-xlink="def.positive-negative-null" href="def.positive-negative-null.html" title="正集 / 负集 / 零集">零集</a>意义下唯一。可以将 <span class="mx">$P$</span> 中任一可测的 <span class="mx">$\nu$</span> 零集划入 <span class="mx">$N$</span>，仍得到一个 Hahn 分解。反过来，两种分解中归属不同的点组成<a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数">可测集</a> <a class="pn-xlink" data-xlink="def.diff-complement" href="def.diff-complement.html" title="差集与补集"><span class="mx">$P \triangle P'$</span></a>，它的每个可测<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>都取值为零。</p><p>将<a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a>限制在<a class="pn-xlink" data-xlink="def.positive-negative-null" href="def.positive-negative-null.html" title="正集 / 负集 / 零集">正集</a>上，并将它在<a class="pn-xlink" data-xlink="def.positive-negative-null" href="def.positive-negative-null.html" title="正集 / 负集 / 零集">负集</a>上的限制取相反数，就得到 <a class="pn-xlink" data-xlink="thm.jordan-decomposition" href="thm.jordan-decomposition.html" title="Jordan 分解定理">Jordan 分解定理</a> 中的两个正测度。</p></section>
 
   <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement reviewed · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$\nu$</span> be a signed measure on <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.en.html" title="sigma-algebra"><span class="mx">$(X, \mathcal{M})$</span></a>. Then there exist <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.en.html" title="sigma-algebra"><span class="mx">$P, N \in \mathcal{M}$</span></a> such that</p><div class="mx mx-d">$$P \cup N = X, \quad  P \cap N = \emptyset, $$</div><p>where <strong><span class="mx">$P$</span> is positive and <span class="mx">$N$</span> is negative</strong>.</p><p>If <span class="mx">$P', N'$</span> is another such pair, then <a class="pn-xlink" data-xlink="def.diff-complement" href="def.diff-complement.en.html" title="difference and complement"><span class="mx">$P \triangle  P' = N \triangle  N'$</span></a> is a <span class="mx">$\nu$</span>-null set.</p><h3>Notes <span class="abs-state">draft</span></h3><p>The decomposition is unique up to null sets. Moving any measurable <span class="mx">$\nu$</span>-null set from <span class="mx">$P$</span> into <span class="mx">$N$</span> still gives a Hahn decomposition. Conversely the points assigned to different parts in two decompositions form a measurable set <a class="pn-xlink" data-xlink="def.diff-complement" href="def.diff-complement.en.html" title="difference and complement"><span class="mx">$P \triangle P'$</span></a> whose every measurable <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subset</a> has value zero.</p><p>Restrict the signed measure to its positive set, and negate its restriction to the negative set, obtaining the two positive measures in <a class="pn-xlink" data-xlink="thm.jordan-decomposition" href="thm.jordan-decomposition.en.html" title="Jordan decomposition">Jordan decomposition</a>.</p></section>
@@ -120,14 +128,14 @@
       <a href="../browse/analysis.signed.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="thm.hahn-decomposition.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="thm.hahn-decomposition.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>thm.hahn-decomposition</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

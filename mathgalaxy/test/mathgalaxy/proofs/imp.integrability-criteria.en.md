@@ -1,4 +1,4 @@
-# imp.integrability-criteria · implication · draft translation
+# imp.integrability-criteria · implication · reviewed translation
 
 def.integrable + def.integral-real + prop.nonnegative-integral-linearity + prop.nonnegative-integral-order ⇒ prop.integrability-criteria
 

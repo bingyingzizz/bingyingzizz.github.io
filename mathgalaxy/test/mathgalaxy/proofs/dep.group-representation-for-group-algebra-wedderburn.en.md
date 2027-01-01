@@ -1,4 +1,4 @@
-# dep.group-representation-for-group-algebra-wedderburn · definition · draft translation
+# dep.group-representation-for-group-algebra-wedderburn · definition · reviewed translation
 
 def.group-representation used by cor.group-algebra-wedderburn
 

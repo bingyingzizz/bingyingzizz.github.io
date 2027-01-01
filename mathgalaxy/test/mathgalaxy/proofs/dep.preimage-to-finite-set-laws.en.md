@@ -1,4 +1,4 @@
-# dep.preimage-to-finite-set-laws · definition · draft translation
+# dep.preimage-to-finite-set-laws · definition · reviewed translation
 
 def.preimage used by prop.finite-set-laws
 

@@ -6,7 +6,7 @@ For a basis test comparing the number of vectors with the dimension, see `prop.f
 
 ## Incoming relations and proofs
 
-- [dep.cardinal-for-vector-space-dimension](../proofs/dep.cardinal-for-vector-space-dimension.en.md) · definition (draft)
+- [dep.cardinal-for-vector-space-dimension](../proofs/dep.cardinal-for-vector-space-dimension.en.md) · definition (reviewed)
 
 - [dep.vs-for-vector-space-dimension](../proofs/dep.vs-for-vector-space-dimension.en.md) · definition (draft)
 

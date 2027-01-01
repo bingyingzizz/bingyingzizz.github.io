@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.bv-examples)　·　[Chinese page (authoritative)](./prop.bv-examples.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 1. If $F : \mathbb{R} \to \mathbb{R}$ is **bounded and increasing**, then $F \in BV$ (in this case $T_F = F - F(-\infty)$).
 2. $BV$ is a $\mathbb{C}$ vector space.
 3. If $F:\mathbb R\to\mathbb C$ is differentiable in the real variable and $F'$ is bounded, then for every $-\infty < a < b < \infty$ we have $F \in BV([a,b])$.

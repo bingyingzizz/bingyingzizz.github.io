@@ -1,4 +1,4 @@
-# dep.ff-faithful-in-ordinal-not-kappa-cg · definition · draft translation
+# dep.ff-faithful-in-ordinal-not-kappa-cg · definition · reviewed translation
 
 def.ff-faithful used by ex.ordinal-not-kappa-cg
 

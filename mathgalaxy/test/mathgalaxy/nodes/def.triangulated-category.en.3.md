@@ -2,6 +2,8 @@
 English entry · root `../`
 [in graph](../#n=def.triangulated-category)　·　[Chinese page (authoritative)](./def.triangulated-category.md)
 
-**TR3.** Let $(X,Y,Z,f,g,h)$ and $(X',Y',Z',f',g',h')$ be distinguished triangles and let $a:X\to X'$ and $b:Y\to Y'$ satisfy $bf=f'a$. Then there exists $c:Z\to Z'$ such that $(a,b,c)$ is a morphism of triangles.
+**TR1.** A triangle isomorphic to a distinguished triangle is distinguished. For every object $X$, $X\xrightarrow{1}X\to0\to X[1]$ is distinguished. Every morphism $f:X\to Y$ can be completed to a distinguished triangle $X\xrightarrow fY\to Z\to X[1]$.
+
+**TR2.** $X\xrightarrow fY\xrightarrow gZ\xrightarrow hX[1]$ is distinguished if and only if $Y\xrightarrow gZ\xrightarrow hX[1]\xrightarrow{-f[1]}Y[1]$ is distinguished.
 
 > continued in nodes/def.triangulated-category.en.4.md

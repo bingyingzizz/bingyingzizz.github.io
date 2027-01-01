@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.frenet-parameter-formulas)　·　[Chinese page (authoritative)](./prop.frenet-parameter-formulas.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 33 · proposition · cluster Moving Frames and Structure Equations (`diffgeom.frame`) · Differential Geometry
 names: `Curvature and torsion in arbitrary parameters` (short) · `Curvature and torsion formulas for regular parametrizations and invariance under reparametrization` (full)

@@ -1,4 +1,4 @@
-# dep.limit-to-localization-hom-colim · definition · draft translation
+# dep.limit-to-localization-hom-colim · definition · reviewed translation
 
 def.limit used by prop.localization-hom-colim
 

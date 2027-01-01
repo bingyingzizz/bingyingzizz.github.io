@@ -4,9 +4,9 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.compact-vs-sequential-uses-ordinal](../proofs/dep.compact-vs-sequential-uses-ordinal.en.md) · definition (draft)
+- [dep.compact-vs-sequential-uses-ordinal](../proofs/dep.compact-vs-sequential-uses-ordinal.en.md) · definition (reviewed)
 
-- [dep.compact-vs-sequential-uses-product-topology](../proofs/dep.compact-vs-sequential-uses-product-topology.en.md) · definition (draft)
+- [dep.compact-vs-sequential-uses-product-topology](../proofs/dep.compact-vs-sequential-uses-product-topology.en.md) · definition (reviewed)
 
 - [dep.compact-vs-sequential-uses-compact](../proofs/dep.compact-vs-sequential-uses-compact.en.md) · definition (draft)
 

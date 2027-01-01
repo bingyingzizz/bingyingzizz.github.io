@@ -1,4 +1,4 @@
-# imp.fubini-integrable · implication · draft translation
+# imp.fubini-integrable · implication · reviewed translation
 
 thm.tonelli + prop.finite-integral-consequences + prop.nonnegative-integral-order + def.integral-complex + prop.L1-vector-space + prop.integrability-criteria + def.integral-real ⇒ thm.fubini-tonelli
 

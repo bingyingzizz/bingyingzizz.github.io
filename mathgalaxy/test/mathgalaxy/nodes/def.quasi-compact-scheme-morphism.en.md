@@ -2,12 +2,12 @@
 English entry · root `../`
 [in graph](../#n=def.quasi-compact-scheme-morphism)　·　[Chinese page (authoritative)](./def.quasi-compact-scheme-morphism.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 19 · definition · cluster Adic Spaces (`analytic.adic`) · Analytic Spaces / Abstract Algebra
 
-## Statement · **draft**
-Let $f:X\to S$ be a morphism of schemes. If for every quasi-compact open subset of $S$, denoted $U$, the inverse image $f^{-1}(U)$ is quasi-compact, then $f$ is called a quasi-compact morphism. Quasi-compact here means that every open cover has a finite subcover, without requiring Hausdorffness.
+## Statement · **reviewed**
+Suppose $f:X\to S$ is a morphism of schemes. If every quasi-compact open subset of $S$, denoted $U$, has quasi-compact inverse image $f^{-1}(U)$, call $f$ a quasi-compact morphism. Here quasi-compactness means that any open cover admits a finite subcover; Hausdorffness is not required.
 
 ## Incoming relations and proofs
 

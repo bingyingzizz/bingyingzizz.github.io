@@ -1,4 +1,4 @@
-# def-link.union-inter-to-set-distributive-laws · definition · draft translation
+# def-link.union-inter-to-set-distributive-laws · definition · reviewed translation
 
 def.union-inter used by prop.set-distributive-laws
 

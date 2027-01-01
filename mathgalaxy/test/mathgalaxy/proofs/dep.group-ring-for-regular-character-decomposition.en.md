@@ -1,4 +1,4 @@
-# dep.group-ring-for-regular-character-decomposition · definition · draft translation
+# dep.group-ring-for-regular-character-decomposition · definition · reviewed translation
 
 def.group-ring used by cor.regular-character-decomposition
 

@@ -1,4 +1,4 @@
-# dep.generated-field-to-radical-extension · definition · draft translation
+# dep.generated-field-to-radical-extension · definition · reviewed translation
 
 def.generated-field used by def.radical-extension
 

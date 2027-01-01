@@ -1,4 +1,4 @@
-# def-link.higher-derivative-taylor-series-remainder · definition · draft translation
+# def-link.higher-derivative-taylor-series-remainder · definition · reviewed translation
 
 def.higher-derivative used by def.taylor-series-remainder
 

@@ -1,4 +1,4 @@
-# dep.coinitial-limit-cone · definition · draft translation
+# dep.coinitial-limit-cone · definition · reviewed translation
 
 def.cone used by thm.coinitial-limit
 

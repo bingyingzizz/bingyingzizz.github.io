@@ -1,5 +1,5 @@
-# imp.integer-rational-countable · implication · draft translation
+# imp.integer-rational-countable · implication · reviewed translation
 
-Hence $\mathbb Z$ and $\mathbb Q$ are both at most countable. The natural numbers inject into each. $\mathbb N$ is infinite, and subsets of finite sets are finite, so both $\mathbb Z$ and $\mathbb Q$ are infinite and hence countable. All minima are taken in the natural numbers and do not require the axiom of choice. ∎
+Therefore $\mathbb Z$ and $\mathbb Q$ are at most countable. The natural numbers inject into each of the two sets. Since $\mathbb N$ is infinite, and every subset of a finite set is finite, both $\mathbb Z$ and $\mathbb Q$ are infinite and consequently countable. All selections above use the least available natural number; the axiom of choice is unnecessary. ∎
 
 [Chinese original](./imp.integer-rational-countable.md)

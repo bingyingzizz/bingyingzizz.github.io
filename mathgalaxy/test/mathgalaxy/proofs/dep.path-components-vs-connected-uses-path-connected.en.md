@@ -1,4 +1,4 @@
-# dep.path-components-vs-connected-uses-path-connected · definition · draft translation
+# dep.path-components-vs-connected-uses-path-connected · definition · reviewed translation
 
 def.path-connected used by prop.path-components-vs-connected
 

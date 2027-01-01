@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.lex-reflection-topos)　·　[Chinese page (authoritative)](./prop.lex-reflection-topos.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 19 · proposition · cluster Toposes (`cat.topos`) · Category Theory
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $\mathcal C$ be a small category and $i:\mathcal T\hookrightarrow\widehat{\mathcal C}$ the inclusion of a full reflective subcategory. If the reflector $a$ preserves finite limits, then $\mathcal T$ satisfies the axioms of `def.topos`.
 
 ## Incoming relations and proofs

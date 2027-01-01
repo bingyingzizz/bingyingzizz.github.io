@@ -1,4 +1,4 @@
-# dep.compact-uniform-metric · definition · draft translation
+# dep.compact-uniform-metric · definition · reviewed translation
 
 def.metric-space used by def.compact-uniform-convergence
 

@@ -1,4 +1,4 @@
-# dep.cyclotomic-extension-for-cyclotomic-field · definition · draft translation
+# dep.cyclotomic-extension-for-cyclotomic-field · definition · reviewed translation
 
 def.cyclotomic-extension used by def.cyclotomic-field
 

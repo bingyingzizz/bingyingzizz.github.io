@@ -1,4 +1,4 @@
-# dep.diff-regular-euclidean-regular · definition · draft translation
+# dep.diff-regular-euclidean-regular · definition · reviewed translation
 
 def.regular-measure used by prop.regular-borel-euclidean
 

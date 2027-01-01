@@ -1,4 +1,4 @@
-# dep.stonean-surjection-section-uses-homeomorphism · definition · draft translation
+# dep.stonean-surjection-section-uses-homeomorphism · definition · reviewed translation
 
 def.homeomorphism used by prop.stonean-surjection-section
 

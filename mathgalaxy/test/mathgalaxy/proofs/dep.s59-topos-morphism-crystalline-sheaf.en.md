@@ -1,4 +1,4 @@
-# dep.s59-topos-morphism-crystalline-sheaf · definition · draft translation
+# dep.s59-topos-morphism-crystalline-sheaf · definition · reviewed translation
 
 def.topos-morphism used by def.crystalline-sheaf
 

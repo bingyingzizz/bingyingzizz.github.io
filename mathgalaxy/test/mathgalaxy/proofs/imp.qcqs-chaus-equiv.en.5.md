@@ -1,6 +1,6 @@
-# imp.qcqs-chaus-equiv · implication · draft translation
+# imp.qcqs-chaus-equiv · implication · reviewed translation
 
-mbership of a section in the subsheaf can be checked along this cover: for the latter, injectivity ensures compatibility of local sections, which then glue. Hence $R=\underline D$.
-Evaluating at a singleton shows that $D$ is an equivalence relation. Its quotient $S/D$ is compact Hausdorff within the bound. By `prop.precanonical-preserves`, $S\mapsto\underline S$ preserves equivalence relation quotients. By `prop.cond-epi-regular`, epimorphisms of condensed sets coequalize their kernel pairs universally, hence $X\cong\underline{S/D}$.
+nds in $D$ and the fact that a section belongs to the subsheaf can be checked along this cover (for the latter, injectivity makes the local sections compatible, and then the gluing of the sheaf applies). Hence $R=\underline D$.
+Evaluating at the point shows that $D$ is an equivalence relation. Its quotient $S/D$ is again a compact Hausdorff space within the bound. By `prop.precanonical-preserves`, $S\mapsto\underline S$ preserves quotients by equivalence relations. By `prop.cond-epi-regular`, an epimorphism of condensed sets is the coequalizer of its own kernel pair, so $X\cong\underline{S/D}$.
 
 [Chinese original](./imp.qcqs-chaus-equiv.md)

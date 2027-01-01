@@ -1,4 +1,4 @@
-# def-link.module-internal-direct-sum-semisimple-middle-exact-sequence-s · definition · draft translation
+# def-link.module-internal-direct-sum-semisimple-middle-exact-sequence-s · definition · reviewed translation
 
 def.module-internal-direct-sum used by prop.semisimple-middle-exact-sequence-splits
 

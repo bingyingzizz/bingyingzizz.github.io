@@ -2,12 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.h0-components)　·　[Chinese page (authoritative)](./prop.h0-components.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement draft · notes reviewed · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 23 · proposition · cluster Homology Groups (`topology.homology`) · Topology
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $X \ne \emptyset$ and let $\pi_{0}(X)$ be the set of its **path components**. Then
 
 $$H_{0}(X) \;\cong\; \bigoplus_{C \in \pi_{0}(X)} \mathbb{Z}.$$

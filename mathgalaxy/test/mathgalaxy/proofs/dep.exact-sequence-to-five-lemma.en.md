@@ -1,4 +1,4 @@
-# dep.exact-sequence-to-five-lemma · definition · draft translation
+# dep.exact-sequence-to-five-lemma · definition · reviewed translation
 
 def.exact-sequence used by thm.five-lemma
 

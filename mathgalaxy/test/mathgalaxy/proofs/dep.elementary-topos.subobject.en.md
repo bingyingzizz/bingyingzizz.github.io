@@ -1,4 +1,4 @@
-# dep.elementary-topos.subobject · definition · draft translation
+# dep.elementary-topos.subobject · definition · reviewed translation
 
 def.subobject used by def.elementary-topos
 

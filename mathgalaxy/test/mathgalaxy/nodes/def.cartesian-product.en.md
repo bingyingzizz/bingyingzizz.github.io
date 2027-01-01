@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=def.cartesian-product)　·　[Chinese page (authoritative)](./def.cartesian-product.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement draft · notes reviewed · name derived
 
 layer 1 · definition · cluster Constructing Sets (`set.construct`) · Set Theory
 

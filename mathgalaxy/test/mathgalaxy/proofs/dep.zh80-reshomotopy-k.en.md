@@ -1,4 +1,4 @@
-# dep.zh80-reshomotopy-k · definition · draft translation
+# dep.zh80-reshomotopy-k · definition · reviewed translation
 
 def.homotopy-category used by prop.resolution-homotopy
 

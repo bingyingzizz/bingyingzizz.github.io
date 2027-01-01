@@ -9,6 +9,6 @@ We have $A\subseteq f^{-1}(f(A))$, with equality for every $A$ if and only if $f
 
 ## Incoming relations and proofs
 
-- [def-link.prop.image-preimage-laws-bijection](../proofs/def-link.prop.image-preimage-laws-bijection.en.md) · definition (draft)
+- [def-link.prop.image-preimage-laws-bijection](../proofs/def-link.prop.image-preimage-laws-bijection.en.md) · definition (reviewed)
 
 > continued in nodes/prop.image-preimage-laws.en.3.md

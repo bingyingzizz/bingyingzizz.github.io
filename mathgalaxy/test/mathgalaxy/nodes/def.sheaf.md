@@ -9,15 +9,13 @@ layer 13 · 定义 · 层与拓扑 · 范畴论
 > 陈述续见 [第 4 页](./def.sheaf.4.md)
 
 
-## 它能推出什么 / 谁在用它
-- 被 [`def.constant-sheaf`](../nodes/def.constant-sheaf.md) 常层 用
-
-- …另有出边，续页见 [第 9 页](./def.sheaf.9.md)
-
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [第 7 页](./def.sheaf.7.md)
 
-## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative
+## 它能推出什么 / 谁在用它
+- …另有出边，续页见 [第 9 页](./def.sheaf.9.md)
+
+## English abstract · reviewed by dot-internal-astra/en_d_author-historical-independent-V6-B1 (2026-12-30) · Chinese is authoritative
 > English abstract 续见 [第 5 页](./def.sheaf.5.md)
 
 refs: B. Le Stum, An introduction to condensed mathematics (10 March 2025), Definition 3.2.5 and Exercise 3.15, p. 63.

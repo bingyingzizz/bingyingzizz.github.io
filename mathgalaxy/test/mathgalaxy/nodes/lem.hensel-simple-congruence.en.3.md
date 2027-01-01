@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=lem.hensel-simple-congruence)　·　[Chinese page (authoritative)](./lem.hensel-simple-congruence.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 For obtaining a genuine root in the p-adic integer ring from compatible finite-level roots, see `thm.hensel-p-adic-simple-root`. The present statement concerns only finite-level lifting with integer coefficients.
 
 ## Incoming relations and proofs

@@ -1,13 +1,13 @@
-# imp.residue-theorem · implication · draft translation
+# imp.residue-theorem · implication · reviewed translation
 
 thm.cauchy-goursat + prop.residue-radius-independent ⇒ thm.residue
 
 Excising disks and applying Cauchy–Goursat on a multiply connected domain $\implies$ residue theorem
 
-**Excise disks.** Choose $\varepsilon > 0$ sufficiently small that the closed disks $\overline{B(z_k, \varepsilon)}$ ($k = 1, \cdots, n$) are pairwise disjoint and contained in $\Omega$. Put
+**Removing disks.** Take $\varepsilon > 0$ small enough that the closed disks $\overline{B(z_k, \varepsilon)}$ ($k = 1, \cdots, n$) lie inside $\Omega$ and are pairwise disjoint. Set
 
 $$\Omega_\varepsilon := \Omega \setminus \bigcup_{k=1}^{n}\overline{B(z_k, \varepsilon)}.$$
 
-Since all singularities have been removed and there are none near the original boundary, $f$ is holomorphic on a neighborhood of $\overline{\Omega_\varepsilon}$.
+All singularities have now been removed, and none is near the original boundary. Hence $f$ is holomorphic on a neighborhood of $\overline{\Omega_\varepsilon}$.
 
 > continued in proofs/imp.residue-theorem.en.2.md

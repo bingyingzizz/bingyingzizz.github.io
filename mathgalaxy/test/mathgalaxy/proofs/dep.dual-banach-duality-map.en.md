@@ -1,4 +1,4 @@
-# dep.dual-banach-duality-map · definition · draft translation
+# dep.dual-banach-duality-map · definition · reviewed translation
 
 def.dual-banach used by def.duality-map
 

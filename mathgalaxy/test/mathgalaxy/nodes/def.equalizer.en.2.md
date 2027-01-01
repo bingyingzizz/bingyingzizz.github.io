@@ -1,14 +1,11 @@
-# equalizer　`def.equalizer`
+# equalizer / coequalizer　`def.equalizer`
 English entry · root `../`
 [in graph](../#n=def.equalizer)　·　[Chinese page (authoritative)](./def.equalizer.md)
 
-## Notes · **draft**
-Here $\ker(f,g)$ refers to a parallel pair and requires no zero morphisms in the category. For the kernel of a single morphism, take the second arrow to be zero, as in `def.kernel`. For cancellation, see `prop.equalizer-mono`. In sets the equalizer is the inclusion of the subset $\{x\in X:f(x)=g(x)\}$. In topological spaces give this subset the subspace topology, and in abelian groups take the kernel of $f-g$. For the dual notion, see `def.coequalizer`.
+Their colimit, when it exists, is called the **coequalizer** $q:Y\to Q$. Thus $qf=qg$; for every morphism $b:Y\to T$ satisfying $bf=bg$, there is a unique morphism $h:Q\to T$ such that $hq=b$. The sequence
 
-## Incoming relations and proofs
+$$X\rightrightarrows Y\xrightarrow q Q$$
 
-- [def-dep.limit-equalizer](../proofs/def-dep.limit-equalizer.en.md) · definition (reviewed)
+is called **right exact**, and one may write $Q=\operatorname{coeq}(f,g)=\operatorname{coker}(f,g)$.
 
-
-Cite: `def.equalizer` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/def.equalizer.en.3.md

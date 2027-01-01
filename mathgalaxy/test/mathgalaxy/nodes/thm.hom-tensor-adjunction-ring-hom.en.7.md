@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.hom-tensor-adjunction-ring-hom)　·　[Chinese page (authoritative)](./thm.hom-tensor-adjunction-ring-hom.md)
 
-- [def-link.scalar-restriction-hom-tensor-adjunction-ring-hom](../proofs/def-link.scalar-restriction-hom-tensor-adjunction-ring-hom.en.md) · definition (draft)
+- [def-link.scalar-restriction-hom-tensor-adjunction-ring-hom](../proofs/def-link.scalar-restriction-hom-tensor-adjunction-ring-hom.en.md) · definition (reviewed)
 
 - [def-link.module-hom-hom-tensor-adjunction-ring-hom](../proofs/def-link.module-hom-hom-tensor-adjunction-ring-hom.en.md) · definition (draft)
 

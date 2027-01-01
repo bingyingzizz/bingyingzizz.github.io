@@ -1,4 +1,4 @@
-# dep.cat-top-prop-k-product · definition · draft translation
+# dep.cat-top-prop-k-product · definition · reviewed translation
 
 def.category-of-topological-spaces used by prop.k-product
 

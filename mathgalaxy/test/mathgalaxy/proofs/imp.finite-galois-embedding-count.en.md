@@ -1,4 +1,4 @@
-# imp.finite-galois-embedding-count · implication · draft translation
+# imp.finite-galois-embedding-count · implication · reviewed translation
 
 thm.embedding-count-separable + cor.linear-full-rank + def.normal-extension + def.galois-group + def.base-field-embedding ⇒ cor.finite-galois-embedding-count
 

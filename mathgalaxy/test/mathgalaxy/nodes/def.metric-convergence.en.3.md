@@ -6,7 +6,7 @@ The limit must be a point of $X$. For example, $1/(n+1)$ ($n\ge1$) converges in 
 
 ## Incoming relations and proofs
 
-- [dep.metric-convergence-uses-metric-space](../proofs/dep.metric-convergence-uses-metric-space.en.md) · definition (draft)
+- [dep.metric-convergence-uses-metric-space](../proofs/dep.metric-convergence-uses-metric-space.en.md) · definition (reviewed)
 
 
 Cite: `def.metric-convergence` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=ex.torsionfree-not-flat)　·　[Chinese page (authoritative)](./ex.torsionfree-not-flat.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 By `prop.pid-torsionfree-flat`, such examples cannot occur over principal ideal domains. Projective modules are flat, so $I$ is not projective either. For a direct proof of the latter using a free resolution see `ex.polynomial-residue-pd`.
 
 ## Incoming relations and proofs

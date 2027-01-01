@@ -8,7 +8,7 @@ An interior zero need not imply opposite signs at the endpoints either. Consider
 
 - [dep.interval-to-zero-point](../proofs/dep.interval-to-zero-point.en.md) · definition (draft)
 
-- [dep.metric-continuity-to-zero-point](../proofs/dep.metric-continuity-to-zero-point.en.md) · definition (draft)
+- [dep.metric-continuity-to-zero-point](../proofs/dep.metric-continuity-to-zero-point.en.md) · definition (reviewed)
 
 - [imp.zero-point](../proofs/imp.zero-point.en.md) · implication (reviewed)
 

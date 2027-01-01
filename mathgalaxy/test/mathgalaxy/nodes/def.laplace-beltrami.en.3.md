@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.laplace-beltrami)　·　[Chinese page (authoritative)](./def.laplace-beltrami.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 We use the Euclidean sign convention $\Delta f=\sum_i\partial_i^2f$. Lee's Exercise 16-13 uses the opposite sign. The Hodge–de Rham Laplace operator restricted to functions equals $-\Delta_g$; see `prop.hodge-laplacian-functions`.
 
 ## Incoming relations and proofs

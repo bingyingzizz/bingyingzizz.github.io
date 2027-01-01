@@ -4,7 +4,7 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.hom-functor-hom-functor-representable](../proofs/dep.hom-functor-hom-functor-representable.en.md) · definition (draft)
+- [dep.hom-functor-hom-functor-representable](../proofs/dep.hom-functor-hom-functor-representable.en.md) · definition (reviewed)
 
 - [dep.cat-sets-def-representable](../proofs/dep.cat-sets-def-representable.en.md) · definition (reviewed)
 

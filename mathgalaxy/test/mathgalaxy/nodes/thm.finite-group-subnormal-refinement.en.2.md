@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.finite-group-subnormal-refinement)　·　[Chinese page (authoritative)](./thm.finite-group-subnormal-refinement.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Adjacent repeated terms in a subnormal series may first be removed.
 
 ## Incoming relations and proofs

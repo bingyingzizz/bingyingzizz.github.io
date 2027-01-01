@@ -1,4 +1,4 @@
-# dep.cg28-topology-to-compact-open-discrete · definition · draft translation
+# dep.cg28-topology-to-compact-open-discrete · definition · reviewed translation
 
 def.topology used by prop.compact-open-discrete
 

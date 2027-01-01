@@ -8,6 +8,6 @@ English entry · root `../`
 
 - [dep.adic75-fibered-product-to-proper-scheme-morphism](../proofs/dep.adic75-fibered-product-to-proper-scheme-morphism.en.md) · definition (draft)
 
-- [dep.q19-finite-type-to-proper](../proofs/dep.q19-finite-type-to-proper.en.md) · definition (draft)
+- [dep.q19-finite-type-to-proper](../proofs/dep.q19-finite-type-to-proper.en.md) · definition (reviewed)
 
 > continued in nodes/def.proper-scheme-morphism.en.4.md

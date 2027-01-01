@@ -1,4 +1,4 @@
-# dep.combination-jensen · definition · draft translation
+# dep.combination-jensen · definition · reviewed translation
 
 def.convex-combination used by thm.finite-jensen
 

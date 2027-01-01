@@ -1,4 +1,4 @@
-# dep.zh45-18 · definition · draft translation
+# dep.zh45-18 · definition · reviewed translation
 
 def.ae used by thm.ftc-lebesgue
 

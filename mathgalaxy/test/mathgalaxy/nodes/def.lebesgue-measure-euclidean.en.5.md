@@ -4,7 +4,7 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.diff-euclidean-lebesgue-completion](../proofs/dep.diff-euclidean-lebesgue-completion.en.md) · definition (draft)
+- [dep.diff-euclidean-lebesgue-completion](../proofs/dep.diff-euclidean-lebesgue-completion.en.md) · definition (reviewed)
 
 - [dep.diff-euclidean-lebesgue-real](../proofs/dep.diff-euclidean-lebesgue-real.en.md) · definition (draft)
 

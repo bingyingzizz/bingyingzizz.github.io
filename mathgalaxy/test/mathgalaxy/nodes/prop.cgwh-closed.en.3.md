@@ -7,7 +7,7 @@ In a small colimit whose index category is filtered, any two stages can be compa
 
 ## Incoming relations and proofs
 
-- [dep.cg28-compactly-generated-to-cgwh-closed](../proofs/dep.cg28-compactly-generated-to-cgwh-closed.en.md) · definition (draft)
+- [dep.cg28-compactly-generated-to-cgwh-closed](../proofs/dep.cg28-compactly-generated-to-cgwh-closed.en.md) · definition (reviewed)
 
 - [dep.cg28-filtered-category-to-cgwh-closed](../proofs/dep.cg28-filtered-category-to-cgwh-closed.en.md) · definition (draft)
 

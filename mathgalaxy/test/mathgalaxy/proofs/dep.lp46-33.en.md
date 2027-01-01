@@ -1,4 +1,4 @@
-# dep.lp46-33 · definition · draft translation
+# dep.lp46-33 · definition · reviewed translation
 
 def.lp-norm used by thm.riesz-sigma-finite
 

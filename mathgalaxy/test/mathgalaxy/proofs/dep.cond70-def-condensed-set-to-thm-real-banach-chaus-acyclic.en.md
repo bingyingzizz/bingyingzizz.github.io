@@ -1,4 +1,4 @@
-# dep.cond70-def-condensed-set-to-thm-real-banach-chaus-acyclic · definition · draft translation
+# dep.cond70-def-condensed-set-to-thm-real-banach-chaus-acyclic · definition · reviewed translation
 
 def.condensed-set used by thm.real-banach-chaus-acyclic
 

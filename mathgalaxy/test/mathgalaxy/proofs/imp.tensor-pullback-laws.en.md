@@ -1,9 +1,9 @@
-# imp.tensor-pullback-laws · implication · draft translation
+# imp.tensor-pullback-laws · implication · reviewed translation
 
 def.tensor-pullback + prop.differential-chain-rule + prop.tensor-bundle-smooth ⇒ prop.tensor-pullback-laws
 
-Successively substituting the tangent maps into vector and covector slots
+Successively insert tangent maps into the vector and covector slots
 
-Compute in charts according to `def.tensor-pullback`. By `prop.differential-chain-rule`, the matrix of the tangent map is the Jacobian of the coordinate expression; when there are contravariant slots, the inverse matrix is the matrix of the tangent map of the local inverse at the image point. Thus all components are finite sums and products of smooth functions, and smoothness follows from `prop.tensor-bundle-smooth`. The identity map leaves every slot unchanged.
+Work in charts using `def.tensor-pullback`. By `prop.differential-chain-rule`, the Jacobian of the coordinate expression represents the tangent map. With contravariant slots, its inverse matrix represents the tangent map of the local inverse at the image point. Consequently the components are finite sums and products of smooth functions; `prop.tensor-bundle-smooth` gives smoothness. The identity map acts trivially on every slot.
 
 > continued in proofs/imp.tensor-pullback-laws.en.2.md

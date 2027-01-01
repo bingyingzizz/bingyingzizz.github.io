@@ -2,13 +2,12 @@
 [在星图里打开](../#n=def.abelian-category)　·　第 1 页 [nodes/def.abelian-category.md](./def.abelian-category.md)　·　上一页 [nodes/def.abelian-category.14.md](./def.abelian-category.14.md)
 
 ## 它能推出什么 / 谁在用它（续）
-- 被 [`prop.subcat-additive`](../nodes/prop.subcat-additive.md) 子范畴继承加法与阿贝尔性 用
-- 被 [`thm.analytic-modules`](../nodes/thm.analytic-modules.md) 解析环上的完备模与完备复形 用
-- 被 [`lem.solid-completion-criterion`](../nodes/lem.solid-completion-criterion.md) 完备化判据 用
-- 被 [`prop.mitchell-exactness`](../nodes/prop.mitchell-exactness.md) 嵌入定理的细化 用
-- 被 [`def.exact-couple`](../nodes/def.exact-couple.md) 正合偶 用
-- ⇒ [`prop.split-exact-biproduct`](../nodes/prop.split-exact-biproduct.md) 分裂引理
-- 被 [`def.boundary`](../nodes/def.boundary.md) 边缘 用
-- 被 [`def.cycle`](../nodes/def.cycle.md) 闭链 用
+- 被 [`prop.injective-iff-acyclic`](../nodes/prop.injective-iff-acyclic.md) 内射与零调的等价 用
+- 被 [`prop.right-derived-zero-left-exact`](../nodes/prop.right-derived-zero-left-exact.md) 零次右导出的左正合性 用
+- 被 [`lem.injective-horseshoe`](../nodes/lem.injective-horseshoe.md) 内射马蹄引理 用
+- 被 [`prop.left-exact-criterion`](../nodes/prop.left-exact-criterion.md) 左正合性的判据 用
+- 被 [`prop.left-exact-iff-R0`](../nodes/prop.left-exact-iff-R0.md) 左正合性与 R⁰ 用
+- 被 [`def.resolution`](../nodes/def.resolution.md) 消解 用
+- 被 [`prop.image-kernel-cokernel`](../nodes/prop.image-kernel-cokernel.md) 像就是余核的核 用
 
 > 续见 [nodes/def.abelian-category.16.md](./def.abelian-category.16.md)

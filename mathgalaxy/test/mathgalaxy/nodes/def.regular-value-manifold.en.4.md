@@ -2,6 +2,8 @@
 English entry · root `../`
 [in graph](../#n=def.regular-value-manifold)　·　[Chinese page (authoritative)](./def.regular-value-manifold.md)
 
+- [dep.regular-value-manifold-differential](../proofs/dep.regular-value-manifold-differential.en.md) · definition (draft)
+
 - [dep.regular-value-manifold-smooth-map](../proofs/dep.regular-value-manifold-smooth-map.en.md) · definition (draft)
 
 - [dep.regular-value-manifold-preimage](../proofs/dep.regular-value-manifold-preimage.en.md) · definition (draft)

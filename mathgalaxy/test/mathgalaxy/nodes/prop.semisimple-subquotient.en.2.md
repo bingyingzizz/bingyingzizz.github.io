@@ -7,6 +7,6 @@ A subrepresentation need not be the sum of its intersections with the given dire
 
 ## Incoming relations and proofs
 
-- [dep.quotient-representation-for-semisimple-subquotient](../proofs/dep.quotient-representation-for-semisimple-subquotient.en.md) · definition (draft)
+- [dep.quotient-representation-for-semisimple-subquotient](../proofs/dep.quotient-representation-for-semisimple-subquotient.en.md) · definition (reviewed)
 
 > continued in nodes/prop.semisimple-subquotient.en.3.md

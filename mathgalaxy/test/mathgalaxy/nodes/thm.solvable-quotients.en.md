@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=thm.solvable-quotients)　·　[Chinese page (authoritative)](./thm.solvable-quotients.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 22 · theorem · cluster Composition Series and Solvable Groups (`algebra.solvable`) · Abstract Algebra
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $G$ be a group.
 
 **(a) Subgroups.** If $G$ is solvable and $H \le G$, then $H$ is solvable.

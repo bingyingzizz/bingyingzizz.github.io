@@ -1,4 +1,4 @@
-# def-link.integrable-l1signed · definition · draft translation
+# def-link.integrable-l1signed · definition · reviewed translation
 
 def.integrable used by prop.L1-signed
 

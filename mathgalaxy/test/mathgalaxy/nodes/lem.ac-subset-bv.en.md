@@ -14,6 +14,6 @@ A compact interval can be partitioned into finitely many sufficiently short inte
 
 ## Incoming relations and proofs
 
-- [imp.ac-subset-bv](../proofs/imp.ac-subset-bv.en.md) · implication (draft)
+- [imp.ac-subset-bv](../proofs/imp.ac-subset-bv.en.md) · implication (reviewed)
 
 > continued in nodes/lem.ac-subset-bv.en.2.md

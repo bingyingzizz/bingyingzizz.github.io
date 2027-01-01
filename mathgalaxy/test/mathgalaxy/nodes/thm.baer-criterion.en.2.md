@@ -2,7 +2,18 @@
 English entry · root `../`
 [in graph](../#n=thm.baer-criterion)　·　[Chinese page (authoritative)](./thm.baer-criterion.md)
 
-## Abstract · **draft**
-For a unital ring $R$ and a left $R$-module $I$, Baer's criterion states that $I$ is injective if and only if every module homomorphism from a left ideal to the module extends to the whole ring. Equivalently, one can find an element of the module giving the prescribed images by scalar multiplication. Thus to test injectivity one may use only inclusions of left ideals. For right modules apply the criterion to the opposite ring. Over a left Noetherian ring only finitely generated left ideals need be tested (see `cor.baer-noetherian`), but this restriction fails for general rings (see `ex.fg-ideal-test-not-injective`).
+In other words: to test injectivity, the case "$A \rightarrowtail B$" may be restricted to "the inclusion of an ideal $J \rightarrowtail R$".
 
-> continued in nodes/thm.baer-criterion.en.3.md
+Notes available on the Chinese page.
+
+## Incoming relations and proofs
+
+- [def-link.baer-ideal](../proofs/def-link.baer-ideal.en.md) · definition (reviewed)
+
+- [dep.baer-injective](../proofs/dep.baer-injective.en.md) · definition (draft)
+
+- [imp.zorn-baer](../proofs/imp.zorn-baer.en.md) · implication (reviewed)
+
+
+Cite: `thm.baer-criterion` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+

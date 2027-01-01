@@ -1,4 +1,4 @@
-# def-link.normal-extension-finite-galois-embedding-count · definition · draft translation
+# def-link.normal-extension-finite-galois-embedding-count · definition · reviewed translation
 
 def.normal-extension used by cor.finite-galois-embedding-count
 

@@ -2,10 +2,10 @@
 English entry · root `../`
 [in graph](../#n=prop.tensor-pullback-laws)　·　[Chinese page (authoritative)](./prop.tensor-pullback-laws.md)
 
-## Statement · **draft**
-Let $F:N\to M$ and $G:M\to P$ be local diffeomorphisms. The pullback of a smooth tensor field is smooth, and pullback by the identity is the identity. For a tensor field on $P$ denoted by $T$, and tensor fields on $M$ denoted by $A,B$, pullback obeys the composition law and preserves tensor products:
+## Statement · **reviewed**
+Suppose $F:N\to M$ and $G:M\to P$ are local diffeomorphisms. Pullback of a smooth tensor field remains smooth, and pullback along the identity map is the identity. For a tensor field on $P$ denoted $T$ and tensor fields on $M$ denoted $A,B$, pullback satisfies the composition law and preserves tensor products:
 $$(G\circ F)^*T=F^*(G^*T),\qquad F^*(A\otimes B)=F^*A\otimes F^*B.$$
-When these formulas involve only covariant tensors, the corresponding maps need only be smooth.
+When only covariant tensors appear in these identities, the corresponding maps need only be smooth.
 
 ## Incoming relations and proofs
 

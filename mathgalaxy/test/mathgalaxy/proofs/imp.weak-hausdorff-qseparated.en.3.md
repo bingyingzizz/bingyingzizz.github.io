@@ -1,5 +1,5 @@
-# imp.weak-hausdorff-qseparated · implication · draft translation
+# imp.weak-hausdorff-qseparated · implication · reviewed translation
 
-i-compact. Pull back a cover of the image to obtain a finite subcover, then compose with the original epimorphism to get a finite subcover of the image. $\blacksquare$
+t Hausdorff space and is quasi-compact. Pulling a cover of the image back, one can take a finite subcover; composing with the original epimorphism then gives a finite subcover of the image. $\blacksquare$
 
 [Chinese original](./imp.weak-hausdorff-qseparated.md)

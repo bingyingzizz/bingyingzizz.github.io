@@ -4,6 +4,6 @@ def.completely-regular-space + def.product-topology + def.subspace-topology + pr
 
 Embed using the evaluation map; conversely separate using finitely many coordinates
 
-Suppose $X$ is completely regular. Let $I$ be the set of all continuous functions $X\to[0,1]$ and take $e(x)=(f(x))_{f\in I}$. By `prop.product-continuity`, $e$ is continuous. If $x\ne y$, then $\{y\}$ is a closed set not containing $x$, so there is $f\in I$ satisfying $f(x)=0$ and $f(y)=1$. Hence $e$ is injective.
+Suppose $X$ is a completely regular space. Let $I$ consist of all continuous functions $X\to[0,1]$, and define $e(x)=(f(x))_{f\in I}$. By `prop.product-continuity`, $e$ is continuous. If $x\ne y$, the singleton $\{y\}$ is a closed set not containing $x$. There exists $f\in I$ such that $f(x)=0$ and $f(y)=1$; thus $e$ is injective.
 
 > continued in proofs/imp.tychonoff-cube.en.2.md

@@ -7,6 +7,6 @@ Suppose $h$ takes values in $\mathbb R$ or $\overline{\mathbb R}$, with the latt
 
 ## Incoming relations and proofs
 
-- [dep.order-topology-measurable-level-sets](../proofs/dep.order-topology-measurable-level-sets.en.md) · definition (draft)
+- [dep.order-topology-measurable-level-sets](../proofs/dep.order-topology-measurable-level-sets.en.md) · definition (reviewed)
 
 > continued in nodes/prop.measurable-level-sets.en.3.md

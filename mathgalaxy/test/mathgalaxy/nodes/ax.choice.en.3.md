@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=ax.choice)　·　[Chinese page (authoritative)](./ax.choice.md)
 
-A finite family of nonempty sets admits successive choices without the axiom of choice; see `prop.finite-choice`. A weaker principle dealing only with a sequence of nonempty sets is given in `def.countable-choice`. When the candidates at each step depend on the preceding choice, see `def.dependent-choice`.
+Finitely many nonempty sets can be chosen from one by one without the axiom of choice; see `prop.finite-choice`. A weaker principle dealing only with a sequence of nonempty sets is `def.countable-choice`. If the candidates at each step depend on the previous choice, the corresponding principle is `def.dependent-choice`.
 
-## Statement · **draft**
-From any family of nonempty sets, one can choose an element from each set simultaneously. In terms of a choice function:
+## Statement · **reviewed**
+From any family of nonempty sets one can pick one element from each set “simultaneously”. In the form of a choice function:
 
 > continued in nodes/ax.choice.en.4.md

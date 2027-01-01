@@ -1,4 +1,4 @@
-# dep.fibered-product-to-chaus-closed-equivalence · definition · draft translation
+# dep.fibered-product-to-chaus-closed-equivalence · definition · reviewed translation
 
 def.fibered-product used by prop.chaus-closed-equivalence
 

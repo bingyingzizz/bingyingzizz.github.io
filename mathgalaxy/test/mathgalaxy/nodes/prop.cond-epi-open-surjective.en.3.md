@@ -7,7 +7,7 @@ The condition on compact subsets requires only $K\subseteq f(S)$. Even if $S$ ex
 
 ## Incoming relations and proofs
 
-- [dep.condensation-in-cond-epi-open-surjective](../proofs/dep.condensation-in-cond-epi-open-surjective.en.md) · definition (draft)
+- [dep.condensation-in-cond-epi-open-surjective](../proofs/dep.condensation-in-cond-epi-open-surjective.en.md) · definition (reviewed)
 
 - [dep.cond-epi-open-surjective-uses-mono](../proofs/dep.cond-epi-open-surjective-uses-mono.en.md) · definition (draft)
 

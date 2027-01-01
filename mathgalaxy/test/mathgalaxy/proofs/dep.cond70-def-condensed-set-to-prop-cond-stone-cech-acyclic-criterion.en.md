@@ -1,4 +1,4 @@
-# dep.cond70-def-condensed-set-to-prop-cond-stone-cech-acyclic-criterion · definition · draft translation
+# dep.cond70-def-condensed-set-to-prop-cond-stone-cech-acyclic-criterion · definition · reviewed translation
 
 def.condensed-set used by prop.cond-stone-cech-acyclic-criterion
 

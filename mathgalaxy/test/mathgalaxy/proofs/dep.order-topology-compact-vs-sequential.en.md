@@ -1,4 +1,4 @@
-# dep.order-topology-compact-vs-sequential · definition · draft translation
+# dep.order-topology-compact-vs-sequential · definition · reviewed translation
 
 def.order-topology used by prop.compact-vs-sequential
 

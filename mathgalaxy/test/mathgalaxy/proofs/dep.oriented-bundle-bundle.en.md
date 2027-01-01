@@ -2,6 +2,6 @@
 
 def.topological-vector-bundle used by def.oriented-vector-bundle
 
-Orientations are chosen in individual fibers of real vector bundles, and complex orientations come from the scalar structure of complex bundles.
+An orientation of a real vector bundle is a compatible choice of orientations of its fibers, while a complex vector bundle carries the canonical orientation induced by its complex scalar structure.
 
 [Chinese original](./dep.oriented-bundle-bundle.md)

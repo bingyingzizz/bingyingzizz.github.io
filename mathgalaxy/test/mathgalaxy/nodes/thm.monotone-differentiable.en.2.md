@@ -7,7 +7,7 @@ A monotone function has at most countably many jumps. Passing to its right-conti
 
 ## Incoming relations and proofs
 
-- [imp.monotone-differentiation-measure](../proofs/imp.monotone-differentiation-measure.en.md) · implication (draft)
+- [imp.monotone-differentiation-measure](../proofs/imp.monotone-differentiation-measure.en.md) · implication (reviewed)
 
 - [dep.derivative-monotone-thm](../proofs/dep.derivative-monotone-thm.en.md) · definition (reviewed)
 

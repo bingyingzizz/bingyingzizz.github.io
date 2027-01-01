@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.indexed-product)　·　[Chinese page (authoritative)](./def.indexed-product.md)
 
-- [def-link.union-inter-to-arbitrary-product](../proofs/def-link.union-inter-to-arbitrary-product.en.md) · definition (draft)
+- [def-link.union-inter-to-arbitrary-product](../proofs/def-link.union-inter-to-arbitrary-product.en.md) · definition (reviewed)
 
 - [dep.choicefn-arbproduct](../proofs/dep.choicefn-arbproduct.en.md) · definition (reviewed)
 

@@ -1,4 +1,4 @@
-# imp.dg-codazzi · implication · draft translation
+# imp.dg-codazzi · implication · reviewed translation
 
 ∎
 

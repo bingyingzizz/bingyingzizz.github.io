@@ -1,4 +1,4 @@
-# dep.freyd-mitchell-exact-functor · definition · draft translation
+# dep.freyd-mitchell-exact-functor · definition · reviewed translation
 
 def.exact-functor used by thm.freyd-mitchell
 

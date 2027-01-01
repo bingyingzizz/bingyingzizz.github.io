@@ -12,6 +12,6 @@ English entry · root `../`
 
 - [dep.cat-ab-def-internal-hom](../proofs/dep.cat-ab-def-internal-hom.en.md) · definition (reviewed)
 
-- [dep.internal-hom-to-six-functors](../proofs/dep.internal-hom-to-six-functors.en.md) · analogy (draft)
+- [dep.internal-hom-to-six-functors](../proofs/dep.internal-hom-to-six-functors.en.md) · analogy (reviewed)
 
 > continued in nodes/def.internal-hom.en.4.md

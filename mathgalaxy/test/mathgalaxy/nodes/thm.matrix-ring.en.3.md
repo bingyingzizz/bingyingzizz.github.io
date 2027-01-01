@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.matrix-ring)　·　[Chinese page (authoritative)](./thm.matrix-ring.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 When $K$ is a field, correspondence between linear maps and matrices, using the standard basis, identifies $M_n(K)$ with the algebra of linear endomorphisms of $K^n$. Over any ring with identity, $M_1(K)\cong K$ still holds, so commutativity of multiplication in matrices of order one depends on $K$.
 
 ## Incoming relations and proofs

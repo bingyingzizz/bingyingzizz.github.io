@@ -2,6 +2,6 @@
 
 def.algebraically-closed used by def.character-table
 
-Over an algebraically closed field the group algebra here splits into full matrix algebras over the base field.
+Under the stated Maschke hypothesis, algebraic closedness ensures that the group algebra splits as a product of full matrix algebras over the base field.
 
 [Chinese original](./dep.algebraically-closed-for-character-table.md)

@@ -1,4 +1,4 @@
-# dep.cg28-chaus-to-ktx-colimit · definition · draft translation
+# dep.cg28-chaus-to-ktx-colimit · definition · reviewed translation
 
 def.chaus used by prop.ktx-colimit
 

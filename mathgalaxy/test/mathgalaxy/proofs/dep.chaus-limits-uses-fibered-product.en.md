@@ -1,4 +1,4 @@
-# dep.chaus-limits-uses-fibered-product · definition · draft translation
+# dep.chaus-limits-uses-fibered-product · definition · reviewed translation
 
 def.fibered-product used by prop.chaus-limits
 

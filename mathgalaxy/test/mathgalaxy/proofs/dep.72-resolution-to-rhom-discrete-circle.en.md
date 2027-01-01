@@ -1,4 +1,4 @@
-# dep.72-resolution-to-rhom-discrete-circle · definition · draft translation
+# dep.72-resolution-to-rhom-discrete-circle · definition · reviewed translation
 
 def.resolution used by prop.rhom-discrete-circle
 

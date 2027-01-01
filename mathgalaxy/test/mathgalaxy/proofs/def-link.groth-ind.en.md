@@ -1,4 +1,4 @@
-# def-link.groth-ind · definition · draft translation
+# def-link.groth-ind · definition · reviewed translation
 
 def.abelian-category used by def.grothendieck-category
 

@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [dep.van-kampen-free-product](../proofs/dep.van-kampen-free-product.en.md) · definition (draft)
 
-- [dep.van-kampen-amalgamated-free-product](../proofs/dep.van-kampen-amalgamated-free-product.en.md) · definition (draft)
+- [dep.van-kampen-amalgamated-free-product](../proofs/dep.van-kampen-amalgamated-free-product.en.md) · definition (reviewed)
 
 - [dep.group-kernel-for-thm-van-kampen](../proofs/dep.group-kernel-for-thm-van-kampen.en.md) · definition (draft)
 

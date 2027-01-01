@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=lem.average-continuous)　·　[Chinese page (authoritative)](./lem.average-continuous.md)
 
-- [dep.diff-average-joint-continuity](../proofs/dep.diff-average-joint-continuity.en.md) · definition (draft)
+- [dep.diff-average-joint-continuity](../proofs/dep.diff-average-joint-continuity.en.md) · definition (reviewed)
 
 - [imp.dct-average-continuous](../proofs/imp.dct-average-continuous.en.md) · implication (draft)
 

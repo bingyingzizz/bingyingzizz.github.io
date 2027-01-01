@@ -2,6 +2,6 @@
 
 def.divides used by lem.gauss-qr
 
-The integer parameter is not divisible by the odd prime.
+The integer parameter $a$ is not divisible by the odd prime $p$.
 
 [Chinese original](./dep.gaussqr-divides.md)

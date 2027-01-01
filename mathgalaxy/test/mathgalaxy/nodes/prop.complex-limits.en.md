@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.complex-limits)　·　[Chinese page (authoritative)](./prop.complex-limits.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 18 · proposition · cluster Complexes and Distinguished Triangles (`hom.complex`) · Homological Algebra
 names: `termwise limits and colimits of complexes` (short) · `Termwise limits and colimits of complexes` (full)

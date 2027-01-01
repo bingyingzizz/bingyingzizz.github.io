@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [def-link.ring-gaussian-integer-norm](../proofs/def-link.ring-gaussian-integer-norm.en.md) · definition (draft)
 
-- [def-link.complex-gaussian-integer-norm](../proofs/def-link.complex-gaussian-integer-norm.en.md) · definition (draft)
+- [def-link.complex-gaussian-integer-norm](../proofs/def-link.complex-gaussian-integer-norm.en.md) · definition (reviewed)
 
 
 Cite: `def.gaussian-integer-norm` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

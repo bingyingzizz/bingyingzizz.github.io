@@ -1,4 +1,4 @@
-# dep.hg81.047 · definition · draft translation
+# dep.hg81.047 · definition · reviewed translation
 
 def.ring used by def.bar-resolution
 

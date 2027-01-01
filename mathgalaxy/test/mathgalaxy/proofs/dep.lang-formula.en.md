@@ -1,4 +1,4 @@
-# dep.lang-formula · definition · draft translation
+# dep.lang-formula · definition · reviewed translation
 
 def.first-order-language used by def.formula
 

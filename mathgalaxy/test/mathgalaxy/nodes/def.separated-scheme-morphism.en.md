@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=def.separated-scheme-morphism)　·　[Chinese page (authoritative)](./def.separated-scheme-morphism.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement draft · notes reviewed · name derived
 
 layer 20 · definition · cluster Adic Spaces (`analytic.adic`) · Analytic Spaces / Abstract Algebra
 

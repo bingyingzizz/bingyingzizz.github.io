@@ -1,4 +1,4 @@
-# dep.coinitial-limit-limit · definition · draft translation
+# dep.coinitial-limit-limit · definition · reviewed translation
 
 def.limit used by thm.coinitial-limit
 

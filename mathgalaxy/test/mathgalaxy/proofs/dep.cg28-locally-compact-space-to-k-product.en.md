@@ -1,4 +1,4 @@
-# dep.cg28-locally-compact-space-to-k-product · definition · draft translation
+# dep.cg28-locally-compact-space-to-k-product · definition · reviewed translation
 
 def.locally-compact-space used by prop.k-product
 

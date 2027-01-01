@@ -1,4 +1,4 @@
-# def-link.gaussian-integer-norm-gaussian-integers-euclidean · definition · draft translation
+# def-link.gaussian-integer-norm-gaussian-integers-euclidean · definition · reviewed translation
 
 def.gaussian-integer-norm used by prop.gaussian-integers-euclidean
 

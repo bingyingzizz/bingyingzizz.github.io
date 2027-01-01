@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.homotopy-ideal)　·　[Chinese page (authoritative)](./prop.homotopy-ideal.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 In the category of complexes in an additive category, the null-homotopic morphisms between each pair of objects form an additive subgroup and are closed under left and right composition with arbitrary cochain maps. Hence taking the quotient by homotopy preserves the additive category structure, and the quotient functor is additive. Any additive functor acting degreewise induces an additive functor between the homotopy categories.
 
 ## Incoming relations and proofs

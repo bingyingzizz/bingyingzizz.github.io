@@ -1,4 +1,4 @@
-# dep.conjugate-vector-space-complex · definition · draft translation
+# dep.conjugate-vector-space-complex · definition · reviewed translation
 
 def.complex used by def.conjugate-vector-space
 

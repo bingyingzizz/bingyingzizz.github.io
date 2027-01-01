@@ -1,4 +1,4 @@
-# dep.21-ind-bimodule · definition · draft translation
+# dep.21-ind-bimodule · definition · reviewed translation
 
 def.bimodule used by def.induction-restriction-representation
 

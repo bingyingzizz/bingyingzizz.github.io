@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.semisimple-characterizations)　·　[Chinese page (authoritative)](./thm.semisimple-characterizations.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement reviewed · notes draft · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 15 · theorem · cluster Group and Algebra Representations (`algebra.representation`) · Abstract Algebra
 names: `Semisimple criteria` (short) · `Characterizations of Semisimple Representations` (full)

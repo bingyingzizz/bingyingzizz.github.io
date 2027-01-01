@@ -1,4 +1,4 @@
-# dep.power-set-binary-functions-preimage · definition · draft translation
+# dep.power-set-binary-functions-preimage · definition · reviewed translation
 
 def.preimage used by prop.power-set-binary-functions
 

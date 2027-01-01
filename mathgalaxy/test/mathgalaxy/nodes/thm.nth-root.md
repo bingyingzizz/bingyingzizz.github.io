@@ -15,7 +15,7 @@ layer 15 · 定理 · 实数的运算与不等式 · 数学分析
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [第 5 页](./thm.nth-root.5.md)
 
-## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative
+## English abstract · reviewed by Diamond internal independent historical V9 batch2 reviewer en_e_author (2026-12-30) · Chinese is authoritative
 > English abstract 续见 [第 3 页](./thm.nth-root.3.md)
 
 refs: J. Lebl, Basic Analysis I, v6.3, Corollary 4.4.3（实数情形，原书用介值定理）；W. Rudin, Principles of Mathematical Analysis, 3rd ed., Theorem 1.21, pp. 10–11（实数情形，此处在完备有序域中用确界和二项式估计）

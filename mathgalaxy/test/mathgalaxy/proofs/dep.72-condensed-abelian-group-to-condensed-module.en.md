@@ -1,4 +1,4 @@
-# dep.72-condensed-abelian-group-to-condensed-module · definition · draft translation
+# dep.72-condensed-abelian-group-to-condensed-module · definition · reviewed translation
 
 def.condensed-abelian-group used by def.condensed-module
 

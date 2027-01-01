@@ -11,6 +11,6 @@ If $X$ is normal and $H$ is a closed subspace of $X$, then $H$ is normal.
 
 ## Incoming relations and proofs
 
-- [dep.closed-normal-subspace-uses-subspace-topology](../proofs/dep.closed-normal-subspace-uses-subspace-topology.en.md) · definition (draft)
+- [dep.closed-normal-subspace-uses-subspace-topology](../proofs/dep.closed-normal-subspace-uses-subspace-topology.en.md) · definition (reviewed)
 
 > continued in nodes/prop.closed-normal-subspace.en.2.md

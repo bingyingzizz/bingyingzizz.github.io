@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.hom-bimodule-target-action)　·　[Chinese page (authoritative)](./prop.hom-bimodule-target-action.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 11 · proposition · cluster Tensor Products and Scalar Restriction (`hom.module`) · Homological Algebra
 

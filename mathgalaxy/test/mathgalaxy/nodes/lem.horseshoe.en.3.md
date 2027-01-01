@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=lem.horseshoe)　·　[Chinese page (authoritative)](./lem.horseshoe.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The termwise section of the projection is $y\mapsto(0,y)$, and the termwise retraction of the inclusion is $(x,y)\mapsto x$. The differentials in the resolutions may contain nonzero cross terms, so termwise splitting is not splitting of complexes. Reversing the arrows gives the dual form; see `lem.injective-horseshoe`.
 
 ## Incoming relations and proofs

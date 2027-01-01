@@ -1,7 +1,7 @@
-# dep.q20-character-module-character-cogenerator · definition · draft translation
+# dep.q20-character-module-character-cogenerator · definition · reviewed translation
 
 def.character-module used by prop.character-cogenerator
 
-The character dual in the formula consists of module homomorphisms over the integers into the group of rationals modulo integers.
+In the formula, the character dual consists of module homomorphisms over the integers taking values in the group of rationals modulo integers.
 
 [Chinese original](./dep.q20-character-module-character-cogenerator.md)

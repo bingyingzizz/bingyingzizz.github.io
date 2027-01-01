@@ -6,7 +6,7 @@ For a unital ring $R$, fix a right $R$-module $U$. Left deriving the right exact
 
 ## Incoming relations and proofs
 
-- [dep.notes10-.left-exact-iff-R0](../proofs/dep.notes10-.left-exact-iff-R0.en.md) · definition (draft)
+- [dep.notes10-.left-exact-iff-R0](../proofs/dep.notes10-.left-exact-iff-R0.en.md) · definition (reviewed)
 
 - [dep.r0-natural-transformation](../proofs/dep.r0-natural-transformation.en.md) · definition (draft)
 

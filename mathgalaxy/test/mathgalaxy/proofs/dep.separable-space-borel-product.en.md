@@ -1,4 +1,4 @@
-# dep.separable-space-borel-product · definition · draft translation
+# dep.separable-space-borel-product · definition · reviewed translation
 
 def.separable-space used by cor.borel-product
 

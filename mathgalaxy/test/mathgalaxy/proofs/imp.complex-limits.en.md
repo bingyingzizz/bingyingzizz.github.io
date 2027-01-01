@@ -1,4 +1,4 @@
-# imp.complex-limits · implication · draft translation
+# imp.complex-limits · implication · reviewed translation
 
 def.category-of-complexes + def.limit + def.kernel-cokernel + def.equalizer ⇒ prop.complex-limits
 

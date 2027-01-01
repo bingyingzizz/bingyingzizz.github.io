@@ -1,4 +1,4 @@
-# dep.abs-field-convergence · definition · draft translation
+# dep.abs-field-convergence · definition · reviewed translation
 
 def.abs used by prop.ordered-field-convergence
 

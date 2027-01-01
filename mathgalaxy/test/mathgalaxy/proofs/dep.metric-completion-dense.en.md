@@ -1,4 +1,4 @@
-# dep.metric-completion-dense · definition · draft translation
+# dep.metric-completion-dense · definition · reviewed translation
 
 def.closed-set used by def.metric-completion
 

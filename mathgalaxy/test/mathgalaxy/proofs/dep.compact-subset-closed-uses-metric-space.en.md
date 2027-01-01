@@ -1,4 +1,4 @@
-# dep.compact-subset-closed-uses-metric-space · definition · draft translation
+# dep.compact-subset-closed-uses-metric-space · definition · reviewed translation
 
 def.metric-space used by prop.compact-subset-closed
 

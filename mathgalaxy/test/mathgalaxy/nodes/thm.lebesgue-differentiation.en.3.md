@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.lebesgue-differentiation)　·　[Chinese page (authoritative)](./thm.lebesgue-differentiation.md)
 
-- [def-link.fa-local-diff](../proofs/def-link.fa-local-diff.en.md) · definition (draft)
+- [def-link.fa-local-diff](../proofs/def-link.fa-local-diff.en.md) · definition (reviewed)
 
 - [imp.lebesgue-differentiation](../proofs/imp.lebesgue-differentiation.en.md) · implication (draft)
 

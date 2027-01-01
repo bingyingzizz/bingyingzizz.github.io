@@ -1,4 +1,4 @@
-# dep.topos-subobject-classifier.topos · definition · draft translation
+# dep.topos-subobject-classifier.topos · definition · reviewed translation
 
 def.topos used by prop.topos-subobject-classifier
 

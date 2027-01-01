@@ -1,5 +1,5 @@
-# imp.adic-comparison-left-adjoint · implication · draft translation
+# imp.adic-comparison-left-adjoint · implication · stale translation
 
-Following the cardinal conventions of Scholze’s first lecture, fix a sufficiently large uncountable strong limit cardinal $\kappa$ so that the rings and the indexing sets of the open covers used below all have cardinality less than $\kappa$. Work with $\kappa$-condensed modules, using test spaces of cardinality less than $\kappa$. Take small diagrams and consider presentability in a larger universe containing $\kappa$. All calculations take place in stable $\infty$-categories. Write $\mathcal D(A,R)=D((A,R)_\blacksquare)$, taking the ring of integral elements to be the integral closure of the image of $R$ in $A$. For general pairs of rings take filtered colimits over finitely generated pairs as in Scho
+[Chinese original] 按 Scholze 第一讲的基数约定，固定足够大的不可数强极限基数 $\kappa$，使所用的环与开覆盖指标均小于 $\kappa$。采用 $\kappa$-凝聚态模，测试空间的基数小于 $\kappa$；在含有 $\kappa$ 的较大宇宙中取小图并讨论可呈示性。在稳定 $\infty$-范畴中计算。记 $\mathcal D(A,R)=D((A,R)_\blacksquare)$，整性环取 $R$ 的像在 $A$ 中的整闭包。一般环对按 Scholze 定义 9.1 由有限生成的环对取滤过余极限。开浸入断言局部于 $Y$，在仿射基底上由分离有限型的比较命题得到。以下证明限制保小极限，从而直接取得全局左伴随。
 
 > continued in proofs/imp.adic-comparison-left-adjoint.en.3.md

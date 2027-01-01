@@ -7,8 +7,8 @@ Suppose $F\dashv G$. Then $G$ is faithful if and only if every component $\varep
 
 ## Incoming relations and proofs
 
-- [dep.ff-faithful-to-counit-epi-iff-faithful](../proofs/dep.ff-faithful-to-counit-epi-iff-faithful.en.md) · definition (draft)
+- [dep.ff-faithful-to-counit-epi-iff-faithful](../proofs/dep.ff-faithful-to-counit-epi-iff-faithful.en.md) · definition (reviewed)
 
-- [dep.mono-to-counit-epi-iff-faithful](../proofs/dep.mono-to-counit-epi-iff-faithful.en.md) · definition (draft)
+- [dep.mono-to-counit-epi-iff-faithful](../proofs/dep.mono-to-counit-epi-iff-faithful.en.md) · definition (reviewed)
 
 > continued in nodes/prop.counit-epi-iff-faithful.en.3.md

@@ -1,4 +1,4 @@
-# def-link.diff-complement-to-preimage-operations · definition · draft translation
+# def-link.diff-complement-to-preimage-operations · definition · reviewed translation
 
 def.diff-complement used by prop.preimage-operations
 

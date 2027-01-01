@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=cor.regular-character-decomposition)　·　[Chinese page (authoritative)](./cor.regular-character-decomposition.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 26 · corollary · cluster Group and Algebra Representations (`algebra.representation`) · Abstract Algebra
 names: `Regular character` (short) · `Decomposition of the Regular Character` (full)

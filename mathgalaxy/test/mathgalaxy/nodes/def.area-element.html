@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="在做什么：给曲面装一把量面积的尺 —— 把参数域里的小矩形映成切平面上的小平行四边形，用它的面积当权重。 设 r : U→ℝ^3 是正则参数曲面， gij = ⟨ ri,rj⟩ 是第一基本形式的矩阵（ r1 = ru 、 r2 = rv ）。面积元是 mathrm dA:=lVert ru× rvrVert |m… · English: Area Element">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.area-element.html">
 <link rel="alternate" type="text/markdown" href="def.area-element.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.area-element.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="def.area-element.en.html">
 <link rel="alternate" hreflang="zh-CN" href="def.area-element.html">
 <link rel="alternate" hreflang="x-default" href="def.area-element.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.area-element.html#concept","name":"面积元","alternateName":"Area Element","description":"在做什么：给曲面装一把量面积的尺 —— 把参数域里的小矩形映成切平面上的小平行四边形，用它的面积当权重。 设 r : U→ℝ^3 是正则参数曲面， gij = ⟨ ri,rj⟩ 是第一基本形式的矩阵（ r1 = ru 、 r2 = rv ）。面积元是 mathrm dA:=lVert ru× rvrVert |m…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.area-element.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.area-element","keywords":"定义, 微分几何, 曲面, 面积, 第一基本形式"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"曲面论","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.surface.html"},{"@type":"ListItem","position":4,"name":"面积元","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.area-element.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#C2703F">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.area-element.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.surface.html">曲面论</a><span class="sep">›</span><span aria-current="page">面积元</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.area-element.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>面积元<span class="en" lang="en">Area Element</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=def.area-element">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="def.area-element.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">面积元与曲面面积</p>
     <ul class="facts"><li>定义</li><li>依赖深度 layer 29</li><li>微分几何</li><li>曲面论</li></ul>
@@ -61,7 +69,7 @@
   <section class="sec"><h2>相关性质与结果</h2><a href="prop.surface-area-change.html">曲面面积元的 Gram 公式与换卡律</a></section>
 <section class="sec notes"><h2>说明</h2><p>圆柱参数化 <span class="mx">$r(u,v)=(\cos u,\sin u,v)$</span> 在 <span class="mx">$(0,4\pi)\times(0,1)$</span> 上的参数面积是 <span class="mx">$4\pi$</span>，几何面积是 <span class="mx">$2\pi$</span>。换卡规律见 <a class="pn-xlink" data-xlink="prop.surface-area-change" href="prop.surface-area-change.html" title="曲面面积元的 Gram 公式与换卡律">曲面面积元的 Gram 公式与换卡律</a>。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p><strong>What this does:</strong> equips the surface with a way of measuring area: a small parameter rectangle is mapped to a small parallelogram in the tangent plane, whose area supplies the weight.</p><p>Let <span class="mx">$r : U\to\mathbb{R}^{3}$</span> be a regular parametrized surface, and let <span class="mx">$g_{ij} = \langle r_{i},r_{j}\rangle$</span> be the matrix of its <a class="pn-xlink" data-xlink="def.first-fundamental-form" href="def.first-fundamental-form.en.html" title="First Fundamental Form">first fundamental form</a> (<span class="mx">$r_{1} = r_{u}$</span>, <span class="mx">$r_{2} = r_{v}$</span>). The <strong>area element</strong> is</p><div class="mx mx-d" data-mg-linked-tex="\mathrm dA:=\lVert \href{def.cross-product.en.html}{r_u\times r_v}\rVert\,|\mathrm du\,\mathrm dv|." data-mg-part-links="[{&quot;href&quot;:&quot;def.cross-product.en.html&quot;,&quot;target&quot;:&quot;def.cross-product&quot;}]">$$\mathrm dA:=\lVert r_u\times r_v\rVert\,|\mathrm du\,\mathrm dv|.$$</div><p>Here <span class="mx">$\mathrm dA$</span> is a positive density. The parametrized area of a measurable parameter domain <span class="mx">$D\subseteq U$</span> is <span class="mx">$\int_D\mathrm dA$</span>, counted with the multiplicity of the parametrization. After choosing the parameter orientation, the corresponding area form is <span class="mx">$\lVert r_u\times r_v\rVert\,\mathrm du\wedge\mathrm dv$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>The cylinder parametrization <span class="mx">$r(u,v)=(\cos u,\sin u,v)$</span> on <span class="mx">$(0,4\pi)\times(0,1)$</span> has parametrized area <span class="mx">$4\pi$</span> and geometric area <span class="mx">$2\pi$</span>. For the change-of-chart law see <a class="pn-xlink" data-xlink="prop.surface-area-change" href="prop.surface-area-change.en.html" title="Surface area element and coordinate change">Surface area element and coordinate change</a>.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p><strong>What this does:</strong> equips the surface with a way of measuring area: a small parameter rectangle is mapped to a small parallelogram in the tangent plane, whose area supplies the weight.</p><p>Let <span class="mx">$r : U\to\mathbb{R}^{3}$</span> be a regular parametrized surface, and let <span class="mx">$g_{ij} = \langle r_{i},r_{j}\rangle$</span> be the matrix of its <a class="pn-xlink" data-xlink="def.first-fundamental-form" href="def.first-fundamental-form.en.html" title="First Fundamental Form">first fundamental form</a> (<span class="mx">$r_{1} = r_{u}$</span>, <span class="mx">$r_{2} = r_{v}$</span>). The <strong>area element</strong> is</p><div class="mx mx-d" data-mg-linked-tex="\mathrm dA:=\lVert \href{def.cross-product.en.html}{r_u\times r_v}\rVert\,|\mathrm du\,\mathrm dv|." data-mg-part-links="[{&quot;href&quot;:&quot;def.cross-product.en.html&quot;,&quot;target&quot;:&quot;def.cross-product&quot;}]">$$\mathrm dA:=\lVert r_u\times r_v\rVert\,|\mathrm du\,\mathrm dv|.$$</div><p>Here <span class="mx">$\mathrm dA$</span> is a positive density. The parametrized area of a measurable parameter domain <span class="mx">$D\subseteq U$</span> is <span class="mx">$\int_D\mathrm dA$</span>, counted with the multiplicity of the parametrization. After choosing the parameter orientation, the corresponding area form is <span class="mx">$\lVert r_u\times r_v\rVert\,\mathrm du\wedge\mathrm dv$</span>.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>The cylinder parametrization <span class="mx">$r(u,v)=(\cos u,\sin u,v)$</span> on <span class="mx">$(0,4\pi)\times(0,1)$</span> has parametrized area <span class="mx">$4\pi$</span> and geometric area <span class="mx">$2\pi$</span>. For the change-of-chart law see <a class="pn-xlink" data-xlink="prop.surface-area-change" href="prop.surface-area-change.en.html" title="Surface area element and coordinate change">Surface area element and coordinate change</a>.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
 <ul class="edges"><li class="edge" data-kind="implication" id="e-imp.tu-surface-area-change">
@@ -135,14 +143,14 @@
       <a href="../browse/diffgeom.surface.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="def.area-element.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="def.area-element.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>def.area-element</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

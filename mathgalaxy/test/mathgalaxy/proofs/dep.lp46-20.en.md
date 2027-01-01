@@ -1,4 +1,4 @@
-# dep.lp46-20 · definition · draft translation
+# dep.lp46-20 · definition · reviewed translation
 
 def.ae used by prop.essential-bound
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.mittag-leffler)　·　[Chinese page (authoritative)](./thm.mittag-leffler.md)
 
-- [imp.mittag-leffler](../proofs/imp.mittag-leffler.en.md) · implication (draft)
+- [imp.mittag-leffler](../proofs/imp.mittag-leffler.en.md) · implication (reviewed)
 
 - [def-link.mittag-meromorphic](../proofs/def-link.mittag-meromorphic.en.md) · definition (reviewed)
 

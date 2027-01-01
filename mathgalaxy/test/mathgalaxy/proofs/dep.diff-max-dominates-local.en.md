@@ -1,4 +1,4 @@
-# dep.diff-max-dominates-local · definition · draft translation
+# dep.diff-max-dominates-local · definition · reviewed translation
 
 def.locally-integrable used by cor.maximal-dominates
 

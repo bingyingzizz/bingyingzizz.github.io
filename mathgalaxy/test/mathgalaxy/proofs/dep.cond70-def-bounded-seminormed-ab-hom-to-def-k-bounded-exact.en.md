@@ -1,4 +1,4 @@
-# dep.cond70-def-bounded-seminormed-ab-hom-to-def-k-bounded-exact · definition · draft translation
+# dep.cond70-def-bounded-seminormed-ab-hom-to-def-k-bounded-exact · definition · reviewed translation
 
 def.bounded-seminormed-ab-hom used by def.k-bounded-exact
 

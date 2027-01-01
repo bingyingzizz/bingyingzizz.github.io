@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=ex.finset-inclusion-no-left-adjoint)　·　[Chinese page (authoritative)](./ex.finset-inclusion-no-left-adjoint.md)
 
-- [dep.finset-inclusion-no-left-adjoint.limit](../proofs/dep.finset-inclusion-no-left-adjoint.limit.en.md) · definition (draft)
+- [dep.finset-inclusion-no-left-adjoint.limit](../proofs/dep.finset-inclusion-no-left-adjoint.limit.en.md) · definition (reviewed)
 
 - [dep.finset-inclusion-no-left-adjoint.category-of-sets](../proofs/dep.finset-inclusion-no-left-adjoint.category-of-sets.en.md) · definition (draft)
 

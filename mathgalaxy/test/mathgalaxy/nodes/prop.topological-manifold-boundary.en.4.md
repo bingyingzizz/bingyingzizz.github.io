@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.topological-manifold-boundary)　·　[Chinese page (authoritative)](./prop.topological-manifold-boundary.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 This is a purely topological criterion, with no differentiation or normal vectors. For the corresponding boundary structure and induced orientation of smooth manifolds with boundary, see `prop.manifold-boundary` and `prop.boundary-orientation`.
 
 ## Incoming relations and proofs

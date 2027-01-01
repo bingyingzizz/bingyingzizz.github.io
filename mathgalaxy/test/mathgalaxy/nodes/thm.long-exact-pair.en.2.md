@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.long-exact-pair)　·　[Chinese page (authoritative)](./thm.long-exact-pair.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 There is no requirement that $A$ be open or closed. Additional hypotheses must be checked when using reduced homology of the quotient space $X/A$ to compute relative groups.
 
 ## Incoming relations and proofs
@@ -13,8 +13,4 @@ There is no requirement that $A$ be open or closed. Additional hypotheses must b
 
 - [e86.implication](../proofs/e86.implication.en.md) · implication (draft)
 
-- [e87.definition](../proofs/e87.definition.en.md) · definition (draft)
-
-
-Cite: `thm.long-exact-pair` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/thm.long-exact-pair.en.3.md

@@ -1,4 +1,4 @@
-# dep.commutative-diagram-to-cofinal-colimit · definition · draft translation
+# dep.commutative-diagram-to-cofinal-colimit · definition · reviewed translation
 
 def.commutative-diagram used by thm.cofinal-colimit
 

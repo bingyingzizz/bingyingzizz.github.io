@@ -1,4 +1,4 @@
-# dep.signed-measure-tv-null-sets · definition · draft translation
+# dep.signed-measure-tv-null-sets · definition · reviewed translation
 
 def.signed-measure used by prop.total-variation-null-sets
 

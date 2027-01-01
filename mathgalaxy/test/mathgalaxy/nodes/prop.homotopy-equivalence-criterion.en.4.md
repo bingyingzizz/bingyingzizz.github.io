@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [def-link.homcriterion-kcat](../proofs/def-link.homcriterion-kcat.en.md) · definition (reviewed)
 
-- [imp.homotopy-equivalence-criterion](../proofs/imp.homotopy-equivalence-criterion.en.md) · implication (draft)
+- [imp.homotopy-equivalence-criterion](../proofs/imp.homotopy-equivalence-criterion.en.md) · implication (reviewed)
 
 
 Cite: `prop.homotopy-equivalence-criterion` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

@@ -1,4 +1,4 @@
-# dep.lp46-34 · definition · draft translation
+# dep.lp46-34 · definition · reviewed translation
 
 def.bounded-operator used by prop.duality-isometry
 

@@ -1,4 +1,4 @@
-# dep.homeomorphism-criteria-uses-continuous-map · definition · draft translation
+# dep.homeomorphism-criteria-uses-continuous-map · definition · reviewed translation
 
 def.continuous-map used by prop.homeomorphism-criteria
 

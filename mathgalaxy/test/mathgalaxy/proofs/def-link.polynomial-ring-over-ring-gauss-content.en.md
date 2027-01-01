@@ -1,4 +1,4 @@
-# def-link.polynomial-ring-over-ring-gauss-content · definition · draft translation
+# def-link.polynomial-ring-over-ring-gauss-content · definition · reviewed translation
 
 def.polynomial-ring-over-ring used by lem.gauss-content
 

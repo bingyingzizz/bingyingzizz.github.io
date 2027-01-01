@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=thm.cofinal-colimit)　·　[Chinese page (authoritative)](./thm.cofinal-colimit.md)
 
-- [dep.commutative-diagram-to-cofinal-colimit](../proofs/dep.commutative-diagram-to-cofinal-colimit.en.md) · definition (draft)
+- [dep.commutative-diagram-to-cofinal-colimit](../proofs/dep.commutative-diagram-to-cofinal-colimit.en.md) · definition (reviewed)
 
-- [dep.cofinal-colimit-cone](../proofs/dep.cofinal-colimit-cone.en.md) · definition (draft)
+- [dep.cofinal-colimit-cone](../proofs/dep.cofinal-colimit-cone.en.md) · definition (reviewed)
 
-- [imp.cofinal-colimit](../proofs/imp.cofinal-colimit.en.md) · implication (draft)
+- [imp.cofinal-colimit](../proofs/imp.cofinal-colimit.en.md) · implication (reviewed)
 
 - [def-dep.cofinalcolim-colimit](../proofs/def-dep.cofinalcolim-colimit.en.md) · definition (reviewed)
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=ex.ab-of-categories)　·　[Chinese page (authoritative)](./ex.ab-of-categories.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 - $\mathrm{Ab}(\mathbf{Set}) = \mathbf{Ab}$;
 - $\mathrm{Ab}(\mathbf{Top})$ = **topological abelian groups**;
 - Abelian group objects in the category of finite-dimensional smooth manifolds and smooth maps are abelian Lie groups, with smooth homomorphisms as morphisms.

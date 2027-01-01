@@ -1,4 +1,4 @@
-# dep.bijection-to-ff-faithful · definition · draft translation
+# dep.bijection-to-ff-faithful · definition · reviewed translation
 
 def.bijection used by def.ff-faithful
 

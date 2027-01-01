@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.72-right-derived-functor-to-rhom-zs-sections](../proofs/dep.72-right-derived-functor-to-rhom-zs-sections.en.md) · definition (draft)
 
-- [dep.72-section-functor-to-rhom-zs-sections](../proofs/dep.72-section-functor-to-rhom-zs-sections.en.md) · definition (draft)
+- [dep.72-section-functor-to-rhom-zs-sections](../proofs/dep.72-section-functor-to-rhom-zs-sections.en.md) · definition (reviewed)
 
 - [dep.rhom-zs-sections-uses-derived-category](../proofs/dep.rhom-zs-sections-uses-derived-category.en.md) · definition (draft)
 

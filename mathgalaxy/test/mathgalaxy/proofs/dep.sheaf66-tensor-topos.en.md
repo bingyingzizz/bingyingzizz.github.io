@@ -1,4 +1,4 @@
-# dep.sheaf66-tensor-topos · definition · draft translation
+# dep.sheaf66-tensor-topos · definition · reviewed translation
 
 def.topos used by def.tensor-abelian-sheaf
 

@@ -1,4 +1,4 @@
-# def-link.field-extension-radical-extension · definition · draft translation
+# def-link.field-extension-radical-extension · definition · reviewed translation
 
 def.field-extension used by def.radical-extension
 

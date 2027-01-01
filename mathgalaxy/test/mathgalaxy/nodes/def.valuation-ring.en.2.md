@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.valuation-ring)　·　[Chinese page (authoritative)](./def.valuation-ring.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The case $V=K$ is allowed. For the local nature and integral closedness of valuation rings, see `prop.valuation-ring-basic`. For the correspondence between classes of ring valuations and valuation rings arising in valuation spectra, see `prop.adic-valuation-points`.
 
 ## Incoming relations and proofs

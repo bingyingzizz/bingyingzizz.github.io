@@ -9,6 +9,6 @@ Evaluation on a Stonean test space $T$ requires computing condensed cohomology o
 
 - [dep.q1516.derived-internal-hom.ex.chaus-banach-rhom](../proofs/dep.q1516.derived-internal-hom.ex.chaus-banach-rhom.en.md) · definition (draft)
 
-- [dep.72-right-derived-functor-to-chaus-banach-rhom](../proofs/dep.72-right-derived-functor-to-chaus-banach-rhom.en.md) · definition (draft)
+- [dep.72-right-derived-functor-to-chaus-banach-rhom](../proofs/dep.72-right-derived-functor-to-chaus-banach-rhom.en.md) · definition (reviewed)
 
 > continued in nodes/ex.chaus-banach-rhom.en.4.md

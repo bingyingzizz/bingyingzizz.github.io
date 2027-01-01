@@ -12,7 +12,7 @@ Let $X$ be a set. In ZF the following are equivalent:
 
 1. $X$ is Dedekind infinite.
 2. There exists an injection $\mathbb N\to X$.
-3. $X$ has a countable subset.
+3. $X$ has a countably infinite subset.
 
 All three imply that $X$ is infinite.
 

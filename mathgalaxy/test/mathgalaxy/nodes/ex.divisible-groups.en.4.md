@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=ex.divisible-groups)　·　[Chinese page (authoritative)](./ex.divisible-groups.md)
 
-- [dep.q20-prufer-group-divisible-groups](../proofs/dep.q20-prufer-group-divisible-groups.en.md) · definition (draft)
+- [dep.q20-prufer-group-divisible-groups](../proofs/dep.q20-prufer-group-divisible-groups.en.md) · definition (reviewed)
 
 - [dep.gap-divisible-groups-roots-of-unity](../proofs/dep.gap-divisible-groups-roots-of-unity.en.md) · definition (reviewed)
 

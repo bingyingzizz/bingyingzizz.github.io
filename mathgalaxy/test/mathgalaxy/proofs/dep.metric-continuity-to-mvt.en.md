@@ -1,4 +1,4 @@
-# dep.metric-continuity-to-mvt · definition · draft translation
+# dep.metric-continuity-to-mvt · definition · reviewed translation
 
 def.metric-continuity used by thm.mvt
 

@@ -7,7 +7,7 @@ The characters here take values in a multiplicative group. The restriction of a 
 
 ## Incoming relations and proofs
 
-- [imp.dedekind-independence](../proofs/imp.dedekind-independence.en.md) · implication (draft)
+- [imp.dedekind-independence](../proofs/imp.dedekind-independence.en.md) · implication (reviewed)
 
 - [dep.field-for-dedekind-independence](../proofs/dep.field-for-dedekind-independence.en.md) · definition (draft)
 

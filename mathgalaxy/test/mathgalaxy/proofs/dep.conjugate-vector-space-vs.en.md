@@ -1,4 +1,4 @@
-# dep.conjugate-vector-space-vs · definition · draft translation
+# dep.conjugate-vector-space-vs · definition · reviewed translation
 
 def.vector-space used by def.conjugate-vector-space
 

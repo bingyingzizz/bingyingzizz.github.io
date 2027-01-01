@@ -1,4 +1,4 @@
-# dep.sheaf66-projective-abp · definition · draft translation
+# dep.sheaf66-projective-abp · definition · reviewed translation
 
 def.abelian-presheaf used by prop.presheaf-free-projective
 

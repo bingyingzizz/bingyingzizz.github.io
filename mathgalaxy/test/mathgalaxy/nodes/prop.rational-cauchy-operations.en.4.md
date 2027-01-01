@@ -7,6 +7,6 @@ Parts 1 and 2 show that addition and multiplication of real numbers can be compu
 
 ## Incoming relations and proofs
 
-- [imp.rational-cauchy-operations](../proofs/imp.rational-cauchy-operations.en.md) · implication (draft)
+- [imp.rational-cauchy-operations](../proofs/imp.rational-cauchy-operations.en.md) · implication (reviewed)
 
 > continued in nodes/prop.rational-cauchy-operations.en.5.md

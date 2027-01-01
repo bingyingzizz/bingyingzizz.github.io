@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.banach-stone-acyclic)　·　[Chinese page (authoritative)](./prop.banach-stone-acyclic.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The degree-zero group is $H^0_{\mathrm{cond}}(S,\underline M)=C(S,M)$, and need not vanish. Vanishing in positive degrees uses `prop.cond-stone-cech-acyclic-criterion`, which bridges Čech exactness for all Stone surjections and vanishing of derived sections.
 
 ## Incoming relations and proofs

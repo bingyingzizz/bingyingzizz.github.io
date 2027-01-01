@@ -2,8 +2,13 @@
 English entry · root `../`
 [in graph](../#n=prop.ramification-local-form)　·　[Chinese page (authoritative)](./prop.ramification-local-form.md)
 
-- [imp.ramification-local-form](../proofs/imp.ramification-local-form.en.md) · implication (draft)
+## Notes · **reviewed**
+All three assertions concern only the local behavior of $p$ at a single point. Connectedness of $Y$ and the nonconstancy of $p$ enter the proof; compactness does not. For counting over the whole fiber, see `prop.branched-cover-degree`.
 
+## Incoming relations and proofs
 
-Cite: `prop.ramification-local-form` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+- [dep.rlf-branch](../proofs/dep.rlf-branch.en.md) · definition (reviewed)
 
+- [dep.rlf-index](../proofs/dep.rlf-index.en.md) · definition (reviewed)
+
+> continued in nodes/prop.ramification-local-form.en.5.md

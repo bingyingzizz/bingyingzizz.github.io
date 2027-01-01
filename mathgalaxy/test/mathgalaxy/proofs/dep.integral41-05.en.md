@@ -1,4 +1,4 @@
-# dep.integral41-05 · definition · draft translation
+# dep.integral41-05 · definition · reviewed translation
 
 def.measure used by thm.mct
 

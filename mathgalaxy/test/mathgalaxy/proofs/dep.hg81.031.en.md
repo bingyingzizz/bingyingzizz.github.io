@@ -2,6 +2,6 @@
 
 def.g-module used by prop.group-average-acyclic
 
-The coefficients are left group modules, equivalently left group-ring modules.
+The coefficients are left modules over the group ring.
 
 [Chinese original](./dep.hg81.031.md)

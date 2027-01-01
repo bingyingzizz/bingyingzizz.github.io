@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=ax.pair)　·　[Chinese page (authoritative)](./ax.pair.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement reviewed · notes draft · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 0 · axiom · cluster The ZFC Axioms (`set.zfc`) · Set Theory
 

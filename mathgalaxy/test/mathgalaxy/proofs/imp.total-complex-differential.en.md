@@ -1,11 +1,11 @@
-# imp.total-complex-differential · implication · draft translation
+# imp.total-complex-differential · implication · reviewed translation
 
 def.total-complex + def.bicomplex + def.product ⇒ prop.total-complex-differential
 
-The total differential squares to zero
+The square of the total differential is zero
 
-By the universal property of the coproduct, it suffices to compose with each component inclusion. For $K^{p,q}$, applying $d$ first changes the first index to $p+1$, whereas applying $d'$ first leaves the first index equal to $p$. Suppressing the inclusions into the corresponding direct-sum components, we obtain
+The universal property of the coproduct reduces the check to composition with the individual component inclusions. For $K^{p,q}$, applying $d$ first changes the first index to $p+1$, whereas applying $d'$ first leaves the first index equal to $p$. Omitting the inclusions into the appropriate direct-sum components gives
 $$D^2|_{K^{p,q}}=d^2+(-1)^{p+1}d'd+(-1)^pdd'+(-1)^{2p}(d')^2.$$
-The first and last terms vanish separately, and the middle two cancel by $d'd=dd'$.
+Both outer terms vanish, and the two middle terms cancel because $d'd=dd'$.
 
 [Chinese original](./imp.total-complex-differential.md)

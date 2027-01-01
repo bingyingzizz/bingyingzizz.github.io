@@ -1,4 +1,4 @@
-# dep.banach-stone-acyclic-uses-sheaf-cohomology · definition · draft translation
+# dep.banach-stone-acyclic-uses-sheaf-cohomology · definition · reviewed translation
 
 def.sheaf-cohomology used by prop.banach-stone-acyclic
 

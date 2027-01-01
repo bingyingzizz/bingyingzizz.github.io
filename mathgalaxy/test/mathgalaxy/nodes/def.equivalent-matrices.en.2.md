@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.equivalent-matrices)　·　[Chinese page (authoritative)](./def.equivalent-matrices.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The invertible matrices on the left and right can be chosen independently. For square matrices of the same order over a field, similarity requires the two multipliers to be inverses, whereas congruence requires the left multiplier to be the transpose of the right multiplier; both are special cases of matrix equivalence.
 
 ## Incoming relations and proofs

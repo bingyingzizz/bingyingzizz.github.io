@@ -9,6 +9,6 @@ For example, $f:[2]\to[2]$ takes the successive values $0,0,2$. Its image has tw
 
 - [imp.simplex-factorization](../proofs/imp.simplex-factorization.en.md) · implication (draft)
 
-- [dep.simplex-factorization-category](../proofs/dep.simplex-factorization-category.en.md) · definition (draft)
+- [dep.simplex-factorization-category](../proofs/dep.simplex-factorization-category.en.md) · definition (reviewed)
 
 > continued in nodes/prop.simplex-factorization.en.4.md

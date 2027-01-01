@@ -1,4 +1,4 @@
-# dep.lp46-05 · definition · draft translation
+# dep.lp46-05 · definition · reviewed translation
 
 def.lp-norm used by prop.lp-p-triangle
 

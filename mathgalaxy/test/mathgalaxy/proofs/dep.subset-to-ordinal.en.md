@@ -1,4 +1,4 @@
-# dep.subset-to-ordinal · definition · draft translation
+# dep.subset-to-ordinal · definition · reviewed translation
 
 def.subset used by def.ordinal
 

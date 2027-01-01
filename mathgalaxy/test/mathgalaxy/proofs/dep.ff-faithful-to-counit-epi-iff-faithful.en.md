@@ -1,4 +1,4 @@
-# dep.ff-faithful-to-counit-epi-iff-faithful · definition · draft translation
+# dep.ff-faithful-to-counit-epi-iff-faithful · definition · reviewed translation
 
 def.ff-faithful used by prop.counit-epi-iff-faithful
 

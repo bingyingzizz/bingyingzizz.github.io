@@ -1,4 +1,4 @@
-# dep.log-function-to-elementary-derivatives · definition · draft translation
+# dep.log-function-to-elementary-derivatives · definition · reviewed translation
 
 def.log-function used by thm.elementary-derivatives
 

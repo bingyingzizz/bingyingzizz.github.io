@@ -1,7 +1,7 @@
-# dep.q19-scheme-affine · definition · draft translation
+# dep.q19-scheme-affine · definition · reviewed translation
 
 def.affine-scheme used by def.scheme
 
-Every point has an open neighborhood that is an affine scheme.
+Each point has an affine scheme as an open neighborhood.
 
 [Chinese original](./dep.q19-scheme-affine.md)

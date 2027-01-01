@@ -1,4 +1,4 @@
-# dep.adjoint-in-top-cond-adjoint · definition · draft translation
+# dep.adjoint-in-top-cond-adjoint · definition · reviewed translation
 
 def.adjoint used by thm.top-cond-adjoint
 

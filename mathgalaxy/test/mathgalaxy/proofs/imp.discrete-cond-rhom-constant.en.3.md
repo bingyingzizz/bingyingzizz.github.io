@@ -1,4 +1,4 @@
-# imp.discrete-cond-rhom-constant · implication · draft translation
+# imp.discrete-cond-rhom-constant · implication · reviewed translation
 
 $\mathrm c(\mathbb Z^{(E)})=\mathbb Z[E]$.
 

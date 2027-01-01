@@ -1,4 +1,4 @@
-# def-link.polynomial-content-gauss-content · definition · draft translation
+# def-link.polynomial-content-gauss-content · definition · reviewed translation
 
 def.polynomial-content used by lem.gauss-content
 

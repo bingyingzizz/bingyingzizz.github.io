@@ -1,4 +1,4 @@
-# imp.subset-laws · implication · draft translation
+# imp.subset-laws · implication · reviewed translation
 
 ax.ext + def.subset + def.empty ⇒ prop.subset-laws
 

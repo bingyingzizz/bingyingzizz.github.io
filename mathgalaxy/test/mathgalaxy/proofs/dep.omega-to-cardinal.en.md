@@ -1,4 +1,4 @@
-# dep.omega-to-cardinal · definition · draft translation
+# dep.omega-to-cardinal · definition · reviewed translation
 
 def.omega used by def.cardinal
 

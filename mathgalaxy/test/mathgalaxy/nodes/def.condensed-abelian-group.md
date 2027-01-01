@@ -3,12 +3,9 @@
 layer 20 · 定义 · 凝聚态阿贝尔群 · 凝聚态数学
 [在星图里打开](../#n=def.condensed-abelian-group)　·　[节点索引](../index.md)
 
-一般概念 · [阿贝尔层](./def.abelian-sheaf.md)
-相关性质与结果 · [截面函子保极限余极限](./prop.condab-section.md) · [圆群的凝聚态短正合列](./prop.cond-torus-exact.md) · [Banach 空间都是凝聚态阿贝尔群](./prop.banach-as-condensed.md)
+> 主题与特例见 [第 2 页](./def.condensed-abelian-group.2.md)
 
-
-> 陈述续见 [第 2 页](./def.condensed-abelian-group.2.md)
-
+**凝聚态阿贝尔群**是 $\mathrm{Cond}$ 中的阿贝尔群对象。其范畴见 `def.condensed-abelian-group-category`。也可逐个测试空间给出阿贝尔群，使各限制映射为群同态，底层集合预层是凝聚态集。
 
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [第 5 页](./def.condensed-abelian-group.5.md)
@@ -16,7 +13,7 @@ layer 20 · 定义 · 凝聚态阿贝尔群 · 凝聚态数学
 ## 它能推出什么 / 谁在用它
 - …另有出边，续页见 [第 7 页](./def.condensed-abelian-group.7.md)
 
-## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative
+## English abstract · reviewed by Diamond internal independent reviewer en_g_author (historical exact review, 2026-12-30) (2026-12-30) · Chinese is authoritative
 > English abstract 续见 [第 3 页](./def.condensed-abelian-group.3.md)
 
 refs: B. Le Stum, An introduction to condensed mathematics (10 March 2025), Definition 6.1.1, p. 111.

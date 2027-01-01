@@ -1,4 +1,4 @@
-# dep.rework30-factorial-taylor · definition · draft translation
+# dep.rework30-factorial-taylor · definition · reviewed translation
 
 def.factorial used by thm.taylor
 

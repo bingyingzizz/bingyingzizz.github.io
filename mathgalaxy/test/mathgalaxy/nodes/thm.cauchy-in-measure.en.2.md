@@ -7,8 +7,8 @@ The existence of an almost everywhere convergent subsequence does not imply conv
 
 ## Incoming relations and proofs
 
-- [dep.measurable-function-cauchy-thm](../proofs/dep.measurable-function-cauchy-thm.en.md) · definition (draft)
+- [dep.measurable-function-cauchy-thm](../proofs/dep.measurable-function-cauchy-thm.en.md) · definition (reviewed)
 
-- [dep.convergence-modes-cauchy-in-measure](../proofs/dep.convergence-modes-cauchy-in-measure.en.md) · definition (draft)
+- [dep.convergence-modes-cauchy-in-measure](../proofs/dep.convergence-modes-cauchy-in-measure.en.md) · definition (reviewed)
 
 > continued in nodes/thm.cauchy-in-measure.en.3.md

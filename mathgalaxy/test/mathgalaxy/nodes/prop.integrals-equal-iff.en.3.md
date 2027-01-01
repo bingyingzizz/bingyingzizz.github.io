@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.integrals-equal-iff)　·　[Chinese page (authoritative)](./prop.integrals-equal-iff.md)
 
-- [dep.integral41-18](../proofs/dep.integral41-18.en.md) · definition (draft)
+- [dep.integral41-18](../proofs/dep.integral41-18.en.md) · definition (reviewed)
 
-- [dep.integral-over-set-integrals-equal-iff](../proofs/dep.integral-over-set-integrals-equal-iff.en.md) · definition (draft)
+- [dep.integral-over-set-integrals-equal-iff](../proofs/dep.integral-over-set-integrals-equal-iff.en.md) · definition (reviewed)
 
 - [imp.integrals-equal-iff](../proofs/imp.integrals-equal-iff.en.md) · implication (reviewed)
 

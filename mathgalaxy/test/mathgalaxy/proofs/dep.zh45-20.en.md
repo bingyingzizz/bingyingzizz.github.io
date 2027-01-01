@@ -1,4 +1,4 @@
-# dep.zh45-20 · definition · draft translation
+# dep.zh45-20 · definition · reviewed translation
 
 def.ae used by cor.integral-is-ac-nbv
 

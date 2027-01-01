@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.form-coordinates)　·　[Chinese page (authoritative)](./prop.form-coordinates.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 22 · proposition · cluster Multilinear Algebra and Tensors (`algebra.multilinear`) · Abstract Algebra
 

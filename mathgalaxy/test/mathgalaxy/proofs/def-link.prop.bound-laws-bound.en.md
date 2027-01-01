@@ -1,4 +1,4 @@
-# def-link.prop.bound-laws-bound · definition · draft translation
+# def-link.prop.bound-laws-bound · definition · reviewed translation
 
 def.bound used by prop.bound-laws
 

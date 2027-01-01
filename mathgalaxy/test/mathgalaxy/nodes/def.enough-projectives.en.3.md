@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.enough-projectives)　·　[Chinese page (authoritative)](./def.enough-projectives.md)
 
-- [dep.mono-to-enough-projectives](../proofs/dep.mono-to-enough-projectives.en.md) · definition (draft)
+- [dep.mono-to-enough-projectives](../proofs/dep.mono-to-enough-projectives.en.md) · definition (reviewed)
 
 - [def-dep.enoughproj-projective](../proofs/def-dep.enoughproj-projective.en.md) · definition (reviewed)
 

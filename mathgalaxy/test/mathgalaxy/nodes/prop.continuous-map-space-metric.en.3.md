@@ -7,8 +7,8 @@ In a pseudometric, distinct points may be at distance zero, and limits need not 
 
 ## Incoming relations and proofs
 
-- [dep.cg28-chaus-to-continuous-map-space-metric](../proofs/dep.cg28-chaus-to-continuous-map-space-metric.en.md) · definition (draft)
+- [dep.cg28-chaus-to-continuous-map-space-metric](../proofs/dep.cg28-chaus-to-continuous-map-space-metric.en.md) · definition (reviewed)
 
-- [dep.cg28-bound-to-continuous-map-space-metric](../proofs/dep.cg28-bound-to-continuous-map-space-metric.en.md) · definition (draft)
+- [dep.cg28-bound-to-continuous-map-space-metric](../proofs/dep.cg28-bound-to-continuous-map-space-metric.en.md) · definition (reviewed)
 
 > continued in nodes/prop.continuous-map-space-metric.en.4.md

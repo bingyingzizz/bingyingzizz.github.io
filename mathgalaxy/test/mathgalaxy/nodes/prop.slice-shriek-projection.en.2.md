@@ -10,7 +10,7 @@ In particular, for $M \in \mathrm{Ab}(\mathcal{T})$ and $N = \mathbb{Z}$,
 
 $$M\cdot X \;:=\; M \otimes_{\mathbb{Z}} \mathbb{Z}\cdot X \;=\; j_{X!}j_{X}^{-1}M.$$
 
-## Notes · **draft**
+## Notes · **reviewed**
 The factor $M$ in the first formula and $N$ in the second belong to the slice topos. Only objects of the slice are direct inputs to $j_{X!}$. All equalities denote canonical isomorphisms.
 
 > continued in nodes/prop.slice-shriek-projection.en.3.md

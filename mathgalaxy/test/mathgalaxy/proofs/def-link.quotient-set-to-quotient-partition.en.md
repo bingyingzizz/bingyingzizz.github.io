@@ -1,4 +1,4 @@
-# def-link.quotient-set-to-quotient-partition · definition · draft translation
+# def-link.quotient-set-to-quotient-partition · definition · reviewed translation
 
 def.quotient-set used by prop.quotient-partition
 

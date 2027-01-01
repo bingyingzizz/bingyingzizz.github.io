@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=ex.fg-ideal-test-not-injective)　·　[Chinese page (authoritative)](./ex.fg-ideal-test-not-injective.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The identity map $I\to I$ is itself a map that cannot extend to $R$. Comparing with `cor.baer-noetherian` shows that $R$ is not Noetherian as a module over itself.
 
 ## Incoming relations and proofs

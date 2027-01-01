@@ -1,5 +1,5 @@
-# imp.convolution-well-defined · implication · draft translation
+# imp.convolution-well-defined · implication · reviewed translation
 
-**(2)** Treat real and imaginary parts separately (`def.integral-complex`). Fix $x,N$ and set $F(t)=f(t)g(x-t)$ (continuous and therefore Riemann integrable on every finite closed interval; the Riemann integral on such an interval equals the Lebesgue integral, `prop.riemann-implies-lebesgue`). Take $\varphi(s)=x-s$ on $[x-N,x+N]$, $\varphi(x-N)=N$, $\varphi(x+N)=-N$, $\varphi'=-1$, $F(\varphi(s))=f(x-s)g(s)$. `prop.integration-substitution` gives $-\int_{x-N}^{x+N}f(x-s)g(s)ds=\int_N^{-N}F(t)dt=-\int_{-N}^NF(t)dt$, i.e. $\int_{-N}^Nf(t)g(x-t)dt=\int_{x-N}^{x+N}f(x-s)g(s)ds$. Let $N\to\infty$: the left integrand $F\mathbf 1_{[-N,N]}$ is dominated by $\|g\|_\infty|f|\in L^1$, so by 
+**(2)** Handle the real and imaginary parts separately as in `def.integral-complex`. Fix $x,N$ and put $F(t)=f(t)g(x-t)$. It is continuous and therefore Riemann integrable on every finite closed interval; on such intervals the Riemann integral agrees with the Lebesgue integral by `prop.riemann-implies-lebesgue`. Use the substitution $\varphi(s)=x-s$ on $[x-N,x+N]$, with $\varphi(x-N)=N$, $\varphi(x+N)=-N$, $\varphi'=-1$, and $F(\varphi(s))=f(x-s)g(s)$. By `prop.integration-substitution` we obtain $-\int_{x-N}^{x+N}f(x-s)g(s)ds=\int_N^{-N}F(t)dt=-\int_{-N}^NF(t)dt$, or equivalently $\int_{-N}^Nf(t)g(x-t)dt=\int_{x-N}^{x+N}f(x-s)g(s)ds$. Now let $N\to\infty$. The left integrand 
 
 > continued in proofs/imp.convolution-well-defined.en.4.md

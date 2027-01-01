@@ -1,4 +1,4 @@
-# imp.mg4h1-finite-domain-field · implication · draft translation
+# imp.mg4h1-finite-domain-field · implication · reviewed translation
 
 def.int-domain + def.field ⇒ lem.finite-domain-field
 

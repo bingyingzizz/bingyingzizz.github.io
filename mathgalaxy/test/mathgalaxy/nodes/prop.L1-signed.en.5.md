@@ -12,6 +12,6 @@ The triangle inequality in (c) applies to well-defined sums of measures. On the 
 
 - [dep.tv-integral](../proofs/dep.tv-integral.en.md) · definition (reviewed)
 
-- [dep.diff-L1signed-space](../proofs/dep.diff-L1signed-space.en.md) · definition (draft)
+- [dep.diff-L1signed-space](../proofs/dep.diff-L1signed-space.en.md) · definition (reviewed)
 
 > continued in nodes/prop.L1-signed.en.6.md

@@ -2,10 +2,12 @@
 English entry · root `../`
 [in graph](../#n=def.manifold-chart)　·　[Chinese page (authoritative)](./def.manifold-chart.md)
 
-It changes $\varphi$ coordinates into $\psi$ coordinates. They are **$C^{\infty}$-compatible** when the transition and its inverse are $C^{\infty}$ on their respective domains (open sets of $\mathbb{R}^{n}$, where smoothness is tested using partial derivatives). If $U \cap V = \emptyset$, compatibility is stipulated.
+The components $x^{i} := \varphi^{i}$ are **local coordinates**, collectively giving $p \mapsto \bigl(x^{1}(p),\ldots,x^{n}(p)\bigr)$.
 
-A pairwise compatible family covering $M$, denoted $\mathcal{A} = \{(U_{\alpha},\varphi_{\alpha})\}$, is a **smooth atlas** of $M$ of dimension $n$.
+When $n = 0$, $\mathbb{R}^{0}$ is a singleton and every nonempty chart domain is an open singleton.
 
-**Examples:** On $\mathbb{R}^{n}$ take $U = \mathbb{R}^{n}$; $\varphi = \operatorname{id}$ is a one-chart atlas.
+For charts $(U,\varphi)$ and $(V,\psi)$ the **transition map** is
+
+$$\psi \circ \varphi^{-1} : \varphi(U \cap V) \longrightarrow \psi(U \cap V),$$
 
 > continued in nodes/def.manifold-chart.en.9.md

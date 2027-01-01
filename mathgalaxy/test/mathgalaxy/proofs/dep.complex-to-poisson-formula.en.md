@@ -1,7 +1,7 @@
-# dep.complex-to-poisson-formula · definition · draft translation
+# dep.complex-to-poisson-formula · definition · reviewed translation
 
 def.complex used by thm.poisson-formula
 
-The point $z$ to which the formula applies is specified by the modulus condition $|z|<r$; points on the circle are written $re^{i\theta}$.
+The formula applies to points $z$ singled out by the modulus condition $|z|<r$, with points on the circle parameterized by $re^{i\theta}$.
 
 [Chinese original](./dep.complex-to-poisson-formula.md)

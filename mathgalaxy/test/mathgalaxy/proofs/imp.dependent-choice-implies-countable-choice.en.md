@@ -1,4 +1,4 @@
-# imp.dependent-choice-implies-countable-choice · implication · draft translation
+# imp.dependent-choice-implies-countable-choice · implication · reviewed translation
 
 def.dependent-choice + thm.induction + thm.product + ax.union + ax.power + ax.sep ⇒ prop.dependent-choice-implies-countable-choice
 

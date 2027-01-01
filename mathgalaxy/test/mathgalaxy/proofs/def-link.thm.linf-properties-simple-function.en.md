@@ -1,4 +1,4 @@
-# def-link.thm.linf-properties-simple-function · definition · draft translation
+# def-link.thm.linf-properties-simple-function · definition · reviewed translation
 
 def.simple-function used by thm.linf-properties
 

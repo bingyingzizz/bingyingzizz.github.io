@@ -1,4 +1,4 @@
-# dep.simplicial-set-simplicial · definition · draft translation
+# dep.simplicial-set-simplicial · definition · reviewed translation
 
 def.simplicial used by def.simplicial-set
 

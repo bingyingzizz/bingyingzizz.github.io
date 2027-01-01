@@ -1,4 +1,4 @@
-# dep.finitely-generated-ideal-for-bezout-domain · definition · draft translation
+# dep.finitely-generated-ideal-for-bezout-domain · definition · reviewed translation
 
 def.finitely-generated-ideal used by def.bezout-domain
 

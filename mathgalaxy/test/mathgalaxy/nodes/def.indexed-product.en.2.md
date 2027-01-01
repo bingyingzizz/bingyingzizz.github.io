@@ -6,6 +6,6 @@ When $I=\{0,1\}$, $f\mapsto(f(0),f(1))$ is a bijection from this product to $A_0
 
 ## Incoming relations and proofs
 
-- [def-link.function-to-arbitrary-product](../proofs/def-link.function-to-arbitrary-product.en.md) · definition (draft)
+- [def-link.function-to-arbitrary-product](../proofs/def-link.function-to-arbitrary-product.en.md) · definition (reviewed)
 
 > continued in nodes/def.indexed-product.en.3.md

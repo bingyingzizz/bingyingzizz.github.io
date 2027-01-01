@@ -3,6 +3,6 @@
 
 `lem.connected-abelian-lie-coordinates` 连通交换 Lie 群的坐标 + `thm.tykhonov` Tychonoff 定理 + `prop.compact-basic-operations` 紧性的基本操作 + `prop.abhaus-strict-exact` Hausdorff 拓扑阿贝尔群的核与余核 + `def.locally-compact-space` 局部紧空间 + `lem.zorn` Zorn 引理 + `prop.topological-group-translations` 拓扑群的平移是同胚 → `thm.lc-structure` 局部紧阿贝尔群结构定理
 
-这是实数域上线性方程组，每个有限子系都有解：在共同细化上取右逆再向下投影。故全体有解：在未知量对应的自由向量空间中把每行系数向量映到右端常数，有限相容性保证在行张成空间上良定义，用 Zorn 引理延拓线性泛函到全空间（每次可任意指定一个新独立向量的值）。于是 $e_{G/N}\circ s_N$ 是相容的连续群截面，因为各群交换。取极限得 
+**相容截面。** 对这些商群间的连续同态 $f:L\to L'$，$f$ 把 $L^0$ 映入 $(L')^0$。在原点附近取局部坐标映射 $e_{L'}^{-1}fe_L$。它在充分小的球内局部可加，因为加法两边的像相同且都在坐标单射域内。记此局部映射为 $a$，令 $A_f(x)=n a(x/n)$，其中 $n$ 充分大。改用两个可选整数的乘积，用局部可加性沿线段逐次相加，便知结果与选择无关。取共同的 $n$ 可知 
 
 > 续见 proofs/imp.lc-structure.8.md

@@ -1,10 +1,6 @@
 # 别名 → 节点 · 范畴论
 根 `../../`　·　索引 `../../alias.md`　·　问法在 `../category.md`
 
-- 核 | kernel | 余核 | cokernel | Definition 5.1.5 | Def 5.1.5 → def.kernel-cokernel
-
-- 零对象与终对象 | Exercise 5.1 → prop.zero-object-final-criterion
-
 - 直和就是积 | 双积就是积 | Exercise 5.1 → prop.biproduct-is-product
 
 - 预加性结构唯一 | Exercise 5.2 → prop.hom-enrichment-unique
@@ -22,5 +18,7 @@
 - 闭筛 | 筛的闭包 | closed sieve | sieve closure → def.closed-sieve
 
 - Exercise 3.53 | Stalks and separated presheaves → prop.stalk-separated
+
+- 拓扑生成集 | topologically generating | Definition 3.2.3 | Def 3.2.3 | Exercise 3.39 → def.topologically-generating
 
 > 续见 alias/aka/category.9.md

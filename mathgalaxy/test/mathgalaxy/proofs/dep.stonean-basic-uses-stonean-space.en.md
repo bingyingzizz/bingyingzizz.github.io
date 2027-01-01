@@ -1,4 +1,4 @@
-# dep.stonean-basic-uses-stonean-space · definition · draft translation
+# dep.stonean-basic-uses-stonean-space · definition · reviewed translation
 
 def.stonean-space used by prop.stonean-basic
 

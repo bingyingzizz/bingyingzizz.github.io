@@ -1,4 +1,4 @@
-# def-link.prop.borel-half-open-borel · definition · draft translation
+# def-link.prop.borel-half-open-borel · definition · reviewed translation
 
 def.borel used by prop.borel-half-open
 

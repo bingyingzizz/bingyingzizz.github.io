@@ -1,4 +1,4 @@
-# dep.s59-mono-universal-colimit · definition · draft translation
+# dep.s59-mono-universal-colimit · definition · reviewed translation
 
 def.mono used by def.disjoint-coproduct
 

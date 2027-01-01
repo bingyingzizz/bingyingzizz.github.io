@@ -1,4 +1,4 @@
-# imp.family-intersection · implication · draft translation
+# imp.family-intersection · implication · reviewed translation
 
 ax.sep + ax.ext + def.union-inter + def.subset ⇒ prop.family-intersection
 

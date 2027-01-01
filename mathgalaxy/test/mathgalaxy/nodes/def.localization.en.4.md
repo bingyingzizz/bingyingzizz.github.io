@@ -4,7 +4,7 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.category-to-localization](../proofs/dep.category-to-localization.en.md) · definition (draft)
+- [dep.category-to-localization](../proofs/dep.category-to-localization.en.md) · definition (reviewed)
 
 - [def-dep.localization-functor](../proofs/def-dep.localization-functor.en.md) · definition (reviewed)
 

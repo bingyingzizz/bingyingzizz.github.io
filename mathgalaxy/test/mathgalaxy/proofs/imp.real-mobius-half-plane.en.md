@@ -1,4 +1,4 @@
-# imp.real-mobius-half-plane · implication · draft translation
+# imp.real-mobius-half-plane · implication · reviewed translation
 
 prop.mobius-group + thm.first-iso ⇒ prop.real-mobius-half-plane
 

@@ -2,6 +2,6 @@
 
 def.chaus used by prop.topo-ab-hom-compact-open
 
-Compact Hausdorff probes determine the compact-open topology by their compact images.
+Compact Hausdorff probes determine the compact-open topology.
 
 [Chinese original](./dep.cond69-chaus-to-topo-ab-hom-compact-open.md)

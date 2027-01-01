@@ -1,4 +1,4 @@
-# dep.lp46-23 · definition · draft translation
+# dep.lp46-23 · definition · reviewed translation
 
 def.quasi-norm used by thm.lp-banach
 

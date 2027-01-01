@@ -1,7 +1,7 @@
-# dep.rlf-index · definition · draft translation
+# dep.rlf-index · definition · reviewed translation
 
 def.ramification-index used by prop.ramification-local-form
 
-The positive integer to be shown to be independent of coordinates is the ramification index, which is also the degree of the power map in the normal form.
+The ramification index is precisely the positive integer whose independence of coordinates is to be proved; it is also the degree of the power map in the normal form.
 
 [Chinese original](./dep.rlf-index.md)

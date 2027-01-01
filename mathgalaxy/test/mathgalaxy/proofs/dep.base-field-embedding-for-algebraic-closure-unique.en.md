@@ -1,4 +1,4 @@
-# dep.base-field-embedding-for-algebraic-closure-unique · definition · draft translation
+# dep.base-field-embedding-for-algebraic-closure-unique · definition · reviewed translation
 
 def.base-field-embedding used by thm.algebraic-closure-unique
 

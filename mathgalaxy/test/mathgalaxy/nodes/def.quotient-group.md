@@ -3,7 +3,7 @@
 layer 15 · 定义 · 代数结构 · 抽象代数
 [在星图里打开](../#n=def.quotient-group)　·　[节点索引](../index.md)
 
-一般概念 · [余等化子](./def.coequalizer.md)
+一般概念 · [等化子 / 余等化子](./def.equalizer.md)
 相关性质与结果 · [商群乘法与自然投影](./prop.quotient-group-construction.md) · [商群的泛性质](./prop.quotient-group-universal.md) · [上三角群模幺三角群](./ex.upper-triangular-diagonal-quotient.md)
 
 设 $N \trianglelefteq G$。全体左陪集 $\{\, gN : g \in G \,\}$ 记作 $G/N$，在上面定义

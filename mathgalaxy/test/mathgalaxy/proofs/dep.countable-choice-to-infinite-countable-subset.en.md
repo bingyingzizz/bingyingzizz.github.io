@@ -1,4 +1,4 @@
-# dep.countable-choice-to-infinite-countable-subset · definition · draft translation
+# dep.countable-choice-to-infinite-countable-subset · definition · reviewed translation
 
 def.countable-choice used by prop.infinite-countable-subset
 

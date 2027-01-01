@@ -10,6 +10,6 @@ A real series is absolutely convergent if and only if every rearrangement conver
 
 - [def-link.metric-convergence-series](../proofs/def-link.metric-convergence-series.en.md) · definition (draft)
 
-- [dep.sup-series](../proofs/dep.sup-series.en.md) · definition (draft)
+- [dep.sup-series](../proofs/dep.sup-series.en.md) · definition (reviewed)
 
 > continued in nodes/def.series.en.5.md

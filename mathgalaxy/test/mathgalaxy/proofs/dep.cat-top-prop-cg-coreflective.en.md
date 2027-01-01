@@ -2,6 +2,6 @@
 
 def.category-of-topological-spaces used by prop.cg-coreflective
 
-The inclusion of compactly generated spaces into all topological spaces has compact generation as its right adjoint.
+The inclusion of the category of compactly generated spaces into the category of all topological spaces has the compact-generation functor (k-ification) as its right adjoint.
 
 [Chinese original](./dep.cat-top-prop-cg-coreflective.md)

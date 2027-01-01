@@ -4,11 +4,11 @@ English entry · root `../`
 
 - [dep.equinumerous-to-initial-ordinal](../proofs/dep.equinumerous-to-initial-ordinal.en.md) · definition (draft)
 
-- [dep.ordinal-to-initial-ordinal](../proofs/dep.ordinal-to-initial-ordinal.en.md) · definition (draft)
+- [dep.ordinal-to-initial-ordinal](../proofs/dep.ordinal-to-initial-ordinal.en.md) · definition (reviewed)
 
-- [dep.wellorder-to-initial-ordinal](../proofs/dep.wellorder-to-initial-ordinal.en.md) · definition (draft)
+- [dep.wellorder-to-initial-ordinal](../proofs/dep.wellorder-to-initial-ordinal.en.md) · definition (reviewed)
 
-- [dep.omega-to-initial-ordinal](../proofs/dep.omega-to-initial-ordinal.en.md) · definition (draft)
+- [dep.omega-to-initial-ordinal](../proofs/dep.omega-to-initial-ordinal.en.md) · definition (reviewed)
 
 - [imp.initial-ordinal](../proofs/imp.initial-ordinal.en.md) · implication (draft)
 

@@ -4,7 +4,7 @@ English entry · root `../`
 
 Both real integrals on the right are finite real numbers, defined in `def.integral-real`. An equivalent integrability condition is $\int|f|\,d\mu<\infty$, as in `prop.integrability-criteria`.
 
-## Notes · **draft**
+## Notes · **reviewed**
 The complex integral is complex-valued and requires that both the integral of the real part and that of the imaginary part be finite, unlike the extended real integral which is defined whenever at least one of its two parts is finite. If the imaginary part vanishes, it agrees with the integral of a real-valued integrable function.
 
 ## Incoming relations and proofs

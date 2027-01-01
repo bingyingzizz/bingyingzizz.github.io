@@ -1,4 +1,4 @@
-# imp.pid-is-ufd · implication · draft translation
+# imp.pid-is-ufd · implication · reviewed translation
 
 prop.pid-iff-bezout-accp + prop.accp-factorization + prop.bezout-irreducible-prime + prop.ufd-prime-criterion ⇒ thm.pid-is-ufd
 

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 I, J 是交换含幺环 A 的两个理想且 I + J = A 。则 A/(I ∩ J) ≅ A/I × A/J, a+(I∩ J) ⟼ (a bmod I, a bmod J) . 更一般地：若 k≥1 且 I1, ⋯, Ik 两两互素，则 A/⋂i Ii ≅ ∏i=1^k A/Ii . · English: Chinese remainder theorem for rings">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.crt-rings.html">
 <link rel="alternate" type="text/markdown" href="thm.crt-rings.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.crt-rings.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="thm.crt-rings.en.html">
 <link rel="alternate" hreflang="zh-CN" href="thm.crt-rings.html">
 <link rel="alternate" hreflang="x-default" href="thm.crt-rings.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.crt-rings.html#concept","name":"中国剩余定理（环论形式）","alternateName":"Chinese remainder theorem for rings","description":"设 I, J 是交换含幺环 A 的两个理想且 I + J = A 。则 A/(I ∩ J) ≅ A/I × A/J, a+(I∩ J) ⟼ (a bmod I, a bmod J) . 更一般地：若 k≥1 且 I1, ⋯, Ik 两两互素，则 A/⋂i Ii ≅ ∏i=1^k A/Ii .","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.crt-rings.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"代数, 环论, 中国剩余定理, 定理"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"整环与分解","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.rings.html"},{"@type":"ListItem","position":4,"name":"中国剩余定理（环论形式）","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.crt-rings.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#E08A3C">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.crt-rings.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.rings.html">整环与分解</a><span class="sep">›</span><span aria-current="page">中国剩余定理（环论形式）</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.crt-rings.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>中国剩余定理（环论形式）<span class="en" lang="en">Chinese remainder theorem for rings</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=thm.crt-rings">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="thm.crt-rings.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">中国剩余定理：互素理想给出环的直积分解</p>
     <ul class="facts"><li>定理</li><li>依赖深度 layer 21</li><li>抽象代数</li><li>整环与分解</li></ul>
@@ -61,7 +69,7 @@
   <section class="sec"><h2>特例</h2><a href="thm.crt.html">中国剩余定理（整数）</a> · <a href="cor.poly-quotient-crt.html">多项式商环的中国剩余分解</a></section>
 <section class="sec notes"><h2>说明</h2><p>互素时交与积相等，见 <a class="pn-xlink" data-xlink="prop.comaximal-product-equals-intersection" href="prop.comaximal-product-equals-intersection.html" title="两两互素理想的积等于交">两两互素理想的积等于交</a>。取<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>环与相应<a class="pn-xlink" data-xlink="def.principal-ideal" href="def.principal-ideal.html" title="主理想">主理想</a>，即得 <a class="pn-xlink" data-xlink="thm.crt" href="thm.crt.html" title="中国剩余定理（整数）">中国剩余定理（整数）</a>。允许某个<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>等于全环，此时对应因子是<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">零环</a>。若所有理想都等于全环，等式两侧都是零环，同构指保持加法和乘法的双射。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement reviewed · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$I, J$</span> be <a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.en.html" title="ideal">ideals</a> of a commutative unital ring <span class="mx">$A$</span> with <span class="mx">$I + J = A$</span>. Then</p><div class="mx mx-d">$$A/(I \cap J) \;\cong\; A/I \times A/J, \qquad a+(I\cap J) \longmapsto (a \bmod I,\ a \bmod J) .$$</div><p>More generally, if <span class="mx">$k\ge1$</span> and the ideals <span class="mx">$I_{1}, \cdots, I_{k}$</span> are pairwise comaximal, then</p><div class="mx mx-d">$$A\Big/\bigcap_{i} I_{i} \;\cong\; \prod_{i=1}^{k} A/I_{i} .$$</div><h3>Notes <span class="abs-state">draft</span></h3><p>For comaximal <a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.en.html" title="ideal">ideals</a>, the intersection equals the product; see <a class="pn-xlink" data-xlink="prop.comaximal-product-equals-intersection" href="prop.comaximal-product-equals-intersection.en.html" title="Product equals intersection for pairwise comaximal ideals">Product equals intersection for pairwise comaximal ideals</a>. Taking the ring of <a class="pn-xlink" data-xlink="def.int" href="def.int.en.html" title="integers">integers</a> and the corresponding <a class="pn-xlink" data-xlink="def.principal-ideal" href="def.principal-ideal.en.html" title="principal ideal">principal ideals</a> gives <a class="pn-xlink" data-xlink="thm.crt" href="thm.crt.en.html" title="Chinese remainder theorem">Chinese remainder theorem</a>. An <a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.en.html" title="ideal">ideal</a> may equal the entire ring, in which case the corresponding factor is the <a class="pn-xlink" data-xlink="def.ring" href="def.ring.en.html" title="ring">zero ring</a>. If all the ideals equal the entire ring, both sides are zero rings, and the isomorphism means a bijection preserving addition and multiplication.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$I, J$</span> be <a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.en.html" title="ideal">ideals</a> of a commutative unital ring <span class="mx">$A$</span> with <span class="mx">$I + J = A$</span>. Then</p><div class="mx mx-d">$$A/(I \cap J) \;\cong\; A/I \times A/J, \qquad a+(I\cap J) \longmapsto (a \bmod I,\ a \bmod J) .$$</div><p>More generally, if <span class="mx">$k\ge1$</span> and the ideals <span class="mx">$I_{1}, \cdots, I_{k}$</span> are pairwise comaximal, then</p><div class="mx mx-d">$$A\Big/\bigcap_{i} I_{i} \;\cong\; \prod_{i=1}^{k} A/I_{i} .$$</div><h3>Notes <span class="abs-state">reviewed</span></h3><p>For comaximal <a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.en.html" title="ideal">ideals</a>, the intersection equals the product; see <a class="pn-xlink" data-xlink="prop.comaximal-product-equals-intersection" href="prop.comaximal-product-equals-intersection.en.html" title="Product equals intersection for pairwise comaximal ideals">Product equals intersection for pairwise comaximal ideals</a>. Taking the ring of <a class="pn-xlink" data-xlink="def.int" href="def.int.en.html" title="integers">integers</a> and the corresponding <a class="pn-xlink" data-xlink="def.principal-ideal" href="def.principal-ideal.en.html" title="principal ideal">principal ideals</a> gives <a class="pn-xlink" data-xlink="thm.crt" href="thm.crt.en.html" title="Chinese remainder theorem">Chinese remainder theorem</a>. An <a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.en.html" title="ideal">ideal</a> may equal the entire ring, in which case the corresponding factor is the <a class="pn-xlink" data-xlink="def.ring" href="def.ring.en.html" title="ring">zero ring</a>. If all the ideals equal the entire ring, both sides are zero rings, and the isomorphism means a bijection preserving addition and multiplication.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">3</span></h3>
 <ul class="edges"><li class="edge" data-kind="implication" id="e-imp.poly-quotient-crt">
@@ -139,14 +147,14 @@
       <a href="../browse/algebra.rings.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="thm.crt-rings.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="thm.crt-rings.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>thm.crt-rings</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

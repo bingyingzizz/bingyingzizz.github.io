@@ -1,4 +1,4 @@
-# imp.mg4h1-multiple-root-gcd · implication · draft translation
+# imp.mg4h1-multiple-root-gcd · implication · reviewed translation
 
 prop.polynomial-bezout + thm.factor-theorem + thm.poly-ufd + def.formal-derivative ⇒ thm.multiple-root-gcd
 

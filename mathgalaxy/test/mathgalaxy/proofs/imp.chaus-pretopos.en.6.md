@@ -1,5 +1,5 @@
-# imp.chaus-pretopos · implication · draft translation
+# imp.chaus-pretopos · implication · reviewed translation
 
-**Restricting cardinalities.** Finite sums and products of cardinals below an infinite cardinal $\kappa$ remain below $\kappa$. Finite limits, finite coproducts, closed relations and their quotients thus stay within the bound. The full subcategory inherits their universal properties. The internal relation test above still applies, since a singleton is within the bound.
+**Relations and epimorphisms.** By `prop.chaus-closed-equivalence`, an internal equivalence relation is the kernel pair of its quotient map, and that quotient map remains the coequalizer of its kernel pair under arbitrary pullback. From `prop.chaus-quotient-equiv`, the epimorphisms are exactly the continuous surjections. Pullbacks preserve these surjections, so they are universal regular epimorphisms.
 
 > continued in proofs/imp.chaus-pretopos.en.7.md

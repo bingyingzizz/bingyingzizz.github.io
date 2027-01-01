@@ -4,13 +4,13 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.lp46-scope-08](../proofs/dep.lp46-scope-08.en.md) · definition (draft)
+- [dep.lp46-scope-08](../proofs/dep.lp46-scope-08.en.md) · definition (reviewed)
 
-- [dep.lp46-36](../proofs/dep.lp46-36.en.md) · definition (draft)
+- [dep.lp46-36](../proofs/dep.lp46-36.en.md) · definition (reviewed)
 
-- [dep.lp-norm-riesz-representation-lp](../proofs/dep.lp-norm-riesz-representation-lp.en.md) · definition (draft)
+- [dep.lp-norm-riesz-representation-lp](../proofs/dep.lp-norm-riesz-representation-lp.en.md) · definition (reviewed)
 
-- [def-link.thm.riesz-representation-lp-dual-banach](../proofs/def-link.thm.riesz-representation-lp-dual-banach.en.md) · definition (draft)
+- [def-link.thm.riesz-representation-lp-dual-banach](../proofs/def-link.thm.riesz-representation-lp-dual-banach.en.md) · definition (reviewed)
 
 - [imp.riesz-lp](../proofs/imp.riesz-lp.en.md) · implication (draft)
 

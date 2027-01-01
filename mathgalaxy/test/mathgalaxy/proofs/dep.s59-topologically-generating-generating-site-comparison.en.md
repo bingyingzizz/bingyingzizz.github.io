@@ -1,4 +1,4 @@
-# dep.s59-topologically-generating-generating-site-comparison · definition · draft translation
+# dep.s59-topologically-generating-generating-site-comparison · definition · reviewed translation
 
 def.topologically-generating used by prop.generating-site-comparison
 

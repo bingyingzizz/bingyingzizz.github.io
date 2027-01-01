@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=thm.euler-formula-surface)　·　[Chinese page (authoritative)](./thm.euler-formula-surface.md)
 
-$$k_{n}(V) = k_{1}\cos^{2}\theta+k_{2}\sin^{2}\theta .$$
-
-## Notes · **draft**
+## Notes · **reviewed**
 **Meaning:** the two numbers $k_{1}, k_{2}$ determine the normal curvature in every direction; normal curvature as a function of direction is simply an interpolation with $\cos^{2}$.
+
+**Extrema:** $\theta = 0$ and $\theta = \pi/2$ give $k_{1}, k_{2}$, respectively, and the curvatures in all other directions lie between them. This explains why the principal directions $=$ the directions of extremal normal curvature. At an umbilic the two principal curvatures coincide, so every direction is extremal.
 
 > continued in nodes/thm.euler-formula-surface.en.3.md

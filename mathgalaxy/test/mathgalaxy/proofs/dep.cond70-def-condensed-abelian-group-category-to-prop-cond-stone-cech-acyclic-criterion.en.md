@@ -1,4 +1,4 @@
-# dep.cond70-def-condensed-abelian-group-category-to-prop-cond-stone-cech-acyclic-criterion · definition · draft translation
+# dep.cond70-def-condensed-abelian-group-category-to-prop-cond-stone-cech-acyclic-criterion · definition · reviewed translation
 
 def.condensed-abelian-group-category used by prop.cond-stone-cech-acyclic-criterion
 

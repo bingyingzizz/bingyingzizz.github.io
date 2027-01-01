@@ -11,6 +11,6 @@ A presheaf of abelian groups $M$ on a small site is an abelian sheaf if and only
 
 ## Incoming relations and proofs
 
-- [dep.sheaf66-section-abp](../proofs/dep.sheaf66-section-abp.en.md) · definition (draft)
+- [dep.sheaf66-section-abp](../proofs/dep.sheaf66-section-abp.en.md) · definition (reviewed)
 
 > continued in nodes/prop.abelian-sheaf-section-test.en.2.md

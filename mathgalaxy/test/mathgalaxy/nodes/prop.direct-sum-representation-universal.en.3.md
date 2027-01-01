@@ -4,11 +4,11 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [imp.direct-sum-representation-universal](../proofs/imp.direct-sum-representation-universal.en.md) · implication (draft)
+- [imp.direct-sum-representation-universal](../proofs/imp.direct-sum-representation-universal.en.md) · implication (reviewed)
 
-- [dep.dsum-rep-coproduct](../proofs/dep.dsum-rep-coproduct.en.md) · definition (draft)
+- [dep.dsum-rep-coproduct](../proofs/dep.dsum-rep-coproduct.en.md) · definition (reviewed)
 
-- [dep.dsum-rep-morphism](../proofs/dep.dsum-rep-morphism.en.md) · definition (draft)
+- [dep.dsum-rep-morphism](../proofs/dep.dsum-rep-morphism.en.md) · definition (reviewed)
 
 - [dep.dsum-rep-universal](../proofs/dep.dsum-rep-universal.en.md) · definition (draft)
 

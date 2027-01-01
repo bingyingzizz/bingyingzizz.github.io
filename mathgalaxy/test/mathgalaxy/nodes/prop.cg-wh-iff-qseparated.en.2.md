@@ -7,7 +7,7 @@ Only the reverse implication requires the generation hypothesis, which allows th
 
 ## Incoming relations and proofs
 
-- [dep.condensation-in-cg-wh-iff-qseparated](../proofs/dep.condensation-in-cg-wh-iff-qseparated.en.md) · definition (draft)
+- [dep.condensation-in-cg-wh-iff-qseparated](../proofs/dep.condensation-in-cg-wh-iff-qseparated.en.md) · definition (reviewed)
 
 - [imp.cg-wh-iff-qseparated](../proofs/imp.cg-wh-iff-qseparated.en.md) · implication (draft)
 

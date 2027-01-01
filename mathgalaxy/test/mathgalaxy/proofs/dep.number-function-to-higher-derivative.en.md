@@ -1,4 +1,4 @@
-# dep.number-function-to-higher-derivative · definition · draft translation
+# dep.number-function-to-higher-derivative · definition · reviewed translation
 
 def.number-function used by def.higher-derivative
 

@@ -4,9 +4,9 @@ English entry · root `../`
 
 - [dep.functor-to-natural-composition](../proofs/dep.functor-to-natural-composition.en.md) · definition (draft)
 
-- [dep.natural-composition.natural-transformation](../proofs/dep.natural-composition.natural-transformation.en.md) · definition (draft)
+- [dep.natural-composition.natural-transformation](../proofs/dep.natural-composition.natural-transformation.en.md) · definition (reviewed)
 
-- [dep.natural-composition.category](../proofs/dep.natural-composition.category.en.md) · definition (draft)
+- [dep.natural-composition.category](../proofs/dep.natural-composition.category.en.md) · definition (reviewed)
 
 - [imp.natural-composition](../proofs/imp.natural-composition.en.md) · implication (draft)
 

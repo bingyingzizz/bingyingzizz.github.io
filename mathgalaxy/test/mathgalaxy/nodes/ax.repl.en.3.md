@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=ax.repl)　·　[Chinese page (authoritative)](./ax.repl.md)
 
-The functional relation here may be partially defined. If some $x\in A$ has no corresponding $y$, it contributes nothing to the image. This directly implies the separation axiom schema; see `imp.repl-to-sep`. If instead every $x\in A$ is required to have a corresponding $y$, an additional condition is needed; see `prop.replacement-forms`.
+The functional relation here may be partially defined. If some $x\in A$ has no corresponding $y$, it contributes nothing to the image. Hence the separation schema follows directly; see `imp.repl-to-sep`. If instead every $x\in A$ is required to have a corresponding $y$, an additional condition is needed; see `prop.replacement-forms`.
 
-The single-valuedness condition is stated for all $x$. If $\varphi$ is known to be single-valued only on $A$, use the formula $x\in a\wedge\varphi(x,y,p)$ and then set the new parameter $a$ equal to $A$.
+The single-valuedness condition is stated for all $x$. If $\varphi$ is only known to be single-valued on $A$, one can use the formula $x\in a\wedge\varphi(x,y,p)$ instead and then take the new parameter $a$ to be $A$.
 
 ## Incoming relations and proofs
 

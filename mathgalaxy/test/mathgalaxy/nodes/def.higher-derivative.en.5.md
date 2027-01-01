@@ -4,11 +4,11 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.mvt33-higher-interval](../proofs/dep.mvt33-higher-interval.en.md) · definition (draft)
+- [dep.mvt33-higher-interval](../proofs/dep.mvt33-higher-interval.en.md) · definition (reviewed)
 
-- [dep.metric-continuity-to-higher-derivative](../proofs/dep.metric-continuity-to-higher-derivative.en.md) · definition (draft)
+- [dep.metric-continuity-to-higher-derivative](../proofs/dep.metric-continuity-to-higher-derivative.en.md) · definition (reviewed)
 
-- [dep.number-function-to-higher-derivative](../proofs/dep.number-function-to-higher-derivative.en.md) · definition (draft)
+- [dep.number-function-to-higher-derivative](../proofs/dep.number-function-to-higher-derivative.en.md) · definition (reviewed)
 
 - [dep.derivative-higher](../proofs/dep.derivative-higher.en.md) · definition (reviewed)
 

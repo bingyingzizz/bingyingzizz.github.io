@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.cramer)　·　[Chinese page (authoritative)](./thm.cramer.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The denominator is independent of the right-hand side. For a fixed coefficient matrix, replacing columns with different right-hand-side vectors yields the corresponding solutions.
 
 ## Incoming relations and proofs

@@ -6,7 +6,7 @@ $$\binom nk=\binom{n-1}{k-1}+\binom{n-1}k.$$
 
 Thus each $\binom nk$ ($0\le k\le n$) is a natural number, equal to the number of subsets whose cardinality is the lower index in any set whose cardinality is the upper index.
 
-## Notes · **draft**
+## Notes · **reviewed**
 Classifying the subsets according to whether they contain a specified element explains combinatorially the addition of adjacent entries in Pascal's triangle.
 
 ## Incoming relations and proofs

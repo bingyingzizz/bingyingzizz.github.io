@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 p:E→ B 是覆叠映射， B 连通。则对任意 b,b'∈ B ，纤维 p^-1(b) 与 p^-1(b') 等势。因此覆叠的层数良定义，允许为无限基数。 · English: The fibers of a covering over a connected base have equal cardinality">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.covering-sheets.html">
 <link rel="alternate" type="text/markdown" href="prop.covering-sheets.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.covering-sheets.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="prop.covering-sheets.en.html">
 <link rel="alternate" hreflang="zh-CN" href="prop.covering-sheets.html">
 <link rel="alternate" hreflang="x-default" href="prop.covering-sheets.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.covering-sheets.html#concept","name":"覆叠层数的良定义","alternateName":"The fibers of a covering over a connected base have equal cardinality","description":"设 p:E→ B 是覆叠映射， B 连通。则对任意 b,b'∈ B ，纤维 p^-1(b) 与 p^-1(b') 等势。因此覆叠的层数良定义，允许为无限基数。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.covering-sheets.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"代数拓扑, 覆叠空间, 层数, 纤维"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"拓扑学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology"},{"@type":"ListItem","position":3,"name":"基本群","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.fg.html"},{"@type":"ListItem","position":4,"name":"覆叠层数的良定义","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.covering-sheets.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#D9649F">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.covering-sheets.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology">拓扑学</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.fg.html">基本群</a><span class="sep">›</span><span aria-current="page">覆叠层数的良定义</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.covering-sheets.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>覆叠层数的良定义<span class="en" lang="en">The fibers of a covering over a connected base have equal cardinality</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=prop.covering-sheets">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="prop.covering-sheets.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">连通底空间上各纤维的基数相同</p>
     <ul class="facts"><li>命题</li><li>依赖深度 layer 8</li><li>拓扑学</li><li>基本群</li></ul>
@@ -61,7 +69,7 @@
   <section class="sec"><h2>所属主题</h2><a href="def.covering-space.html">覆叠空间</a></section>
 <section class="sec notes"><h2>说明</h2><p>底空间不<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通</a>时，各<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通分量</a>上的<a class="pn-xlink" data-xlink="def.covering-space" href="def.covering-space.html" title="覆叠空间">纤维</a><a class="pn-xlink" data-xlink="def.cardinal" href="def.cardinal.html" title="基数">基数</a>可以不同。例如把三个点映到两个点，使一个纤维有两点，另一个纤维有一点，各空间取<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">离散拓扑</a>，这也是<a class="pn-xlink" data-xlink="def.covering-space" href="def.covering-space.html" title="覆叠空间">覆叠映射</a>。</p><p>用<a class="pn-xlink" data-xlink="def.fundamental-group" href="def.fundamental-group.html" title="基本群">基本群</a>计算<a class="pn-xlink" data-xlink="def.covering-space" href="def.covering-space.html" title="覆叠空间">层数</a>见 <a class="pn-xlink" data-xlink="prop.covering-index" href="prop.covering-index.html" title="覆叠的指数">覆叠的指数</a>。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$p:E\to B$</span> be a <a class="pn-xlink" data-xlink="def.covering-space" href="def.covering-space.en.html" title="covering space">covering map</a> and <span class="mx">$B$</span> <a class="pn-xlink" data-xlink="def.connected" href="def.connected.en.html" title="connected">connected</a>. For any <span class="mx">$b,b'\in B$</span>, the <a class="pn-xlink" data-xlink="def.covering-space" href="def.covering-space.en.html" title="covering space">fibers</a> <span class="mx">$p^{-1}(b)$</span> and <span class="mx">$p^{-1}(b')$</span> are <a class="pn-xlink" data-xlink="def.equinumerous" href="def.equinumerous.en.html" title="equipotent">equinumerous</a>. Thus the <a class="pn-xlink" data-xlink="def.covering-space" href="def.covering-space.en.html" title="covering space">number of sheets</a> is well-defined, allowing infinite <a class="pn-xlink" data-xlink="def.cardinal" href="def.cardinal.en.html" title="cardinality">cardinals</a>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>If the base space is not <a class="pn-xlink" data-xlink="def.connected" href="def.connected.en.html" title="connected">connected</a>, the cardinality of the <a class="pn-xlink" data-xlink="def.covering-space" href="def.covering-space.en.html" title="covering space">fibers</a> may vary between connected components. For example, map three points onto two points so that one fiber has two points and the other one point, with the discrete topology on both spaces. This is also a <a class="pn-xlink" data-xlink="def.covering-space" href="def.covering-space.en.html" title="covering space">covering map</a>.</p><p>For calculating the <a class="pn-xlink" data-xlink="def.covering-space" href="def.covering-space.en.html" title="covering space">number of sheets</a> using the fundamental group, see <a class="pn-xlink" data-xlink="prop.covering-index" href="prop.covering-index.en.html" title="index of a covering">index of a covering</a>.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$p:E\to B$</span> be a <a class="pn-xlink" data-xlink="def.covering-space" href="def.covering-space.en.html" title="covering space">covering map</a> and <span class="mx">$B$</span> <a class="pn-xlink" data-xlink="def.connected" href="def.connected.en.html" title="connected">connected</a>. For any <span class="mx">$b,b'\in B$</span>, the <a class="pn-xlink" data-xlink="def.covering-space" href="def.covering-space.en.html" title="covering space">fibers</a> <span class="mx">$p^{-1}(b)$</span> and <span class="mx">$p^{-1}(b')$</span> are <a class="pn-xlink" data-xlink="def.equinumerous" href="def.equinumerous.en.html" title="equipotent">equinumerous</a>. Thus the <a class="pn-xlink" data-xlink="def.covering-space" href="def.covering-space.en.html" title="covering space">number of sheets</a> is well-defined, allowing infinite <a class="pn-xlink" data-xlink="def.cardinal" href="def.cardinal.en.html" title="cardinality">cardinals</a>.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>If the base space is not <a class="pn-xlink" data-xlink="def.connected" href="def.connected.en.html" title="connected">connected</a>, the <a class="pn-xlink" data-xlink="def.cardinal" href="def.cardinal.en.html" title="cardinality">cardinality</a> of the <a class="pn-xlink" data-xlink="def.covering-space" href="def.covering-space.en.html" title="covering space">fibers</a> may vary between connected components. For example, map three points onto two points so that one fiber has two points and the other one point, with the <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">discrete topology</a> on both spaces. This is also a <a class="pn-xlink" data-xlink="def.covering-space" href="def.covering-space.en.html" title="covering space">covering map</a>.</p><p>For calculating the <a class="pn-xlink" data-xlink="def.covering-space" href="def.covering-space.en.html" title="covering space">number of sheets</a> using the <a class="pn-xlink" data-xlink="def.fundamental-group" href="def.fundamental-group.en.html" title="fundamental group">fundamental group</a>, see <a class="pn-xlink" data-xlink="prop.covering-index" href="prop.covering-index.en.html" title="index of a covering">index of a covering</a>.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
 <ul class="edges"><li class="edge" data-kind="implication" id="e-e61.implication">
@@ -112,14 +120,14 @@
       <a href="../browse/topology.fg.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="prop.covering-sheets.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="prop.covering-sheets.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>prop.covering-sheets</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

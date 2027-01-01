@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.ext-zmod-four)　·　[Chinese page (authoritative)](./prop.ext-zmod-four.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 30 · proposition · cluster Complexes and Distinguished Triangles (`hom.complex`) · Homological Algebra
 
-## Statement · **draft**
+## Statement · **reviewed**
 Take $R=\mathbb Z/4\mathbb Z$ and $k=R/2R$. As an $R$-module, $k$ satisfies $\operatorname{Ext}_R^n(k,k)\cong k$ in every nonnegative degree.
 
 ## Incoming relations and proofs

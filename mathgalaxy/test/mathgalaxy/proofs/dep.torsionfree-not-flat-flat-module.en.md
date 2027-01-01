@@ -2,6 +2,6 @@
 
 def.flat-module used by ex.torsionfree-not-flat
 
-After tensoring the ideal in the example with itself, the inclusion into the base ring is no longer injective.
+Tensoring the inclusion of the ideal $I$ into the base ring $R$ with $I$ gives a map $I\otimes_R I\to R\otimes_R I$ that is no longer injective.
 
 [Chinese original](./dep.torsionfree-not-flat-flat-module.md)

@@ -1,4 +1,4 @@
-# imp.mct · implication · draft translation
+# imp.mct · implication · reviewed translation
 
 $$\lim_{n\to\infty} \int_{E_n} \varphi = \int_X \varphi = \int \varphi$$
 

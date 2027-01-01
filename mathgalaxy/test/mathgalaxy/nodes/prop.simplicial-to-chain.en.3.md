@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.simplicial-to-chain)　·　[Chinese page (authoritative)](./prop.simplicial-to-chain.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Each face map deletes one position. The alternating sum uses only the face maps and their identities, so it also applies to semisimplicial objects.
 
 ## Incoming relations and proofs

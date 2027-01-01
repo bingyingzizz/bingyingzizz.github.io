@@ -1,4 +1,4 @@
-# dep.hom-functor-hom-functor-representable · definition · draft translation
+# dep.hom-functor-hom-functor-representable · definition · reviewed translation
 
 def.hom-functor used by def.representable
 

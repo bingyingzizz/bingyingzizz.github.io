@@ -1,4 +1,4 @@
-# dep.interval-taylor-series-remainder · definition · draft translation
+# dep.interval-taylor-series-remainder · definition · reviewed translation
 
 def.interval used by def.taylor-series-remainder
 

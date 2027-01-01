@@ -1,4 +1,4 @@
-# def-link.preimage-to-preimage-operations · definition · draft translation
+# def-link.preimage-to-preimage-operations · definition · reviewed translation
 
 def.preimage used by prop.preimage-operations
 

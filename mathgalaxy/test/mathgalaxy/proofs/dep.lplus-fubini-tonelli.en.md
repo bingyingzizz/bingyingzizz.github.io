@@ -1,4 +1,4 @@
-# dep.lplus-fubini-tonelli · definition · draft translation
+# dep.lplus-fubini-tonelli · definition · reviewed translation
 
 def.lplus used by thm.tonelli
 

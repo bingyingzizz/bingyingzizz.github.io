@@ -2,8 +2,8 @@
 English entry · root `../`
 [in graph](../#n=prop.nonorientable-closed-surface-no-embedding-r3)　·　[Chinese page (authoritative)](./prop.nonorientable-closed-surface-no-embedding-r3.md)
 
-## Notes · **draft**
-All topological embeddings are ruled out here; the embedding need not be smooth or locally flat. The Klein bottle and the real projective plane are examples, see `prop.klein-bottle-orientation` and `prop.rp2-orientation`. Self-intersecting immersions depicting these surfaces in three-space are not excluded by this proposition.
+## Notes · **reviewed**
+The assertion excludes all topological embeddings, without requiring smoothness or local flatness of an embedding. The Klein bottle and real projective plane give examples: `prop.klein-bottle-orientation` and `prop.rp2-orientation`. Self-intersecting immersions of these surfaces into three-dimensional space are not excluded.
 
 ## Incoming relations and proofs
 

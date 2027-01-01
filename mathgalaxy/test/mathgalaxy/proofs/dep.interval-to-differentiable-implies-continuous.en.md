@@ -1,4 +1,4 @@
-# dep.interval-to-differentiable-implies-continuous · definition · draft translation
+# dep.interval-to-differentiable-implies-continuous · definition · reviewed translation
 
 def.interval used by prop.differentiable-implies-continuous
 

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="域 K 上有限维算子 T 可对角化，即有一组特征向量基，当且仅当极小多项式 μT 在 K[x] 中分解为互异首一一次因子的乘积。零维时取空积 1 。 · English: Minimal polynomial criterion for diagonalizability">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.diagonalizable-minimal.html">
 <link rel="alternate" type="text/markdown" href="prop.diagonalizable-minimal.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.diagonalizable-minimal.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="prop.diagonalizable-minimal.en.html">
 <link rel="alternate" hreflang="zh-CN" href="prop.diagonalizable-minimal.html">
 <link rel="alternate" hreflang="x-default" href="prop.diagonalizable-minimal.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.diagonalizable-minimal.html#concept","name":"用极小多项式判定可对角化","alternateName":"Minimal polynomial criterion for diagonalizability","description":"域 K 上有限维算子 T 可对角化，即有一组特征向量基，当且仅当极小多项式 μT 在 K[x] 中分解为互异首一一次因子的乘积。零维时取空积 1 。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.diagonalizable-minimal.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"线性代数, 用极小多项式判定可对角化"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"特征值与 Jordan 型","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.spectral.html"},{"@type":"ListItem","position":4,"name":"用极小多项式判定可对角化","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.diagonalizable-minimal.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#E08A3C">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.diagonalizable-minimal.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.spectral.html">特征值与 Jordan 型</a><span class="sep">›</span><span aria-current="page">用极小多项式判定可对角化</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.diagonalizable-minimal.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>用极小多项式判定可对角化<span class="en" lang="en">Minimal polynomial criterion for diagonalizability</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=prop.diagonalizable-minimal">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="prop.diagonalizable-minimal.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     
     <ul class="facts"><li>命题</li><li>依赖深度 layer 30</li><li>抽象代数</li><li>特征值与 Jordan 型</li></ul>
@@ -61,7 +69,7 @@
   <section class="sec"><h2>相关性质与结果</h2><a href="cor.diagonalizable-over-closure.html">代数闭包上的可对角化判据</a></section>
 
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>A finite-dimensional operator <span class="mx">$T$</span> over a field <span class="mx">$K$</span> is diagonalizable, i.e. has a basis of <a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.en.html" title="eigenvalue and eigenvector">eigenvectors</a>, if and only if its minimal polynomial <span class="mx">$\mu_T$</span> splits into distinct monic linear factors over <span class="mx">$K[x]$</span>. In dimension zero the empty product is <span class="mx">$1$</span>.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>An operator <span class="mx">$T$</span> on a finite-dimensional <a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.en.html" title="vector space">vector space</a> over a field <span class="mx">$K$</span> is diagonalizable, i.e. has a basis of <a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.en.html" title="eigenvalue and eigenvector">eigenvectors</a>, if and only if its minimal polynomial <span class="mx">$\mu_T$</span> splits in <span class="mx">$K[x]$</span> as a product of distinct monic linear factors. In dimension zero the empty product is <span class="mx">$1$</span>.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
 <ul class="edges"><li class="edge" data-kind="implication" id="e-imp.diagonalizable-over-closure">
@@ -83,7 +91,7 @@
   <div class="edge-line"><span class="edge-head"><a href="prop.operator-minimal-polynomial.html">算子极小多项式的存在唯一性与整除判据</a>、<a href="prop.root-bound.html">根的个数不超过次数</a>、<a href="thm.vsbasis.html">基扩充定理</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.diagonalizable-minimal.html" title="证明页（独立网页）">证明页 ↗</a></div>
   <div class="edge-title">用插值多项式把向量分配到各个特征子空间</div>
 <div data-conclusion="prop.diagonalizable-minimal"><strong>结论</strong><div lang="zh-CN"><p>域 <span class="mx">$K$</span> 上有限维算子 <span class="mx">$T$</span> <a class="pn-xlink" data-xlink="def.diagonalizable" href="def.diagonalizable.html" title="可对角化">可对角化</a>，即有一组<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征向量</a>基，当且仅当<a class="pn-xlink" data-xlink="def.minimal-poly" href="def.minimal-poly.html" title="极小多项式">极小多项式</a> <span class="mx">$\mu_T$</span> 在 <span class="mx">$K[x]$</span> 中分解为互异首一一次因子的乘积。零维时取空积 <span class="mx">$1$</span>。</p></div></div>
-  <div class="proof"><p>零维时空基满足要求。设维数为正。若存在<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征向量</a>基，把所有不同<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>对应的因子 <span class="mx">$x-\lambda$</span> 各取一次相乘。所得多项式作用在每个基向量上都是零，故由<a class="pn-xlink" data-xlink="prop.operator-minimal-polynomial" href="prop.operator-minimal-polynomial.html" title="算子极小多项式的存在唯一性与整除判据">算子极小多项式的整除判据</a>，<a class="pn-xlink" data-xlink="def.minimal-poly" href="def.minimal-poly.html" title="极小多项式"><span class="mx">$\mu_T$</span></a> 整除这一乘积，也只含互异一次因子。</p><p>反过来，设 <span class="mx">$\mu_T=\prod_{i=1}^d(x-\lambda_i)$</span>，各根在 <span class="mx">$K$</span> 中且互异。非零空间上常数 <span class="mx">$1$</span> 不能零化算子，故 <span class="mx">$d\ge1$</span>。令</p><div class="mx mx-d">$$L_i(x)=\prod_{j\ne i}\frac{x-\lambda_j}{\lambda_i-\lambda_j}.$$</div><p>在每个 <span class="mx">$\lambda_j$</span> 处恰有一项取值一，其他项为零。由<a class="pn-xlink" data-xlink="prop.root-bound" href="prop.root-bound.html" title="根的个数不超过次数">多项式根数上界</a>，次数小于 <span class="mx">$d$</span> 且在这 <span class="mx">$d$</span> 点为零的 <span class="mx">$\sum_iL_i-1$</span> 恒为零。于是 <span class="mx">$v=\sum_i L_i(T)v$</span>。因为 <span class="mx">$(x-\lambda_i)L_i$</span> 是 <span class="mx">$\mu_T$</span> 的常数倍，<span class="mx">$(T-\lambda_i I)L_i(T)v=0$</span>。故每个非零分量都是特征向量。让 <span class="mx">$v$</span> 遍历全空间，所得非零分量张成全空间，由<a class="pn-xlink" data-xlink="thm.vsbasis" href="thm.vsbasis.html" title="基扩充定理">基扩充定理</a>从这一生成集中选取一组基即可。</p></div>
+  <div class="proof"><p>零维时空基满足要求。设维数为正。若存在<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征向量</a>基，把所有不同<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>对应的因子 <span class="mx">$x-\lambda$</span> 各取一次相乘。所得多项式作用在每个基向量上都是零，故由<a class="pn-xlink" data-xlink="prop.operator-minimal-polynomial" href="prop.operator-minimal-polynomial.html" title="算子极小多项式的存在唯一性与整除判据">算子极小多项式的整除判据</a>，<a class="pn-xlink" data-xlink="def.minimal-poly" href="def.minimal-poly.html" title="极小多项式"><span class="mx">$\mu_T$</span></a> 整除这一乘积，也只含互异一次因子。</p><p>反过来，设 <span class="mx">$\mu_T=\prod_{i=1}^d(x-\lambda_i)$</span>，各根在 <span class="mx">$K$</span> 中且互异。非零空间上常数 <span class="mx">$1$</span> 不能零化算子，故 <span class="mx">$d\ge1$</span>。令</p><div class="mx mx-d">$$L_i(x)=\prod_{j\ne i}\frac{x-\lambda_j}{\lambda_i-\lambda_j}.$$</div><p>在每个 <span class="mx">$\lambda_j$</span> 处恰有一项取值一，其他项为零。由<a class="pn-xlink" data-xlink="prop.root-bound" href="prop.root-bound.html" title="根的个数不超过次数">多项式根数上界</a>，次数小于 <span class="mx">$d$</span> 且在这 <span class="mx">$d$</span> 点为零的 <span class="mx">$\sum_iL_i-1$</span> 恒为零。于是 <span class="mx">$v=\sum_i L_i(T)v$</span>。因为 <span class="mx">$(x-\lambda_i)L_i$</span> 是 <span class="mx">$\mu_T$</span> 的常数倍，<span class="mx">$(T-\lambda_i I)L_i(T)v=0$</span>。故每个非零分量都是特征向量。让 <span class="mx">$v$</span> 遍历全空间，所得非零分量张成全空间，由<a class="pn-xlink" data-xlink="thm.vsbasis" href="thm.vsbasis.html" title="基扩充定理">基扩充定理</a>从这一生成集中选取一组基即可。</p></div><figure data-mg-figure="F-089" data-v5-figure="imp.diagonalizable-minimal" style="margin:1em auto;max-width:440px;overflow-wrap:anywhere"><img loading="lazy" decoding="async" width="400" height="232" style="display:block;background:#f8fbfd;border-radius:10px;width:100%;height:auto" src="../../assets/mg-r3-imp-diagonalizable-minimal.svg" alt="三个二次多项式分别在 −1、0、1 中的一个点取 1，在其余两个点取 0。"><figcaption style="margin-top:.55em;line-height:1.6;font-size:.94em"><span lang="zh-CN">设实算子 T 的极小多项式为 (x+1)x(x−1)。每个插值多项式只在对应根处取 1，在另两根处取 0。因极小多项式无重根，Lᵢ(T) 正是到对应特征空间的投影。</span><small style="display:block;margin-top:.5em">MathGalaxy · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></small></figcaption></figure>
   
 </li></ul>
 <h3 class="kind-h">定义引用 <span class="n">4</span></h3>
@@ -125,14 +133,14 @@
       <a href="../browse/algebra.spectral.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="prop.diagonalizable-minimal.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="prop.diagonalizable-minimal.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>prop.diagonalizable-minimal</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

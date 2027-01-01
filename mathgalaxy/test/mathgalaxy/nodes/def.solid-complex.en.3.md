@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.solid-complex)　·　[Chinese page (authoritative)](./def.solid-complex.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The comparison here uses external derived Hom, not internal derived Hom. If $A[0]$ is solid, taking degree-zero cohomology shows that $A$ is solid. For the converse and the cohomological criterion for arbitrary complexes, see `thm.solid-derived`. The further internal derived Hom comparison is in part (iv) of `cor.solid-compact-generators`.
 
 ## Incoming relations and proofs

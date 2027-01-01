@@ -2,6 +2,6 @@
 
 def.bound used by def.limsup-function
 
-Use the suprema and infima within the corresponding ranges of approach and the outer bounds.
+Use suprema and infima over each corresponding approach region, followed by the appropriate outer infimum or supremum.
 
 [Chinese original](./dep.limsup-function-bound.md)

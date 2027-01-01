@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=def.proper-scheme-morphism)　·　[Chinese page (authoritative)](./def.proper-scheme-morphism.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement draft · notes reviewed · name derived
 
 layer 21 · definition · cluster Adic Spaces (`analytic.adic`) · Analytic Spaces / Abstract Algebra
 

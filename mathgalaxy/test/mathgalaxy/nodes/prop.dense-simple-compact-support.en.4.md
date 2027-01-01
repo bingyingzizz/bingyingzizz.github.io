@@ -4,11 +4,11 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.lp46-scope-05](../proofs/dep.lp46-scope-05.en.md) · definition (draft)
+- [dep.lp46-scope-05](../proofs/dep.lp46-scope-05.en.md) · definition (reviewed)
 
-- [dep.lp46-scope-06](../proofs/dep.lp46-scope-06.en.md) · definition (draft)
+- [dep.lp46-scope-06](../proofs/dep.lp46-scope-06.en.md) · definition (reviewed)
 
-- [dep.lp46-28](../proofs/dep.lp46-28.en.md) · definition (draft)
+- [dep.lp46-28](../proofs/dep.lp46-28.en.md) · definition (reviewed)
 
 - [imp.dense-simple-compact-support](../proofs/imp.dense-simple-compact-support.en.md) · implication (reviewed)
 

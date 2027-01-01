@@ -1,4 +1,4 @@
-# dep.metric-space-average-operator · definition · draft translation
+# dep.metric-space-average-operator · definition · reviewed translation
 
 def.metric-space used by def.average-operator
 

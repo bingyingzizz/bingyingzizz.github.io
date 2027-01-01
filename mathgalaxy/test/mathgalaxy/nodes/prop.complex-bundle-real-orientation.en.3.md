@@ -2,6 +2,6 @@
 English entry · root `../`
 [in graph](../#n=prop.complex-bundle-real-orientation)　·　[Chinese page (authoritative)](./prop.complex-bundle-real-orientation.md)
 
-canonical complex orientation.
+space has its canonical complex orientation.
 
 > continued in nodes/prop.complex-bundle-real-orientation.en.4.md

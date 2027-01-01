@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.stalk-of-sheafification)　·　[Chinese page (authoritative)](./prop.stalk-of-sheafification.md)
 
-- [dep.s59-stalk-stalk-of-sheafification](../proofs/dep.s59-stalk-stalk-of-sheafification.en.md) · definition (draft)
+- [dep.s59-stalk-stalk-of-sheafification](../proofs/dep.s59-stalk-stalk-of-sheafification.en.md) · definition (reviewed)
 
 - [imp.stalk-of-sheafification](../proofs/imp.stalk-of-sheafification.en.md) · implication (draft)
 

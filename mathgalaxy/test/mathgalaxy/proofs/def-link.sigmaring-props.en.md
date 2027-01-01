@@ -1,4 +1,4 @@
-# def-link.sigmaring-props · definition · draft translation
+# def-link.sigmaring-props · definition · reviewed translation
 
 def.sigma-ring used by prop.set-class-properties
 

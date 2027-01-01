@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 S 是紧 Hausdorff 空间， x∈ S 。记 mathcal Bx 为所有包含 x 的闭开子集组成的族。则 x 的连通分量等于一切包含 x 的闭开集之交： C(x)=⋂K∈mathcal BxK. · English: components are intersections of clopen neighbourhoods">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.component-clopen.html">
 <link rel="alternate" type="text/markdown" href="prop.component-clopen.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.component-clopen.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="prop.component-clopen.en.html">
 <link rel="alternate" hreflang="zh-CN" href="prop.component-clopen.html">
 <link rel="alternate" hreflang="x-default" href="prop.component-clopen.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.component-clopen.html#concept","name":"连通分量是闭开邻域之交","alternateName":"components are intersections of clopen neighbourhoods","description":"设 S 是紧 Hausdorff 空间， x∈ S 。记 mathcal Bx 为所有包含 x 的闭开子集组成的族。则 x 的连通分量等于一切包含 x 的闭开集之交： C(x)=⋂K∈mathcal BxK.","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.component-clopen.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"范畴论, 连通分量, 闭开集"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"拓扑学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology"},{"@type":"ListItem","position":3,"name":"Stone 与 Stonean","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topo.stone.html"},{"@type":"ListItem","position":4,"name":"连通分量是闭开邻域之交","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.component-clopen.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#D9649F">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.component-clopen.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology">拓扑学</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topo.stone.html">Stone 与 Stonean</a><span class="sep">›</span><span aria-current="page">连通分量是闭开邻域之交</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.component-clopen.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>连通分量是闭开邻域之交<span class="en" lang="en">components are intersections of clopen neighbourhoods</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=prop.component-clopen">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="prop.component-clopen.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">紧 Hausdorff 空间中连通分量 = 闭开邻域之交</p>
     <ul class="facts"><li>命题</li><li>依赖深度 layer 11</li><li>拓扑学</li><li>Stone 与 Stonean</li></ul>
@@ -75,7 +83,7 @@
   <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.td-reflective.html">完全不连通空间是反射子范畴</a> <span class="plus">+</span> <a href="def.stone-space.html">Stone 空间</a> <span class="plus">+</span> <a href="prop.compact-basic-operations.html">紧性的基本操作</a> <span class="plus">+</span> <a href="prop.quotient-continuity.html">商拓扑的开集与映射判据</a> <span class="arrow">⟹</span> <a href="prop.stone-reflective.html">Stone 空间是紧 Hausdorff 空间的反射子范畴</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.stone-reflective.html" title="证明页（独立网页）">证明页 ↗</a></div>
   <div class="edge-title">证明连通分量商仍是紧 Hausdorff 空间，再限制反射</div>
 <div data-conclusion="prop.stone-reflective"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.stone-space" href="def.stone-space.html" title="Stone 空间">Stone 空间</a>构成的<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>是 <a class="pn-xlink" data-xlink="def.chaus" href="def.chaus.html" title="紧 Hausdorff 空间范畴"><span class="mx">$\mathbf{CHaus}$</span></a> 的<a class="pn-xlink" data-xlink="def.reflective-subcategory" href="def.reflective-subcategory.html" title="反射子范畴">反射子范畴</a>。反射把<a class="pn-xlink" data-xlink="def.chaus" href="def.chaus.html" title="紧 Hausdorff 空间范畴">紧 Hausdorff 空间</a> <span class="mx">$S$</span> 送到它的<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通分量</a>商 <span class="mx">$\pi_0(S)$</span>，这个<a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商空间</a>仍紧且 Hausdorff。</p></div></div>
-  <div class="proof"><p>对<a class="pn-xlink" data-xlink="def.chaus" href="def.chaus.html" title="紧 Hausdorff 空间范畴">紧 Hausdorff 空间</a> <span class="mx">$S$</span> 取<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通分量</a>商 <span class="mx">$q:S\to\pi_0(S)$</span>。由 <a class="pn-xlink" data-xlink="prop.td-reflective" href="prop.td-reflective.html" title="完全不连通空间是反射子范畴">完全不连通空间是反射子范畴</a>，<span class="mx">$\pi_0(S)$</span> <a class="pn-xlink" data-xlink="def.totally-disconnected" href="def.totally-disconnected.html" title="完全不连通空间">完全不连通</a>。</p><p><strong>限制保持紧性。</strong> <span class="mx">$\pi_0(S)$</span> 是 <span class="mx">$S$</span> 的连续像，由 <a class="pn-xlink" data-xlink="prop.compact-basic-operations" href="prop.compact-basic-operations.html" title="紧性的基本操作">紧性的基本操作</a> 知它紧。</p><p><strong>限制保持 <a class="pn-xlink" data-xlink="def.hausdorff" href="def.hausdorff.html" title="Hausdorff 空间">Hausdorff</a> 性。</strong> 给定不同分量，选代表点 <span class="mx">$x,y$</span>。由 <a class="pn-xlink" data-xlink="prop.component-clopen" href="prop.component-clopen.html" title="连通分量是闭开邻域之交">连通分量是闭开邻域之交</a>，<span class="mx">$y$</span> 不在含 <span class="mx">$x$</span> 的所有<a class="pn-xlink" data-xlink="def.clopen" href="def.clopen.html" title="闭开集">闭开集</a>的交中，故有闭开集 <span class="mx">$U$</span> 含 <span class="mx">$x$</span> 而不含 <span class="mx">$y$</span>。每个分量连通，完全落在 <span class="mx">$U$</span> 或其补集中，所以 <span class="mx">$U$</span> 与 <span class="mx">$S\setminus U$</span> 都饱和。由 <a class="pn-xlink" data-xlink="prop.quotient-continuity" href="prop.quotient-continuity.html" title="商拓扑的开集与映射判据">商拓扑的开集与映射判据</a>，它们的像是商空间中互补的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>，分别含这两个分量。这证明商空间 Hausdorff，因而是 <a class="pn-xlink" data-xlink="def.stone-space" href="def.stone-space.html" title="Stone 空间">Stone 空间</a>。</p><p><strong>泛性质随之限制。</strong> 设 <span class="mx">$T$</span> 是 Stone 空间。<span class="mx">$T$</span> 完全不连通，由 <a class="pn-xlink" data-xlink="prop.td-reflective" href="prop.td-reflective.html" title="完全不连通空间是反射子范畴">完全不连通空间是反射子范畴</a>，每个<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a> <span class="mx">$S\to T$</span> 都唯一经 <span class="mx">$q$</span> 分解为连续映射 <span class="mx">$\pi_0(S)\to T$</span>。上两步已证 <span class="mx">$\pi_0(S)$</span> 是 Stone 空间，而 <span class="mx">$\mathbf{CHaus}$</span> 与 Stone 空间<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>都保留全部连续映射，所以这一分解就在 Stone 空间范畴中进行。因此 <span class="mx">$\pi_0$</span> 限制后给出含入<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>的<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">左伴随</a>。</p></div>
+  <div class="proof"><p>对<a class="pn-xlink" data-xlink="def.chaus" href="def.chaus.html" title="紧 Hausdorff 空间范畴">紧 Hausdorff 空间</a> <span class="mx">$S$</span> 取<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通分量</a>商 <span class="mx">$q:S\to\pi_0(S)$</span>。由 <a class="pn-xlink" data-xlink="prop.td-reflective" href="prop.td-reflective.html" title="完全不连通空间是反射子范畴">完全不连通空间是反射子范畴</a>，<span class="mx">$\pi_0(S)$</span> <a class="pn-xlink" data-xlink="def.totally-disconnected" href="def.totally-disconnected.html" title="完全不连通空间">完全不连通</a>。</p><p><strong>限制保持紧性。</strong> <span class="mx">$\pi_0(S)$</span> 是 <span class="mx">$S$</span> 的连续像，由 <a class="pn-xlink" data-xlink="prop.compact-basic-operations" href="prop.compact-basic-operations.html" title="紧性的基本操作">紧性的基本操作</a> 知它紧。</p><p><strong>限制保持 <a class="pn-xlink" data-xlink="def.hausdorff" href="def.hausdorff.html" title="Hausdorff 空间">Hausdorff</a> 性。</strong> 给定不同分量，选代表点 <span class="mx">$x,y$</span>。由 <a class="pn-xlink" data-xlink="prop.component-clopen" href="prop.component-clopen.html" title="连通分量是闭开邻域之交">连通分量是闭开邻域之交</a>，<span class="mx">$y$</span> 不在含 <span class="mx">$x$</span> 的所有<a class="pn-xlink" data-xlink="def.clopen" href="def.clopen.html" title="闭开集">闭开集</a>的交中，故有闭开集 <span class="mx">$U$</span> 含 <span class="mx">$x$</span> 而不含 <span class="mx">$y$</span>。每个分量连通，完全落在 <span class="mx">$U$</span> 或其补集中，所以 <span class="mx">$U$</span> 与 <span class="mx">$S\setminus U$</span> 都饱和。由 <a class="pn-xlink" data-xlink="prop.quotient-continuity" href="prop.quotient-continuity.html" title="商拓扑的开集与映射判据">商拓扑的开集与映射判据</a>，它们的像是商空间中互补的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>，分别含这两个分量。这证明商空间 Hausdorff，因而是 <a class="pn-xlink" data-xlink="def.stone-space" href="def.stone-space.html" title="Stone 空间">Stone 空间</a>。</p><p><strong>泛性质随之限制。</strong> 设 <span class="mx">$T$</span> 是 Stone 空间。<span class="mx">$T$</span> 完全不连通，由 <a class="pn-xlink" data-xlink="prop.td-reflective" href="prop.td-reflective.html" title="完全不连通空间是反射子范畴">完全不连通空间是反射子范畴</a>，每个<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a> <span class="mx">$S\to T$</span> 都唯一经 <span class="mx">$q$</span> 分解为连续映射 <span class="mx">$\pi_0(S)\to T$</span>。上两步已证 <span class="mx">$\pi_0(S)$</span> 是 Stone 空间，而 Stone 空间<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>是 <span class="mx">$\mathbf{CHaus}$</span> 的满子范畴，所以分解中的态射 <span class="mx">$\pi_0(S)\to T$</span> 是 Stone 空间范畴的态射；原映射 <span class="mx">$S\to T$</span> 及商映射 <span class="mx">$q$</span> 是 <span class="mx">$\mathbf{CHaus}$</span> 中的态射。因此 <span class="mx">$\pi_0$</span> 限制后给出含入<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>的<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">左伴随</a>。</p></div>
   
 </li>
 <li class="edge" data-kind="implication" id="e-imp.stone-profinite">
@@ -126,14 +134,14 @@
       <a href="../browse/topo.stone.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="prop.component-clopen.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="prop.component-clopen.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>prop.component-clopen</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

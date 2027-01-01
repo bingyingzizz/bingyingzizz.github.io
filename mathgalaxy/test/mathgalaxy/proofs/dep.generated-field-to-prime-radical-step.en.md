@@ -1,4 +1,4 @@
-# dep.generated-field-to-prime-radical-step · definition · draft translation
+# dep.generated-field-to-prime-radical-step · definition · reviewed translation
 
 def.generated-field used by lem.prime-radical-step
 

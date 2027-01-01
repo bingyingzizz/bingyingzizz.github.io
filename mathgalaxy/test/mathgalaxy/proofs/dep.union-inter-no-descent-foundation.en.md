@@ -1,4 +1,4 @@
-# dep.union-inter-no-descent-foundation · definition · draft translation
+# dep.union-inter-no-descent-foundation · definition · reviewed translation
 
 def.union-inter used by prop.no-descent-foundation
 

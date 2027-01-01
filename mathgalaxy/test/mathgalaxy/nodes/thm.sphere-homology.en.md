@@ -2,12 +2,11 @@
 English entry · root `../`
 [in graph](../#n=thm.sphere-homology)　·　[Chinese page (authoritative)](./thm.sphere-homology.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement draft · notes reviewed · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 31 · theorem · cluster Homology Groups (`topology.homology`) · Topology
 
-## Statement · **draft**
+## Statement · **reviewed**
 For $n \ge 1$ the integral singular homology of the sphere is:
 
 $$H_{0}(S^{n}) = \mathbb{Z},\qquad H_{n}(S^{n}) = \mathbb{Z},$$

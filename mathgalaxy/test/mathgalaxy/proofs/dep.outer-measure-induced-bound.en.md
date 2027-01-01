@@ -1,4 +1,4 @@
-# dep.outer-measure-induced-bound · definition · draft translation
+# dep.outer-measure-induced-bound · definition · reviewed translation
 
 def.bound used by prop.outer-measure-induced
 

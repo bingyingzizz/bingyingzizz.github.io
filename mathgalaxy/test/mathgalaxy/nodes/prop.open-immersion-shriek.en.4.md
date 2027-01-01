@@ -4,9 +4,9 @@ English entry · root `../`
 
 - [dep.adic75-separated-scheme-morphism-to-open-immersion-shriek](../proofs/dep.adic75-separated-scheme-morphism-to-open-immersion-shriek.en.md) · definition (draft)
 
-- [dep.q19-finite-type-to-open-immersion-shriek](../proofs/dep.q19-finite-type-to-open-immersion-shriek.en.md) · definition (draft)
+- [dep.q19-finite-type-to-open-immersion-shriek](../proofs/dep.q19-finite-type-to-open-immersion-shriek.en.md) · definition (reviewed)
 
-- [imp.adic-comparison-left-adjoint](../proofs/imp.adic-comparison-left-adjoint.en.md) · implication (draft)
+- [imp.adic-comparison-left-adjoint](../proofs/imp.adic-comparison-left-adjoint.en.md) · implication (stale)
 
 - [dep.adjoint-open-immersion-shriek](../proofs/dep.adjoint-open-immersion-shriek.en.md) · definition (draft)
 

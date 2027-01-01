@@ -1,7 +1,7 @@
-# dep.countable-to-monotone-jumps · definition · draft translation
+# dep.countable-to-monotone-jumps · definition · reviewed translation
 
 def.countable used by prop.monotone-jumps
 
-Choosing a distinct rational number in each jump interval lets us index the discontinuities by a subset of the rationals.
+Each jump interval admits a distinct rational number, allowing the discontinuity points to be indexed by a subset of the rationals.
 
 [Chinese original](./dep.countable-to-monotone-jumps.md)

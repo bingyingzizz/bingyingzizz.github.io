@@ -1,4 +1,4 @@
-# def-link.thm.differentiate-under-integral-integral-complex · definition · draft translation
+# def-link.thm.differentiate-under-integral-integral-complex · definition · reviewed translation
 
 def.integral-complex used by thm.differentiate-under-integral
 

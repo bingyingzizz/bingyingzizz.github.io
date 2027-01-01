@@ -1,4 +1,4 @@
-# dep.mono-to-enough-projectives · definition · draft translation
+# dep.mono-to-enough-projectives · definition · reviewed translation
 
 def.mono used by def.enough-projectives
 

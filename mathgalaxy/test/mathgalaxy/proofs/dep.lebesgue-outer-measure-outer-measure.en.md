@@ -1,4 +1,4 @@
-# dep.lebesgue-outer-measure-outer-measure · definition · draft translation
+# dep.lebesgue-outer-measure-outer-measure · definition · reviewed translation
 
 def.outer-measure used by def.lebesgue-outer-measure
 

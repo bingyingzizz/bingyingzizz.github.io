@@ -11,6 +11,6 @@ For a unital ring $R$, the ring of natural endomorphisms of the identity functor
 
 ## Incoming relations and proofs
 
-- [dep.21-21](../proofs/dep.21-21.en.md) · definition (draft)
+- [dep.21-21](../proofs/dep.21-21.en.md) · definition (reviewed)
 
 > continued in nodes/prop.module-category-center.en.2.md

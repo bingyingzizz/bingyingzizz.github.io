@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [dep.cond69-topo-ab-group-to-lc-ab-preabelian](../proofs/dep.cond69-topo-ab-group-to-lc-ab-preabelian.en.md) · definition (draft)
 
-- [imp.lc-ab-preabelian](../proofs/imp.lc-ab-preabelian.en.md) · implication (draft)
+- [imp.lc-ab-preabelian](../proofs/imp.lc-ab-preabelian.en.md) · implication (reviewed)
 
 - [def-dep.lcab-abeliancat](../proofs/def-dep.lcab-abeliancat.en.md) · definition (reviewed)
 

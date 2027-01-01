@@ -1,4 +1,4 @@
-# def-link.polynomial-ring-over-ring-primitive-poly-fraction-field · definition · draft translation
+# def-link.polynomial-ring-over-ring-primitive-poly-fraction-field · definition · reviewed translation
 
 def.polynomial-ring-over-ring used by prop.primitive-poly-fraction-field
 

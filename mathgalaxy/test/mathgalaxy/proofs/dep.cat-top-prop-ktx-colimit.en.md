@@ -1,4 +1,4 @@
-# dep.cat-top-prop-ktx-colimit · definition · draft translation
+# dep.cat-top-prop-ktx-colimit · definition · reviewed translation
 
 def.category-of-topological-spaces used by prop.ktx-colimit
 

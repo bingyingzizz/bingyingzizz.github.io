@@ -6,7 +6,7 @@ When applied to families of holomorphic functions, Cauchy's estimates use a unif
 
 ## Incoming relations and proofs
 
-- [dep.equicontinuous-to-arzela-ascoli](../proofs/dep.equicontinuous-to-arzela-ascoli.en.md) · definition (draft)
+- [dep.equicontinuous-to-arzela-ascoli](../proofs/dep.equicontinuous-to-arzela-ascoli.en.md) · definition (reviewed)
 
 - [dep.relatively-compact-to-arzela-ascoli](../proofs/dep.relatively-compact-to-arzela-ascoli.en.md) · definition (draft)
 

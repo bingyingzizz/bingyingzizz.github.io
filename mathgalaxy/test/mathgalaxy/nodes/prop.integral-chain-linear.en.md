@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.integral-chain-linear)　·　[Chinese page (authoritative)](./prop.integral-chain-linear.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement draft · notes reviewed · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 38 · proposition · cluster Differential Forms, Integration and de Rham Cohomology (`diffgeom.form`) · Differential Geometry
 names: `Linearity on Chains` (short) · `Linearity of the Integral on Chains` (full)

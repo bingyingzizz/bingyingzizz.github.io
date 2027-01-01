@@ -7,7 +7,7 @@ Continuous functions satisfying this decay condition are often denoted collectiv
 
 ## Incoming relations and proofs
 
-- [def-link.prop.moderate-decrease-integrable-improper-integral](../proofs/def-link.prop.moderate-decrease-integrable-improper-integral.en.md) · definition (draft)
+- [def-link.prop.moderate-decrease-integrable-improper-integral](../proofs/def-link.prop.moderate-decrease-integrable-improper-integral.en.md) · definition (reviewed)
 
 - [def-link.prop.moderate-decrease-integrable-continuous-map](../proofs/def-link.prop.moderate-decrease-integrable-continuous-map.en.md) · definition (draft)
 

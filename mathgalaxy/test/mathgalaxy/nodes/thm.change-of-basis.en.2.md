@@ -8,7 +8,7 @@ $$[T]_{\mathcal{B}'} = P^{-1}\,[T]_{\mathcal{B}}\,P$$
 
 Two square matrices of the same order over $K$ are similar if and only if they represent the same operator with respect to two bases. Similarity is an equivalence relation.
 
-## Notes · **draft**
+## Notes · **reviewed**
 The canonical form under matrix equivalence is determined by rank; see `prop.matrix-equivalence-rank`.
 
 ## Incoming relations and proofs

@@ -1,4 +1,4 @@
-# dep.ordinal-to-ordinal-elements · definition · draft translation
+# dep.ordinal-to-ordinal-elements · definition · reviewed translation
 
 def.ordinal used by lem.ordinal-elements
 

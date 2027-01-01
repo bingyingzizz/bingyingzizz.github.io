@@ -6,7 +6,7 @@ $$s\big|_{U} = \sum_{j=1}^{k} s^{j}\,e_{j},\qquad s^{j} \in C^{\infty}(U,\mathbb
 
 A family of smooth sections forming a basis at every point of the base is a **global frame**.
 
-## Notes · **draft**
+## Notes · **reviewed**
 **Three main examples:** $\Gamma(TM) = \mathfrak{X}(M)$ (vector fields); $\Gamma(T^{\ast}M) = \Omega^{1}(M)$ ($1$-forms);
 
 when $E = M \times \mathbb{R}$, $\Gamma(E) = C^{\infty}(M)$ (functions).

@@ -1,4 +1,4 @@
-# dep.cg28-topology-to-sequential-space · definition · draft translation
+# dep.cg28-topology-to-sequential-space · definition · reviewed translation
 
 def.topology used by def.sequential-space
 

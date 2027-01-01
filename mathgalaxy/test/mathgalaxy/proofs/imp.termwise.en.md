@@ -1,4 +1,4 @@
-# imp.termwise · implication · draft translation
+# imp.termwise · implication · reviewed translation
 
 prop.nonnegative-integral-linearity + thm.mct + prop.measurable-closure ⇒ thm.termwise-integration
 

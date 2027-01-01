@@ -1,4 +1,4 @@
-# dep.lp46-14 · definition · draft translation
+# dep.lp46-14 · definition · reviewed translation
 
 def.sigma-finite-measure used by ex.l1-dual-semifinite
 

@@ -1,4 +1,4 @@
-# dep.s59-product-universal-colimit · definition · draft translation
+# dep.s59-product-universal-colimit · definition · reviewed translation
 
 def.product used by def.disjoint-coproduct
 

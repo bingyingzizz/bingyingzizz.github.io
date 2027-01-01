@@ -1,4 +1,4 @@
-# dep.ss-dsum · definition · draft translation
+# dep.ss-dsum · definition · reviewed translation
 
 def.direct-sum-representation used by def.semisimple-representation
 

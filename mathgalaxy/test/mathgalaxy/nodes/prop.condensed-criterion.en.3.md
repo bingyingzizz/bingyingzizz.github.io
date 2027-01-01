@@ -7,7 +7,7 @@ Both conditions are needed. The constant presheaf with two elements satisfies de
 
 ## Incoming relations and proofs
 
-- [imp.condensed-criterion](../proofs/imp.condensed-criterion.en.md) · implication (draft)
+- [imp.condensed-criterion](../proofs/imp.condensed-criterion.en.md) · implication (reviewed)
 
 - [def-dep.pretopos-condensed-criterion](../proofs/def-dep.pretopos-condensed-criterion.en.md) · definition (reviewed)
 

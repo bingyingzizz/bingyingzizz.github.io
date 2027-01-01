@@ -2,8 +2,8 @@
 English entry · root `../`
 [in graph](../#n=prop.net-tail-filter-convergence)　·　[Chinese page (authoritative)](./prop.net-tail-filter-convergence.md)
 
-## Notes · **draft**
-Different nets can have the same tail filter. The relation between ultrafilters and universal nets is described separately in `prop.net-universal-ultrafilter`.
+## Notes · **reviewed**
+Distinct nets may induce the same tail filter. For the separate correspondence between ultrafilters and universal nets, see `prop.net-universal-ultrafilter`.
 
 ## Incoming relations and proofs
 

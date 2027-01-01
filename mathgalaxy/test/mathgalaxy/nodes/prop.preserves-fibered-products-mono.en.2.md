@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.preserves-fibered-products-mono)　·　[Chinese page (authoritative)](./prop.preserves-fibered-products-mono.md)
 
-- [dep.preserves-limit-to-preserves-fibered-products-mono](../proofs/dep.preserves-limit-to-preserves-fibered-products-mono.en.md) · definition (draft)
+- [dep.preserves-limit-to-preserves-fibered-products-mono](../proofs/dep.preserves-limit-to-preserves-fibered-products-mono.en.md) · definition (reviewed)
 
 - [imp.preserves-fibered-products-mono](../proofs/imp.preserves-fibered-products-mono.en.md) · implication (reviewed)
 

@@ -2,10 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.discrete-condensed-set)　·　[Chinese page (authoritative)](./def.discrete-condensed-set.md)
 
-- [dep.condensed-set-in-discrete-condensed-set](../proofs/dep.condensed-set-in-discrete-condensed-set.en.md) · definition (draft)
+## Notes · **reviewed**
+Evaluating at the one-point space gives $E\cong X(*)$, so $E$ is determined by $X$ up to bijection. For equivalent characterizations see `prop.discrete-iff-constant`.
 
-- [dep.condensation-in-discrete-condensed-set](../proofs/dep.condensation-in-discrete-condensed-set.en.md) · definition (draft)
+A discrete underlying space does not imply that the condensed set is discrete. For example, $\underline{\mathbb R}/\underline{\mathbb R^{\mathrm{disc}}}$ has only one section over the one-point space but has nonzero sections over the space of a convergent sequence; see `prop.condab-quotient-r-disc`.
 
+## Incoming relations and proofs
 
-Cite: `def.discrete-condensed-set` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/def.discrete-condensed-set.en.4.md

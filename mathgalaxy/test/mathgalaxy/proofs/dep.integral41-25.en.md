@@ -1,4 +1,4 @@
-# dep.integral41-25 · definition · draft translation
+# dep.integral41-25 · definition · reviewed translation
 
 def.sigma-algebra used by def.lplus
 

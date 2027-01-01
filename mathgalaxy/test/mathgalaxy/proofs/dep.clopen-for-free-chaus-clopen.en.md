@@ -1,4 +1,4 @@
-# dep.clopen-for-free-chaus-clopen · definition · draft translation
+# dep.clopen-for-free-chaus-clopen · definition · reviewed translation
 
 def.clopen used by prop.free-chaus-clopen
 

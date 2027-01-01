@@ -1,4 +1,4 @@
-# def-link.galois-group-radical-tower-solvability · definition · draft translation
+# def-link.galois-group-radical-tower-solvability · definition · reviewed translation
 
 def.galois-group used by thm.radical-tower-solvability
 

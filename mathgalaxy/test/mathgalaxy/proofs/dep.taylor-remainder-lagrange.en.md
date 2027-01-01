@@ -1,4 +1,4 @@
-# dep.taylor-remainder-lagrange · definition · draft translation
+# dep.taylor-remainder-lagrange · definition · reviewed translation
 
 def.taylor-series-remainder used by thm.taylor
 

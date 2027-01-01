@@ -4,11 +4,11 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [def-link.subset-to-de-morgan-sets](../proofs/def-link.subset-to-de-morgan-sets.en.md) · definition (draft)
+- [def-link.subset-to-de-morgan-sets](../proofs/def-link.subset-to-de-morgan-sets.en.md) · definition (reviewed)
 
-- [def-link.union-inter-to-de-morgan-sets](../proofs/def-link.union-inter-to-de-morgan-sets.en.md) · definition (draft)
+- [def-link.union-inter-to-de-morgan-sets](../proofs/def-link.union-inter-to-de-morgan-sets.en.md) · definition (reviewed)
 
-- [def-link.diff-complement-to-de-morgan-sets](../proofs/def-link.diff-complement-to-de-morgan-sets.en.md) · definition (draft)
+- [def-link.diff-complement-to-de-morgan-sets](../proofs/def-link.diff-complement-to-de-morgan-sets.en.md) · definition (reviewed)
 
 - [imp.de-morgan-sets](../proofs/imp.de-morgan-sets.en.md) · implication (draft)
 

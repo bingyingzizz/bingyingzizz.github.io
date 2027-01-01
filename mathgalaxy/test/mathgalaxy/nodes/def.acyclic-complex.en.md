@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=def.acyclic-complex)　·　[Chinese page (authoritative)](./def.acyclic-complex.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement draft · notes reviewed · name derived
 
 layer 22 · definition · cluster Complexes and Distinguished Triangles (`hom.complex`) · Homological Algebra
 

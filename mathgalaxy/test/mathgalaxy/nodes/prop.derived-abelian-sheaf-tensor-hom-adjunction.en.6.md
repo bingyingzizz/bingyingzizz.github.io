@@ -4,8 +4,8 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.q1516.derived-sheaf-tensor.prop.derived-abelian-sheaf-tensor-hom-adjunction](../proofs/dep.q1516.derived-sheaf-tensor.prop.derived-abelian-sheaf-tensor-hom-adjunction.en.md) · definition (draft)
+- [dep.q1516.derived-sheaf-tensor.prop.derived-abelian-sheaf-tensor-hom-adjunction](../proofs/dep.q1516.derived-sheaf-tensor.prop.derived-abelian-sheaf-tensor-hom-adjunction.en.md) · definition (reviewed)
 
-- [dep.q1516.derived-internal-hom.prop.derived-abelian-sheaf-tensor-hom-adjunction](../proofs/dep.q1516.derived-internal-hom.prop.derived-abelian-sheaf-tensor-hom-adjunction.en.md) · definition (draft)
+- [dep.q1516.derived-internal-hom.prop.derived-abelian-sheaf-tensor-hom-adjunction](../proofs/dep.q1516.derived-internal-hom.prop.derived-abelian-sheaf-tensor-hom-adjunction.en.md) · definition (reviewed)
 
 > continued in nodes/prop.derived-abelian-sheaf-tensor-hom-adjunction.en.7.md

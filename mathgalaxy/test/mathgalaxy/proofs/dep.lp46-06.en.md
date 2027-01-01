@@ -1,4 +1,4 @@
-# dep.lp46-06 · definition · draft translation
+# dep.lp46-06 · definition · reviewed translation
 
 def.quasi-norm used by prop.lp-p-triangle
 

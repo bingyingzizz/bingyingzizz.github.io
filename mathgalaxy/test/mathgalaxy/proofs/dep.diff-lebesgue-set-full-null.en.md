@@ -1,4 +1,4 @@
-# dep.diff-lebesgue-set-full-null · definition · draft translation
+# dep.diff-lebesgue-set-full-null · definition · reviewed translation
 
 def.null-set used by thm.lebesgue-set-full
 

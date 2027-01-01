@@ -1,4 +1,4 @@
-# dep.r104-ring-hom-for-prime-preimage · definition · draft translation
+# dep.r104-ring-hom-for-prime-preimage · definition · reviewed translation
 
 def.ring-hom used by prop.prime-preimage
 

@@ -2,12 +2,8 @@
 English entry · root `../`
 [in graph](../#n=thm.integral-rational)　·　[Chinese page (authoritative)](./thm.integral-rational.md)
 
-The roots of $x^4 + 1$ are $e^{i\pi/4}, e^{3i\pi/4}$ in the upper half-plane and their conjugates.
+so the integral $= 2\pi i \cdot \left( -\dfrac{\sqrt{2}}{4} i \right) = \dfrac{\pi\sqrt{2}}{2} = \dfrac{\pi}{\sqrt{2}}$. $\checkmark$
 
-For $R = 1/(z^4+1)$, writing $R = p/q$ with $q$ having a simple zero at $a$, the simple-pole residue formula gives $\operatorname{Res}(R, a) = 1/(4a^3) = -a/4$ since $a^4 = -1$.
-
-Adding the two residues gives
-
-$$\sum \operatorname{Res} = -\frac{1}{4}\left( e^{i\pi/4} + e^{3i\pi/4} \right) = -\frac{1}{4}\cdot\frac{\sqrt{2}}{2}\cdot 2i = -\frac{\sqrt{2}}{4}\, i,$$
+The hypothesis $\deg Q \ge \deg P + 2$ matters. When the denominator degree exceeds the numerator degree by just one, $\int R$ diverges as an ordinary improper integral. In the absence of real poles the symmetric **principal value** exists, but the large semicircle contribution no longer tends to zero and the formula changes.
 
 > continued in nodes/thm.integral-rational.en.6.md

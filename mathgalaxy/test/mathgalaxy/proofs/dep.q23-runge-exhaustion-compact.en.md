@@ -1,7 +1,7 @@
-# dep.q23-runge-exhaustion-compact · definition · draft translation
+# dep.q23-runge-exhaustion-compact · definition · reviewed translation
 
 def.compact used by prop.planar-runge-exhaustion
 
-Construct an increasing exhaustion by compact sets.
+Build an increasing exhaustion consisting of compact sets.
 
 [Chinese original](./dep.q23-runge-exhaustion-compact.md)

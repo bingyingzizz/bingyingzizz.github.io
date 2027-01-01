@@ -1,4 +1,4 @@
-# dep.homeomorphism-schoenflies · definition · draft translation
+# dep.homeomorphism-schoenflies · definition · reviewed translation
 
 def.homeomorphism used by thm.jordan-schoenflies
 

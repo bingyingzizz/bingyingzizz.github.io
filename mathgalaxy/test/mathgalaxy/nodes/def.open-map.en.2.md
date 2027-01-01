@@ -8,7 +8,7 @@ For bijections that are continuous, see `prop.homeomorphism-criteria`. For holom
 
 ## Incoming relations and proofs
 
-- [dep.topology-open-map](../proofs/dep.topology-open-map.en.md) · definition (draft)
+- [dep.topology-open-map](../proofs/dep.topology-open-map.en.md) · definition (reviewed)
 
 - [dep.image-open-map](../proofs/dep.image-open-map.en.md) · definition (draft)
 

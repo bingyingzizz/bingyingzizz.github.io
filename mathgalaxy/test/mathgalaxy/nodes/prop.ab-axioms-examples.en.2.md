@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.ab-axioms-examples)　·　[Chinese page (authoritative)](./prop.ab-axioms-examples.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 - $\mathbf{Ab}$: AB6 and AB4*.
 - $\mathbf{AbTop}$: preabelian but not abelian.
 - $\mathbf{AbCHaus}$: by Pontryagin duality it is antiequivalent to $\mathbf{Ab}$, hence is abelian and satisfies AB6* and AB4.

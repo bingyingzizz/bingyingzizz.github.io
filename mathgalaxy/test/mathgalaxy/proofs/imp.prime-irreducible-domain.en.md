@@ -1,4 +1,4 @@
-# imp.prime-irreducible-domain · implication · draft translation
+# imp.prime-irreducible-domain · implication · reviewed translation
 
 def.irreducible-element + prop.domain-cancellation + def.prime-element ⇒ prop.prime-irreducible-domain
 

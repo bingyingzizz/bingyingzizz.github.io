@@ -1,8 +1,8 @@
 # 外代数　`def.exterior-algebra`　·　续页（第 3 页）
 [在星图里打开](../#n=def.exterior-algebra)　·　第 1 页 [nodes/def.exterior-algebra.md](./def.exterior-algebra.md)　·　上一页 [nodes/def.exterior-algebra.2.md](./def.exterior-algebra.2.md)
 
-## 为什么成立（入边，证明在 proofs/）（续）
-- [`def.module-constructions`](../nodes/def.module-constructions.md) 模的直积、直和与标量限制：用到了定义 模的直积、直和与标量限制　[proofs/dep.ml-exterior-sum.md](../proofs/dep.ml-exterior-sum.md)
-- [`def.exterior-power`](../nodes/def.exterior-power.md) 外幂：用到了定义 外幂　[proofs/dep.exterior-power-for-exterior-algebra.md](../proofs/dep.exterior-power-for-exterior-algebra.md)
+## English abstract · reviewed by dot-internal-astra/en_d_author-historical-independent-V9-B1 (2026-12-30) · Chinese is authoritative（续）
+The **exterior algebra** of a vector space $V$ is $\Lambda^\bullet V=\bigoplus_{k\ge0}\Lambda^k V$. Multiplication of two simple exterior products concatenates their factors in order, while elements of degree zero multiply as scalars. Denote multiplication by $\wedge$.
+The compatibility of concatenation with taking the quotient is explained in `prop.exterior-graded-product`. This agrees with the tensor-algebra quotient model of `def.exterior-algebra-module` over a field; for homogeneous components and the universal p
 
 > 续见 [nodes/def.exterior-algebra.4.md](./def.exterior-algebra.4.md)

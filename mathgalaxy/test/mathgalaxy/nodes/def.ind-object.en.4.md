@@ -8,6 +8,6 @@ For the dual formal limit, see `def.pro-object`.
 
 ## Incoming relations and proofs
 
-- [dep.limit-to-ind-object](../proofs/dep.limit-to-ind-object.en.md) · definition (draft)
+- [dep.limit-to-ind-object](../proofs/dep.limit-to-ind-object.en.md) · definition (reviewed)
 
 > continued in nodes/def.ind-object.en.5.md

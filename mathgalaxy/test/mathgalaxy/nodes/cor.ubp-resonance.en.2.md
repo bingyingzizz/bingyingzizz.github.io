@@ -2,8 +2,6 @@
 English entry · root `../`
 [in graph](../#n=cor.ubp-resonance)　·　[Chinese page (authoritative)](./cor.ubp-resonance.md)
 
-is dense in $E$ and is a $G_\delta$ set; its complement is meager.
-
 ## Notes · **reviewed**
 The resonance set is residual, which does not imply resonance almost everywhere in the measure-theoretic sense. For the unit point mass at the zero vector, $u_n(0)=0$ makes the resonance set null.
 

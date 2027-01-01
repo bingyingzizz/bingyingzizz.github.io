@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.euler-phi)　·　[Chinese page (authoritative)](./def.euler-phi.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 For the product formula, see `prop.euler-phi-product`; for its connection with the unit group associated with a residue class ring, see `prop.zmodn-units`. The degree of a cyclotomic polynomial is also given by this count; see `lem.cyclotomic-factorization`.
 
 ## Incoming relations and proofs

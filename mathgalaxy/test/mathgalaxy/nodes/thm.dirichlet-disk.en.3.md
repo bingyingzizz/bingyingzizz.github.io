@@ -10,8 +10,8 @@ English entry · root `../`
 
 - [dep.poisson-kernel-to-dirichlet-disk](../proofs/dep.poisson-kernel-to-dirichlet-disk.en.md) · definition (draft)
 
-- [dep.number-function-to-dirichlet-disk](../proofs/dep.number-function-to-dirichlet-disk.en.md) · definition (draft)
+- [dep.number-function-to-dirichlet-disk](../proofs/dep.number-function-to-dirichlet-disk.en.md) · definition (reviewed)
 
-- [dep.harmonic-to-dirichlet-disk](../proofs/dep.harmonic-to-dirichlet-disk.en.md) · definition (draft)
+- [dep.harmonic-to-dirichlet-disk](../proofs/dep.harmonic-to-dirichlet-disk.en.md) · definition (reviewed)
 
 > continued in nodes/thm.dirichlet-disk.en.4.md

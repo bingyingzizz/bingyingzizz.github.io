@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.complex-bundle-real-orientation)　·　[Chinese page (authoritative)](./prop.complex-bundle-real-orientation.md)
 
-## Statement · **draft**
-Let $V\to B$ be a complex bundle of positive rank $m$ admitting continuous local complex frames. For any complex basis $(v_1,\ldots,v_m)$ of a fiber, declare
+## Statement · **reviewed**
+Let $V\to B$ be a complex bundle of positive rank $m$ with continuous local complex frames. For an arbitrary complex basis $(v_1,\ldots,v_m)$ of a fiber, stipulate that
 $$(v_1,iv_1,\ldots,v_m,iv_m)$$
-to be a positively oriented basis of the underlying real space. The resulting orientation is independent of the chosen complex basis and varies continuously over the base. Thus the bundle $V_{\mathbb R}$ obtained by regarding each fiber as a real vector space has a 
+is a positively oriented basis of the underlying real vector space. The resulting orientation does not depend on the complex basis chosen and is continuous over the base. Hence the bundle $V_{\mathbb R}$ obtained by viewing each fiber as a real vector 
 
 > continued in nodes/prop.complex-bundle-real-orientation.en.3.md

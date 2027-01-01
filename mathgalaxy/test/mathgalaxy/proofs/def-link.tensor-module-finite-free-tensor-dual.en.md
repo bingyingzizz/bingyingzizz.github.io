@@ -1,4 +1,4 @@
-# def-link.tensor-module-finite-free-tensor-dual · definition · draft translation
+# def-link.tensor-module-finite-free-tensor-dual · definition · reviewed translation
 
 def.tensor-module used by cor.finite-free-tensor-dual
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.fundamental-arithmetic)　·　[Chinese page (authoritative)](./thm.fundamental-arithmetic.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Existence follows by strong induction and uniqueness by `lem.euclid-prime-divisor`. The integer $1$ corresponds to the empty product; for negative integers, first factor out the sign. For the polynomial analogue, see `thm.poly-ufd`.
 
 ## Incoming relations and proofs

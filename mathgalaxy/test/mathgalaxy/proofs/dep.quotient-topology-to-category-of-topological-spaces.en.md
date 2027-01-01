@@ -1,4 +1,4 @@
-# dep.quotient-topology-to-category-of-topological-spaces · definition · draft translation
+# dep.quotient-topology-to-category-of-topological-spaces · definition · reviewed translation
 
 def.quotient-topology used by def.category-of-topological-spaces
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.discrete-adic-rational-open)　·　[Chinese page (authoritative)](./def.discrete-adic-rational-open.md)
 
-## Notes · **draft**
-This defines subsets of the set of valuation points. The topology of `def.adic-spectrum` has these subsets as a basis; see `prop.adic-spectral` for closure under finite intersections and quasi-compactness. Only the discrete topology is used here, so every ideal is open. The definition does not require the numerators and denominator to generate the unit ideal. Nondiscrete models additionally involve continuous valuations, open ideals, and topological localization; the ordinary fraction formula here cannot simply be applied to the
+## Notes · **reviewed**
+This is a definition of subsets of the set of valuation points. The topology of `def.adic-spectrum` takes these subsets as a basis; closure under finite intersections and quasi-compactness are addressed in `prop.adic-spectral`. Here only the discrete topology is used, in which every ideal is open. There is no requirement that the numerators and the denominator generate the unit ideal. Nondiscrete models additionally involve continuous valuations, open ideals, and topological localization, so the ordinary fraction formula of t
 
 > continued in nodes/def.discrete-adic-rational-open.en.4.md

@@ -1,4 +1,4 @@
-# dep.integral41-17 · definition · draft translation
+# dep.integral41-17 · definition · reviewed translation
 
 def.measure used by prop.L1-support-sigma-finite
 

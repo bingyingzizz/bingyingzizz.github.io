@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=lem.countable-closed-cover)　·　[Chinese page (authoritative)](./lem.countable-closed-cover.md)
 
-## Statement · **reviewed**
-Let $X$ be a Baire space, $F_n \subseteq X$ closed, and $X = \bigcup_n F_n$. Then $\bigcup_n \operatorname{int} F_n$ is **dense** in $X$. In particular, if $X \ne \emptyset$, then at least one $F_n$ has non-empty interior (the empty space satisfies the Baire hypothesis, but every $F_n$ has empty interior).
+## Notes · **reviewed**
+If the entire space is only required to be of second category, the conclusion can fail. For example, consider the topological sum of the rational numbers and the real line. The real line is a clopen subspace; if the entire space were meager, restricting each nowhere dense set to the real line would make it meager as well, contrary to the Baire category theorem. Yet the real line together with all the singleton rational points gives a countable closed cover whose union of interiors is just the real line, which is not dense in the topological sum.
 
 > continued in nodes/lem.countable-closed-cover.en.3.md

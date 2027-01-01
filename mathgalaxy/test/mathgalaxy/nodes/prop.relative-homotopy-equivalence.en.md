@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.relative-homotopy-equivalence)　·　[Chinese page (authoritative)](./prop.relative-homotopy-equivalence.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 8 · proposition · cluster The Fundamental Group (`topology.fg`) · Topology
 names: `relative homotopy is an equivalence relation` (short) · `Relative homotopy is an equivalence relation` (full)

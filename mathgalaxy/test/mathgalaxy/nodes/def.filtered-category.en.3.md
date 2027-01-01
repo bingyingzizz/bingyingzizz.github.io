@@ -6,7 +6,7 @@ For replacing a small filtered category by a cofinal directed set, see `prop.fil
 
 ## Incoming relations and proofs
 
-- [dep.cone-to-filtered-category](../proofs/dep.cone-to-filtered-category.en.md) · definition (draft)
+- [dep.cone-to-filtered-category](../proofs/dep.cone-to-filtered-category.en.md) · definition (reviewed)
 
 - [def-dep.filtered-category](../proofs/def-dep.filtered-category.en.md) · definition (reviewed)
 

@@ -9,6 +9,6 @@ For existence and uniqueness in the signed measure case see `thm.lebesgue-radon-
 
 ## Incoming relations and proofs
 
-- [dep.integral41-45](../proofs/dep.integral41-45.en.md) · definition (draft)
+- [dep.integral41-45](../proofs/dep.integral41-45.en.md) · definition (reviewed)
 
 > continued in nodes/def.rn-derivative.en.4.md

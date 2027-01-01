@@ -1,4 +1,4 @@
-# dep.bound-for-rational-gap · definition · draft translation
+# dep.bound-for-rational-gap · definition · reviewed translation
 
 def.bound used by ex.rational-gap
 

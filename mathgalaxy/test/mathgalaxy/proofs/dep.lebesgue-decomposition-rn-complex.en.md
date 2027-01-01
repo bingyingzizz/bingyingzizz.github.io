@@ -1,4 +1,4 @@
-# dep.lebesgue-decomposition-rn-complex · definition · draft translation
+# dep.lebesgue-decomposition-rn-complex · definition · reviewed translation
 
 def.lebesgue-decomposition used by thm.rn-complex
 

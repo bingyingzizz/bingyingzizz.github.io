@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.hom-fg-direct-sum)　·　[Chinese page (authoritative)](./prop.hom-fg-direct-sum.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 12 · proposition · cluster Tensor Products and Scalar Restriction (`hom.module`) · Homological Algebra
 

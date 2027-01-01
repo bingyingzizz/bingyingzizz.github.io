@@ -10,7 +10,7 @@ English entry · root `../`
 
 - [dep.injcrit-abelian](../proofs/dep.injcrit-abelian.en.md) · definition (reviewed)
 
-- [imp.injective-criterion](../proofs/imp.injective-criterion.en.md) · implication (draft)
+- [imp.injective-criterion](../proofs/imp.injective-criterion.en.md) · implication (reviewed)
 
 - [def-dep.injective-criterion](../proofs/def-dep.injective-criterion.en.md) · definition (reviewed)
 

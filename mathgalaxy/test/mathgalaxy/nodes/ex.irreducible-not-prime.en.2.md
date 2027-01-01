@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.ufd-for-irreducible-not-prime](../proofs/dep.ufd-for-irreducible-not-prime.en.md) · definition (draft)
 
-- [dep.irreducible-element-for-irreducible-not-prime](../proofs/dep.irreducible-element-for-irreducible-not-prime.en.md) · definition (draft)
+- [dep.irreducible-element-for-irreducible-not-prime](../proofs/dep.irreducible-element-for-irreducible-not-prime.en.md) · definition (reviewed)
 
 
 Cite: `ex.irreducible-not-prime` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

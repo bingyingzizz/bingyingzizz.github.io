@@ -1,4 +1,4 @@
-# dep.s59-final-initial-universal-colimit · definition · draft translation
+# dep.s59-final-initial-universal-colimit · definition · reviewed translation
 
 def.final-initial used by def.disjoint-coproduct
 

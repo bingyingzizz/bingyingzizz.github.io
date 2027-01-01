@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.subset-compact-equiv)　·　[Chinese page (authoritative)](./prop.subset-compact-equiv.md)
 
-- [dep.subset-compact-equiv-uses-closed-set](../proofs/dep.subset-compact-equiv-uses-closed-set.en.md) · definition (draft)
+- [dep.subset-compact-equiv-uses-closed-set](../proofs/dep.subset-compact-equiv-uses-closed-set.en.md) · definition (reviewed)
 
 - [def-link.compact-subset-equiv](../proofs/def-link.compact-subset-equiv.en.md) · definition (reviewed)
 

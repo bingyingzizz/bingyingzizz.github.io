@@ -1,4 +1,4 @@
-# dep.group-kernel-for-prop-banach-ab-completion · definition · draft translation
+# dep.group-kernel-for-prop-banach-ab-completion · definition · reviewed translation
 
 def.group-kernel used by prop.banach-ab-completion
 

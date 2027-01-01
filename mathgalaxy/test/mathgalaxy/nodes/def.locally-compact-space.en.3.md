@@ -6,6 +6,6 @@ See `prop.lch-compact-neighborhood-base` for the stronger statement under the Ha
 
 ## Incoming relations and proofs
 
-- [dep.locally-compact-space-uses-interior](../proofs/dep.locally-compact-space-uses-interior.en.md) · definition (draft)
+- [dep.locally-compact-space-uses-interior](../proofs/dep.locally-compact-space-uses-interior.en.md) · definition (reviewed)
 
 > continued in nodes/def.locally-compact-space.en.4.md

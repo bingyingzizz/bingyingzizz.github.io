@@ -2,6 +2,6 @@
 
 def.divides used by thm.euler-criterion
 
-The modulus does not divide the numerator by assumption.
+Assume that p does not divide a.
 
 [Chinese original](./dep.eulercrit-divides.md)

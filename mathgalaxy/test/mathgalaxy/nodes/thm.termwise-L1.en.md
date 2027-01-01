@@ -2,12 +2,11 @@
 English entry · root `../`
 [in graph](../#n=thm.termwise-L1)　·　[Chinese page (authoritative)](./thm.termwise-L1.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement draft · notes reviewed · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 34 · theorem · cluster Integration (`analysis.integral`) · Functions of a Real Variable / Mathematical Analysis
 
-## Statement · **draft**
+## Statement · **reviewed**
 Fix a measure space $(X,\mathcal M,\mu)$. Suppose $\{f_j\} \subseteq L^1$ satisfies
 
 $$\sum_{j=1}^{\infty} \int |f_j| d\mu < \infty$$

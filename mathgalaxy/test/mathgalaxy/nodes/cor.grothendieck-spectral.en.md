@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=cor.grothendieck-spectral)　·　[Chinese page (authoritative)](./cor.grothendieck-spectral.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 34 · corollary · cluster Filtrations and Spectral Sequences (`hom.spectral`) · Homological Algebra
 

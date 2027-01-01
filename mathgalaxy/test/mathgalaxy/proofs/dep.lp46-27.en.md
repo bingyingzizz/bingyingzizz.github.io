@@ -1,4 +1,4 @@
-# dep.lp46-27 · definition · draft translation
+# dep.lp46-27 · definition · reviewed translation
 
 def.measure used by thm.holder
 

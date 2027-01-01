@@ -9,8 +9,8 @@ For free presentations see `def.free-presentation`. The value of the extension c
 
 ## Incoming relations and proofs
 
-- [imp.cond-fchaus](../proofs/imp.cond-fchaus.en.md) · implication (draft)
+- [imp.cond-fchaus](../proofs/imp.cond-fchaus.en.md) · implication (reviewed)
 
-- [dep.free-compact-hausdorff-in-cond-equiv-fchaus](../proofs/dep.free-compact-hausdorff-in-cond-equiv-fchaus.en.md) · definition (draft)
+- [dep.free-compact-hausdorff-in-cond-equiv-fchaus](../proofs/dep.free-compact-hausdorff-in-cond-equiv-fchaus.en.md) · definition (reviewed)
 
 > continued in nodes/thm.cond-equiv-fchaus.en.3.md

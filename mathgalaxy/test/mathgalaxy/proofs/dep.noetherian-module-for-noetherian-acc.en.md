@@ -1,4 +1,4 @@
-# dep.noetherian-module-for-noetherian-acc · definition · draft translation
+# dep.noetherian-module-for-noetherian-acc · definition · reviewed translation
 
 def.noetherian-module used by prop.noetherian-acc
 

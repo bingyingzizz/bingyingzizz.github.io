@@ -1,4 +1,4 @@
-# dep.s59-separated-presheaf-stalk-separated · definition · draft translation
+# dep.s59-separated-presheaf-stalk-separated · definition · reviewed translation
 
 def.separated-presheaf used by prop.stalk-separated
 

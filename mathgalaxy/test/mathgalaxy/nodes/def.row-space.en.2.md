@@ -4,7 +4,7 @@ English entry · root `../`
 
 is called the **row space** of $A$, and its dimension is called the **row rank**. Equivalently, $\operatorname{Row}(A) = \operatorname{Col}(A^{\mathsf T})$, the column space of $A^{\mathsf T}$.
 
-## Notes · **draft**
+## Notes · **reviewed**
 The row space lies in $K^n$, whereas the column space lies in $K^m$. See `thm.rank-row-col` for the relationship between their dimensions. When a row vector multiplies a column vector of unknowns, no conjugation is taken, even over the field of complex numbers.
 
 ## Incoming relations and proofs

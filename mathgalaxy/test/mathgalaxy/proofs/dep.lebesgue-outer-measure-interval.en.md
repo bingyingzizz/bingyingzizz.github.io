@@ -1,4 +1,4 @@
-# dep.lebesgue-outer-measure-interval · definition · draft translation
+# dep.lebesgue-outer-measure-interval · definition · reviewed translation
 
 def.interval used by def.lebesgue-outer-measure
 

@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.adjoint-hilbert)　·　[Chinese page (authoritative)](./thm.adjoint-hilbert.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement reviewed · notes draft · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 28 · theorem · cluster Hilbert Spaces (`fa.hilbert`) · Functional Analysis
 

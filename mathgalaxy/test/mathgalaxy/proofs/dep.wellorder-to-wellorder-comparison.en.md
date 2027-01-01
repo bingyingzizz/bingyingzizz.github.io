@@ -1,4 +1,4 @@
-# dep.wellorder-to-wellorder-comparison · definition · draft translation
+# dep.wellorder-to-wellorder-comparison · definition · reviewed translation
 
 def.wellorder used by thm.wellorder-comparison
 

@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=cor.witt-index)　·　[Chinese page (authoritative)](./cor.witt-index.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 30 · corollary · cluster Multilinear Algebra and Tensors (`algebra.multilinear`) · Abstract Algebra
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $V$ be a finite-dimensional nondegenerate symmetric bilinear space over a field of characteristic different from two. The number of hyperbolic planes in the Witt decomposition equals the Witt index of $V$, namely the largest dimension of a totally isotropic subspace.
 
 ## Incoming relations and proofs

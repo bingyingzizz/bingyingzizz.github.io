@@ -7,10 +7,10 @@ In module categories one can chase elements. In a general abelian category one c
 
 ## Incoming relations and proofs
 
-- [dep.exact-sequence-to-five-lemma](../proofs/dep.exact-sequence-to-five-lemma.en.md) · definition (draft)
+- [dep.exact-sequence-to-five-lemma](../proofs/dep.exact-sequence-to-five-lemma.en.md) · definition (reviewed)
 
-- [dep.mono-to-five-lemma](../proofs/dep.mono-to-five-lemma.en.md) · definition (draft)
+- [dep.mono-to-five-lemma](../proofs/dep.mono-to-five-lemma.en.md) · definition (reviewed)
 
-- [dep.isomorphism-to-five-lemma](../proofs/dep.isomorphism-to-five-lemma.en.md) · definition (draft)
+- [dep.isomorphism-to-five-lemma](../proofs/dep.isomorphism-to-five-lemma.en.md) · definition (reviewed)
 
 > continued in nodes/thm.five-lemma.en.4.md

@@ -1,4 +1,4 @@
-# dep.exact-sequence-to-split-exact · definition · draft translation
+# dep.exact-sequence-to-split-exact · definition · reviewed translation
 
 def.exact-sequence used by def.split-exact
 

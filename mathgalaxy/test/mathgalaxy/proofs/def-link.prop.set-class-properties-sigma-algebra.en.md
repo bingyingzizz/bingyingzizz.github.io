@@ -1,4 +1,4 @@
-# def-link.prop.set-class-properties-sigma-algebra · definition · draft translation
+# def-link.prop.set-class-properties-sigma-algebra · definition · reviewed translation
 
 def.sigma-algebra used by prop.set-class-properties
 

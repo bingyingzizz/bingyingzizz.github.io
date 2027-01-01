@@ -1,5 +1,5 @@
-# imp.etale-examples · implication · draft translation
+# imp.etale-examples · implication · reviewed translation
 
-Tensoring with $B$ reflects exactness. Indeed, for a nonzero module $M$ take nonzero $x$. The map $r\mapsto rx$ has kernel a proper ideal $I$, and the first isomorphism theorem gives $Rx\cong R/I$. A maximal ideal containing $I$ has a prime ideal of $B$ above it, so $IB\ne B$. Tensor the inclusion $Rx\hookrightarrow M$ with $B$. By flatness and the quotient-module tensor formula, $B/IB$ embeds in $B\otimes_R M$, so a nonzero module remains nonzero after tensoring. Flatness also ensures compatibility of tensoring with kernels and images; apply the nonzero criterion to their quotient.
+**2. Sheaves represented by finite étale morphisms.** Let an étale cover $\{U_i\to U\}$ and compatible morphisms over $X$, $U_i\to Y$, be given. Gluing them is equivalent to gluing sections of the finite morphism $Y\times_X U\to U$. One may first work on affine open subsets of $U$ and then glue on overlaps by uniqueness. So let $U=\operatorname{Spec}R$, with the finite scheme over it being $\operatorname{Spec}C$. Refine the members of the cover into affine open subsets; since étale morphisms are open maps and affine schemes are quasi-compact, finitely many such pieces cover $U$. Their disjoint union is $\operatorname{Spec}B$, and $R\to B$ is flat with surjective map on spectra (Stacks Project, Tags 02GH, 03PF).
 
 > continued in proofs/imp.etale-examples.en.5.md

@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=def.duality-map)　·　[Chinese page (authoritative)](./def.duality-map.md)
 
-- [dep.lp46-scope-09](../proofs/dep.lp46-scope-09.en.md) · definition (draft)
+- [dep.lp46-scope-09](../proofs/dep.lp46-scope-09.en.md) · definition (reviewed)
 
-- [dep.dual-banach-duality-map](../proofs/dep.dual-banach-duality-map.en.md) · definition (draft)
+- [dep.dual-banach-duality-map](../proofs/dep.dual-banach-duality-map.en.md) · definition (reviewed)
 
 - [def-dep.lp-norm-duality-map](../proofs/def-dep.lp-norm-duality-map.en.md) · definition (reviewed)
 

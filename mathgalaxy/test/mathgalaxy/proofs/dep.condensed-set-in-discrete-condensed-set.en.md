@@ -1,4 +1,4 @@
-# dep.condensed-set-in-discrete-condensed-set · definition · draft translation
+# dep.condensed-set-in-discrete-condensed-set · definition · reviewed translation
 
 def.condensed-set used by def.discrete-condensed-set
 

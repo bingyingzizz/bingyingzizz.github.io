@@ -9,6 +9,6 @@ layer 20 · proposition · cluster Manifolds and Vector Bundles (`diffgeom.manif
 ## Statement · **draft**
 Adjoining all compatible coordinate charts to a smooth atlas gives the unique maximal smooth atlas containing it.
 
-Let $\mathcal{A}$ be an atlas on the topological space $M$, with charts of dimension $n$, and let $\mathcal{A}^{+}$ be the family of all charts on $M$ that are compatible with every chart of $\mathcal{A}$ in the $C^{\infty}$ sense. Then
+Let $\mathcal{A}$ be a smooth atlas on the topological space $M$, with charts of dimension $n$, and let $\mathcal{A}^{+}$ be the family of all charts on $M$ that are compatible with every chart of $\mathcal{A}$ in the $C^{\infty}$ sense. Then
 
 > continued in nodes/prop.maximal-atlas.en.2.md

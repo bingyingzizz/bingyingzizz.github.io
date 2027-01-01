@@ -1,4 +1,4 @@
-# dep.stonean-free-retract-uses-free · definition · draft translation
+# dep.stonean-free-retract-uses-free · definition · reviewed translation
 
 def.free-compact-hausdorff used by prop.stonean-free-retract
 

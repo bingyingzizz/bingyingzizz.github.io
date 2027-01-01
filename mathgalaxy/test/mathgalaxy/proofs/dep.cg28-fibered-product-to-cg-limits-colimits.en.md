@@ -1,4 +1,4 @@
-# dep.cg28-fibered-product-to-cg-limits-colimits · definition · draft translation
+# dep.cg28-fibered-product-to-cg-limits-colimits · definition · reviewed translation
 
 def.fibered-product used by prop.cg-limits-colimits
 

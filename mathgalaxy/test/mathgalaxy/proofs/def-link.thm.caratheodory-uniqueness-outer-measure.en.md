@@ -1,4 +1,4 @@
-# def-link.thm.caratheodory-uniqueness-outer-measure · definition · draft translation
+# def-link.thm.caratheodory-uniqueness-outer-measure · definition · reviewed translation
 
 def.outer-measure used by thm.caratheodory-uniqueness
 

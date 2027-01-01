@@ -1,4 +1,4 @@
-# dep.skyscraper-set-topology · definition · draft translation
+# dep.skyscraper-set-topology · definition · reviewed translation
 
 def.topology used by def.skyscraper-sheaf-set
 

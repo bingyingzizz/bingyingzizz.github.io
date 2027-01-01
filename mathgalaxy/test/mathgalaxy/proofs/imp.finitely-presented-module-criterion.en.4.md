@@ -1,7 +1,5 @@
-# imp.finitely-presented-module-criterion · implication · draft translation
+# imp.finitely-presented-module-criterion · implication · reviewed translation
 
-$$\sum_{i=1}^n a_{ij}x_i=0\qquad(1\le j\le m)$$
-
-in tuples $(x_i)\in N^n$. The coefficients act on the left. We are taking the equalizer in sets of the map from $N^n$ to $N^m$ given by the equations and the zero map. The map given by the equations need not be $R$-linear.
+By `prop.module-category-properties`, small filtered colimits of left modules exist. Their underlying set is the filtered colimit of the underlying sets, since addition, negation, and the action of each scalar need only be computed at a common stage. By `prop.filtered-finite-cocones`, finitely many representatives and the witnesses of their equalities can be sent to a single stage, so these operations are well defined and satisfy the module axioms, and the maps induced by cocones also preserve them. The same holds for abelian groups. By `prop.filtered-exact`, filtered colimits in sets preserve finite products and equalizers, so taking the colimit of the solution sets above gives exactly t
 
 > continued in proofs/imp.finitely-presented-module-criterion.en.5.md

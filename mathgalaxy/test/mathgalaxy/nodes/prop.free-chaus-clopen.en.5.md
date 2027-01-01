@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.free-compact-hausdorff-for-free-chaus-clopen](../proofs/dep.free-compact-hausdorff-for-free-chaus-clopen.en.md) · definition (draft)
 
-- [dep.free-chaus-clopen-uses-cardinal](../proofs/dep.free-chaus-clopen-uses-cardinal.en.md) · definition (draft)
+- [dep.free-chaus-clopen-uses-cardinal](../proofs/dep.free-chaus-clopen-uses-cardinal.en.md) · definition (reviewed)
 
 - [dep.free-chaus-clopen-uses-power-set](../proofs/dep.free-chaus-clopen-uses-power-set.en.md) · definition (draft)
 

@@ -4,9 +4,9 @@ English entry · root `../`
 
 - [dep.mv-exact](../proofs/dep.mv-exact.en.md) · definition (reviewed)
 
-- [e88.implication](../proofs/e88.implication.en.md) · implication (draft)
+- [e88.implication](../proofs/e88.implication.en.md) · implication (reviewed)
 
-- [e175.analogy](../proofs/e175.analogy.en.md) · analogy (draft)
+- [e175.analogy](../proofs/e175.analogy.en.md) · analogy (reviewed)
 
 
 Cite: `thm.mv-homology` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

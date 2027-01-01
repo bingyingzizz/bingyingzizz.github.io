@@ -1,4 +1,4 @@
-# dep.zh80-comparison-homotopy · definition · draft translation
+# dep.zh80-comparison-homotopy · definition · reviewed translation
 
 def.homotopy used by thm.comparison-theorem
 

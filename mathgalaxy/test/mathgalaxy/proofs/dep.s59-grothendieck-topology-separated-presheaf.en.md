@@ -1,4 +1,4 @@
-# dep.s59-grothendieck-topology-separated-presheaf · definition · draft translation
+# dep.s59-grothendieck-topology-separated-presheaf · definition · reviewed translation
 
 def.grothendieck-topology used by def.separated-presheaf
 

@@ -1,4 +1,4 @@
-# dep.integral41-09 · definition · draft translation
+# dep.integral41-09 · definition · reviewed translation
 
 def.measure used by lem.fatou
 

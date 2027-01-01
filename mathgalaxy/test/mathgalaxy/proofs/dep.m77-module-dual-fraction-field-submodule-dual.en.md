@@ -1,4 +1,4 @@
-# dep.m77-module-dual-fraction-field-submodule-dual · definition · draft translation
+# dep.m77-module-dual-fraction-field-submodule-dual · definition · reviewed translation
 
 def.module-dual used by prop.fraction-field-submodule-dual
 

@@ -1,11 +1,11 @@
-# imp.integer-rational-countable · implication · draft translation
+# imp.integer-rational-countable · implication · reviewed translation
 
 prop.at-most-countable-criteria + prop.finite-set-laws + def.int + def.rat ⇒ cor.integer-rational-countable
 
 Number representative pairs and take the least number
 
-By `prop.at-most-countable-criteria`, fix a bijection $c:\mathbb N\times\mathbb N\to\mathbb N$.
+Take the bijection $c:\mathbb N\times\mathbb N\to\mathbb N$ from `prop.at-most-countable-criteria`.
 
-**Integers.** By the construction in `def.int`, each integer can be written as $a-b$ where $a,b\in\mathbb N$. For $z\in\mathbb Z$, consider all representations $z=a-b$. Among the corresponding pairs $(a,b)$, take the least value of the code $c(a,b)$ as the code for the integer. This code determines the pair and the pair determines $z$, giving an injection $u:\mathbb Z\to\mathbb N$.
+**Integers.** In the construction of `def.int`, each integer has the form $a-b$ with $a,b\in\mathbb N$. For $z\in\mathbb Z$ consider all representations $z=a-b$; among the corresponding pairs $(a,b)$ take the smallest index $c(a,b)$. The index determines the pair, which determines $z$. This gives an injection $u:\mathbb Z\to\mathbb N$.
 
 > continued in proofs/imp.integer-rational-countable.en.2.md

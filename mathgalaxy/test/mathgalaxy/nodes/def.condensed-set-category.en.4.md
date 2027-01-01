@@ -6,7 +6,7 @@ Identity morphisms are identity maps at every test space. Composition is compone
 
 ## Incoming relations and proofs
 
-- [dep.cond-cat-condensed-set](../proofs/dep.cond-cat-condensed-set.en.md) · definition (draft)
+- [dep.cond-cat-condensed-set](../proofs/dep.cond-cat-condensed-set.en.md) · definition (reviewed)
 
 - [dep.cond-cat-category](../proofs/dep.cond-cat-category.en.md) · definition (draft)
 

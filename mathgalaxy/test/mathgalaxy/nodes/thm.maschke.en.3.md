@@ -4,9 +4,9 @@ English entry · root `../`
 
 - [dep.semisimple-algebra-for-maschke](../proofs/dep.semisimple-algebra-for-maschke.en.md) · definition (draft)
 
-- [dep.semisimple-representation-for-maschke](../proofs/dep.semisimple-representation-for-maschke.en.md) · definition (draft)
+- [dep.semisimple-representation-for-maschke](../proofs/dep.semisimple-representation-for-maschke.en.md) · definition (reviewed)
 
-- [dep.group-representation-for-maschke](../proofs/dep.group-representation-for-maschke.en.md) · definition (draft)
+- [dep.group-representation-for-maschke](../proofs/dep.group-representation-for-maschke.en.md) · definition (reviewed)
 
 - [imp.maschke](../proofs/imp.maschke.en.md) · implication (draft)
 

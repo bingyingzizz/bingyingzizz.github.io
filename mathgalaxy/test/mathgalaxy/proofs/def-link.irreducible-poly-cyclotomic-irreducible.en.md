@@ -1,4 +1,4 @@
-# def-link.irreducible-poly-cyclotomic-irreducible · definition · draft translation
+# def-link.irreducible-poly-cyclotomic-irreducible · definition · reviewed translation
 
 def.irreducible-poly used by thm.cyclotomic-irreducible
 

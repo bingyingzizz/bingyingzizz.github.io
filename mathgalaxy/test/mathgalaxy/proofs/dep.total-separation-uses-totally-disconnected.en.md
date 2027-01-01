@@ -1,4 +1,4 @@
-# dep.total-separation-uses-totally-disconnected · definition · draft translation
+# dep.total-separation-uses-totally-disconnected · definition · reviewed translation
 
 def.totally-disconnected used by prop.total-separation
 

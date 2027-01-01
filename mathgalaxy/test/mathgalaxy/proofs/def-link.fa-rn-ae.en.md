@@ -1,4 +1,4 @@
-# def-link.fa-rn-ae · definition · draft translation
+# def-link.fa-rn-ae · definition · reviewed translation
 
 def.ae used by def.rn-derivative
 

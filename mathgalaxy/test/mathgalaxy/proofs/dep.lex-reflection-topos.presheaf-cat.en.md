@@ -1,4 +1,4 @@
-# dep.lex-reflection-topos.presheaf-cat · definition · draft translation
+# dep.lex-reflection-topos.presheaf-cat · definition · reviewed translation
 
 def.presheaf-cat used by prop.lex-reflection-topos
 

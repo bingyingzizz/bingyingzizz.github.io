@@ -1,4 +1,4 @@
-# dep.underlying-topological-space-in-top-cond-adjoint · definition · draft translation
+# dep.underlying-topological-space-in-top-cond-adjoint · definition · reviewed translation
 
 def.underlying-topological-space used by thm.top-cond-adjoint
 

@@ -1,4 +1,4 @@
-# dep.sheaf66-abp-natural · definition · draft translation
+# dep.sheaf66-abp-natural · definition · reviewed translation
 
 def.natural-transformation used by def.abelian-presheaf
 

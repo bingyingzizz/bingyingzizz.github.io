@@ -4,11 +4,11 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [imp.bundle-structure-from-trivializations](../proofs/imp.bundle-structure-from-trivializations.en.md) · implication (draft)
+- [imp.bundle-structure-from-trivializations](../proofs/imp.bundle-structure-from-trivializations.en.md) · implication (reviewed)
 
-- [dep.q27-bundle-chart-vector-bundle](../proofs/dep.q27-bundle-chart-vector-bundle.en.md) · definition (draft)
+- [dep.q27-bundle-chart-vector-bundle](../proofs/dep.q27-bundle-chart-vector-bundle.en.md) · definition (reviewed)
 
-- [dep.q27-bundle-chart-transition](../proofs/dep.q27-bundle-chart-transition.en.md) · definition (draft)
+- [dep.q27-bundle-chart-transition](../proofs/dep.q27-bundle-chart-transition.en.md) · definition (reviewed)
 
 
 Cite: `lem.bundle-structure-from-trivializations` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

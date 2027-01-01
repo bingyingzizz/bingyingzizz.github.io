@@ -1,4 +1,4 @@
-# def-link.first-order-language-to-satisfaction-well-defined · definition · draft translation
+# def-link.first-order-language-to-satisfaction-well-defined · definition · reviewed translation
 
 def.first-order-language used by prop.satisfaction-well-defined
 

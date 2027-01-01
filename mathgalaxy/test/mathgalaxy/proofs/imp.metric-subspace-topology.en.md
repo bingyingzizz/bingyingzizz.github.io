@@ -1,4 +1,4 @@
-# imp.metric-subspace-topology · implication · draft translation
+# imp.metric-subspace-topology · implication · reviewed translation
 
 def.metric-space + def.subspace-topology + prop.metric-ball-basis + def.compact ⇒ prop.metric-subspace-topology
 

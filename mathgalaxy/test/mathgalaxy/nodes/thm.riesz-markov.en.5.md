@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [dep.rm-hausdorff](../proofs/dep.rm-hausdorff.en.md) · definition (reviewed)
 
-- [ana.rm-cond-measure](../proofs/ana.rm-cond-measure.en.md) · analogy (draft)
+- [ana.rm-cond-measure](../proofs/ana.rm-cond-measure.en.md) · analogy (reviewed)
 
 - [dep.rm-radon](../proofs/dep.rm-radon.en.md) · definition (reviewed)
 

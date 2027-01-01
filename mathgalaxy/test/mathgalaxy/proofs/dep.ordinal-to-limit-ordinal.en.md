@@ -1,4 +1,4 @@
-# dep.ordinal-to-limit-ordinal · definition · draft translation
+# dep.ordinal-to-limit-ordinal · definition · reviewed translation
 
 def.ordinal used by def.limit-ordinal
 

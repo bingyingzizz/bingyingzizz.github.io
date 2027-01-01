@@ -1,4 +1,4 @@
-# dep.integral41-48 · definition · draft translation
+# dep.integral41-48 · definition · reviewed translation
 
 def.integral-over-set used by prop.simple-integral-props
 

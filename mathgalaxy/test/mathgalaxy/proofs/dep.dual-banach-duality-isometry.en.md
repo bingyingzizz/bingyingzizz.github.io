@@ -1,4 +1,4 @@
-# dep.dual-banach-duality-isometry · definition · draft translation
+# dep.dual-banach-duality-isometry · definition · reviewed translation
 
 def.dual-banach used by prop.duality-isometry
 

@@ -1,4 +1,4 @@
-# def-link.rel-to-equivalence-relation · definition · draft translation
+# def-link.rel-to-equivalence-relation · definition · reviewed translation
 
 def.rel used by def.equivalence-relation
 

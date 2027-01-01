@@ -6,7 +6,7 @@ $$\mathrm{id} : \mathbb{R}^{\mathrm{disc}} \longrightarrow \mathbb{R}$$
 
 is not strict (the same group, with the discrete topology on one side and its usual topology on the other).
 
-## Notes · **draft**
+## Notes · **reviewed**
 A continuous bijection need not have a continuous inverse. The identity map here has discrete topology on its source and the usual topology on its target; these objects must be distinguished in the category of topological abelian groups.
 
 ## Incoming relations and proofs

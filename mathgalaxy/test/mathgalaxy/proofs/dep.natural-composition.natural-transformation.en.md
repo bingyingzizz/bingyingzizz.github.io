@@ -1,4 +1,4 @@
-# dep.natural-composition.natural-transformation · definition · draft translation
+# dep.natural-composition.natural-transformation · definition · reviewed translation
 
 def.natural-transformation used by prop.natural-composition
 

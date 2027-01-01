@@ -1,4 +1,4 @@
-# imp.nonnegative-integral-linearity · implication · draft translation
+# imp.nonnegative-integral-linearity · implication · reviewed translation
 
 thm.simple-approximation + prop.simple-integral-props + thm.mct + prop.measurable-closure ⇒ prop.nonnegative-integral-linearity
 

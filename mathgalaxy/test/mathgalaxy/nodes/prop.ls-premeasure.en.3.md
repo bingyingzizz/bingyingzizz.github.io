@@ -6,7 +6,7 @@ A nonempty finite disjoint union of half-open intervals contains a nondegenerate
 
 ## Incoming relations and proofs
 
-- [dep.ls-premeasure-set-ring](../proofs/dep.ls-premeasure-set-ring.en.md) · definition (draft)
+- [dep.ls-premeasure-set-ring](../proofs/dep.ls-premeasure-set-ring.en.md) · definition (reviewed)
 
 - [dep.ls-premeasure-onesided](../proofs/dep.ls-premeasure-onesided.en.md) · definition (draft)
 

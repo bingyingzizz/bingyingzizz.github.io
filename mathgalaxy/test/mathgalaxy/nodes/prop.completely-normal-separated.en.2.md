@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [imp.completely-normal-separated](../proofs/imp.completely-normal-separated.en.md) · implication (draft)
 
-- [dep.neighborhood-completely-normal](../proofs/dep.neighborhood-completely-normal.en.md) · definition (draft)
+- [dep.neighborhood-completely-normal](../proofs/dep.neighborhood-completely-normal.en.md) · definition (reviewed)
 
 
 Cite: `prop.completely-normal-separated` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

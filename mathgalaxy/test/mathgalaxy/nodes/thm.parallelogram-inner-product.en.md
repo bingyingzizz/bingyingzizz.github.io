@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.parallelogram-inner-product)　·　[Chinese page (authoritative)](./thm.parallelogram-inner-product.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement reviewed · notes draft · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 24 · theorem · cluster Hilbert Spaces (`fa.hilbert`) · Functional Analysis
 

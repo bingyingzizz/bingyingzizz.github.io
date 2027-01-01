@@ -1,4 +1,4 @@
-# dep.countable-to-at-most-countable-criteria · definition · draft translation
+# dep.countable-to-at-most-countable-criteria · definition · reviewed translation
 
 def.countable used by prop.at-most-countable-criteria
 

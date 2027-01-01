@@ -1,4 +1,4 @@
-# dep.hom-functor-hom-functor-yoneda · definition · draft translation
+# dep.hom-functor-hom-functor-yoneda · definition · reviewed translation
 
 def.hom-functor used by lem.yoneda
 

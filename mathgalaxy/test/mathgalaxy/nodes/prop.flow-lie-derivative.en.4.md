@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.flow-lie-derivative)　·　[Chinese page (authoritative)](./prop.flow-lie-derivative.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The derivative on the left is taken in a fixed finite-dimensional space, since all $(\varphi_t^*T)_p$ are tensors at the same point $p$. The definition of $\mathcal L_XT$ uses only the derivative at $t=0$, but the first assertion shows that it also controls changes at other times.
 
 ## Incoming relations and proofs

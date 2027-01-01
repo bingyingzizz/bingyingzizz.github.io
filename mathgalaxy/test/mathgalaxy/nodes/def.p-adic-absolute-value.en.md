@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.p-adic-absolute-value)　·　[Chinese page (authoritative)](./def.p-adic-absolute-value.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 19 · definition · cluster Divisibility and Congruences (`number.basic`) · Number Theory
 
-## Statement · **draft**
+## Statement · **reviewed**
 Fix a prime $p$. For $x\in\mathbb Q$, define $|0|_p=0$, and when $x\ne0$, set $|x|_p=p^{-\operatorname{ord}_p(x)}$.
 
 ## Incoming relations and proofs

@@ -1,4 +1,4 @@
-# dep.tonelli-measure-space · definition · draft translation
+# dep.tonelli-measure-space · definition · reviewed translation
 
 def.sigma-finite-measure used by thm.tonelli
 

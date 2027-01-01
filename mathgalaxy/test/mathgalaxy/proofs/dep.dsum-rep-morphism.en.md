@@ -1,4 +1,4 @@
-# dep.dsum-rep-morphism · definition · draft translation
+# dep.dsum-rep-morphism · definition · reviewed translation
 
 def.representation-morphism used by prop.direct-sum-representation-universal
 

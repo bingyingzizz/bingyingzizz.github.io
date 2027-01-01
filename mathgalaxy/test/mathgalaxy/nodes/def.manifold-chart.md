@@ -11,12 +11,12 @@ layer 19 · 定义 · 流形与向量丛 · 微分几何
 - [`def.topology`](../nodes/def.topology.md) 拓扑空间与开集：用到了定义 拓扑空间与开集　[proofs/dep.mf-topology-chart.md](../proofs/dep.mf-topology-chart.md)
 - [`def.homeomorphism`](../nodes/def.homeomorphism.md) 同胚：用到了定义 同胚　[proofs/dep.mf-homeo-chart.md](../proofs/dep.mf-homeo-chart.md)
 
-- …另有入边，续页见 [第 9 页](./def.manifold-chart.9.md)
+- …另有入边，续页见 [第 10 页](./def.manifold-chart.10.md)
 
 ## 它能推出什么 / 谁在用它
-- …另有出边，续页见 [第 10 页](./def.manifold-chart.10.md)
+- …另有出边，续页见 [第 11 页](./def.manifold-chart.11.md)
 
-## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative
+## English abstract · reviewed by Diamond internal /root/en_f_first (2026-12-30) · Chinese is authoritative
 > English abstract 续见 [第 4 页](./def.manifold-chart.4.md)
 
 refs: L. W. Tu, An Introduction to Manifolds, 2nd ed. (Universitext), §5.3

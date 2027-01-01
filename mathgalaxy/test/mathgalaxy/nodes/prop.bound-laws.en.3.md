@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.bound-laws)　·　[Chinese page (authoritative)](./prop.bound-laws.md)
 
-- [def-link.prop.bound-laws-poset](../proofs/def-link.prop.bound-laws-poset.en.md) · definition (draft)
+- [def-link.prop.bound-laws-poset](../proofs/def-link.prop.bound-laws-poset.en.md) · definition (reviewed)
 
-- [def-link.prop.bound-laws-bound](../proofs/def-link.prop.bound-laws-bound.en.md) · definition (draft)
+- [def-link.prop.bound-laws-bound](../proofs/def-link.prop.bound-laws-bound.en.md) · definition (reviewed)
 
 - [imp.bound-laws](../proofs/imp.bound-laws.en.md) · implication (draft)
 

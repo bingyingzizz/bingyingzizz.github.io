@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.solid-hypercover)　·　[Chinese page (authoritative)](./prop.solid-hypercover.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 37 · proposition · cluster Solid Abelian Groups (`cond.solid`) · Condensed Mathematics
 
-## Statement · **draft**
+## Statement · **reviewed**
 Fix an uncountable strong-limit testing bound $\kappa$. Let $S_\bullet\to S$ be a hypercover of profinite sets within the bound. Then the augmented chain complex of condensed abelian groups
 
 $$\cdots\longrightarrow\mathbb Z[S_1]^{\blacksquare}

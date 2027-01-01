@@ -4,7 +4,7 @@ English entry · root `../`
 
 The function so defined on the set of points of convergence is the **one-sided Laplace transform** of $f$.
 
-## Notes · **draft**
+## Notes · **reviewed**
 Analytic continuation can assign a value at a point where the original integral diverges. Additional hypotheses are needed to deduce convergence of the integral from the analytically continued value; see `lem.newman-tauberian`.
 
 ## Incoming relations and proofs

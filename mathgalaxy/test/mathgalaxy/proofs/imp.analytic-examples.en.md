@@ -1,4 +1,4 @@
-# imp.analytic-examples · implication · draft translation
+# imp.analytic-examples · implication · reviewed translation
 
 def.analytic-ring + thm.solid-derived + cor.solid-compact-generators + prop.solid-product-tensor + prop.solid-padic-evaluation + thm.csz-free + cor.gldim-pid + thm.solid-tensor + thm.solid-abelian ⇒ prop.analytic-examples
 

@@ -6,7 +6,7 @@ Every functor preserves isomorphisms, but reflecting isomorphisms requires furth
 
 ## Incoming relations and proofs
 
-- [dep.bijection-to-ff-faithful](../proofs/dep.bijection-to-ff-faithful.en.md) · definition (draft)
+- [dep.bijection-to-ff-faithful](../proofs/dep.bijection-to-ff-faithful.en.md) · definition (reviewed)
 
 - [def-dep.functor-ff](../proofs/def-dep.functor-ff.en.md) · definition (reviewed)
 

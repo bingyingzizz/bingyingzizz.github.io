@@ -1,4 +1,4 @@
-# dep.natural-transformation-to-natural-iso-pointwise · definition · draft translation
+# dep.natural-transformation-to-natural-iso-pointwise · definition · reviewed translation
 
 def.natural-transformation used by prop.natural-iso-pointwise
 

@@ -1,4 +1,4 @@
-# dep.21-frob-adjoint · definition · draft translation
+# dep.21-frob-adjoint · definition · reviewed translation
 
 def.adjoint used by prop.frobenius-reciprocity
 

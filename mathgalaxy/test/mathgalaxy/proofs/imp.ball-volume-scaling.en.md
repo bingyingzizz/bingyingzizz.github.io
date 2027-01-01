@@ -1,4 +1,4 @@
-# imp.ball-volume-scaling · implication · draft translation
+# imp.ball-volume-scaling · implication · reviewed translation
 
 prop.lebesgue-euclidean-boxes + prop.measure-basic ⇒ prop.ball-volume-scaling
 

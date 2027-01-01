@@ -1,4 +1,4 @@
-# dep.locpaths-functor · definition · draft translation
+# dep.locpaths-functor · definition · reviewed translation
 
 def.functor used by prop.localization-paths
 

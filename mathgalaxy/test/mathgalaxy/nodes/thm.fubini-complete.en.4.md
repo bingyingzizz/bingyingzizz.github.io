@@ -11,6 +11,6 @@ For example, every subset of $\{0\}\times[0,1]$ in the plane is measurable for c
 
 ## Incoming relations and proofs
 
-- [dep.measure-space-fubini-complete](../proofs/dep.measure-space-fubini-complete.en.md) · definition (draft)
+- [dep.measure-space-fubini-complete](../proofs/dep.measure-space-fubini-complete.en.md) · definition (reviewed)
 
 > continued in nodes/thm.fubini-complete.en.5.md

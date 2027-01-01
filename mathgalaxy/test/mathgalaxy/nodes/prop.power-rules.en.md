@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.power-rules)　·　[Chinese page (authoritative)](./prop.power-rules.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 13 · proposition · cluster Arithmetic and Inequalities on the Reals (`analysis.real-calc`) · Mathematical Analysis
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $A$ be a unital ring, $a,b\in A$, and $m,n\in\mathbb Z$. Then
 
 $$a^{m+n}=a^ma^n,\qquad(a^m)^n=a^{mn}.$$

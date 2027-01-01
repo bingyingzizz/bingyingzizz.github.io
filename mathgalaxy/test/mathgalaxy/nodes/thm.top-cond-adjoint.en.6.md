@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.top-cond-adjoint)　·　[Chinese page (authoritative)](./thm.top-cond-adjoint.md)
 
-- [dep.ff-faithful-in-top-cond-adjoint](../proofs/dep.ff-faithful-in-top-cond-adjoint.en.md) · definition (draft)
+- [dep.ff-faithful-in-top-cond-adjoint](../proofs/dep.ff-faithful-in-top-cond-adjoint.en.md) · definition (reviewed)
 
 - [def-dep.condensed-top-adjoint](../proofs/def-dep.condensed-top-adjoint.en.md) · definition (reviewed)
 

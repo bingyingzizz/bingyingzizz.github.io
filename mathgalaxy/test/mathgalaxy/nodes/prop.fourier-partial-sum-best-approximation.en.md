@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.fourier-partial-sum-best-approximation)　·　[Chinese page (authoritative)](./prop.fourier-partial-sum-best-approximation.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 38 · proposition · cluster The Riemann Integral (`analysis.riemann`) · Mathematical Analysis
 

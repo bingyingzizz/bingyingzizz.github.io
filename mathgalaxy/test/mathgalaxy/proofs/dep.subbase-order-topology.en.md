@@ -1,4 +1,4 @@
-# dep.subbase-order-topology · definition · draft translation
+# dep.subbase-order-topology · definition · reviewed translation
 
 def.topology-base used by def.order-topology
 

@@ -4,6 +4,6 @@
 $$\operatorname{Hom}(K,f^!\bigoplus_i M_i)
 \cong\bigoplus_i\operatorname{Hom}(f_!K,M_i)
 \cong\bigoplus_i\operatorname{Hom}(K,f^!M_i).$$
-Together with all its shifts, the compact generators detect isomorphisms, so $f^!$ preserves direct sums.
+The compact generators and all their shifts jointly detect isomorphisms, so $f^!$ preserves direct sums.
 
 > continued in proofs/imp.coherent-duality.en.7.md

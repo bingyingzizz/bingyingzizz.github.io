@@ -1,4 +1,4 @@
-# imp.f-shriek-base-change · implication · draft translation
+# imp.f-shriek-base-change · implication · stale translation
 
 thm.f-shriek-existence + prop.solid-shriek-laws + lem.shriek-affine-line + prop.dimension-shift + prop.adjunction-composition ⇒ prop.f-shriek-base-change
 

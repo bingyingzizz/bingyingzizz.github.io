@@ -4,7 +4,7 @@ English entry · root `../`
 
 $M$ **is a zero object** $\iff$ $M$ **is terminal** $\iff$ $M$ **is initial** $\iff 1_M=0_{M,M}$.
 
-## Notes · **draft**
+## Notes · **reviewed**
 The zero morphism here is the additive identity of the corresponding morphism group. Whether an identity morphism is zero can be checked even before knowing whether the category has a zero object.
 
 ## Incoming relations and proofs

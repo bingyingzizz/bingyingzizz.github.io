@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [def-link.schwartz-space-poisson-summation-schwartz](../proofs/def-link.schwartz-space-poisson-summation-schwartz.en.md) · definition (draft)
 
-- [def-link.fourier-transform-schwartz-poisson-summation-schwartz](../proofs/def-link.fourier-transform-schwartz-poisson-summation-schwartz.en.md) · definition (draft)
+- [def-link.fourier-transform-schwartz-poisson-summation-schwartz](../proofs/def-link.fourier-transform-schwartz-poisson-summation-schwartz.en.md) · definition (reviewed)
 
 - [imp.poisson-summation-schwartz](../proofs/imp.poisson-summation-schwartz.en.md) · implication (draft)
 

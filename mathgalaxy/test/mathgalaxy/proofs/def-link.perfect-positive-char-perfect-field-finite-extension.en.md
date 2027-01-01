@@ -1,4 +1,4 @@
-# def-link.perfect-positive-char-perfect-field-finite-extension · definition · draft translation
+# def-link.perfect-positive-char-perfect-field-finite-extension · definition · reviewed translation
 
 def.perfect-positive-char used by prop.perfect-field-finite-extension
 

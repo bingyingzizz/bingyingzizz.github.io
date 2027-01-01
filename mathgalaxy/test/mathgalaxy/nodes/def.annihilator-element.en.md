@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.annihilator-element)　·　[Chinese page (authoritative)](./def.annihilator-element.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 9 · definition · cluster Tensor Products and Scalar Restriction (`hom.module`) · Homological Algebra
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $R$ be a unital ring, $M$ a left module over it, and $m\in M$. Define $\operatorname{Ann}_R(m)=\{r\in R:rm=0\}$, called the annihilator of $m$.
 
 ## Incoming relations and proofs

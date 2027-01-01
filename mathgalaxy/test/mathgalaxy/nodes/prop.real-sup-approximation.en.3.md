@@ -7,6 +7,6 @@ The condition that $u$ is an upper bound cannot be omitted. For example, $S=\{0\
 
 ## Incoming relations and proofs
 
-- [def-link.prop.real-sup-approximation-real](../proofs/def-link.prop.real-sup-approximation-real.en.md) · definition (draft)
+- [def-link.prop.real-sup-approximation-real](../proofs/def-link.prop.real-sup-approximation-real.en.md) · definition (reviewed)
 
 > continued in nodes/prop.real-sup-approximation.en.4.md

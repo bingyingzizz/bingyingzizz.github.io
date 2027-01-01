@@ -1,4 +1,4 @@
-# dep.abcrit-mono · definition · draft translation
+# dep.abcrit-mono · definition · reviewed translation
 
 def.mono used by prop.abelian-category-criteria
 

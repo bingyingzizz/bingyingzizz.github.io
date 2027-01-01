@@ -1,4 +1,4 @@
-# def-link.tensor-module-module-dual-tensor-hom · definition · draft translation
+# def-link.tensor-module-module-dual-tensor-hom · definition · reviewed translation
 
 def.tensor-module used by prop.module-dual-tensor-hom
 

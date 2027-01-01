@@ -1,4 +1,4 @@
-# def-link.cor.lusin-lebesgue-measurable · definition · draft translation
+# def-link.cor.lusin-lebesgue-measurable · definition · reviewed translation
 
 def.lebesgue-measurable used by cor.lusin
 

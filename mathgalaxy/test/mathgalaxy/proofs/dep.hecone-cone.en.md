@@ -1,4 +1,4 @@
-# dep.hecone-cone · definition · draft translation
+# dep.hecone-cone · definition · reviewed translation
 
 def.mapping-cone used by prop.homotopy-equivalence-cone
 

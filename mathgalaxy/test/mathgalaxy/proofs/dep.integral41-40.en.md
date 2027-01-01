@@ -1,4 +1,4 @@
-# dep.integral41-40 · definition · draft translation
+# dep.integral41-40 · definition · reviewed translation
 
 def.lplus used by prop.nonnegative-integral-order
 

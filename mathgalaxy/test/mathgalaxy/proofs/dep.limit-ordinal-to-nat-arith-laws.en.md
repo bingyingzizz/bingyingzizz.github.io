@@ -1,4 +1,4 @@
-# dep.limit-ordinal-to-nat-arith-laws · definition · draft translation
+# dep.limit-ordinal-to-nat-arith-laws · definition · reviewed translation
 
 def.limit-ordinal used by prop.nat-well-order
 

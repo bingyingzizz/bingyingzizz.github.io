@@ -1,4 +1,4 @@
-# dep.essential-sup-bounded-functional-gives-lq · definition · draft translation
+# dep.essential-sup-bounded-functional-gives-lq · definition · reviewed translation
 
 def.essential-sup used by prop.bounded-functional-gives-lq
 

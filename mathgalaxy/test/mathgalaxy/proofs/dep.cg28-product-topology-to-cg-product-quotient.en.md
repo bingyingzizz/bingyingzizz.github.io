@@ -1,4 +1,4 @@
-# dep.cg28-product-topology-to-cg-product-quotient · definition · draft translation
+# dep.cg28-product-topology-to-cg-product-quotient · definition · reviewed translation
 
 def.product-topology used by prop.cg-product-quotient
 

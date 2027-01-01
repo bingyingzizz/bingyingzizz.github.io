@@ -1,4 +1,4 @@
-# dep.set-effective-quotient.regular-epi · definition · draft translation
+# dep.set-effective-quotient.regular-epi · definition · reviewed translation
 
 def.regular-epi used by prop.set-effective-quotient
 

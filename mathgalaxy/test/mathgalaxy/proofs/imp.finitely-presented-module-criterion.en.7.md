@@ -1,5 +1,7 @@
-# imp.finitely-presented-module-criterion · implication · draft translation
+# imp.finitely-presented-module-criterion · implication · reviewed translation
 
-**First obtain finitely many generators.** Conversely, suppose $M$ satisfies the comparison condition. Its finitely generated submodules form a small filtered diagram under inclusion, since they include the zero submodule and the sum of two finitely generated submodules is finitely generated. Their union is $M$ and is their colimit, since compatible maps glue element by element to a unique module homomorphism. Surjectivity of the comparison map implies that the identity factors through the inclusion of some such submodule. That submodule must be $M$ itself, so $M$ is finitely generated.
+**Then take finitely many relations.** By the universal property of the standard free module, choose a surjection $p:F=R^n\to M$ and put $K=\ker p$. Write $K$ as the filtered union of its finitely generated submodules $K_i$. Taking the natural surjections between the quotient modules for the inclusions, we get
+$$\varinjlim_i F/K_i\cong M.$$
+Indeed, by `prop.quotient-module-construction` and `prop.quotient-module-universal`, a compatible family of maps from the quotient modules to a fixed left module is equivalent to a single map out of $F$ that vanishes on every $K_i$. This says exactly that it vanishes on all of $K$, so it factors uniquely through $p$.
 
 > continued in proofs/imp.finitely-presented-module-criterion.en.8.md

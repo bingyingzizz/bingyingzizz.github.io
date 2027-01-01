@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.p-adic-integers)　·　[Chinese page (authoritative)](./def.p-adic-integers.md)
 
-By the closed unit ball characterization, at least one of each nonzero $x\in\mathbb Q_p$ and $x^{-1}$ belongs to $\mathbb Z_p$; by `prop.p-adic-integers-ring`, it is also a unital subring. Hence it is an instance of `def.valuation-ring`.
+By the closed unit ball characterization, for every nonzero $x\in\mathbb Q_p$, at least one of $x$ and $x^{-1}$ belongs to $\mathbb Z_p$; by `prop.p-adic-integers-ring`, it is also a unital subring. Hence it is an instance of `def.valuation-ring`.
 
 ## Incoming relations and proofs
 

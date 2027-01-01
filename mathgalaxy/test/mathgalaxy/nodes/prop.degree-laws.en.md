@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.degree-laws)　·　[Chinese page (authoritative)](./prop.degree-laws.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 32 · proposition · cluster Homology Groups (`topology.homology`) · Topology
 names: `Basic properties of degree` (short) · `The degree of self-maps is homotopy invariant and multiplicative under composition` (full)

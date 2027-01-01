@@ -1,4 +1,4 @@
-# dep.metric-continuity-to-differentiable-implies-continuous · definition · draft translation
+# dep.metric-continuity-to-differentiable-implies-continuous · definition · reviewed translation
 
 def.metric-continuity used by prop.differentiable-implies-continuous
 

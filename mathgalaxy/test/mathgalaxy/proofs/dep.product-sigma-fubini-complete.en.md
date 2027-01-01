@@ -1,4 +1,4 @@
-# dep.product-sigma-fubini-complete · definition · draft translation
+# dep.product-sigma-fubini-complete · definition · reviewed translation
 
 def.product-sigma used by thm.fubini-complete
 

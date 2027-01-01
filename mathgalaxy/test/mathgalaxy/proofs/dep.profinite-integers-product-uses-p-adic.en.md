@@ -2,6 +2,6 @@
 
 def.p-adic-integers used by prop.profinite-integers-product
 
-Each prime factor of the decomposition is the corresponding $p$-adic integer ring.
+For each prime $p$, the corresponding factor in the product decomposition is the ring of $p$-adic integers.
 
 [Chinese original](./dep.profinite-integers-product-uses-p-adic.md)

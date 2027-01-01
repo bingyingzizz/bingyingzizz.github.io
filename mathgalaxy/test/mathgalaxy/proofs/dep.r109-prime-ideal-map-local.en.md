@@ -1,4 +1,4 @@
-# dep.r109-prime-ideal-map-local · definition · draft translation
+# dep.r109-prime-ideal-map-local · definition · reviewed translation
 
 def.prime-ideal used by prop.module-map-injective-surjective-local
 

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 X, Y 是拓扑空间， f, g : X → Y 连续。称 f 同伦于 g ，如果存在连续映射 F : X × [0, 1] ⟶ Y 使 F(x, 0) = f(x) 且 F(x, 1) = g(x) 对一切 x ∈ X 成立。记 f ≃ g ， 把 F 叫一个同伦（也叫同伦映射）。 设 A ⊆ X 。若还有… · English: homotopy of maps">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.homotopy-maps.html">
 <link rel="alternate" type="text/markdown" href="def.homotopy-maps.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.homotopy-maps.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="def.homotopy-maps.en.html">
 <link rel="alternate" hreflang="zh-CN" href="def.homotopy-maps.html">
 <link rel="alternate" hreflang="x-default" href="def.homotopy-maps.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.homotopy-maps.html#concept","name":"映射同伦","alternateName":"homotopy of maps","description":"设 X, Y 是拓扑空间， f, g : X → Y 连续。称 f 同伦于 g ，如果存在连续映射 F : X × [0, 1] ⟶ Y 使 F(x, 0) = f(x) 且 F(x, 1) = g(x) 对一切 x ∈ X 成立。记 f ≃ g ， 把 F 叫一个同伦（也叫同伦映射）。 设 A ⊆ X 。若还有…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.homotopy-maps.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.homotopy-maps","keywords":"代数拓扑, 同伦, 同伦型"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"拓扑学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology"},{"@type":"ListItem","position":3,"name":"基本群","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.fg.html"},{"@type":"ListItem","position":4,"name":"映射同伦","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.homotopy-maps.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#D9649F">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.homotopy-maps.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology">拓扑学</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.fg.html">基本群</a><span class="sep">›</span><span aria-current="page">映射同伦</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.homotopy-maps.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>映射同伦<span class="en" lang="en">homotopy of maps</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=def.homotopy-maps">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="def.homotopy-maps.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">同伦：映射之间的一整段连续形变</p>
     <ul class="facts"><li>定义</li><li>依赖深度 layer 7</li><li>拓扑学</li><li>基本群</li></ul>
@@ -61,7 +69,7 @@
   <section class="sec"><h2>相关性质与结果</h2><a href="prop.relative-homotopy-equivalence.html">相对同伦是等价关系</a></section>
 <section class="sec notes"><h2>说明</h2><p>同伦要求关于空间和时间联合连续。若只要求固定时刻的映射连续，则前半段取 <span class="mx">$f$</span>、后半段取 <span class="mx">$g$</span> 就能在任意两映射间跳变。相对同伦的<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">等价关系</a>见 <a class="pn-xlink" data-xlink="prop.relative-homotopy-equivalence" href="prop.relative-homotopy-equivalence.html" title="相对同伦是等价关系">相对同伦是等价关系</a>。</p><p>同伦等价诱导<a class="pn-xlink" data-xlink="def.fundamental-group" href="def.fundamental-group.html" title="基本群">基本群</a>与<a class="pn-xlink" data-xlink="def.singular-homology" href="def.singular-homology.html" title="奇异同调群">奇异同调群</a>的同构，分别见 <a class="pn-xlink" data-xlink="prop.pi1-free-homotopy" href="prop.pi1-free-homotopy.html" title="基本群的同伦不变性">基本群的同伦不变性</a> 和 <a class="pn-xlink" data-xlink="thm.homotopy-invariance" href="thm.homotopy-invariance.html" title="同伦不变性">同伦不变性</a>。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement reviewed · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$X, Y$</span> be topological spaces and let <span class="mx">$f, g : X \to Y$</span> be continuous. We say <span class="mx">$f$</span> is <strong>homotopic to</strong> <span class="mx">$g$</span> if there exists a <a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.en.html" title="continuous map">continuous map</a></p><div class="mx mx-d">$$F : X \times [0, 1] \longrightarrow Y$$</div><p>such that <span class="mx">$F(x, 0) = f(x)$</span> and <span class="mx">$F(x, 1) = g(x)$</span> for every <span class="mx">$x \in X$</span>. We write <span class="mx">$f \simeq g$</span> and call <span class="mx">$F$</span> a <strong>homotopy</strong>.</p><p>Let <span class="mx">$A \subseteq X$</span>. If in addition <span class="mx">$F(a, t) = f(a) = g(a)$</span> for every <span class="mx">$a \in A$</span> and <span class="mx">$t \in [0, 1]$</span>, then <span class="mx">$f$</span> and <span class="mx">$g$</span> are <strong>homotopic relative to <span class="mx">$A$</span></strong>, written <span class="mx">$f \simeq g \; (\operatorname{rel} A)$</span>.</p><p>Two spaces are <strong>homotopy equivalent</strong> if there are continuous maps <span class="mx">$f : X \to Y$</span> and <span class="mx">$h : Y \to X$</span> satisfying <span class="mx">$h \circ f \simeq 1_{X}$</span> and <span class="mx">$f \circ h \simeq 1_{Y}$</span>. In this case <span class="mx">$X, Y$</span> have the same <strong>homotopy type</strong>. A space homotopy equivalent to a point is <strong>contractible</strong>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>A homotopy must be jointly continuous in the space and time variables. If only continuity at each fixed time is required, taking <span class="mx">$f$</span> in the first half and <span class="mx">$g$</span> in the second half would allow a jump between any two maps. For the <a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.en.html" title="Equivalence relation">equivalence relation</a> of relative homotopy, see <a class="pn-xlink" data-xlink="prop.relative-homotopy-equivalence" href="prop.relative-homotopy-equivalence.en.html" title="relative homotopy is an equivalence relation">relative homotopy is an equivalence relation</a>.</p><p>A homotopy equivalence induces isomorphisms on fundamental groups and <a class="pn-xlink" data-xlink="def.singular-homology" href="def.singular-homology.en.html" title="singular homology groups">singular homology groups</a>; see respectively <a class="pn-xlink" data-xlink="prop.pi1-free-homotopy" href="prop.pi1-free-homotopy.en.html" title="Homotopy invariance of the fundamental group">Homotopy invariance of the fundamental group</a> and <a class="pn-xlink" data-xlink="thm.homotopy-invariance" href="thm.homotopy-invariance.en.html" title="homotopy invariance">homotopy invariance</a>.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$X, Y$</span> be topological spaces and let <span class="mx">$f, g : X \to Y$</span> be continuous. We say <span class="mx">$f$</span> is <strong>homotopic to</strong> <span class="mx">$g$</span> if there exists a <a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.en.html" title="continuous map">continuous map</a></p><div class="mx mx-d">$$F : X \times [0, 1] \longrightarrow Y$$</div><p>such that <span class="mx">$F(x, 0) = f(x)$</span> and <span class="mx">$F(x, 1) = g(x)$</span> for every <span class="mx">$x \in X$</span>. We write <span class="mx">$f \simeq g$</span> and call <span class="mx">$F$</span> a <strong>homotopy</strong>.</p><p>Let <span class="mx">$A \subseteq X$</span>. If in addition <span class="mx">$F(a, t) = f(a) = g(a)$</span> for every <span class="mx">$a \in A$</span> and <span class="mx">$t \in [0, 1]$</span>, then <span class="mx">$f$</span> and <span class="mx">$g$</span> are <strong>homotopic relative to <span class="mx">$A$</span></strong>, written <span class="mx">$f \simeq g \; (\operatorname{rel} A)$</span>.</p><p>Two spaces are <strong>homotopy equivalent</strong> if there are continuous maps <span class="mx">$f : X \to Y$</span> and <span class="mx">$h : Y \to X$</span> satisfying <span class="mx">$h \circ f \simeq 1_{X}$</span> and <span class="mx">$f \circ h \simeq 1_{Y}$</span>. In this case <span class="mx">$X, Y$</span> have the same <strong>homotopy type</strong>. A space homotopy equivalent to a point is <strong>contractible</strong>.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>A homotopy must be jointly continuous in the space and time variables. If only continuity at each fixed time is required, taking <span class="mx">$f$</span> in the first half and <span class="mx">$g$</span> in the second half would allow a jump between any two maps. For the <a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.en.html" title="Equivalence relation">equivalence relation</a> of relative homotopy, see <a class="pn-xlink" data-xlink="prop.relative-homotopy-equivalence" href="prop.relative-homotopy-equivalence.en.html" title="relative homotopy is an equivalence relation">relative homotopy is an equivalence relation</a>.</p><p>A homotopy equivalence induces isomorphisms on <a class="pn-xlink" data-xlink="def.fundamental-group" href="def.fundamental-group.en.html" title="fundamental group">fundamental groups</a> and <a class="pn-xlink" data-xlink="def.singular-homology" href="def.singular-homology.en.html" title="singular homology groups">singular homology groups</a>; see respectively <a class="pn-xlink" data-xlink="prop.pi1-free-homotopy" href="prop.pi1-free-homotopy.en.html" title="Homotopy invariance of the fundamental group">Homotopy invariance of the fundamental group</a> and <a class="pn-xlink" data-xlink="thm.homotopy-invariance" href="thm.homotopy-invariance.en.html" title="homotopy invariance">homotopy invariance</a>.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">7</span></h3>
 <ul class="edges"><li class="edge" data-kind="implication" id="e-e18.implication">
@@ -238,14 +246,14 @@
       <a href="../browse/topology.fg.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="def.homotopy-maps.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="def.homotopy-maps.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>def.homotopy-maps</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

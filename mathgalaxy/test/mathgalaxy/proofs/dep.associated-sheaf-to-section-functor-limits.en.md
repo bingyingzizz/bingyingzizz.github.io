@@ -1,4 +1,4 @@
-# dep.associated-sheaf-to-section-functor-limits · definition · draft translation
+# dep.associated-sheaf-to-section-functor-limits · definition · reviewed translation
 
 def.associated-sheaf used by cor.section-functor-limits
 

@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.symplectic-group)　·　[Chinese page (authoritative)](./prop.symplectic-group.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 26 · proposition · cluster Multilinear Algebra and Tensors (`algebra.multilinear`) · Abstract Algebra
 
-## Statement · **draft**
+## Statement · **reviewed**
 A matrix $A$ is symplectic if and only if it preserves the standard symplectic form, equivalently if its columns in order form a symplectic basis. Every symplectic matrix is invertible, and all symplectic matrices form a group under multiplication.
 
 ## Incoming relations and proofs

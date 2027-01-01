@@ -1,4 +1,4 @@
-# dep.projective-object-uses-hom-functor · definition · draft translation
+# dep.projective-object-uses-hom-functor · definition · reviewed translation
 
 def.hom-functor used by def.projective-object
 

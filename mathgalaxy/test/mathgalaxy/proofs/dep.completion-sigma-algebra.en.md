@@ -1,4 +1,4 @@
-# dep.completion-sigma-algebra · definition · draft translation
+# dep.completion-sigma-algebra · definition · reviewed translation
 
 def.sigma-algebra used by thm.completion
 

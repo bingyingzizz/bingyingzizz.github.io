@@ -1,4 +1,4 @@
-# dep.kan-extension-exists.limit · definition · draft translation
+# dep.kan-extension-exists.limit · definition · reviewed translation
 
 def.limit used by prop.kan-extension-exists
 

@@ -1,4 +1,4 @@
-# def-link.maximal-ideal-module-zero-is-local · definition · draft translation
+# def-link.maximal-ideal-module-zero-is-local · definition · reviewed translation
 
 def.maximal-ideal used by prop.module-zero-is-local
 

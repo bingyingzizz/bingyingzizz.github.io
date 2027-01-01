@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.solid-tensor-objects](../proofs/dep.solid-tensor-objects.en.md) · definition (reviewed)
 
-- [imp.solid-tensor](../proofs/imp.solid-tensor.en.md) · implication (draft)
+- [imp.solid-tensor](../proofs/imp.solid-tensor.en.md) · implication (reviewed)
 
 
 Cite: `thm.solid-tensor` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

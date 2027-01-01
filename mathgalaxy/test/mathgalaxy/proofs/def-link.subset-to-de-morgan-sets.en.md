@@ -1,4 +1,4 @@
-# def-link.subset-to-de-morgan-sets · definition · draft translation
+# def-link.subset-to-de-morgan-sets · definition · reviewed translation
 
 def.subset used by prop.de-morgan-sets
 

@@ -12,7 +12,7 @@ English entry · root `../`
 
 - [imp.mf2-frobenius-integral](../proofs/imp.mf2-frobenius-integral.en.md) · implication (draft)
 
-- [dep.q25-frob-imm](../proofs/dep.q25-frob-imm.en.md) · definition (draft)
+- [dep.q25-frob-imm](../proofs/dep.q25-frob-imm.en.md) · definition (reviewed)
 
 
 Cite: `thm.frobenius` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.isomorphism-to-preserves-limit](../proofs/dep.isomorphism-to-preserves-limit.en.md) · definition (draft)
 
-- [dep.cone-to-preserves-limit](../proofs/dep.cone-to-preserves-limit.en.md) · definition (draft)
+- [dep.cone-to-preserves-limit](../proofs/dep.cone-to-preserves-limit.en.md) · definition (reviewed)
 
 - [def-dep.preslim-limit](../proofs/def-dep.preslim-limit.en.md) · definition (reviewed)
 

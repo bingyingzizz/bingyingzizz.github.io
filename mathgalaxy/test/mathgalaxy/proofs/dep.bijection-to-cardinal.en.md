@@ -1,4 +1,4 @@
-# dep.bijection-to-cardinal · definition · draft translation
+# dep.bijection-to-cardinal · definition · reviewed translation
 
 def.bijection used by def.cardinal
 

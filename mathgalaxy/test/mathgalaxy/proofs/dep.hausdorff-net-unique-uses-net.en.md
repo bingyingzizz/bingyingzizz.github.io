@@ -1,4 +1,4 @@
-# dep.hausdorff-net-unique-uses-net · definition · draft translation
+# dep.hausdorff-net-unique-uses-net · definition · reviewed translation
 
 def.topological-convergence used by prop.hausdorff-net-unique
 

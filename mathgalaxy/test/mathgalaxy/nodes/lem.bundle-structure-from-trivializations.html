@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 M 是光滑流形， mathbb K=mathbb R 或 mathbb C 。对每个 p∈ M 给定 r 维 mathbb K 线性空间 Fp ，并给定开覆盖 (Uα) 。在 p∈ Uα 时给定线性同构 Lα,p:Fp→mathbb K^r ，使所有 Gαβ(p)=Lα,pLβ,p^-1 都是光滑矩阵值函数。… · English: Local trivialization construction lemma for smooth vector bundles">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/lem.bundle-structure-from-trivializations.html">
 <link rel="alternate" type="text/markdown" href="lem.bundle-structure-from-trivializations.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="lem.bundle-structure-from-trivializations.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="lem.bundle-structure-from-trivializations.en.html">
 <link rel="alternate" hreflang="zh-CN" href="lem.bundle-structure-from-trivializations.html">
 <link rel="alternate" hreflang="x-default" href="lem.bundle-structure-from-trivializations.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/lem.bundle-structure-from-trivializations.html#concept","name":"由局部纤维坐标构造向量丛","alternateName":"Local trivialization construction lemma for smooth vector bundles","description":"设 M 是光滑流形， mathbb K=mathbb R 或 mathbb C 。对每个 p∈ M 给定 r 维 mathbb K 线性空间 Fp ，并给定开覆盖 (Uα) 。在 p∈ Uα 时给定线性同构 Lα,p:Fp→mathbb K^r ，使所有 Gαβ(p)=Lα,pLβ,p^-1 都是光滑矩阵值函数。…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/lem.bundle-structure-from-trivializations.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"引理, 向量丛, 局部平凡化, 转移函数"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"流形与向量丛","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.manifold.html"},{"@type":"ListItem","position":4,"name":"由局部纤维坐标构造向量丛","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/lem.bundle-structure-from-trivializations.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#C2703F">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="lem.bundle-structure-from-trivializations.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.manifold.html">流形与向量丛</a><span class="sep">›</span><span aria-current="page">由局部纤维坐标构造向量丛</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="lem.bundle-structure-from-trivializations.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>由局部纤维坐标构造向量丛<span class="en" lang="en">Local trivialization construction lemma for smooth vector bundles</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=lem.bundle-structure-from-trivializations">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="lem.bundle-structure-from-trivializations.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">光滑向量丛的局部平凡化构造引理</p>
     <ul class="facts"><li>引理</li><li>依赖深度 layer 36</li><li>微分几何</li><li>流形与向量丛</li></ul>
@@ -61,7 +69,7 @@
   <section class="sec"><h2>所属主题</h2><a href="def.vector-bundle.html">向量丛</a></section>
 
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$M$</span> be a smooth manifold and let <span class="mx">$\mathbb K=\mathbb R$</span> or <a class="pn-xlink" data-xlink="def.complex" href="def.complex.en.html" title="complex numbers"><span class="mx">$\mathbb C$</span></a>. For each <span class="mx">$p\in M$</span> let an <span class="mx">$r$</span>-dimensional <span class="mx">$\mathbb K$</span>-vector space <span class="mx">$F_p$</span> be given, along with an open cover <span class="mx">$(U_\alpha)$</span>. For <span class="mx">$p\in U_\alpha$</span> suppose linear isomorphisms <span class="mx">$L_{\alpha,p}:F_p\to\mathbb K^r$</span> are given such that all <span class="mx">$G_{\alpha\beta}(p)=L_{\alpha,p}L_{\beta,p}^{-1}$</span> are smooth matrix-valued functions. Then <span class="mx">$F=\bigsqcup_{p\in M}F_p$</span> carries a unique topology and smooth structure making it a smooth vector bundle projecting onto <span class="mx">$M$</span> and having <span class="mx">$v\in F_p\mapsto(p,L_{\alpha,p}v)$</span> as local trivializations. For complex <a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.en.html" title="vector space">vector spaces</a> use the underlying real smooth structure.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$M$</span> be a smooth manifold and let <span class="mx">$\mathbb K=\mathbb R$</span> or <a class="pn-xlink" data-xlink="def.complex" href="def.complex.en.html" title="complex numbers"><span class="mx">$\mathbb C$</span></a>. For every <span class="mx">$p\in M$</span>, suppose an <span class="mx">$r$</span>-dimensional <span class="mx">$\mathbb K$</span>-vector space <span class="mx">$F_p$</span> is given, and that there is an open cover <span class="mx">$(U_\alpha)$</span>. For <span class="mx">$p\in U_\alpha$</span>, suppose <a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.en.html" title="linear isomorphism">linear isomorphisms</a> <span class="mx">$L_{\alpha,p}:F_p\to\mathbb K^r$</span> are prescribed such that every <span class="mx">$G_{\alpha\beta}(p)=L_{\alpha,p}L_{\beta,p}^{-1}$</span> is a smooth matrix-valued function. Then <span class="mx">$F=\bigsqcup_{p\in M}F_p$</span> admits a unique topology and smooth structure making it a <a class="pn-xlink" data-xlink="def.vector-bundle" href="def.vector-bundle.en.html" title="Vector Bundle">smooth vector bundle</a> over <span class="mx">$M$</span> with <a class="pn-xlink" data-xlink="def.local-trivialization" href="def.local-trivialization.en.html" title="Local Trivialization">local trivializations</a> <span class="mx">$v\in F_p\mapsto(p,L_{\alpha,p}v)$</span>. The complex <a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.en.html" title="vector space">vector spaces</a> here are given their underlying real smooth structures.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">3</span></h3>
 <ul class="edges"><li class="edge" data-kind="implication" id="e-imp.mf-tensor-field-smooth">
@@ -120,14 +128,14 @@
       <a href="../browse/diffgeom.manifold.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="lem.bundle-structure-from-trivializations.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="lem.bundle-structure-from-trivializations.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>lem.bundle-structure-from-trivializations</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

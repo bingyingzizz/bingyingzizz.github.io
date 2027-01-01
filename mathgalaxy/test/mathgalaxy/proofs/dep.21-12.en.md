@@ -1,4 +1,4 @@
-# dep.21-12 · definition · draft translation
+# dep.21-12 · definition · reviewed translation
 
 def.transpose used by def.dual-representation
 

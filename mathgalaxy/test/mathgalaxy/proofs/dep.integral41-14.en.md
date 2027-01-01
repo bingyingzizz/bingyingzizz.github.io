@@ -1,4 +1,4 @@
-# dep.integral41-14 · definition · draft translation
+# dep.integral41-14 · definition · reviewed translation
 
 def.measure used by def.integrable
 

@@ -1,4 +1,4 @@
-# imp.module-zero-is-local · implication · draft translation
+# imp.module-zero-is-local · implication · reviewed translation
 
 prop.module-localization-universal + prop.maximal-prime + def.module-localization + prop.annihilator-element-ideal + thm.maximal-ideal-existence ⇒ prop.module-zero-is-local
 

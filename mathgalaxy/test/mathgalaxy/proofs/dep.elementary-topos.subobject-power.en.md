@@ -1,4 +1,4 @@
-# dep.elementary-topos.subobject-power · definition · draft translation
+# dep.elementary-topos.subobject-power · definition · reviewed translation
 
 def.subobject-classifier used by def.elementary-topos
 

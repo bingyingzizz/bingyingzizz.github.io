@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.fg-module-base-change)　·　[Chinese page (authoritative)](./prop.fg-module-base-change.md)
 
-- [def-link.tensor-module-fg-module-base-change](../proofs/def-link.tensor-module-fg-module-base-change.en.md) · definition (draft)
+- [def-link.tensor-module-fg-module-base-change](../proofs/def-link.tensor-module-fg-module-base-change.en.md) · definition (reviewed)
 
 - [imp.fg-module-base-change](../proofs/imp.fg-module-base-change.en.md) · implication (reviewed)
 

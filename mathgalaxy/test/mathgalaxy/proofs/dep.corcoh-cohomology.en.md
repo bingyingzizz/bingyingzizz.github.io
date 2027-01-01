@@ -1,4 +1,4 @@
-# dep.corcoh-cohomology · definition · draft translation
+# dep.corcoh-cohomology · definition · reviewed translation
 
 def.cohomology used by cor.cohomology-cohomological-functor
 

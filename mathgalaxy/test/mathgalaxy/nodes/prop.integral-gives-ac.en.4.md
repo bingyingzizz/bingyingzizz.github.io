@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.integral-gives-ac)　·　[Chinese page (authoritative)](./prop.integral-gives-ac.md)
 
-- [dep.complex-measure-integral-gives-ac](../proofs/dep.complex-measure-integral-gives-ac.en.md) · definition (draft)
+- [dep.complex-measure-integral-gives-ac](../proofs/dep.complex-measure-integral-gives-ac.en.md) · definition (reviewed)
 
 - [imp.signed-density-ac](../proofs/imp.signed-density-ac.en.md) · implication (draft)
 

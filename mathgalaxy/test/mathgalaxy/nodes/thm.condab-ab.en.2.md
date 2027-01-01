@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.condab-ab)　·　[Chinese page (authoritative)](./thm.condab-ab.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The pointwise tests here are restricted to free compact Hausdorff test objects within the bound; see `prop.condab-section`. Evaluation on an arbitrary compact Hausdorff space is not required to preserve cokernels.
 
 ## Incoming relations and proofs

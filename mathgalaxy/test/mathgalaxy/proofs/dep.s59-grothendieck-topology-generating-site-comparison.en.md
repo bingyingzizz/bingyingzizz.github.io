@@ -1,4 +1,4 @@
-# dep.s59-grothendieck-topology-generating-site-comparison · definition · draft translation
+# dep.s59-grothendieck-topology-generating-site-comparison · definition · reviewed translation
 
 def.grothendieck-topology used by prop.generating-site-comparison
 

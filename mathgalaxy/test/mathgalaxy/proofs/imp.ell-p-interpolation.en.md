@@ -1,4 +1,4 @@
-# imp.ell-p-interpolation · implication · draft translation
+# imp.ell-p-interpolation · implication · reviewed translation
 
 prop.lp-inter-lr-in-lq + def.ell-p-space + def.essential-sup ⇒ prop.ell-p-inclusion
 

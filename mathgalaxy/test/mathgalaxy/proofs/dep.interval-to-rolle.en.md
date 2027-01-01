@@ -1,4 +1,4 @@
-# dep.interval-to-rolle · definition · draft translation
+# dep.interval-to-rolle · definition · reviewed translation
 
 def.interval used by thm.rolle
 

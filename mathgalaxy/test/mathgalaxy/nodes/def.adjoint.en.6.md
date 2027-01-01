@@ -6,7 +6,7 @@ Reversing morphisms in the opposite categories, the inverse of the original bije
 
 ## Incoming relations and proofs
 
-- [dep.natural-transformation-to-adjoint](../proofs/dep.natural-transformation-to-adjoint.en.md) · definition (draft)
+- [dep.natural-transformation-to-adjoint](../proofs/dep.natural-transformation-to-adjoint.en.md) · definition (reviewed)
 
 - [def-dep.functor-adjoint](../proofs/def-dep.functor-adjoint.en.md) · definition (reviewed)
 

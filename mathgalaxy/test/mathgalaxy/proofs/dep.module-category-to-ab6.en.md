@@ -1,4 +1,4 @@
-# dep.module-category-to-ab6 · definition · draft translation
+# dep.module-category-to-ab6 · definition · reviewed translation
 
 def.module-category used by prop.ab6
 

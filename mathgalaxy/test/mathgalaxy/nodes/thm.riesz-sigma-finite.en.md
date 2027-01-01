@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.riesz-sigma-finite)　·　[Chinese page (authoritative)](./thm.riesz-sigma-finite.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 39 · theorem · cluster L^p Spaces (`analysis.lp`) · Functions of a Real Variable / Mathematical Analysis
 

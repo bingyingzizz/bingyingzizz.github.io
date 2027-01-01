@@ -7,7 +7,7 @@ A function in the intermediate space $L^q$ can be **split between $L^p$ and $L^r
 
 ## Incoming relations and proofs
 
-- [def-link.prop.lq-in-lp-plus-lr-essential-sup](../proofs/def-link.prop.lq-in-lp-plus-lr-essential-sup.en.md) · definition (draft)
+- [def-link.prop.lq-in-lp-plus-lr-essential-sup](../proofs/def-link.prop.lq-in-lp-plus-lr-essential-sup.en.md) · definition (reviewed)
 
 - [imp.lq-in-lp-plus-lr](../proofs/imp.lq-in-lp-plus-lr.en.md) · implication (reviewed)
 

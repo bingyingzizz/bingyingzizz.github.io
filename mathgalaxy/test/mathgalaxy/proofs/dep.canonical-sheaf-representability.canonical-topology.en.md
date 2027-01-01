@@ -1,4 +1,4 @@
-# dep.canonical-sheaf-representability.canonical-topology · definition · draft translation
+# dep.canonical-sheaf-representability.canonical-topology · definition · reviewed translation
 
 def.canonical-topology used by prop.canonical-sheaf-representability
 

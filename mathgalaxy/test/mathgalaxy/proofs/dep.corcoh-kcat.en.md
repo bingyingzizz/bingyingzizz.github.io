@@ -1,4 +1,4 @@
-# dep.corcoh-kcat · definition · draft translation
+# dep.corcoh-kcat · definition · reviewed translation
 
 def.homotopy-category used by cor.cohomology-cohomological-functor
 

@@ -4,7 +4,7 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.condensation-in-qseparated-mono](../proofs/dep.condensation-in-qseparated-mono.en.md) · definition (draft)
+- [dep.condensation-in-qseparated-mono](../proofs/dep.condensation-in-qseparated-mono.en.md) · definition (reviewed)
 
 - [dep.qseparated-mono-uses-quasi-separated](../proofs/dep.qseparated-mono-uses-quasi-separated.en.md) · definition (draft)
 

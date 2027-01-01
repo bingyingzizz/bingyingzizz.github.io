@@ -1,4 +1,4 @@
-# dep.cg28-equivalence-relation-to-cgwh-reflective · definition · draft translation
+# dep.cg28-equivalence-relation-to-cgwh-reflective · definition · reviewed translation
 
 def.equivalence-relation used by thm.cgwh-reflective
 

@@ -1,4 +1,4 @@
-# dep.complex-measure-positive-negative-null · definition · draft translation
+# dep.complex-measure-positive-negative-null · definition · reviewed translation
 
 def.complex-measure used by def.positive-negative-null
 

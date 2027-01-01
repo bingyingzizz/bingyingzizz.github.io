@@ -3,7 +3,7 @@ English entry · root `../`
 [in graph](../#n=thm.quotient-universal-vs)　·　[Chinese page (authoritative)](./thm.quotient-universal-vs.md)
 
 ## Notes · **draft**
-The condition $U\subseteq\ker T$ allows $T$ to vanish at points outside $U$ as well. Writing $\iota:U\to V$ for the inclusion, this condition is equivalent to $T\circ\iota=0$. Thus $\pi$ is the coequalizer of $\iota$ and the zero map $U\to V$ (see `def.coequalizer`), or equivalently the cokernel of $\iota$ (see `def.cokernel`).
+The condition $U\subseteq\ker T$ allows $T$ to vanish at points outside $U$ as well. Writing $\iota:U\to V$ for the inclusion, this condition is equivalent to $T\circ\iota=0$. Thus $\pi$ is the coequalizer of $\iota$ and the zero map $U\to V$ (see `def.equalizer`), or equivalently the cokernel of $\iota$ (see `def.cokernel`).
 
 ## Incoming relations and proofs
 

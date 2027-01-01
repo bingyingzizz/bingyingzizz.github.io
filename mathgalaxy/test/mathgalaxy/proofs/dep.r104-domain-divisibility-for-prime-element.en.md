@@ -1,4 +1,4 @@
-# dep.r104-domain-divisibility-for-prime-element · definition · draft translation
+# dep.r104-domain-divisibility-for-prime-element · definition · reviewed translation
 
 def.domain-divisibility used by def.prime-element
 

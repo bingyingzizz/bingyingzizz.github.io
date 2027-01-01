@@ -1,9 +1,9 @@
 # imp.poisson-formula · implication · draft translation
 
-where $(\zeta - z)(\overline{z} - \overline{\zeta}) = -(\zeta - z)\overline{(\zeta - z)} = -|\zeta - z|^2$. The right side is precisely the real-valued Poisson kernel $P_r(z,\theta)$. Thus
+**Step 3: Subtract and compute the kernel.** On $|\zeta| = r$, $\zeta\overline{\zeta} = r^2$, hence $r^2/\overline{z} = \zeta\overline{\zeta}/\overline{z}$, so $\dfrac{\zeta}{\zeta - r^2/\overline{z}} = \dfrac{\overline{z}}{\overline{z} - \overline{\zeta}}$.
 
-$$f(z) = \frac{1}{2\pi}\int_0^{2\pi} \frac{r^2 - |z|^2}{|r e^{i\theta} - z|^2}\, f(r e^{i\theta})\,\mathrm{d}\theta.$$
+Combining fractions gives
 
-**Step 4: Take real parts.** Since the kernel is real-valued, taking real parts on both sides yields the formula for $u$.
+$$\frac{\zeta}{\zeta - z} - \frac{\overline{z}}{\overline{z} - \overline{\zeta}} = \frac{\zeta(\overline{z} - \overline{\zeta}) - \overline{z}(\zeta - z)}{(\zeta - z)(\overline{z} - \overline{\zeta})} = \frac{|z|^2 - r^2}{-|\zeta - z|^2} = \frac{r^2 - |z|^2}{|\zeta - z|^2},$$
 
-[Chinese original](./imp.poisson-formula.md)
+> continued in proofs/imp.poisson-formula.en.5.md

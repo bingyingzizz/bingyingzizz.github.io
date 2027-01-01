@@ -1,4 +1,4 @@
-# dep.integral41-44 · definition · draft translation
+# dep.integral41-44 · definition · reviewed translation
 
 def.integral-complex used by thm.dct
 

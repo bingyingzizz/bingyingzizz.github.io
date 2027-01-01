@@ -1,4 +1,4 @@
-# dep.finset-inclusion-no-left-adjoint.adjoint · definition · draft translation
+# dep.finset-inclusion-no-left-adjoint.adjoint · definition · reviewed translation
 
 def.adjoint used by ex.finset-inclusion-no-left-adjoint
 

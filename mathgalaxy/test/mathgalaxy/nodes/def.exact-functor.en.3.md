@@ -8,7 +8,7 @@ Exactness here only means preserving both finite limits and finite colimits; inf
 
 ## Incoming relations and proofs
 
-- [dep.limit-to-exact-functor](../proofs/dep.limit-to-exact-functor.en.md) · definition (draft)
+- [dep.limit-to-exact-functor](../proofs/dep.limit-to-exact-functor.en.md) · definition (reviewed)
 
 - [def-dep.exact-preslim](../proofs/def-dep.exact-preslim.en.md) · definition (reviewed)
 

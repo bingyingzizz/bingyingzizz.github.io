@@ -1,4 +1,4 @@
-# dep.chaus-limits-uses-limit · definition · draft translation
+# dep.chaus-limits-uses-limit · definition · reviewed translation
 
 def.limit used by prop.chaus-limits
 

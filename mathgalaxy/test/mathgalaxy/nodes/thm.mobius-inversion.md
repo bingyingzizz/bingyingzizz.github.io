@@ -10,7 +10,7 @@ $$g(n) = \sum_{d \mid n} f(d)\quad \forall n \qquad \iff \qquad f(n) = \sum_{d \
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [第 3 页](./thm.mobius-inversion.3.md)
 
-## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative
+## English abstract · reviewed by Diamond internal /root/en_e_author (2026-12-30) · Chinese is authoritative
 > English abstract 续见 [第 2 页](./thm.mobius-inversion.2.md)
 
 refs: 华罗庚《数论导引》第六章；T. M. Apostol, Introduction to Analytic Number Theory, Theorem 2.9

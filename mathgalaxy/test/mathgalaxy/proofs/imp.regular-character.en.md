@@ -1,4 +1,4 @@
-# imp.regular-character · implication · draft translation
+# imp.regular-character · implication · reviewed translation
 
 cor.group-algebra-wedderburn + prop.character-operations + ex.regular-representation ⇒ cor.regular-character-decomposition
 

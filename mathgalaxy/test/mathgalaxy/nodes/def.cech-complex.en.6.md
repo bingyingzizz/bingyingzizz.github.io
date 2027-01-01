@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.cech-complex)　·　[Chinese page (authoritative)](./def.cech-complex.md)
 
-- [dep.q1516.total-complex.def.cech-complex](../proofs/dep.q1516.total-complex.def.cech-complex.en.md) · definition (draft)
+- [dep.q1516.total-complex.def.cech-complex](../proofs/dep.q1516.total-complex.def.cech-complex.en.md) · definition (reviewed)
 
 - [dep.cech-complex-fibers](../proofs/dep.cech-complex-fibers.en.md) · definition (draft)
 

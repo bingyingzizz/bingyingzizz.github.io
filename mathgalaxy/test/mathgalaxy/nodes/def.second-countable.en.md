@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=def.second-countable)　·　[Chinese page (authoritative)](./def.second-countable.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement draft · notes reviewed · name derived
 
 layer 8 · definition · cluster Convergence and Compactness (`topology.convergence`) · Topology
 

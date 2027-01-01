@@ -1,4 +1,4 @@
-# dep.preabcrit-preabelian · definition · draft translation
+# dep.preabcrit-preabelian · definition · reviewed translation
 
 def.pre-abelian-category used by prop.pre-abelian-finite-limits
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.integral-nonneg)　·　[Chinese page (authoritative)](./def.integral-nonneg.md)
 
-- [dep.integral41-04](../proofs/dep.integral41-04.en.md) · definition (draft)
+- [dep.integral41-04](../proofs/dep.integral41-04.en.md) · definition (reviewed)
 
 - [def-link.nonneg-simple](../proofs/def-link.nonneg-simple.en.md) · definition (reviewed)
 

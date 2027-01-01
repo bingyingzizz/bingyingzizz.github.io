@@ -1,4 +1,4 @@
-# dep.measurable-function-continuous-measurable · definition · draft translation
+# dep.measurable-function-continuous-measurable · definition · reviewed translation
 
 def.measurable-function used by cor.continuous-measurable
 

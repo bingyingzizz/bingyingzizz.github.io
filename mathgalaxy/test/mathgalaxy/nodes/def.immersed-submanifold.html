@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 M 为无边光滑流形。若子集 S⊆ M 自身带有 k 维光滑流形结构，并且包含映射 S↪ M 是浸入，就称 S 连同这一结构为 M 的 k 维浸入子流形。这里 S 也取无边流形结构。 · English: Immersed submanifolds and their intrinsic smooth structures">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.immersed-submanifold.html">
 <link rel="alternate" type="text/markdown" href="def.immersed-submanifold.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.immersed-submanifold.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="def.immersed-submanifold.en.html">
 <link rel="alternate" hreflang="zh-CN" href="def.immersed-submanifold.html">
 <link rel="alternate" hreflang="x-default" href="def.immersed-submanifold.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.immersed-submanifold.html#concept","name":"浸入子流形","alternateName":"Immersed submanifolds and their intrinsic smooth structures","description":"设 M 为无边光滑流形。若子集 S⊆ M 自身带有 k 维光滑流形结构，并且包含映射 S↪ M 是浸入，就称 S 连同这一结构为 M 的 k 维浸入子流形。这里 S 也取无边流形结构。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.immersed-submanifold.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.immersed-submanifold","keywords":"子流形, 单射浸入, 浸入子流形"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"流形与向量丛","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.manifold.html"},{"@type":"ListItem","position":4,"name":"浸入子流形","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.immersed-submanifold.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#C2703F">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.immersed-submanifold.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.manifold.html">流形与向量丛</a><span class="sep">›</span><span aria-current="page">浸入子流形</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.immersed-submanifold.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>浸入子流形<span class="en" lang="en">Immersed submanifolds and their intrinsic smooth structures</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=def.immersed-submanifold">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="def.immersed-submanifold.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">浸入子流形及其自身的光滑结构</p>
     <ul class="facts"><li>定义</li><li>依赖深度 layer 29</li><li>微分几何</li><li>流形与向量丛</li></ul>
@@ -61,7 +69,7 @@
   <section class="sec"><h2>特例</h2><a href="def.integral-manifold.html">积分流形</a> · <a href="def.lie-subgroup.html">Lie 子群</a> · <a href="def.embedded-submanifold.html">嵌入子流形</a></section>
 <section class="sec notes"><h2>说明</h2><p>给定<a class="pn-xlink" data-xlink="def.manifold-immersion" href="def.manifold-immersion.html" title="流形间的浸入与淹没">单射浸入</a> <span class="mx">$i:N\to M$</span>，把 <span class="mx">$N$</span> 的拓扑和图卡沿双射 <span class="mx">$N\to i(N)$</span> 搬到像上。这样该双射是<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">微分同胚</a>，像的包含映射与它复合就是 <span class="mx">$i$</span>，故包含映射是<a class="pn-xlink" data-xlink="def.manifold-immersion" href="def.manifold-immersion.html" title="流形间的浸入与淹没">浸入</a>。反过来可取 <span class="mx">$i$</span> 为包含映射本身。</p><p><a class="pn-xlink" data-xlink="def.embedded-submanifold" href="def.embedded-submanifold.html" title="嵌入子流形">嵌入子流形</a>都是浸入子流形。浸入子流形自身的拓扑可以严格细于<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>，环面上无理斜率直线的像就是例子。嵌入情形的光滑结构见 <a class="pn-xlink" data-xlink="prop.embedded-submanifold-structure" href="prop.embedded-submanifold-structure.html" title="嵌入子流形的光滑结构">嵌入子流形的光滑结构</a>。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$M$</span> be a <a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.en.html" title="Smooth Manifold">smooth manifold</a> without boundary. If a <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subset</a> <span class="mx">$S\subseteq M$</span> is itself equipped with a <span class="mx">$k$</span>-dimensional smooth manifold structure and the inclusion <span class="mx">$S\hookrightarrow M$</span> is an <a class="pn-xlink" data-xlink="def.manifold-immersion" href="def.manifold-immersion.en.html" title="Immersions and submersions">immersion</a>, then <span class="mx">$S$</span> with this structure is called an <strong>immersed submanifold</strong> of <span class="mx">$M$</span> of dimension <span class="mx">$k$</span>. Here <span class="mx">$S$</span> is also a manifold without boundary.</p><h3>Notes <span class="abs-state">draft</span></h3><p>Given an <a class="pn-xlink" data-xlink="def.manifold-immersion" href="def.manifold-immersion.en.html" title="Immersions and submersions">injective immersion</a> <span class="mx">$i:N\to M$</span>, transport the topology and charts of <span class="mx">$N$</span> to the image via the bijection <span class="mx">$N\to i(N)$</span>. This bijection is then a <a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.en.html" title="Smooth Map">diffeomorphism</a>, and composing it with the inclusion of the image gives <span class="mx">$i$</span>, so the inclusion is an <a class="pn-xlink" data-xlink="def.manifold-immersion" href="def.manifold-immersion.en.html" title="Immersions and submersions">immersion</a>. Conversely, one can take <span class="mx">$i$</span> to be the inclusion itself.</p><p>Every <a class="pn-xlink" data-xlink="def.embedded-submanifold" href="def.embedded-submanifold.en.html" title="Embedded submanifold">embedded submanifold</a> is an immersed submanifold. The topology intrinsic to an immersed submanifold may be strictly finer than the <a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.en.html" title="subspace topology">subspace topology</a>; the image of a line of irrational slope on a torus is an example. For the smooth structure in the embedded case, see <a class="pn-xlink" data-xlink="prop.embedded-submanifold-structure" href="prop.embedded-submanifold-structure.en.html" title="Smooth structure of embedded submanifolds">Smooth structure of embedded submanifolds</a>.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$M$</span> be a <a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.en.html" title="Smooth Manifold">smooth manifold</a> without boundary. If a <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subset</a> <span class="mx">$S\subseteq M$</span> has a smooth manifold structure of dimension <span class="mx">$k$</span> for which the inclusion <span class="mx">$S\hookrightarrow M$</span> is an <a class="pn-xlink" data-xlink="def.manifold-immersion" href="def.manifold-immersion.en.html" title="Immersions and submersions">immersion</a>, then <span class="mx">$S$</span> equipped with this structure is called an <strong>immersed submanifold</strong> of <span class="mx">$M$</span> of dimension <span class="mx">$k$</span>. The manifold structure on <span class="mx">$S$</span> is also without boundary.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>Given an <a class="pn-xlink" data-xlink="def.manifold-immersion" href="def.manifold-immersion.en.html" title="Immersions and submersions">injective immersion</a> <span class="mx">$i:N\to M$</span>, carry the topology and the charts of <span class="mx">$N$</span> over to the image by the bijection <span class="mx">$N\to i(N)$</span>. It becomes a <a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.en.html" title="Smooth Map">diffeomorphism</a>, whose composite with the image inclusion is <span class="mx">$i$</span>, hence the inclusion is an <a class="pn-xlink" data-xlink="def.manifold-immersion" href="def.manifold-immersion.en.html" title="Immersions and submersions">immersion</a>. In the other direction, choose <span class="mx">$i$</span> to be the inclusion itself.</p><p>Every <a class="pn-xlink" data-xlink="def.embedded-submanifold" href="def.embedded-submanifold.en.html" title="Embedded submanifold">embedded submanifold</a> is immersed. The intrinsic topology on an immersed submanifold can be strictly finer than its <a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.en.html" title="subspace topology">subspace topology</a>; for example, consider the image on a torus of a line with irrational slope. The smooth structure in the embedded case is treated in <a class="pn-xlink" data-xlink="prop.embedded-submanifold-structure" href="prop.embedded-submanifold-structure.en.html" title="Smooth structure of embedded submanifolds">Smooth structure of embedded submanifolds</a>.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">定义引用 <span class="n">2</span></h3>
 <ul class="edges"><li class="edge" data-kind="definition" id="e-dep.q25-integral-imm">
@@ -103,14 +111,14 @@
       <a href="../browse/diffgeom.manifold.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="def.immersed-submanifold.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="def.immersed-submanifold.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>def.immersed-submanifold</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

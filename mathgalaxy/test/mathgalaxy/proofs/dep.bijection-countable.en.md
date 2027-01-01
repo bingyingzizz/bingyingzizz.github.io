@@ -1,4 +1,4 @@
-# dep.bijection-countable · definition · draft translation
+# dep.bijection-countable · definition · reviewed translation
 
 def.bijection used by def.countable
 

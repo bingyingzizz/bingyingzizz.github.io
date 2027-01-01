@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.mobius-circle)　·　[Chinese page (authoritative)](./prop.mobius-circle.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 For example, inversion by the reciprocal map sends an ordinary circle through the origin to a straight line. For the correspondence between disks and half-planes, see `cor.disk-half-plane`.
 
 ## Incoming relations and proofs

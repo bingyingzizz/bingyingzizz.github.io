@@ -2,12 +2,9 @@
 English entry · root `../`
 [in graph](../#n=def.distinguished-triangle)　·　[Chinese page (authoritative)](./def.distinguished-triangle.md)
 
-- [dep.triangle-shift](../proofs/dep.triangle-shift.en.md) · definition (draft)
+## Notes · **reviewed**
+This is the case of the homotopy category. For triangles in an arbitrary additive category with shifts, see `def.triangle-in-shift-category`. The chosen family here satisfies all the triangulated category axioms; see `prop.homotopy-category-triangulated`.
 
-- [dep.distinguished-general](../proofs/dep.distinguished-general.en.md) · definition (draft)
+The shape of a triangle alone does not guarantee that it is distinguished. An isomorphism with a cone triangle is also required. For example, in the homotopy category of complexes of abelian groups, $0\to0\to\mathbb Z[0]\to0$ cannot be isomorphic to the cone triangle of the zero map $0\to0$.
 
-- [def-dep.mapping-cone-triangle](../proofs/def-dep.mapping-cone-triangle.en.md) · definition (reviewed)
-
-
-Cite: `def.distinguished-triangle` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/def.distinguished-triangle.en.7.md

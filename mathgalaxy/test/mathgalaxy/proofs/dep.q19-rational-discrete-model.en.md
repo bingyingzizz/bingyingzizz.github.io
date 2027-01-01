@@ -1,7 +1,7 @@
-# dep.q19-rational-discrete-model · definition · draft translation
+# dep.q19-rational-discrete-model · definition · reviewed translation
 
 def.discrete-adic-rational-open used by def.discrete-adic-space
 
-The local model uses ordinary fraction localization on rational open sets.
+On rational open sets, the local model uses ordinary localization by fractions.
 
 [Chinese original](./dep.q19-rational-discrete-model.md)

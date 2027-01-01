@@ -1,7 +1,7 @@
-# dep.q1516.product.def.total-complex · definition · draft translation
+# dep.q1516.product.def.total-complex · definition · reviewed translation
 
 def.product used by def.total-complex
 
-In each degree, take the coproduct of the components along the diagonal.
+For each degree, form the coproduct of all components along that diagonal.
 
 [Chinese original](./dep.q1516.product.def.total-complex.md)

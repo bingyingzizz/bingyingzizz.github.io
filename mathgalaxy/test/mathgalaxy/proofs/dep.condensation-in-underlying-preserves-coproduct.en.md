@@ -1,4 +1,4 @@
-# dep.condensation-in-underlying-preserves-coproduct · definition · draft translation
+# dep.condensation-in-underlying-preserves-coproduct · definition · reviewed translation
 
 def.condensation used by prop.underlying-preserves-coproduct
 

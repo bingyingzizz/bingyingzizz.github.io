@@ -1,4 +1,4 @@
-# def-link.noetherian-ring-noetherian-finitely-generated-module · definition · draft translation
+# def-link.noetherian-ring-noetherian-finitely-generated-module · definition · reviewed translation
 
 def.noetherian-ring used by cor.noetherian-finitely-generated-module
 

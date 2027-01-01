@@ -2,6 +2,6 @@
 
 def.topological-orientability used by prop.eulerchar-nonorientable
 
-The genus of a closed surface admitting no oriented atlas is measured by the number of projective planes.
+The nonorientable genus of a closed surface is measured by the number of projective-plane summands in its connected-sum decomposition.
 
 [Chinese original](./def-link.toporient-nonor.md)

@@ -1,4 +1,4 @@
-# dep.72-topo-ab-group-to-rhom-compact-circle · definition · draft translation
+# dep.72-topo-ab-group-to-rhom-compact-circle · definition · reviewed translation
 
 def.topo-ab-group used by prop.rhom-compact-circle
 

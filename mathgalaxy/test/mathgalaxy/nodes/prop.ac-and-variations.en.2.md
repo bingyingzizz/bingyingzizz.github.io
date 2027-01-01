@@ -7,8 +7,8 @@ The only measure both singular and absolutely continuous is zero. Uniqueness of 
 
 ## Incoming relations and proofs
 
-- [dep.signed-measure-ac-and-variations](../proofs/dep.signed-measure-ac-and-variations.en.md) · definition (draft)
+- [dep.signed-measure-ac-and-variations](../proofs/dep.signed-measure-ac-and-variations.en.md) · definition (reviewed)
 
-- [dep.complex-measure-ac-and-variations](../proofs/dep.complex-measure-ac-and-variations.en.md) · definition (draft)
+- [dep.complex-measure-ac-and-variations](../proofs/dep.complex-measure-ac-and-variations.en.md) · definition (reviewed)
 
 > continued in nodes/prop.ac-and-variations.en.3.md

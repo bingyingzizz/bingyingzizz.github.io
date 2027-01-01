@@ -1,4 +1,4 @@
-# imp.dg-frame-exists · implication · draft translation
+# imp.dg-frame-exists · implication · reviewed translation
 
 def.regular-surface + def.adapted-frame + prop.cross-product-laws ⇒ prop.adapted-frame-exists
 

@@ -1,4 +1,4 @@
-# dep.quotient-product-uses-locally-compact-space · definition · draft translation
+# dep.quotient-product-uses-locally-compact-space · definition · reviewed translation
 
 def.locally-compact-space used by thm.quotient-product
 

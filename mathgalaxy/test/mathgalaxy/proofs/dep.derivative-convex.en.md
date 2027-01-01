@@ -1,4 +1,4 @@
-# dep.derivative-convex · definition · draft translation
+# dep.derivative-convex · definition · reviewed translation
 
 def.derivative used by thm.convex-criterion
 

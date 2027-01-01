@@ -9,7 +9,7 @@ Completion adds every subset of every measurable null set and preserves the meas
 
 - [dep.complete-measure-completion](../proofs/dep.complete-measure-completion.en.md) · definition (draft)
 
-- [dep.completion-sigma-algebra](../proofs/dep.completion-sigma-algebra.en.md) · definition (draft)
+- [dep.completion-sigma-algebra](../proofs/dep.completion-sigma-algebra.en.md) · definition (reviewed)
 
 - [imp.completion](../proofs/imp.completion.en.md) · implication (draft)
 

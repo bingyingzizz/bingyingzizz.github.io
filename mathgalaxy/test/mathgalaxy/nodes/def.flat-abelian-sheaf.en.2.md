@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.sheaf66-flat-group](../proofs/dep.sheaf66-flat-group.en.md) · definition (draft)
 
-- [dep.sheaf66-flat-topos](../proofs/dep.sheaf66-flat-topos.en.md) · definition (draft)
+- [dep.sheaf66-flat-topos](../proofs/dep.sheaf66-flat-topos.en.md) · definition (reviewed)
 
 - [dep.exact-functor-flat-abelian-sheaf](../proofs/dep.exact-functor-flat-abelian-sheaf.en.md) · definition (draft)
 

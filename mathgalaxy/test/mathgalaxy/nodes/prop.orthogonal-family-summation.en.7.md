@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.orthogonal-sum-bound](../proofs/dep.orthogonal-sum-bound.en.md) · definition (draft)
 
-- [dep.u1228-object-orthogonal-family-summation](../proofs/dep.u1228-object-orthogonal-family-summation.en.md) · definition (draft)
+- [dep.u1228-object-orthogonal-family-summation](../proofs/dep.u1228-object-orthogonal-family-summation.en.md) · definition (reviewed)
 
 
 Cite: `prop.orthogonal-family-summation` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

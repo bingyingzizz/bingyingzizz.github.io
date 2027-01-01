@@ -1,4 +1,4 @@
-# dep.pretopology-in-fchaus-pretopology · definition · draft translation
+# dep.pretopology-in-fchaus-pretopology · definition · reviewed translation
 
 def.pretopology used by prop.fchaus-pretopology
 

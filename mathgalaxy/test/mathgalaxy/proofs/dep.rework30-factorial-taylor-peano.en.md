@@ -1,4 +1,4 @@
-# dep.rework30-factorial-taylor-peano · definition · draft translation
+# dep.rework30-factorial-taylor-peano · definition · reviewed translation
 
 def.factorial used by prop.taylor-peano
 

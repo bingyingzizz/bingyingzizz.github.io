@@ -1,4 +1,4 @@
-# dep.satisfaction-replacement-forms · definition · draft translation
+# dep.satisfaction-replacement-forms · definition · reviewed translation
 
 def.satisfaction used by prop.replacement-forms
 

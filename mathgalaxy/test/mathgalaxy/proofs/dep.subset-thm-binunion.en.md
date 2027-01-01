@@ -1,4 +1,4 @@
-# dep.subset-thm-binunion · definition · draft translation
+# dep.subset-thm-binunion · definition · reviewed translation
 
 def.subset used by thm.binunion
 

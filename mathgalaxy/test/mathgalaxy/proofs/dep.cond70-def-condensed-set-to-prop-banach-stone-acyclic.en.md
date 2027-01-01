@@ -1,4 +1,4 @@
-# dep.cond70-def-condensed-set-to-prop-banach-stone-acyclic · definition · draft translation
+# dep.cond70-def-condensed-set-to-prop-banach-stone-acyclic · definition · reviewed translation
 
 def.condensed-set used by prop.banach-stone-acyclic
 

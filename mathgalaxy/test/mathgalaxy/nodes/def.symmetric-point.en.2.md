@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.symmetric-point)　·　[Chinese page (authoritative)](./def.symmetric-point.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 A finite point other than the center and its inverse point lie on the same ray from the center, and the product of their distances from the center is $R^2$. Two points at equal distances from the center need not be inverse points of each other.
 
 ## Incoming relations and proofs

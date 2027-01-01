@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.nonorientable-genus)　·　[Chinese page (authoritative)](./def.nonorientable-genus.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 See `thm.classification-surfaces` for existence. By `prop.eulerchar-nonorientable`, the number of factors in any such representation is $2-\chi(M)$. See `prop.standard-polygon-homology` for the first integral homology group of the standard form.
 
 ## Incoming relations and proofs

@@ -1,4 +1,4 @@
-# dep.integral41-30 · definition · draft translation
+# dep.integral41-30 · definition · reviewed translation
 
 def.measurable-function used by def.integral-real
 

@@ -1,5 +1,7 @@
-# imp.solid-tensor · implication · draft translation
+# imp.solid-tensor · implication · reviewed translation
 
-is an isomorphism. This follows by taking degree-zero cohomology in part (iv) of `cor.solid-compact-generators`. Symmetry allows replacing the other factor, giving $L(M\otimes N)\simeq L(LM\otimes LN)$. The comparison is induced by the unit of the reflection, so associativity, symmetry and unit constraints descend from the original tensor product and coherence diagrams follow from the original ones.
+$$\underline{\operatorname{Hom}}(\mathbb Z[S]^{\blacksquare},B)(T)
+\longrightarrow \underline{\operatorname{Hom}}(\mathbb Z[S],B)(T)$$
+is an isomorphism. This is what part (iv) of `cor.solid-compact-generators` gives on taking zeroth cohomology. Replacing the other factor by symmetry gives $L(M\otimes N)\simeq L(LM\otimes LN)$. This comparison is induced by the unit of the reflection, so the associativity, symmetry and unit constraints can all be transported along it from the original tensor product, and each coherence diagram is given by the original one.
 
 > continued in proofs/imp.solid-tensor.en.4.md

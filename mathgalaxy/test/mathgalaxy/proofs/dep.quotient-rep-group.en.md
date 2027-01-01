@@ -1,4 +1,4 @@
-# dep.quotient-rep-group · definition · draft translation
+# dep.quotient-rep-group · definition · reviewed translation
 
 def.group-representation used by def.quotient-representation
 

@@ -1,4 +1,4 @@
-# dep.integral41-45 · definition · draft translation
+# dep.integral41-45 · definition · reviewed translation
 
 def.integral-real used by def.rn-derivative
 

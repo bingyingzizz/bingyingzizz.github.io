@@ -1,4 +1,4 @@
-# def-link.wellorder-to-wellorder-initial-segment · definition · draft translation
+# def-link.wellorder-to-wellorder-initial-segment · definition · reviewed translation
 
 def.wellorder used by lem.wellorder-initial-segment
 

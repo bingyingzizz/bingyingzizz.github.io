@@ -11,13 +11,10 @@ layer 11 · 定理 · 内射模与可除群 · 同调代数
 
 
 ## 为什么成立（入边，证明在 proofs/）
-- …另有入边，续页见 [第 5 页](./thm.baer-criterion.5.md)
+- …另有入边，续页见 [第 3 页](./thm.baer-criterion.3.md)
 
 ## 它能推出什么 / 谁在用它
-- …另有出边，续页见 [第 6 页](./thm.baer-criterion.6.md)
-
-## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative
-> English abstract 续见 [第 3 页](./thm.baer-criterion.3.md)
+- …另有出边，续页见 [第 4 页](./thm.baer-criterion.4.md)
 
 refs: Rotman, An Introduction to Homological Algebra (2nd ed.), Baer criterion for injectivity；Cartan–Eilenberg, Homological Algebra, Chapter II, Baer criterion；Weibel, An Introduction to Homological Algebra, §2.3, Baer’s Criterion 2.3.1, p. 39 (right modules)
 

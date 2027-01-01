@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [def-link.spectrum-space](../proofs/def-link.spectrum-space.en.md) · definition (reviewed)
 
-- [dep.q19-rational-discrete-model](../proofs/dep.q19-rational-discrete-model.en.md) · definition (draft)
+- [dep.q19-rational-discrete-model](../proofs/dep.q19-rational-discrete-model.en.md) · definition (reviewed)
 
 
 Cite: `def.discrete-adic-space` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

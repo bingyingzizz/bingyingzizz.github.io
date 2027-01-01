@@ -2,13 +2,10 @@
 English entry · root `../`
 [in graph](../#n=def.standard-simplex)　·　[Chinese page (authoritative)](./def.standard-simplex.md)
 
-For $i = 0, 1, \ldots, p$ the **face map** $d_{i} : \Delta^{p-1} \to \Delta^{p}$ inserts at position $i$ a $0$,
-$$d_{i}(t_{0}, \ldots, t_{p-1}) := (t_{0}, \ldots, t_{i-1}, 0, t_{i}, \ldots, t_{p-1}).$$
-Its image is the face omitting vertex $i$, of dimension $(p-1)$. The union of these images is the **boundary** $\partial\Delta^{p}$.
+$$d_{j} \circ d_{i} = d_{i} \circ d_{j-1} : \Delta^{p-2} \to \Delta^{p}.$$
 
-Here the face maps require $p\ge1$. For $p=1$ we have $d_0(1)=(0,1)=v_1$ and $d_1(1)=(1,0)=v_0$. The boundary of a zero-dimensional simplex is empty by convention.
+Both sides insert two zeros among the original $p-1$ components, finally at positions $i$ and $j$.
 
-## Notes · **draft**
-**Face-map identity.** When $p\ge2$ and $0\le i<j\le p$, we have
+**Difference from cubical chains.** Face $i$ of a simplex is obtained by deleting vertex $i$, and the corresponding boundary sign is $(-1)^i$. For singular cubes the $0$ face and $1$ face of each coordinate must be distinguished. The two boundary formulas differ. Ordinary singular homology may also be computed by the cubical chain complex modulo degenerate cubes.
 
 > continued in nodes/def.standard-simplex.en.4.md

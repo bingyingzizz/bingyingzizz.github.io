@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 U⊆mathbb R^n 与 V⊆mathbb R^m 是非空开集。若 U 与 V 同胚，则 n=m 。 因此，拓扑空间上两张定义域相交的图卡有相同的维数，非空拓扑流形的维数由它的拓扑唯一确定。 · English: Invariance of dimension">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.invariance-of-dimension.html">
 <link rel="alternate" type="text/markdown" href="prop.invariance-of-dimension.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.invariance-of-dimension.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="prop.invariance-of-dimension.en.html">
 <link rel="alternate" hreflang="zh-CN" href="prop.invariance-of-dimension.html">
 <link rel="alternate" hreflang="x-default" href="prop.invariance-of-dimension.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.invariance-of-dimension.html#concept","name":"维数不变性","alternateName":"Invariance of dimension","description":"设 U⊆mathbb R^n 与 V⊆mathbb R^m 是非空开集。若 U 与 V 同胚，则 n=m 。 因此，拓扑空间上两张定义域相交的图卡有相同的维数，非空拓扑流形的维数由它的拓扑唯一确定。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.invariance-of-dimension.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"命题, 拓扑, 维数, 流形, 球面同调"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"流形与向量丛","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.manifold.html"},{"@type":"ListItem","position":4,"name":"维数不变性","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.invariance-of-dimension.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#C2703F">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.invariance-of-dimension.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.manifold.html">流形与向量丛</a><span class="sep">›</span><span aria-current="page">维数不变性</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.invariance-of-dimension.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>维数不变性<span class="en" lang="en">Invariance of dimension</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=prop.invariance-of-dimension">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="prop.invariance-of-dimension.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">同胚的非空欧氏开集有相同的维数</p>
     <ul class="facts"><li>命题</li><li>依赖深度 layer 32</li><li>微分几何</li><li>流形与向量丛</li></ul>
@@ -61,7 +69,7 @@
   <section class="sec"><h2>所属主题</h2><a href="def.topological-manifold.html">拓扑流形</a></section>
 <section class="sec notes"><h2>说明</h2><p><a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>可以看作任意维数的<a class="pn-xlink" data-xlink="def.topological-manifold" href="def.topological-manifold.html" title="拓扑流形">拓扑流形</a>，所以唯一性只对非空流形成立。</p><p>若两张<a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.html" title="图卡">图卡</a>的转移映射光滑且有光滑的逆，则它的 <a class="pn-xlink" data-xlink="def.jacobian" href="def.jacobian.html" title="Jacobi 矩阵">Jacobi 矩阵</a>可逆，立即得到 <span class="mx">$n=m$</span>。只有<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>而没有可微性时，不能比较导数；下方的证明改用删去球心的开球的约化同调。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$U\subseteq\mathbb R^n$</span> and <span class="mx">$V\subseteq\mathbb R^m$</span> be nonempty <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">open sets</a>. If <span class="mx">$U$</span> and <span class="mx">$V$</span> are <a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.en.html" title="homeomorphism">homeomorphic</a>, then <span class="mx">$n=m$</span>.</p><p>Thus <a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.en.html" title="Chart">charts</a> on a <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">topological space</a> with overlapping domains have the same dimension, and the dimension of a nonempty <a class="pn-xlink" data-xlink="def.topological-manifold" href="def.topological-manifold.en.html" title="topological manifold">topological manifold</a> is uniquely determined by its topology.</p><h3>Notes <span class="abs-state">draft</span></h3><p>The <a class="pn-xlink" data-xlink="def.empty" href="def.empty.en.html" title="empty set">empty set</a> can be regarded as a <a class="pn-xlink" data-xlink="def.topological-manifold" href="def.topological-manifold.en.html" title="topological manifold">topological manifold</a> of any dimension, so uniqueness holds only for nonempty manifolds.</p><p>If the transition between two <a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.en.html" title="Chart">charts</a> is smooth with smooth inverse, its <a class="pn-xlink" data-xlink="def.jacobian" href="def.jacobian.en.html" title="Jacobian">Jacobian</a> is invertible, immediately giving <span class="mx">$n=m$</span>. Mere <a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.en.html" title="homeomorphism">homeomorphisms</a> need not be differentiable, so their derivatives cannot be compared. The proof below uses <a class="pn-xlink" data-xlink="def.reduced-homology" href="def.reduced-homology.en.html" title="reduced homology">reduced homology</a> of punctured open balls instead.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$U\subseteq\mathbb R^n$</span> and <span class="mx">$V\subseteq\mathbb R^m$</span> be nonempty <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">open sets</a>. If <span class="mx">$U$</span> and <span class="mx">$V$</span> are <a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.en.html" title="homeomorphism">homeomorphic</a>, then <span class="mx">$n=m$</span>.</p><p>Thus <a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.en.html" title="Chart">charts</a> on a <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">topological space</a> with overlapping domains have the same dimension, and the dimension of a nonempty <a class="pn-xlink" data-xlink="def.topological-manifold" href="def.topological-manifold.en.html" title="topological manifold">topological manifold</a> is uniquely determined by its topology.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>The <a class="pn-xlink" data-xlink="def.empty" href="def.empty.en.html" title="empty set">empty set</a> can be regarded as a <a class="pn-xlink" data-xlink="def.topological-manifold" href="def.topological-manifold.en.html" title="topological manifold">topological manifold</a> of any dimension, so uniqueness holds only for nonempty manifolds.</p><p>If the transition between two <a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.en.html" title="Chart">charts</a> is smooth with smooth inverse, its <a class="pn-xlink" data-xlink="def.jacobian" href="def.jacobian.en.html" title="Jacobian">Jacobian</a> is invertible, immediately giving <span class="mx">$n=m$</span>. Mere <a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.en.html" title="homeomorphism">homeomorphisms</a> need not be differentiable, so their derivatives cannot be compared. The proof below uses <a class="pn-xlink" data-xlink="def.reduced-homology" href="def.reduced-homology.en.html" title="reduced homology">reduced homology</a> of punctured open balls instead.</p></section>
 
   
   <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
@@ -99,14 +107,14 @@
       <a href="../browse/diffgeom.manifold.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="prop.invariance-of-dimension.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="prop.invariance-of-dimension.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>prop.invariance-of-dimension</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

@@ -1,4 +1,4 @@
-# def-link.module-category-module-category-center · definition · draft translation
+# def-link.module-category-module-category-center · definition · reviewed translation
 
 def.module-category used by prop.module-category-center
 

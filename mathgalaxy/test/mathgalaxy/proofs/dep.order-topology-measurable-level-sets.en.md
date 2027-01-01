@@ -1,4 +1,4 @@
-# dep.order-topology-measurable-level-sets · definition · draft translation
+# dep.order-topology-measurable-level-sets · definition · reviewed translation
 
 def.order-topology used by prop.measurable-level-sets
 

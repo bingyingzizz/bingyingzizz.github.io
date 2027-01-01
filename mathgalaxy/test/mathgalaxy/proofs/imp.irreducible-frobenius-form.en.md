@@ -1,4 +1,4 @@
-# imp.irreducible-frobenius-form · implication · draft translation
+# imp.irreducible-frobenius-form · implication · reviewed translation
 
 cor.irreducible-inseparable + def.formal-derivative + def.irreducible-poly + prop.perfect-field-polynomial-criterion ⇒ thm.irreducible-frobenius-form
 

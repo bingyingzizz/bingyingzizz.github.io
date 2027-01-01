@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.trigonometric-polynomial-l2-density)　·　[Chinese page (authoritative)](./prop.trigonometric-polynomial-l2-density.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $f$ be a complex-valued function of period $2\pi$, whose real and imaginary parts are both Riemann integrable on $[0,2\pi]$. Given $\varepsilon>0$, there is a trigonometric polynomial $T(x)=\sum_{|k|\le K}b_ke^{ikx}$ such that
 $$\|f-T\|=\left(\frac1{2\pi}\int_0^{2\pi}|f(x)-T(x)|^2\,dx\right)^{1/2}<\varepsilon.$$
 

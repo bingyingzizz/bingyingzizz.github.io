@@ -1,4 +1,4 @@
-# dep.vector-space-for-vector-space-dimension · definition · draft translation
+# dep.vector-space-for-vector-space-dimension · definition · reviewed translation
 
 def.vector-space used by def.vector-space-dimension
 

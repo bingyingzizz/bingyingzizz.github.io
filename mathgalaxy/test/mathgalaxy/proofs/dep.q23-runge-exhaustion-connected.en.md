@@ -1,7 +1,7 @@
-# dep.q23-runge-exhaustion-connected · definition · draft translation
+# dep.q23-runge-exhaustion-connected · definition · reviewed translation
 
 def.connected used by prop.planar-runge-exhaustion
 
-The geometric property of every bounded connected component of the complement is required.
+A geometric condition is required of each bounded connected component of the complement.
 
 [Chinese original](./dep.q23-runge-exhaustion-connected.md)

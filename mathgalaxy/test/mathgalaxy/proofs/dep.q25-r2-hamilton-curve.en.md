@@ -1,7 +1,7 @@
-# dep.q25-r2-hamilton-curve · definition · draft translation
+# dep.q25-r2-hamilton-curve · definition · reviewed translation
 
 def.integral-curve used by prop.hamilton-flow
 
-Hamilton's equations in coordinates describe the integral curves.
+In coordinates, the integral curves are described by Hamilton's equations.
 
 [Chinese original](./dep.q25-r2-hamilton-curve.md)

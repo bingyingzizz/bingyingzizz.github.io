@@ -1,4 +1,4 @@
-# dep.s59-sheafification-sheafification-slice-colimit · definition · draft translation
+# dep.s59-sheafification-sheafification-slice-colimit · definition · reviewed translation
 
 def.presheaf used by prop.sheafification-slice-colimit
 

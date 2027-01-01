@@ -2,16 +2,9 @@
 English entry · root `../`
 [in graph](../#n=def.triangulated-category)　·　[Chinese page (authoritative)](./def.triangulated-category.md)
 
-TR3 only asserts the existence of $c$, which is generally not unique; the same is true of $a,b$ in TR4. Consequently, the third term completing a triangle is determined up to isomorphism, but not canonically functorial.
+If only TR1 through TR3 are imposed, the category is called **pretriangulated**.
 
-For examples involving complexes, see `prop.homotopy-category-triangulated` and `prop.derived-category-triangulated`.
+## Notes · **reviewed**
+Taken together, the four equations of TR4 say that $(1_X,g,a)$ is a morphism from the first triangle to the second, and $(f,1_Z,b)$ is a morphism from the second to the third. If one thinks of $Q_1,Q_2,Q_3$ as the quotients $Y/X$, $Z/X$ and $Z/Y$, the final triangle corresponds to $(Z/X)/(Y/X)\cong Z/Y$.
 
-## Incoming relations and proofs
-
-- [dep.triangulated-triangle](../proofs/dep.triangulated-triangle.en.md) · definition (draft)
-
-- [dep.triangulated-additive](../proofs/dep.triangulated-additive.en.md) · definition (draft)
-
-
-Cite: `def.triangulated-category` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/def.triangulated-category.en.8.md

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 (xn) 为扩充实数列（特别地，可取实数列）。在扩充实数系中令尾部上确界 Un=supk≥ nxk ，下确界 Vn=infk≥ nxk 。定义 limsupn→∞xn=infn Un, liminfn→∞xn=supn Vn. · English: Limit superior and limit inferior of a sequence">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.limsup-liminf.html">
 <link rel="alternate" type="text/markdown" href="def.limsup-liminf.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.limsup-liminf.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="def.limsup-liminf.en.html">
 <link rel="alternate" hreflang="zh-CN" href="def.limsup-liminf.html">
 <link rel="alternate" hreflang="x-default" href="def.limsup-liminf.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.limsup-liminf.html#concept","name":"数列的上、下极限","alternateName":"Limit superior and limit inferior of a sequence","description":"设 (xn) 为扩充实数列（特别地，可取实数列）。在扩充实数系中令尾部上确界 Un=supk≥ nxk ，下确界 Vn=infk≥ nxk 。定义 limsupn→∞xn=infn Un, liminfn→∞xn=supn Vn.","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.limsup-liminf.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.limsup-liminf","keywords":"定义, 极限"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"数学分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis"},{"@type":"ListItem","position":3,"name":"实数与极限","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.real.html"},{"@type":"ListItem","position":4,"name":"数列的上、下极限","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.limsup-liminf.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#3AA8D8">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.limsup-liminf.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis">数学分析</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.real.html">实数与极限</a><span class="sep">›</span><span aria-current="page">数列的上、下极限</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.limsup-liminf.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>数列的上、下极限<span class="en" lang="en">Limit superior and limit inferior of a sequence</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=def.limsup-liminf">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="def.limsup-liminf.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">数列的上、下极限 <span class="mx">$\limsup$</span> / <span class="mx">$\liminf$</span></p>
     <ul class="facts"><li>定义</li><li>依赖深度 layer 21</li><li>数学分析</li><li>实数与极限</li></ul>
@@ -58,7 +66,7 @@
     <p>设 <span class="mx">$(x_n)$</span> 为<a class="pn-xlink" data-xlink="def.extended-real" href="def.extended-real.html" title="扩充实数 [−∞,+∞]">扩充实数列</a>（特别地，可取<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>列）。在<a class="pn-xlink" data-xlink="def.extended-real" href="def.extended-real.html" title="扩充实数 [−∞,+∞]">扩充实数系</a>中令尾部<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">上确界</a> <a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界"><span class="mx">$U_n=\sup_{k\ge n}x_k$</span></a>，<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">下确界</a> <a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界"><span class="mx">$V_n=\inf_{k\ge n}x_k$</span></a>。定义 <span class="mx">$\limsup_{n\to\infty}x_n=\inf_n U_n,\qquad \liminf_{n\to\infty}x_n=\sup_n V_n.$</span></p>
   </section>
 
-  <section class="sec"><h2>一般概念</h2><a href="def.limsup-filter.html">上、下极限（滤子/网）</a> <a class="case-proof" href="../proofs/imp.limsup-sequence-filter-specialization.html">等价性证明</a></section><section class="sec"><h2>相关性质与结果</h2><a href="prop.limsup-criterion.html">上下极限与数列收敛</a></section>
+<figure data-mg-figure="F-141" data-v5-figure="def.limsup-liminf" style="margin:1em auto;max-width:440px;overflow-wrap:anywhere"><img loading="lazy" decoding="async" width="400" height="287" style="display:block;background:#f8fbfd;border-radius:10px;width:100%;height:auto" src="../../assets/mg-old07-f141-v1.svg" alt="黑点交替落在 1 以上和 −1 以下。蓝色上包络逐级下降，绿色下包络逐级上升。"><figcaption style="margin-top:.55em;line-height:1.6;font-size:.94em"><span lang="zh-CN">黑点表示 xₙ=(−1)ⁿ⁺¹(1+2/n) 的前十一项。对每个 n，从第 n 项起的第一个奇数下标项是尾部上确界 Uₙ，第一个偶数下标项是尾部下确界 Vₙ。两者分别递减到 1、递增到 −1。阶梯连线仅帮助读出整数下标处的值。</span><small style="display:block;margin-top:.5em">MathGalaxy · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></small></figcaption></figure>  <section class="sec"><h2>一般概念</h2><a href="def.limsup-filter.html">上、下极限（滤子/网）</a> <a class="case-proof" href="../proofs/imp.limsup-sequence-filter-specialization.html">等价性证明</a></section><section class="sec"><h2>相关性质与结果</h2><a href="prop.limsup-criterion.html">上下极限与数列收敛</a></section>
 <section class="sec notes"><h2>说明</h2><p>取<a class="pn-xlink" data-xlink="def.omega" href="def.omega.html" title="自然数与归纳集">自然数</a>的<a class="pn-xlink" data-xlink="def.filter" href="def.filter.html" title="滤子">尾滤子</a>（由各尾集生成），<a class="pn-xlink" data-xlink="def.limsup-filter" href="def.limsup-filter.html" title="上、下极限（滤子/网）">一般的上、下极限</a>便成为上述两式，见 <a class="pn-xlink" data-xlink="prop.limsup-sequence-filter-specialization" href="prop.limsup-sequence-filter-specialization.html" title="数列上下极限是尾滤子特例">数列上下极限是尾滤子特例</a>。</p><p><span class="mx">$U_n$</span>、<span class="mx">$V_n$</span> 的存在性见 <a class="pn-xlink" data-xlink="def.extended-real" href="def.extended-real.html" title="扩充实数 [−∞,+∞]">扩充实数 [−∞,+∞]</a>。<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>列有界时它们都是实数。实数列无上界时每个 <span class="mx">$U_n$</span> 都是 <span class="mx">$+\infty$</span>，例如 <span class="mx">$x_n=n$</span> 的上、下极限都是 <span class="mx">$+\infty$</span>。</p><p>对实数列，尾部确界的极限与收敛判据见 <a class="pn-xlink" data-xlink="prop.limsup-criterion" href="prop.limsup-criterion.html" title="上下极限与数列收敛">上下极限与数列收敛</a>。上极限忽略有限个初始项。例如 <span class="mx">$x_1=1$</span>、<span class="mx">$x_n=0$</span>（<span class="mx">$n&gt;1$</span>）时，所有项的<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">上确界</a>为一，上极限为零。下极限也只取决于尾部。</p></section>
 
   <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$(x_n)$</span> be a sequence of <a class="pn-xlink" data-xlink="def.extended-real" href="def.extended-real.en.html" title="extended real">extended real numbers</a> (in particular it may consist of <a class="pn-xlink" data-xlink="def.real" href="def.real.en.html" title="real numbers">real numbers</a>). In the <a class="pn-xlink" data-xlink="def.extended-real" href="def.extended-real.en.html" title="extended real">extended reals</a> write the tail supremum <a class="pn-xlink" data-xlink="def.bound" href="def.bound.en.html" title="least upper bound"><span class="mx">$U_n=\sup_{k\ge n}x_k$</span></a> and infimum <a class="pn-xlink" data-xlink="def.bound" href="def.bound.en.html" title="least upper bound"><span class="mx">$V_n=\inf_{k\ge n}x_k$</span></a>. Define <span class="mx">$\limsup_{n\to\infty}x_n=\inf_n U_n,\qquad \liminf_{n\to\infty}x_n=\sup_n V_n.$</span></p><h3>Notes <span class="abs-state">draft</span></h3><p>Taking the <a class="pn-xlink" data-xlink="def.filter" href="def.filter.en.html" title="Filter and Ultrafilter">tail filter</a> on the natural numbers (generated by the tails), the general limit superior and limit inferior become the two formulas above; see <a class="pn-xlink" data-xlink="prop.limsup-sequence-filter-specialization" href="prop.limsup-sequence-filter-specialization.en.html" title="Sequence limits superior and inferior as a tail-filter special case">Sequence limits superior and inferior as a tail-filter special case</a>.</p><p>The existence of <span class="mx">$U_n$</span> and <span class="mx">$V_n$</span> follows from <a class="pn-xlink" data-xlink="def.extended-real" href="def.extended-real.en.html" title="extended real">extended real</a>. For a bounded real sequence they are both <a class="pn-xlink" data-xlink="def.real" href="def.real.en.html" title="real numbers">real numbers</a>. For a real sequence unbounded above, every <span class="mx">$U_n$</span> is <span class="mx">$+\infty$</span>; for example, the limit superior and limit inferior of <span class="mx">$x_n=n$</span> are both <span class="mx">$+\infty$</span>.</p><p>For real sequences, the limits of the tail <a class="pn-xlink" data-xlink="def.bound" href="def.bound.en.html" title="least upper bound">suprema and infima</a> and the convergence criterion are in <a class="pn-xlink" data-xlink="prop.limsup-criterion" href="prop.limsup-criterion.en.html" title="Limit superior, limit inferior, and sequence convergence">Limit superior, limit inferior, and sequence convergence</a>. The limit superior ignores finitely many initial terms. For example, if <span class="mx">$x_1=1$</span> and <span class="mx">$x_n=0$</span> (<span class="mx">$n&gt;1$</span>), then the supremum of all terms is one but the limit superior is zero. The limit inferior also depends only on the tail.</p></section>
@@ -221,14 +229,14 @@
       <a href="../browse/analysis.real.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="def.limsup-liminf.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="def.limsup-liminf.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>def.limsup-liminf</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

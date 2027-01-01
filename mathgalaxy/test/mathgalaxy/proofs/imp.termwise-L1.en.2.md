@@ -1,4 +1,4 @@
-# imp.termwise-L1 · implication · draft translation
+# imp.termwise-L1 · implication · reviewed translation
 
 By the consequences of a finite integral, $g < \infty \text{a.e.}$, that is, $\sum_j |f_j(x)| < \infty$ for almost every $x$. Hence $\sum_j f_j(x)$ **converges absolutely** for almost every $x$.
 

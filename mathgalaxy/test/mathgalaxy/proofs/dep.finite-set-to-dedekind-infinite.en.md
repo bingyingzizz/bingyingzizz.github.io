@@ -1,4 +1,4 @@
-# dep.finite-set-to-dedekind-infinite · definition · draft translation
+# dep.finite-set-to-dedekind-infinite · definition · reviewed translation
 
 def.finite-set used by prop.dedekind-infinite
 

@@ -4,4 +4,4 @@
 ## 为什么成立（入边，证明在 proofs/）（续）
 - [`def.additive-category`](../nodes/def.additive-category.md) 加法范畴：用到了定义 加法范畴　[proofs/dep.complex-limits-additive-category.md](../proofs/dep.complex-limits-additive-category.md)
 - [`def.kernel-cokernel`](../nodes/def.kernel-cokernel.md) 核与余核：用到了定义 核与余核　[proofs/dep.gap-complex-additive-kernel-cokernel.md](../proofs/dep.gap-complex-additive-kernel-cokernel.md)
-- [`def.equalizer`](../nodes/def.equalizer.md) 等化子：用到了定义 等化子　[proofs/def-dep.equalizer-complex-additive.md](../proofs/def-dep.equalizer-complex-additive.md)
+- [`def.equalizer`](../nodes/def.equalizer.md) 等化子 / 余等化子：用到了定义 等化子 / 余等化子　[proofs/def-dep.equalizer-complex-additive.md](../proofs/def-dep.equalizer-complex-additive.md)

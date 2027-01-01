@@ -2,14 +2,10 @@
 English entry · root `../`
 [in graph](../#n=prop.cond-quotient-topological)　·　[Chinese page (authoritative)](./prop.cond-quotient-topological.md)
 
-## Incoming relations and proofs
+- [imp.cond-quotient-topological](../proofs/imp.cond-quotient-topological.en.md) · implication (reviewed)
 
-- [dep.cond-quotient-topological-locally-compact-space](../proofs/dep.cond-quotient-topological-locally-compact-space.en.md) · definition (reviewed)
+- [dep.condquot-quotient-group](../proofs/dep.condquot-quotient-group.en.md) · definition (draft)
 
-- [dep.cond-quotient-topological-quotient-topology](../proofs/dep.cond-quotient-topological-quotient-topology.en.md) · definition (reviewed)
 
-- [dep.cond-quotient-topological-topo-ab-group](../proofs/dep.cond-quotient-topological-topo-ab-group.en.md) · definition (reviewed)
+Cite: `prop.cond-quotient-topological` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 
-- [def-link.condquot-condab](../proofs/def-link.condquot-condab.en.md) · definition (reviewed)
-
-> continued in nodes/prop.cond-quotient-topological.en.6.md

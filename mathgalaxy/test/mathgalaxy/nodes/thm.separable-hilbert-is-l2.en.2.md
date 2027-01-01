@@ -2,7 +2,13 @@
 English entry · root `../`
 [in graph](../#n=thm.separable-hilbert-is-l2)　·　[Chinese page (authoritative)](./thm.separable-hilbert-is-l2.md)
 
-## Statement · **draft**
-Every Hilbert space $H$ has an orthonormal basis. Upon choosing any such basis $(e_i)_{i\in I}$, the coordinate map $U\colon H\to\ell^2(I)$, $Ux=(\langle x,e_i\rangle)_{i\in I}$, is an inner-product-preserving linear isometric isomorphism. In particular, if $H$ is separable and infinite-dimensional, then $H$ is isometrically isomorphic to $\ell^2(\mathbb N)$.
+## Notes · **reviewed**
+The coordinate map depends on the chosen orthonormal basis. For orthogonal partial sums over finite index sets $J,J'$ the squared norm of the difference is $\sum_{i\in J\triangle J'}|\lambda_i|^2$. Unit vectors in an uncountable orthogonal family are pairwise at distance $\sqrt 2$, so the ambient space is nonseparable.
+
+## Incoming relations and proofs
+
+- [def-link.fa-l2-orthonormal-set](../proofs/def-link.fa-l2-orthonormal-set.en.md) · definition (draft)
+
+- [imp.fa-bessel-l2](../proofs/imp.fa-bessel-l2.en.md) · implication (draft)
 
 > continued in nodes/thm.separable-hilbert-is-l2.en.3.md

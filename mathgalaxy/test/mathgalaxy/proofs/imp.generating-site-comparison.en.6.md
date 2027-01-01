@@ -1,5 +1,5 @@
-# imp.generating-site-comparison · implication · draft translation
+# imp.generating-site-comparison · implication · reviewed translation
 
-$w:c\to\operatorname{dom}a$ we have $t_{aw}=x_{aw}=x_a(w)$, so the construction really extends $x_a$. Each $t_b$ is unique, proving the sheaf condition `def.sheaf`.
+$t_{aw}=x_{aw}=x_a(w)$, so it does extend $x_a$. Each $t_b$ is unique, which gives the sheaf condition of `def.sheaf`.
 
 > continued in proofs/imp.generating-site-comparison.en.7.md

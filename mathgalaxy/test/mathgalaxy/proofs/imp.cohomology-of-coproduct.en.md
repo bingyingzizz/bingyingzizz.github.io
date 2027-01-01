@@ -1,4 +1,4 @@
-# imp.cohomology-of-coproduct · implication · draft translation
+# imp.cohomology-of-coproduct · implication · reviewed translation
 
 def.sheaf-cohomology + thm.topos-abelian-grothendieck + prop.grothendieck-enough-injectives + ax.choice ⇒ prop.cohomology-of-coproduct
 

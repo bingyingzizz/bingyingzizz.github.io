@@ -1,4 +1,4 @@
-# def-link.prop.preimage-composition-function · definition · draft translation
+# def-link.prop.preimage-composition-function · definition · reviewed translation
 
 def.function used by prop.preimage-composition
 

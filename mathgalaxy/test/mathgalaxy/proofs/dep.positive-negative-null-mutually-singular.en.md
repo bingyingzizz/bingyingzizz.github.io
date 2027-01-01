@@ -2,6 +2,6 @@
 
 def.positive-negative-null used by def.mutually-singular
 
-A signed-measure null set must have zero value on all measurable subsets.
+A null set for a signed measure is a set whose every measurable subset has signed measure zero.
 
 [Chinese original](./dep.positive-negative-null-mutually-singular.md)

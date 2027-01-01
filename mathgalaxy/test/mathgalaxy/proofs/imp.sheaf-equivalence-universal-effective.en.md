@@ -1,6 +1,6 @@
 # imp.sheaf-equivalence-universal-effective · implication · draft translation
 
-prop.sheaf-equivalence-effective + prop.sheaf-epi-universal-regular + def.universal-effective-equivalence + def.regular-epi + def.coequalizer ⇒ prop.sheaf-equivalence-universal-effective
+prop.sheaf-equivalence-effective + prop.sheaf-epi-universal-regular + def.universal-effective-equivalence + def.regular-epi + def.equalizer ⇒ prop.sheaf-equivalence-universal-effective
 
 Stability of effective quotients under base change
 

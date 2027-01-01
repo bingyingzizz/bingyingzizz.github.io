@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=cor.ubp-pointwise-limit)　·　[Chinese page (authoritative)](./cor.ubp-pointwise-limit.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Using the limit inferior as an upper bound is sharper than using the limit superior. Even so, the norm of the limit operator may be strictly smaller. For example, on $\ell^2$ take the coordinate functionals $u_n(x)=x_n$. Each has norm $1$, but they converge pointwise to the zero functional.
 
 ## Incoming relations and proofs

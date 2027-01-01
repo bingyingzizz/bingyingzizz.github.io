@@ -1,4 +1,4 @@
-# def-link.equivalence-relation-to-quotient-factorization · definition · draft translation
+# def-link.equivalence-relation-to-quotient-factorization · definition · reviewed translation
 
 def.equivalence-relation used by prop.quotient-factorization
 

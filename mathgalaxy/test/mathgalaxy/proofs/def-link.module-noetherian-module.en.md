@@ -1,4 +1,4 @@
-# def-link.module-noetherian-module · definition · draft translation
+# def-link.module-noetherian-module · definition · reviewed translation
 
 def.module used by def.noetherian-module
 

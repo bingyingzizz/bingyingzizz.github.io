@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.dirichlet-problem)　·　[Chinese page (authoritative)](./def.dirichlet-problem.md)
 
-- [dep.interior-to-dirichlet-problem](../proofs/dep.interior-to-dirichlet-problem.en.md) · definition (draft)
+- [dep.interior-to-dirichlet-problem](../proofs/dep.interior-to-dirichlet-problem.en.md) · definition (reviewed)
 
 - [dep.closed-set-to-dirichlet-problem](../proofs/dep.closed-set-to-dirichlet-problem.en.md) · definition (draft)
 

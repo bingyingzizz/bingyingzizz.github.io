@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.h1-crossed)　·　[Chinese page (authoritative)](./thm.h1-crossed.md)
 
-- [imp.h1-crossed](../proofs/imp.h1-crossed.en.md) · implication (draft)
+- [imp.h1-crossed](../proofs/imp.h1-crossed.en.md) · implication (reviewed)
 
 - [def-link.groupcoh-h1crossed](../proofs/def-link.groupcoh-h1crossed.en.md) · definition (reviewed)
 

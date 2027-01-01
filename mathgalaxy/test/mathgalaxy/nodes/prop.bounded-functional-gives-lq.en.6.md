@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.bounded-functional-gives-lq)　·　[Chinese page (authoritative)](./prop.bounded-functional-gives-lq.md)
 
-- [dep.essential-sup-bounded-functional-gives-lq](../proofs/dep.essential-sup-bounded-functional-gives-lq.en.md) · definition (draft)
+- [dep.essential-sup-bounded-functional-gives-lq](../proofs/dep.essential-sup-bounded-functional-gives-lq.en.md) · definition (reviewed)
 
 - [imp.bounded-gives-lq](../proofs/imp.bounded-gives-lq.en.md) · implication (draft)
 

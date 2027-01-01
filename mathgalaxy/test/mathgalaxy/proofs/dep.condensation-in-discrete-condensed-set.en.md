@@ -1,4 +1,4 @@
-# dep.condensation-in-discrete-condensed-set · definition · draft translation
+# dep.condensation-in-discrete-condensed-set · definition · reviewed translation
 
 def.condensation used by def.discrete-condensed-set
 

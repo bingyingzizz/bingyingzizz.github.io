@@ -2,6 +2,6 @@
 
 def.holomorphic used by prop.exp-properties
 
-Holomorphicity requires the complex difference quotient to have a limit at every complex number.
+To establish that the exponential is entire, the complex difference quotient must have a limit at every complex number.
 
 [Chinese original](./dep.holomorphic-to-exp-properties.md)

@@ -1,4 +1,4 @@
-# dep.preadd-hom-functor · definition · draft translation
+# dep.preadd-hom-functor · definition · reviewed translation
 
 def.hom-functor used by def.pre-additive-category
 

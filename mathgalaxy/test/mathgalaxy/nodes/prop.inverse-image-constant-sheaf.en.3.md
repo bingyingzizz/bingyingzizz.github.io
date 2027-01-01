@@ -2,8 +2,6 @@
 English entry · root `../`
 [in graph](../#n=prop.inverse-image-constant-sheaf)　·　[Chinese page (authoritative)](./prop.inverse-image-constant-sheaf.md)
 
-- [imp.inverse-image-constant-sheaf](../proofs/imp.inverse-image-constant-sheaf.en.md) · implication (reviewed)
-
 - [def-link.invconst-toposmor](../proofs/def-link.invconst-toposmor.en.md) · definition (reviewed)
 
 

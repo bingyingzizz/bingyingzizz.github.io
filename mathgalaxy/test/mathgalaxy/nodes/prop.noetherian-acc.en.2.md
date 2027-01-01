@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.noetherian-acc)　·　[Chinese page (authoritative)](./prop.noetherian-acc.md)
 
-- [dep.noetherian-module-for-noetherian-acc](../proofs/dep.noetherian-module-for-noetherian-acc.en.md) · definition (draft)
+- [dep.noetherian-module-for-noetherian-acc](../proofs/dep.noetherian-module-for-noetherian-acc.en.md) · definition (reviewed)
 
 - [dep.noetherian-ring-for-noetherian-acc](../proofs/dep.noetherian-ring-for-noetherian-acc.en.md) · definition (draft)
 

@@ -1,4 +1,4 @@
-# dep.72-condensed-ring-to-condensed-module · definition · draft translation
+# dep.72-condensed-ring-to-condensed-module · definition · reviewed translation
 
 def.condensed-ring used by def.condensed-module
 

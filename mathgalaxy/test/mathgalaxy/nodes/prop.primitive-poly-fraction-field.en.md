@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.primitive-poly-fraction-field)　·　[Chinese page (authoritative)](./prop.primitive-poly-fraction-field.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement reviewed · notes draft · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 19 · proposition · cluster Integral Domains and Factorisation (`algebra.rings`) · Abstract Algebra
 

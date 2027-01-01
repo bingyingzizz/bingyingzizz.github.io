@@ -1,4 +1,4 @@
-# imp.primes-one-mod-n · implication · draft translation
+# imp.primes-one-mod-n · implication · reviewed translation
 
 Suppose $n\ge2$ and put $P=n\prod_{p\in S}p$ (the empty product is $1$). By `lem.cyclotomic-factorization`, the polynomial $\Phi_n$ is monic, nonconstant and has integer coefficients. **Proof of $\Phi_n(0)=1$.** We have $\Phi_1(0)=-1$. In $x^n-1=\prod_{d\mid n}\Phi_d(x)$ set $x=0$. The left side is $-1$. By induction for $n\ge2$, for each proper divisor $d>1$ the value $\Phi_d(0)$ is $1$, so $\Phi_n(0)=1$.
 

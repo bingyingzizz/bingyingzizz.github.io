@@ -1,7 +1,7 @@
-# def-link.schwartz-space-heisenberg-uncertainty · definition · draft translation
+# def-link.schwartz-space-heisenberg-uncertainty · definition · reviewed translation
 
 def.schwartz-space used by thm.heisenberg-uncertainty
 
-The function in the inequality belongs to Schwartz space.
+The functions appearing in the inequality belong to the Schwartz space.
 
 [Chinese original](./def-link.schwartz-space-heisenberg-uncertainty.md)

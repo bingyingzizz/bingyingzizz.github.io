@@ -6,7 +6,7 @@ For the countable case, see `def.first-countable`; for pulling back neighborhood
 
 ## Incoming relations and proofs
 
-- [dep.topology-neighborhood-basis](../proofs/dep.topology-neighborhood-basis.en.md) · definition (draft)
+- [dep.topology-neighborhood-basis](../proofs/dep.topology-neighborhood-basis.en.md) · definition (reviewed)
 
 
 Cite: `def.neighborhood-basis` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

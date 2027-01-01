@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [dep.vs-for-basis-count](../proofs/dep.vs-for-basis-count.en.md) · definition (draft)
 
-- [dep.vector-space-for-basis-count](../proofs/dep.vector-space-for-basis-count.en.md) · definition (draft)
+- [dep.vector-space-for-basis-count](../proofs/dep.vector-space-for-basis-count.en.md) · definition (reviewed)
 
 - [dep.coordinate-for-basis-count](../proofs/dep.coordinate-for-basis-count.en.md) · definition (draft)
 

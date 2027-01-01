@@ -1,4 +1,4 @@
-# def-link.prop.ac-iff-measure-ac-nbv · definition · draft translation
+# def-link.prop.ac-iff-measure-ac-nbv · definition · reviewed translation
 
 def.nbv used by prop.ac-iff-measure-ac
 

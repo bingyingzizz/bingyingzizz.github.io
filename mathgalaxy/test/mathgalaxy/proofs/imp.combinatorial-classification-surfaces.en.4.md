@@ -1,5 +1,5 @@
-# imp.combinatorial-classification-surfaces · implication · draft translation
+# imp.combinatorial-classification-surfaces · implication · reviewed translation
 
-By `prop.polygon-surface-orientation`, orientability of the original surface is equivalent to every remaining pair of edges being identified in opposite directions along the disk boundary.
+By `prop.polygon-surface-orientation`, the original surface is orientable exactly when every remaining pair of edges is identified with opposite directions with respect to the boundary orientation of the disk.
 
 > continued in proofs/imp.combinatorial-classification-surfaces.en.5.md

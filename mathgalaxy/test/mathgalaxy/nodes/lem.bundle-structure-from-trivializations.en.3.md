@@ -2,6 +2,6 @@
 English entry · root `../`
 [in graph](../#n=lem.bundle-structure-from-trivializations)　·　[Chinese page (authoritative)](./lem.bundle-structure-from-trivializations.md)
 
- smooth structure making it a smooth vector bundle projecting onto $M$ and having $v\in F_p\mapsto(p,L_{\alpha,p}v)$ as local trivializations. For complex vector spaces use the underlying real smooth structure.
+s a unique topology and smooth structure making it a smooth vector bundle over $M$ with local trivializations $v\in F_p\mapsto(p,L_{\alpha,p}v)$. The complex vector spaces here are given their underlying real smooth structures.
 
 > continued in nodes/lem.bundle-structure-from-trivializations.en.4.md

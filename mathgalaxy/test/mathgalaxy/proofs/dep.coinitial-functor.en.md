@@ -1,4 +1,4 @@
-# dep.coinitial-functor · definition · draft translation
+# dep.coinitial-functor · definition · reviewed translation
 
 def.functor used by def.coinitial-functor
 

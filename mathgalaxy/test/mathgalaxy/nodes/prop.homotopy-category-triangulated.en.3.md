@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.homotopy-category-triangulated)　·　[Chinese page (authoritative)](./prop.homotopy-category-triangulated.md)
 
-- [dep.ktri-triangulated](../proofs/dep.ktri-triangulated.en.md) · definition (draft)
+- [dep.ktri-triangulated](../proofs/dep.ktri-triangulated.en.md) · definition (reviewed)
 
-- [dep.ktri-kcat](../proofs/dep.ktri-kcat.en.md) · definition (draft)
+- [dep.ktri-kcat](../proofs/dep.ktri-kcat.en.md) · definition (reviewed)
 
 - [dep.ktri-triangle](../proofs/dep.ktri-triangle.en.md) · definition (draft)
 

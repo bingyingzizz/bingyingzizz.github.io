@@ -1,4 +1,4 @@
-# def-link.finitely-generated-module-fg-module-base-change · definition · draft translation
+# def-link.finitely-generated-module-fg-module-base-change · definition · reviewed translation
 
 def.finitely-generated-module used by prop.fg-module-base-change
 

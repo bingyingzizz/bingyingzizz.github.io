@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=thm.bezout)　·　[Chinese page (authoritative)](./thm.bezout.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 18 · theorem · cluster Divisibility and Congruences (`number.basic`) · Number Theory
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $a, b \in \mathbb{Z}$ be not both zero, and let $d = \gcd(a, b)$. Then there exist $u, v \in \mathbb{Z}$ such that
 
 $$u a + v b = d .$$

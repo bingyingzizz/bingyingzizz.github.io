@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.closed-graph-f-space)　·　[Chinese page (authoritative)](./thm.closed-graph-f-space.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The complete translation-invariant metrics on both spaces give completeness of the graph and permit application of the open mapping theorem to the first-coordinate projection. The second-coordinate projection merely reads off the value, and need not be a bijection. In the Fréchet-space case, local convexity is not used additionally. The normed Banach-space version also yields estimates for the operator norm; see `thm.closed-graph`.
 
 ## Incoming relations and proofs

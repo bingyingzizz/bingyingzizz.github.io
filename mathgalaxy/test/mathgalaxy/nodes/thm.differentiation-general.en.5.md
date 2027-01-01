@@ -4,7 +4,7 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.locally-integrable-to-differentiation-general](../proofs/dep.locally-integrable-to-differentiation-general.en.md) · definition (draft)
+- [dep.locally-integrable-to-differentiation-general](../proofs/dep.locally-integrable-to-differentiation-general.en.md) · definition (reviewed)
 
 - [imp.differentiation-general](../proofs/imp.differentiation-general.en.md) · implication (draft)
 

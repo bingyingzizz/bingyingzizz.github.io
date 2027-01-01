@@ -2,11 +2,9 @@
 English entry · root `../`
 [in graph](../#n=cor.fatou)　·　[Chinese page (authoritative)](./cor.fatou.md)
 
-## Incoming relations and proofs
+- [dep.integral41-10](../proofs/dep.integral41-10.en.md) · definition (reviewed)
 
-- [dep.integral41-10](../proofs/dep.integral41-10.en.md) · definition (draft)
-
-- [dep.integral41-50](../proofs/dep.integral41-50.en.md) · definition (draft)
+- [dep.integral41-50](../proofs/dep.integral41-50.en.md) · definition (reviewed)
 
 - [imp.fatou-corollary](../proofs/imp.fatou-corollary.en.md) · implication (reviewed)
 

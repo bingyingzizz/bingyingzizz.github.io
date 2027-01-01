@@ -2,6 +2,6 @@
 English entry · root `../`
 [in graph](../#n=def.topological-convergence)　·　[Chinese page (authoritative)](./def.topological-convergence.md)
 
-`def.function-limit`. The limit here is defined using topological neighborhoods, not by the universal property in category theory from `def.limit`.
+he limit in question is defined by topological neighborhoods, rather than by the universal property in category theory in `def.limit`.
 
 > continued in nodes/def.topological-convergence.en.6.md

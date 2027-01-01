@@ -1,4 +1,4 @@
-# dep.induced-topos-morphism.presheaf-cat · definition · draft translation
+# dep.induced-topos-morphism.presheaf-cat · definition · reviewed translation
 
 def.presheaf-cat used by thm.induced-topos-morphism
 

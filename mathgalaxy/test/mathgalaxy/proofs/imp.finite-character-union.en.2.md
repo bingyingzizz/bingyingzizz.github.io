@@ -1,5 +1,5 @@
-# imp.finite-character-union · implication · draft translation
+# imp.finite-character-union · implication · reviewed translation
 
-Suppose $F\subseteq\bigcup\mathcal C$ is finite and nonempty. Process the finitely many elements of $F$ successively. First choose a chain member containing the first element. Each time an element is added, take the larger of the member containing that element and the member already obtained. By `def.chain`, the larger member can be retained at every comparison. After finitely many steps the resulting member contains all of $F$, hence $F\in\mathcal A$. The empty subset has already been handled, so finite character implies that the union of the chain also belongs to the family.
+Let $F\subseteq\bigcup\mathcal C$ be finite and nonempty. Treat the finitely many elements of $F$ one after another: first take a member of the chain containing the first element, and each time an element is added, take the larger of the member containing that element and the member already obtained. By `def.chain`, each comparison allows keeping the larger member. After finitely many steps the member obtained contains all of $F$, so $F\in\mathcal A$. The empty subset has already been dealt with, so finite character again shows that the union of the chain still belongs to the family.
 
 [Chinese original](./imp.finite-character-union.md)

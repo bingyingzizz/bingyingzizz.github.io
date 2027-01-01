@@ -7,7 +7,7 @@ A generator $G$ makes every object a quotient of a coproduct of copies of $G$. T
 
 ## Incoming relations and proofs
 
-- [dep.enough-projectives-grothendieck-enough-injectives](../proofs/dep.enough-projectives-grothendieck-enough-injectives.en.md) · definition (draft)
+- [dep.enough-projectives-grothendieck-enough-injectives](../proofs/dep.enough-projectives-grothendieck-enough-injectives.en.md) · definition (reviewed)
 
 - [dep.resolution-grothendieck-enough-injectives](../proofs/dep.resolution-grothendieck-enough-injectives.en.md) · definition (reviewed)
 

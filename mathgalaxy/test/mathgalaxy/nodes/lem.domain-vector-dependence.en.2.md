@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.r104-free-module-standard-for-domain-vector-dependence](../proofs/dep.r104-free-module-standard-for-domain-vector-dependence.en.md) · definition (draft)
 
-- [def-link.int-domain-domain-vector-dependence](../proofs/def-link.int-domain-domain-vector-dependence.en.md) · definition (draft)
+- [def-link.int-domain-domain-vector-dependence](../proofs/def-link.int-domain-domain-vector-dependence.en.md) · definition (reviewed)
 
 - [imp.domain-vector-dependence](../proofs/imp.domain-vector-dependence.en.md) · implication (draft)
 

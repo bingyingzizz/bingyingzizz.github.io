@@ -2,6 +2,6 @@
 
 def.torsion-submodule used by prop.torsion-submodule-quotient
 
-Proves that the set of all torsion elements is closed, and takes the quotient by it.
+Prove that the torsion elements form a submodule, then take the quotient by that submodule.
 
 [Chinese original](./dep.torsion-submodule-quotient-torsion-submodule.md)

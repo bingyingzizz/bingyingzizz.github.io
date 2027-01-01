@@ -1,4 +1,4 @@
-# dep.locally-path-connected-uses-closed-set · definition · draft translation
+# dep.locally-path-connected-uses-closed-set · definition · reviewed translation
 
 def.neighborhood-basis used by def.locally-path-connected
 

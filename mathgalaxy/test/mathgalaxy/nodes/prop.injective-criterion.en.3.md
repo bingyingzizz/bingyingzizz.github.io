@@ -9,6 +9,6 @@ These criteria translate between retractions, pushouts and exactness of Hom. Red
 
 ## Incoming relations and proofs
 
-- [dep.injcrit-retraction](../proofs/dep.injcrit-retraction.en.md) · definition (draft)
+- [dep.injcrit-retraction](../proofs/dep.injcrit-retraction.en.md) · definition (reviewed)
 
 > continued in nodes/prop.injective-criterion.en.4.md

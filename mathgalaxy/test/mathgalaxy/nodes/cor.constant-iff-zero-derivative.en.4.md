@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=cor.constant-iff-zero-derivative)　·　[Chinese page (authoritative)](./cor.constant-iff-zero-derivative.md)
 
-- [dep.derivative-to-constant-iff-zero-derivative](../proofs/dep.derivative-to-constant-iff-zero-derivative.en.md) · definition (draft)
+- [dep.derivative-to-constant-iff-zero-derivative](../proofs/dep.derivative-to-constant-iff-zero-derivative.en.md) · definition (reviewed)
 
 - [imp.constant-derivative](../proofs/imp.constant-derivative.en.md) · implication (draft)
 

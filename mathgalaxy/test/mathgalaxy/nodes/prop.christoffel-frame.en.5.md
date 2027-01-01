@@ -10,7 +10,7 @@ Here we use intrinsic connection forms; for a surface embedded in three-dimensio
 
 - [dep.conn-christoffel](../proofs/dep.conn-christoffel.en.md) · definition (draft)
 
-- [imp.christoffel-frame](../proofs/imp.christoffel-frame.en.md) · implication (draft)
+- [imp.christoffel-frame](../proofs/imp.christoffel-frame.en.md) · implication (reviewed)
 
 
 Cite: `prop.christoffel-frame` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

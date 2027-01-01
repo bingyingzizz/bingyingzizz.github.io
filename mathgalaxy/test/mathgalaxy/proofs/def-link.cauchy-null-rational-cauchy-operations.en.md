@@ -1,4 +1,4 @@
-# def-link.cauchy-null-rational-cauchy-operations · definition · draft translation
+# def-link.cauchy-null-rational-cauchy-operations · definition · reviewed translation
 
 def.cauchy-null used by prop.rational-cauchy-operations
 

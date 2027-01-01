@@ -1,4 +1,4 @@
-# dep.int-to-integer-rational-countable · definition · draft translation
+# dep.int-to-integer-rational-countable · definition · reviewed translation
 
 def.int used by cor.integer-rational-countable
 

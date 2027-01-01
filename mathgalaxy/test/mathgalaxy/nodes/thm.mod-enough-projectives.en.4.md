@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.modproj-resolution](../proofs/dep.modproj-resolution.en.md) · definition (draft)
 
-- [imp.enough-projectives](../proofs/imp.enough-projectives.en.md) · implication (draft)
+- [imp.enough-projectives](../proofs/imp.enough-projectives.en.md) · implication (reviewed)
 
 - [atlas.props.mod-enough-proj-thm](../proofs/atlas.props.mod-enough-proj-thm.en.md) · definition (reviewed)
 

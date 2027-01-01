@@ -1,4 +1,4 @@
-# dep.pontryagin-van-kampen-locally-compact-space · definition · draft translation
+# dep.pontryagin-van-kampen-locally-compact-space · definition · reviewed translation
 
 def.locally-compact-space used by thm.pontryagin-van-kampen
 

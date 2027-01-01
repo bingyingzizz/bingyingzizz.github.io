@@ -1,4 +1,4 @@
-# dep.power-set-prop-power-set-existence · definition · draft translation
+# dep.power-set-prop-power-set-existence · definition · reviewed translation
 
 def.power-set used by prop.power-set-existence
 

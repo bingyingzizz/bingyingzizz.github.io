@@ -7,6 +7,6 @@ The counit $\varepsilon_X:kX\to X$ is the identity map on underlying sets. For c
 
 ## Incoming relations and proofs
 
-- [dep.cg28-reflective-subcategory-to-cg-coreflective](../proofs/dep.cg28-reflective-subcategory-to-cg-coreflective.en.md) · definition (draft)
+- [dep.cg28-reflective-subcategory-to-cg-coreflective](../proofs/dep.cg28-reflective-subcategory-to-cg-coreflective.en.md) · definition (reviewed)
 
 > continued in nodes/prop.cg-coreflective.en.5.md

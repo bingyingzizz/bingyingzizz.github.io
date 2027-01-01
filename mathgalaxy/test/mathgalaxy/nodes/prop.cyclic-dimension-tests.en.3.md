@@ -12,7 +12,7 @@ English entry · root `../`
 
 - [dep.cycdim-tor](../proofs/dep.cycdim-tor.en.md) · definition (draft)
 
-- [imp.cyclic-dimension-tests](../proofs/imp.cyclic-dimension-tests.en.md) · implication (draft)
+- [imp.cyclic-dimension-tests](../proofs/imp.cyclic-dimension-tests.en.md) · implication (reviewed)
 
 
 Cite: `prop.cyclic-dimension-tests` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

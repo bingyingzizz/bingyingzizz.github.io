@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.det-as-exterior)　·　[Chinese page (authoritative)](./thm.det-as-exterior.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The determinant $\det T$ is the scaling factor on this one-dimensional space. Thus the factor by which the top exterior power is scaled has a definite meaning even without specifying a unit of volume.
 
 ## Incoming relations and proofs

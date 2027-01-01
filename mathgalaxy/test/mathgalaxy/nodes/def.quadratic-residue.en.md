@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.quadratic-residue)　·　[Chinese page (authoritative)](./def.quadratic-residue.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 19 · definition · cluster Quadratic Residues and Primitive Roots (`number.quadratic`) · Number Theory
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $p$ be an odd prime and $a$ an integer with $p \nmid a$. If the congruence
 
 $$x^{2} \equiv a \pmod p$$

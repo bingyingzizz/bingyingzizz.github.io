@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.module-dual-tensor-hom)　·　[Chinese page (authoritative)](./prop.module-dual-tensor-hom.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Finite free modules are a special case. For instance, with $R=k\times k$ and $e=(1,0)$, $eR$ is a direct summand of $R$, hence finitely generated and projective, but not free: it is nonzero and annihilated by $(0,1)$.
 
 ## Incoming relations and proofs

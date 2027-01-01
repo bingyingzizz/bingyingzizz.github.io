@@ -1,4 +1,4 @@
-# dep.diff-average-joint-continuity · definition · draft translation
+# dep.diff-average-joint-continuity · definition · reviewed translation
 
 def.metric-continuity used by lem.average-continuous
 

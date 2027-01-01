@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=lem.urysohn)　·　[Chinese page (authoritative)](./lem.urysohn.md)
 
-- [imp.urysohn](../proofs/imp.urysohn.en.md) · implication (draft)
+- [imp.urysohn](../proofs/imp.urysohn.en.md) · implication (reviewed)
 
 - [def-dep.urysohn-continuous-map](../proofs/def-dep.urysohn-continuous-map.en.md) · definition (reviewed)
 

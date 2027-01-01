@@ -1,4 +1,4 @@
-# dep.omega-to-finite-set-laws · definition · draft translation
+# dep.omega-to-finite-set-laws · definition · reviewed translation
 
 def.omega used by prop.finite-set-laws
 

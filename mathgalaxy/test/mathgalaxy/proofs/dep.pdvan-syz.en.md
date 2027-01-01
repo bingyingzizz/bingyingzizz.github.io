@@ -2,6 +2,6 @@
 
 def.syzygy used by prop.pd-vanishing
 
-The second condition tests projectivity of the syzygy in the specified degree.
+The second condition tests projectivity of the $n$-th syzygy.
 
 [Chinese original](./dep.pdvan-syz.md)

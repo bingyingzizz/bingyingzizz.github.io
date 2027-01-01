@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.p-adic-completion)　·　[Chinese page (authoritative)](./thm.p-adic-completion.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $p$ be a prime. The metric completion of $\mathbb Q$ for $d_p(x,y)=|x-y|_p$ admits a unique topological field structure extending the operations of the rational field. Distance from zero gives a multiplicative non-Archimedean absolute value extending the original p-adic absolute value for the prime $p$, and the distance between two points is the absolute value of their difference.
 
 ## Incoming relations and proofs

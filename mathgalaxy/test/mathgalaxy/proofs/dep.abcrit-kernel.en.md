@@ -1,4 +1,4 @@
-# dep.abcrit-kernel · definition · draft translation
+# dep.abcrit-kernel · definition · reviewed translation
 
 def.kernel-cokernel used by prop.abelian-category-criteria
 

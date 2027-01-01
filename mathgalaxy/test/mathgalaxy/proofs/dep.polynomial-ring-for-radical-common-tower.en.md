@@ -1,4 +1,4 @@
-# dep.polynomial-ring-for-radical-common-tower · definition · draft translation
+# dep.polynomial-ring-for-radical-common-tower · definition · reviewed translation
 
 def.polynomial-ring used by lem.radical-common-tower
 

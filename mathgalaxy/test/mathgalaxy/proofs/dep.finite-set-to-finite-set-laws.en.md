@@ -1,4 +1,4 @@
-# dep.finite-set-to-finite-set-laws · definition · draft translation
+# dep.finite-set-to-finite-set-laws · definition · reviewed translation
 
 def.finite-set used by prop.finite-set-laws
 

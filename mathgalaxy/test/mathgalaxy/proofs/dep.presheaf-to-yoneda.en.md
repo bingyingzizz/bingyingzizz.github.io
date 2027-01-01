@@ -1,4 +1,4 @@
-# dep.presheaf-to-yoneda · definition · draft translation
+# dep.presheaf-to-yoneda · definition · reviewed translation
 
 def.presheaf used by lem.yoneda
 

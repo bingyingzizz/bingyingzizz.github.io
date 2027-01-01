@@ -1,4 +1,4 @@
-# imp.k-bounded-completion · implication · draft translation
+# imp.k-bounded-completion · implication · reviewed translation
 
 prop.banach-ab-completion + def.k-bounded-exact + def.bounded-seminormed-ab-hom ⇒ lem.k-bounded-completion
 

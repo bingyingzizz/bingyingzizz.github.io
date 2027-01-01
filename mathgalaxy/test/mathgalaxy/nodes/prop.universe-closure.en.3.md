@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.universe-closure)　·　[Chinese page (authoritative)](./prop.universe-closure.md)
 
-- [dep.universe-closure.omega](../proofs/dep.universe-closure.omega.en.md) · definition (draft)
+- [dep.universe-closure.omega](../proofs/dep.universe-closure.omega.en.md) · definition (reviewed)
 
-- [dep.universe-closure.subset](../proofs/dep.universe-closure.subset.en.md) · definition (draft)
+- [dep.universe-closure.subset](../proofs/dep.universe-closure.subset.en.md) · definition (reviewed)
 
 - [dep.universe-closure.union](../proofs/dep.universe-closure.union.en.md) · definition (draft)
 

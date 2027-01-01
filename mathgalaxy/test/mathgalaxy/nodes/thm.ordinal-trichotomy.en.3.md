@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [def-link.ordinal-to-ordinal-trichotomy](../proofs/def-link.ordinal-to-ordinal-trichotomy.en.md) · definition (draft)
 
-- [dep.wellorder-to-ordinal-trichotomy](../proofs/dep.wellorder-to-ordinal-trichotomy.en.md) · definition (draft)
+- [dep.wellorder-to-ordinal-trichotomy](../proofs/dep.wellorder-to-ordinal-trichotomy.en.md) · definition (reviewed)
 
 - [imp.ordinal-trichotomy](../proofs/imp.ordinal-trichotomy.en.md) · implication (draft)
 

@@ -1,4 +1,4 @@
-# dep.locally-path-connected-uses-topology · definition · draft translation
+# dep.locally-path-connected-uses-topology · definition · reviewed translation
 
 def.topology used by def.locally-path-connected
 

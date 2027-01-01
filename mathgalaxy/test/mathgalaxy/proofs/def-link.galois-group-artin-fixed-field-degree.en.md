@@ -1,4 +1,4 @@
-# def-link.galois-group-artin-fixed-field-degree · definition · draft translation
+# def-link.galois-group-artin-fixed-field-degree · definition · reviewed translation
 
 def.galois-group used by thm.artin-fixed-field-degree
 

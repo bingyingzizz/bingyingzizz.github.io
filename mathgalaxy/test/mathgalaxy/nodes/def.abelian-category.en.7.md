@@ -6,6 +6,6 @@ Examples include module categories and the category of abelian group objects in 
 
 ## Incoming relations and proofs
 
-- [def-dep.abelian-preabelian](../proofs/def-dep.abelian-preabelian.en.md) · definition (draft)
+- [def-dep.abelian-preabelian](../proofs/def-dep.abelian-preabelian.en.md) · definition (reviewed)
 
 > continued in nodes/def.abelian-category.en.8.md

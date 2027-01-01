@@ -9,9 +9,9 @@ Here infinitude only means not being equinumerous with any natural number. Being
 
 ## Incoming relations and proofs
 
-- [dep.equinumerous-to-finite-set](../proofs/dep.equinumerous-to-finite-set.en.md) · definition (draft)
+- [dep.equinumerous-to-finite-set](../proofs/dep.equinumerous-to-finite-set.en.md) · definition (reviewed)
 
-- [dep.omega-to-finite-set](../proofs/dep.omega-to-finite-set.en.md) · definition (draft)
+- [dep.omega-to-finite-set](../proofs/dep.omega-to-finite-set.en.md) · definition (reviewed)
 
 
 Cite: `def.finite-set` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

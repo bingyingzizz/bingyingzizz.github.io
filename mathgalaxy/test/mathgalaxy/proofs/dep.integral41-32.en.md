@@ -1,4 +1,4 @@
-# dep.integral41-32 · definition · draft translation
+# dep.integral41-32 · definition · reviewed translation
 
 def.integral-nonneg used by prop.nonnegative-integral-linearity
 

@@ -1,4 +1,4 @@
-# dep.field-topology-neighborhood-basis · definition · draft translation
+# dep.field-topology-neighborhood-basis · definition · reviewed translation
 
 def.ordered-field-topology used by prop.ordered-field-neighborhood-basis
 

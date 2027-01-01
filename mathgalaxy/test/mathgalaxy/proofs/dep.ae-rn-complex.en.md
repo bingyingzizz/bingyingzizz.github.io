@@ -1,4 +1,4 @@
-# dep.ae-rn-complex · definition · draft translation
+# dep.ae-rn-complex · definition · reviewed translation
 
 def.ae used by thm.rn-complex
 

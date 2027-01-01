@@ -1,4 +1,4 @@
-# dep.valued-sheaf · definition · draft translation
+# dep.valued-sheaf · definition · reviewed translation
 
 def.sheaf used by def.presheaf-valued
 

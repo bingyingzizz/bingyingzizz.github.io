@@ -2,6 +2,8 @@
 English entry · root `../`
 [in graph](../#n=ex.linf-dual-strict)　·　[Chinese page (authoritative)](./ex.linf-dual-strict.md)
 
+- [dep.essential-sup-linf-dual-strict](../proofs/dep.essential-sup-linf-dual-strict.en.md) · definition (reviewed)
+
 - [imp.linf-dual-strict](../proofs/imp.linf-dual-strict.en.md) · implication (draft)
 
 

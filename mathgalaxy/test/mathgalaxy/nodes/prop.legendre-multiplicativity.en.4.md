@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.legendre-multiplicativity)　·　[Chinese page (authoritative)](./prop.legendre-multiplicativity.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 If either factor is divisible by $p$, both sides of the multiplicativity equation are zero. Thus multiplicativity here does not require the two factors to be coprime to $p$, nor to each other.
 
 ## Incoming relations and proofs

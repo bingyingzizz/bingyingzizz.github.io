@@ -1,4 +1,4 @@
-# dep.limit-to-exact-functor · definition · draft translation
+# dep.limit-to-exact-functor · definition · reviewed translation
 
 def.limit used by def.exact-functor
 

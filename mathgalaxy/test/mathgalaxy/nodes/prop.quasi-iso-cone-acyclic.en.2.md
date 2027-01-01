@@ -11,6 +11,6 @@ In an abelian category, for any cochain map $f:K\to L$, $f$ is a quasi-isomorphi
 
 - [dep.conecriterion-quasi](../proofs/dep.conecriterion-quasi.en.md) · definition (draft)
 
-- [dep.conecriterion-acyclic](../proofs/dep.conecriterion-acyclic.en.md) · definition (draft)
+- [dep.conecriterion-acyclic](../proofs/dep.conecriterion-acyclic.en.md) · definition (reviewed)
 
 > continued in nodes/prop.quasi-iso-cone-acyclic.en.3.md

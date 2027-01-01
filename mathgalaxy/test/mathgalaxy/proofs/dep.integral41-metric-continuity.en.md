@@ -1,4 +1,4 @@
-# dep.integral41-metric-continuity · definition · draft translation
+# dep.integral41-metric-continuity · definition · reviewed translation
 
 def.metric-continuity used by thm.differentiate-under-integral
 

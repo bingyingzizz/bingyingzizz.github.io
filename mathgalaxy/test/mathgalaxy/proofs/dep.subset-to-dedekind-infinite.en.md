@@ -1,4 +1,4 @@
-# dep.subset-to-dedekind-infinite · definition · draft translation
+# dep.subset-to-dedekind-infinite · definition · reviewed translation
 
 def.subset used by prop.dedekind-infinite
 

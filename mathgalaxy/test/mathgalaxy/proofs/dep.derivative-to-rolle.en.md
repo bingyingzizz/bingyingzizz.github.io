@@ -1,4 +1,4 @@
-# dep.derivative-to-rolle · definition · draft translation
+# dep.derivative-to-rolle · definition · reviewed translation
 
 def.derivative used by thm.rolle
 

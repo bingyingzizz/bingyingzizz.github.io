@@ -1,4 +1,4 @@
-# dep.kernel-pair-quotient-mono.mono · definition · draft translation
+# dep.kernel-pair-quotient-mono.mono · definition · reviewed translation
 
 def.mono used by lem.kernel-pair-quotient-mono
 

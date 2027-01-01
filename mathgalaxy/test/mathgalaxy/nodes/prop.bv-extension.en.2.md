@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.bv-extension)　·　[Chinese page (authoritative)](./prop.bv-extension.md)
 
-- [dep.zh45-02](../proofs/dep.zh45-02.en.md) · definition (draft)
+- [dep.zh45-02](../proofs/dep.zh45-02.en.md) · definition (reviewed)
 
 - [imp.bv-extension](../proofs/imp.bv-extension.en.md) · implication (draft)
 

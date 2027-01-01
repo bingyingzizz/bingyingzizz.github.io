@@ -1,4 +1,4 @@
-# dep.subset-diff · definition · draft translation
+# dep.subset-diff · definition · reviewed translation
 
 def.subset used by def.diff-complement
 

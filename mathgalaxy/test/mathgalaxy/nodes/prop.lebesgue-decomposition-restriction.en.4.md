@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [imp.lebesgue-decomposition-restriction](../proofs/imp.lebesgue-decomposition-restriction.en.md) · implication (draft)
 
-- [dep.lebesgue-decomposition-restriction](../proofs/dep.lebesgue-decomposition-restriction.en.md) · definition (draft)
+- [dep.lebesgue-decomposition-restriction](../proofs/dep.lebesgue-decomposition-restriction.en.md) · definition (reviewed)
 
 
 Cite: `prop.lebesgue-decomposition-restriction` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

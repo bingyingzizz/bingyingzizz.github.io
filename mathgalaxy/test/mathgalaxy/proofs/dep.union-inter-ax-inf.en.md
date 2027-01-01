@@ -1,4 +1,4 @@
-# dep.union-inter-ax-inf · definition · draft translation
+# dep.union-inter-ax-inf · definition · reviewed translation
 
 def.union-inter used by ax.inf
 

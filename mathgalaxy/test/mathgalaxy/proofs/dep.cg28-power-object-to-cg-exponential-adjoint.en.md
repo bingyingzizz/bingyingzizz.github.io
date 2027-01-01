@@ -1,4 +1,4 @@
-# dep.cg28-power-object-to-cg-exponential-adjoint · definition · draft translation
+# dep.cg28-power-object-to-cg-exponential-adjoint · definition · reviewed translation
 
 def.power-object used by cor.cg-exponential-adjoint
 

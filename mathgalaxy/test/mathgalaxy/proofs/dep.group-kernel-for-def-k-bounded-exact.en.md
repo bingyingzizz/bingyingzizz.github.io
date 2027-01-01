@@ -1,4 +1,4 @@
-# dep.group-kernel-for-def-k-bounded-exact · definition · draft translation
+# dep.group-kernel-for-def-k-bounded-exact · definition · reviewed translation
 
 def.group-kernel used by def.k-bounded-exact
 

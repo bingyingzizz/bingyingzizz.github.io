@@ -1,4 +1,4 @@
-# def-dep.abelian-preabelian · definition · draft translation
+# def-dep.abelian-preabelian · definition · reviewed translation
 
 def.pre-abelian-category used by def.abelian-category
 

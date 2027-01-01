@@ -1,4 +1,4 @@
-# dep.lp46-19 · definition · draft translation
+# dep.lp46-19 · definition · reviewed translation
 
 def.essential-sup used by prop.essential-bound
 

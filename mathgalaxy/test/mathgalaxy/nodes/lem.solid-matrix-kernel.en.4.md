@@ -4,7 +4,7 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [imp.solid-matrix-kernel](../proofs/imp.solid-matrix-kernel.en.md) · implication (draft)
+- [imp.solid-matrix-kernel](../proofs/imp.solid-matrix-kernel.en.md) · implication (reviewed)
 
 
 Cite: `lem.solid-matrix-kernel` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

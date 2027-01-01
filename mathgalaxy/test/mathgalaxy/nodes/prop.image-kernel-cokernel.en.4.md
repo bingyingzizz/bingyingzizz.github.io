@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [def-link.imgkc-abelian](../proofs/def-link.imgkc-abelian.en.md) · definition (reviewed)
 
-- [imp.image-kernel-cokernel](../proofs/imp.image-kernel-cokernel.en.md) · implication (draft)
+- [imp.image-kernel-cokernel](../proofs/imp.image-kernel-cokernel.en.md) · implication (reviewed)
 
 
 Cite: `prop.image-kernel-cokernel` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

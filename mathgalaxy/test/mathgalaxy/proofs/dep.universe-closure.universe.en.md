@@ -1,4 +1,4 @@
-# dep.universe-closure.universe · definition · draft translation
+# dep.universe-closure.universe · definition · reviewed translation
 
 def.universe used by prop.universe-closure
 

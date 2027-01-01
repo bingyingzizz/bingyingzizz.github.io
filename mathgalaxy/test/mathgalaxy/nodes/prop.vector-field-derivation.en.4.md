@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.vector-field-derivation)　·　[Chinese page (authoritative)](./prop.vector-field-derivation.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Smoothness does not follow from merely assigning values pointwise. On $\mathbb R$ take $X_x=|x|\,\partial_x$. This is a section of the tangent bundle, but choosing $f(x)=x$ gives $Xf=|x|$, which is not differentiable at the origin. Hence $X$ is not smooth.
 
 The correspondence $X\mapsto(f\mapsto Xf)$ also preserves addition and multiplication by smooth functions.

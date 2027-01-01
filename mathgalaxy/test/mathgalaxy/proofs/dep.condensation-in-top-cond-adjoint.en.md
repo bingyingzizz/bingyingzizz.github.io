@@ -1,4 +1,4 @@
-# dep.condensation-in-top-cond-adjoint · definition · draft translation
+# dep.condensation-in-top-cond-adjoint · definition · reviewed translation
 
 def.condensation used by thm.top-cond-adjoint
 

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 V 是实向量空间， n≥1 ， x1,…,xn∈ V 。取实数 λi≥0 满足 ∑i=1^nλi=1 。称下式为这些点的一个凸组合。 ∑i=1^nλi xi. · English: convex combination">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.convex-combination.html">
 <link rel="alternate" type="text/markdown" href="def.convex-combination.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.convex-combination.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="def.convex-combination.en.html">
 <link rel="alternate" hreflang="zh-CN" href="def.convex-combination.html">
 <link rel="alternate" hreflang="x-default" href="def.convex-combination.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.convex-combination.html#concept","name":"凸组合","alternateName":"convex combination","description":"设 V 是实向量空间， n≥1 ， x1,…,xn∈ V 。取实数 λi≥0 满足 ∑i=1^nλi=1 。称下式为这些点的一个凸组合。 ∑i=1^nλi xi.","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.convex-combination.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.convex-combination","keywords":"泛函分析, 凸集, 凸组合"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"泛函分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#functional-analysis"},{"@type":"ListItem","position":3,"name":"Hilbert 空间","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/fa.hilbert.html"},{"@type":"ListItem","position":4,"name":"凸组合","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.convex-combination.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#2C7FA8">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.convex-combination.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#functional-analysis">泛函分析</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/fa.hilbert.html">Hilbert 空间</a><span class="sep">›</span><span aria-current="page">凸组合</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.convex-combination.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>凸组合<span class="en" lang="en">convex combination</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=def.convex-combination">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="def.convex-combination.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">凸组合：系数非负且和为 1 的有限线性组合</p>
     <ul class="facts"><li>定义</li><li>依赖深度 layer 9</li><li>泛函分析</li><li>Hilbert 空间</li></ul>
@@ -58,7 +66,7 @@
     <p>设 <span class="mx">$V$</span> 是实<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>，<span class="mx">$n\ge1$</span>，<span class="mx">$x_1,\ldots,x_n\in V$</span>。取<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a> <span class="mx">$\lambda_i\ge0$</span> 满足 <span class="mx">$\sum_{i=1}^n\lambda_i=1$</span>。称下式为这些点的一个<strong>凸组合</strong>。</p><div class="mx mx-d">$$\sum_{i=1}^n\lambda_i x_i.$$</div>
   </section>
 
-  
+<figure data-mg-figure="F-221" data-v5-figure="def.convex-combination" style="margin:1em auto;max-width:440px;overflow-wrap:anywhere"><img loading="lazy" decoding="async" width="400" height="280" style="display:block;background:#f8fbfd;border-radius:10px;width:100%;height:auto" src="../../assets/mg-old07-f221-v1.svg" alt="三角形底边 AB 被 Y 分成两段，左段是右段的两倍。线段 CY 的两道刻痕标明 P 是中点。"><figcaption style="margin-top:.55em;line-height:1.6;font-size:.94em"><span lang="zh-CN">先把 A、B 的权重 1/6、1/3 除以它们的和 1/2，得到 Y=A/3+2B/3，所以 AY 与 YB 的长度比为 2 比 1。再取 Y 和 C 的中点 P，就得到权重为 1/6、1/3、1/2 的凸组合。</span><small style="display:block;margin-top:.5em">MathGalaxy · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></small></figcaption></figure>  
 <section class="sec notes"><h2>说明</h2><p>取两个权重 <span class="mx">$1-t,t$</span>，其中 <span class="mx">$0\le t\le1$</span>，所得的点恰好遍历两点间的线段。凸组合只含有限项，无须给<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>指定拓扑。</p></section>
 
   <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$V$</span> be a real <a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.en.html" title="vector space">vector space</a>, <span class="mx">$n\ge1$</span>, and <span class="mx">$x_1,\ldots,x_n\in V$</span>. Choose real numbers <span class="mx">$\lambda_i\ge0$</span> satisfying <span class="mx">$\sum_{i=1}^n\lambda_i=1$</span>. The following sum is a <strong>convex combination</strong> of these points.</p><div class="mx mx-d">$$\sum_{i=1}^n\lambda_i x_i.$$</div><h3>Notes <span class="abs-state">reviewed</span></h3><p>The two weights <span class="mx">$1-t,t$</span> with <span class="mx">$0\le t\le1$</span> give precisely the points on the segment joining the two points. A convex combination contains only finitely many terms, so the <a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.en.html" title="vector space">vector space</a> needs no topology.</p></section>
@@ -118,14 +126,14 @@
       <a href="../browse/fa.hilbert.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="def.convex-combination.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="def.convex-combination.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>def.convex-combination</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

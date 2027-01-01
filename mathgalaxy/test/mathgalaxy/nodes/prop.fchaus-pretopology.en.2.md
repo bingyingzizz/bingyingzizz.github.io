@@ -7,6 +7,6 @@ Here coproducts are finite, and pullbacks of covering summands remain free compa
 
 ## Incoming relations and proofs
 
-- [dep.pretopology-in-fchaus-pretopology](../proofs/dep.pretopology-in-fchaus-pretopology.en.md) · definition (draft)
+- [dep.pretopology-in-fchaus-pretopology](../proofs/dep.pretopology-in-fchaus-pretopology.en.md) · definition (reviewed)
 
 > continued in nodes/prop.fchaus-pretopology.en.3.md

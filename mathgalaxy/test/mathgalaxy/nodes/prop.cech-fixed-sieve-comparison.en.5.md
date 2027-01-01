@@ -2,16 +2,13 @@
 English entry · root `../`
 [in graph](../#n=prop.cech-fixed-sieve-comparison)　·　[Chinese page (authoritative)](./prop.cech-fixed-sieve-comparison.md)
 
-- [dep.q17-fixed-derived](../proofs/dep.q17-fixed-derived.en.md) · definition (draft)
+## Notes · **draft**
+A sieve records all morphisms factoring through some arrow of the family. Different families generating the same sieve therefore give canonically isomorphic cohomology groups. Global Čech cohomology is then obtained by taking the filtered colimit over covering sieves; see `prop.cech-as-colim`.
 
-- [dep.q17-fixed-site](../proofs/dep.q17-fixed-site.en.md) · definition (draft)
+## Incoming relations and proofs
 
-- [dep.q17-fixed-fiber](../proofs/dep.q17-fixed-fiber.en.md) · definition (draft)
+- [dep.q17-fixed-sieve](../proofs/dep.q17-fixed-sieve.en.md) · definition (draft)
 
-- [dep.q17-fixed-presheaf](../proofs/dep.q17-fixed-presheaf.en.md) · definition (draft)
+- [dep.q17-fixed-complex](../proofs/dep.q17-fixed-complex.en.md) · definition (draft)
 
-- [imp.cech-fixed-sieve-comparison](../proofs/imp.cech-fixed-sieve-comparison.en.md) · implication (draft)
-
-
-Cite: `prop.cech-fixed-sieve-comparison` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/prop.cech-fixed-sieve-comparison.en.6.md

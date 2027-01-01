@@ -12,7 +12,7 @@ English entry · root `../`
 
 - [dep.regsurf-smooth](../proofs/dep.regsurf-smooth.en.md) · definition (reviewed)
 
-- [ana.topo-regsurf](../proofs/ana.topo-regsurf.en.md) · analogy (draft)
+- [ana.topo-regsurf](../proofs/ana.topo-regsurf.en.md) · analogy (reviewed)
 
 
 Cite: `def.regular-surface` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

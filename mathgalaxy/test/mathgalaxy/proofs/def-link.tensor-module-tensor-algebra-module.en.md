@@ -1,4 +1,4 @@
-# def-link.tensor-module-tensor-algebra-module · definition · draft translation
+# def-link.tensor-module-tensor-algebra-module · definition · reviewed translation
 
 def.tensor-module used by def.tensor-algebra-module
 

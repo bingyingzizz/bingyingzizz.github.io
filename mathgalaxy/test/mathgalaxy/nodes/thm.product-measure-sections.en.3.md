@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.product-measure-sections)　·　[Chinese page (authoritative)](./thm.product-measure-sections.md)
 
-- [dep.section-product-measure-sections](../proofs/dep.section-product-measure-sections.en.md) · definition (draft)
+- [dep.section-product-measure-sections](../proofs/dep.section-product-measure-sections.en.md) · definition (reviewed)
 
 - [imp.product-sections](../proofs/imp.product-sections.en.md) · implication (draft)
 

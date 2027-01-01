@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.baire-characterizations)　·　[Chinese page (authoritative)](./prop.baire-characterizations.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The second condition requires checking every nonempty open set. Density in the fourth condition follows from the Baire property. Conversely, a set containing a dense $G_\delta$ set is residual in any topological space.
 
 ## Incoming relations and proofs

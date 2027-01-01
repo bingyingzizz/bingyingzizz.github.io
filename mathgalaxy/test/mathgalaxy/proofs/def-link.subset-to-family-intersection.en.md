@@ -1,4 +1,4 @@
-# def-link.subset-to-family-intersection · definition · draft translation
+# def-link.subset-to-family-intersection · definition · reviewed translation
 
 def.subset used by prop.family-intersection
 

@@ -1,5 +1,7 @@
-# imp.smooth-duality · implication · draft translation
+# imp.smooth-duality · implication · stale translation
 
-**Canonical identification.** Let $g:A\otimes_R A\to A$ be the diagonal ring map and $p_1,p_2$ the two projections. Locally the diagonal is defined by differences of smooth coordinates on the two factors: the coordinate map to relative affine space is étale and its diagonal is an open immersion, so near the original diagonal the zero locus of these differences is precisely the diagonal. They are the flat pullback of the regular sequence of coordinate differences on the affine-space diagonal, of length $d$. Also set $I=\ker g$; by $a\mapsto 1\otimes a-a\otimes1\bmod I^2$ we obtain $I/I^2\simeq\Omega^1_{A/R}$, since those coordinate differences and coordinate differentials respectively give local bases.
+由 `prop.f-shriek-base-change`，沿光滑因而平坦的结构映射基变换有 $p_1^!A\simeq p_2^*D$。再用扭转公式及对角与第一投影的复合为恒等，得
+$$D\simeq g^!p_1^!D\simeq g^!(p_1^*D\otimes p_2^*D)\simeq D\otimes D\otimes g^!(A\otimes_R A).$$
+末步可直接由对角的有限 Koszul 消解计算：与有限局部自由模张量及移位都可移出其对偶复形。正则闭浸入公式给出 $g^!(A\otimes_R A)\simeq\det(I/I^2)^\vee[-d]$。张量消去可逆的 $D$，得到 $f^!R\simeq\det(\Omega^1_{A/R})[d]$。此识别只用对角、伴随比较及典范行列式识别，与开限制相容，故在重叠处一致并粘合。
 
-> continued in proofs/imp.smooth-duality.en.5.md
+[Chinese original](./imp.smooth-duality.md)

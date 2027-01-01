@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.stirling-with-remainder)　·　[Chinese page (authoritative)](./thm.stirling-with-remainder.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement reviewed · notes draft · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 38 · theorem · cluster Mean Value Theorems and Taylor (`analysis.mvt`) · Mathematical Analysis
 

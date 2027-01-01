@@ -1,4 +1,4 @@
-# dep.homotopy-complex-category · definition · draft translation
+# dep.homotopy-complex-category · definition · reviewed translation
 
 def.category-of-complexes used by def.homotopy-category
 

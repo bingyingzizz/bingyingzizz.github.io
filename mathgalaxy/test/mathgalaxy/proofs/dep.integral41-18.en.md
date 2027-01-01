@@ -1,4 +1,4 @@
-# dep.integral41-18 · definition · draft translation
+# dep.integral41-18 · definition · reviewed translation
 
 def.measure used by prop.integrals-equal-iff
 

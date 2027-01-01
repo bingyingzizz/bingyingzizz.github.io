@@ -1,4 +1,4 @@
-# dep.measure-total-variation-ac-and-variations · definition · draft translation
+# dep.measure-total-variation-ac-and-variations · definition · reviewed translation
 
 def.measure-total-variation used by prop.ac-and-variations
 

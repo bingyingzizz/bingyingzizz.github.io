@@ -1,4 +1,4 @@
-# def-link.union-inter-to-arbitrary-product · definition · draft translation
+# def-link.union-inter-to-arbitrary-product · definition · reviewed translation
 
 def.union-inter used by def.indexed-product
 

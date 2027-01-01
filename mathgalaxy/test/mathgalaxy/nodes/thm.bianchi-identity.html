@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="在做什么：曲率张量除了代数对称性，还必须满足一条微分恒等式 —— 它是「Einstein 张量散度为零」的几何来源，也是广义相对论里能量守恒的对应物。 设 (M,g) 是光滑黎曼流形， R 是曲率算子， ∇ 是 Levi-Civita 联络。则 第一Bianchi 恒等式（代数，无挠的推论） R(X,Y)Z+R(… · English: Bianchi Identities">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.bianchi-identity.html">
 <link rel="alternate" type="text/markdown" href="thm.bianchi-identity.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.bianchi-identity.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="thm.bianchi-identity.en.html">
 <link rel="alternate" hreflang="zh-CN" href="thm.bianchi-identity.html">
 <link rel="alternate" hreflang="x-default" href="thm.bianchi-identity.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.bianchi-identity.html#concept","name":"Bianchi 恒等式","alternateName":"Bianchi Identities","description":"在做什么：曲率张量除了代数对称性，还必须满足一条微分恒等式 —— 它是「Einstein 张量散度为零」的几何来源，也是广义相对论里能量守恒的对应物。 设 (M,g) 是光滑黎曼流形， R 是曲率算子， ∇ 是 Levi-Civita 联络。则 第一Bianchi 恒等式（代数，无挠的推论） R(X,Y)Z+R(…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.bianchi-identity.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"定理, 微分几何, 曲率, Bianchi 恒等式, 爱因斯坦张量"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"内蕴几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.intrinsic.html"},{"@type":"ListItem","position":4,"name":"Bianchi 恒等式","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.bianchi-identity.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#C2703F">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.bianchi-identity.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.intrinsic.html">内蕴几何</a><span class="sep">›</span><span aria-current="page">Bianchi 恒等式</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.bianchi-identity.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>Bianchi 恒等式<span class="en" lang="en">Bianchi Identities</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=thm.bianchi-identity">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="thm.bianchi-identity.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">第一与第二Bianchi 恒等式</p>
     <ul class="facts"><li>定理</li><li>依赖深度 layer 31</li><li>微分几何</li><li>内蕴几何</li></ul>
@@ -61,7 +69,7 @@
   
 <section class="sec notes"><h2>说明</h2><p>第一恒等式是曲率在每一点的代数约束，第二恒等式还涉及曲率的协变导数。把<a class="pn-xlink" data-xlink="def.curvature-tensor" href="def.curvature-tensor.html" title="Riemann 曲率张量">曲率算子</a>整体改为相反数时，<a class="pn-xlink" data-xlink="def.ricci-curvature" href="def.ricci-curvature.html" title="Ricci 曲率">Ricci 张量</a>和<a class="pn-xlink" data-xlink="def.ricci-curvature" href="def.ricci-curvature.html" title="Ricci 曲率">数量曲率</a>同时变号，缩并公式中的相对系数不变。</p><p>Einstein 张量散度为零，因而若 <span class="mx">$G=8\pi T$</span>，则 <span class="mx">$T$</span> 也必须具有零散度。仅凭零散度不能断言唯一性，例如给 <span class="mx">$G$</span> 加上度量的任意常数倍仍有零散度。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p><strong>What this does:</strong> beyond its algebraic symmetries, the curvature tensor must satisfy a <strong>differential</strong> identity. This is the geometric origin of the divergence-free Einstein tensor and the counterpart of energy conservation in general relativity.</p><p>Let <span class="mx">$(M,g)$</span> be a smooth <a class="pn-xlink" data-xlink="def.riemannian-manifold" href="def.riemannian-manifold.en.html" title="Riemannian manifold">Riemannian manifold</a>, <span class="mx">$R$</span> its curvature operator, and <span class="mx">$\nabla$</span> its <a class="pn-xlink" data-xlink="def.levi-civita-connection" href="def.levi-civita-connection.en.html" title="Levi-Civita connection">Levi-Civita connection</a>. Then</p><p><strong>First Bianchi identity</strong> (algebraic, a consequence of torsion-freeness)</p><div class="mx mx-d" data-mg-linked-tex="\href{def.curvature-tensor.en.html}{R(X,Y)Z}+R(Y,Z)X+R(Z,X)Y = 0 ;" data-mg-part-links="[{&quot;href&quot;:&quot;def.curvature-tensor.en.html&quot;,&quot;target&quot;:&quot;def.curvature-tensor&quot;}]">$$R(X,Y)Z+R(Y,Z)X+R(Z,X)Y = 0 ;$$</div><p><strong>Second Bianchi identity</strong> (differential)</p><div class="mx mx-d">$$(\nabla_{X}R)(Y,Z)+(\nabla_{Y}R)(Z,X)+(\nabla_{Z}R)(X,Y) = 0 ,$$</div><p>where <span class="mx">$(\nabla_{X}R)(Y,Z)W := \nabla_{X}\bigl(R(Y,Z)W\bigr)-R(\nabla_{X}Y,Z)W-R(Y,\nabla_{X}Z)W-R(Y,Z)\nabla_{X}W$</span>.</p><p><strong>Contracted form.</strong> Write <span class="mx">$R_{abcd}=\langle R(\partial_a,\partial_b)\partial_c,\partial_d\rangle$</span>, <span class="mx">$\operatorname{Ric}_{bc}=R_{bc}=g^{ad}R_{abcd}$</span>, <span class="mx">$S=g^{bc}R_{bc}$</span>, and <span class="mx">$\nabla^i=g^{ij}\nabla_j$</span>. Then</p><div class="mx mx-d" data-mg-linked-tex="\nabla^{i}\Bigl(\href{def.ricci-curvature.en.html}{R_{ij}}-\frac{1}{2}\href{def.ricci-curvature.en.html}{S}\,\href{def.riemannian-metric.en.html}{g_{ij}}\Bigr) = 0 ," data-mg-part-links="[{&quot;href&quot;:&quot;def.ricci-curvature.en.html&quot;,&quot;target&quot;:&quot;def.ricci-curvature&quot;},{&quot;href&quot;:&quot;def.ricci-curvature.en.html&quot;,&quot;target&quot;:&quot;def.ricci-curvature&quot;},{&quot;href&quot;:&quot;def.riemannian-metric.en.html&quot;,&quot;target&quot;:&quot;def.riemannian-metric&quot;}]">$$\nabla^{i}\Bigl(R_{ij}-\frac{1}{2}S\,g_{ij}\Bigr) = 0 ,$$</div><p>that is, the Einstein tensor <span class="mx">$G_{ij} := R_{ij}-\frac{1}{2}S\,g_{ij}$</span> has zero divergence.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>The first identity constrains curvature algebraically at each point. The second also involves its covariant derivative. Reversing the overall sign of the curvature operator changes the signs of the Ricci tensor and scalar curvature together, leaving the relative coefficients in the contracted identity unchanged.</p><p>The Einstein tensor has zero divergence. Thus if <span class="mx">$G=8\pi T$</span>, then <span class="mx">$T$</span> must also have zero divergence. This condition alone gives no uniqueness. For instance, adding any constant multiple of the metric to <span class="mx">$G$</span> preserves zero divergence.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p><strong>What this does:</strong> beyond its algebraic symmetries, the curvature tensor must satisfy a <strong>differential</strong> identity. This is the geometric origin of the divergence-free Einstein tensor and the counterpart of energy conservation in general relativity.</p><p>Let <span class="mx">$(M,g)$</span> be a smooth <a class="pn-xlink" data-xlink="def.riemannian-manifold" href="def.riemannian-manifold.en.html" title="Riemannian manifold">Riemannian manifold</a>, <span class="mx">$R$</span> <a class="pn-xlink" data-xlink="def.curvature-tensor" href="def.curvature-tensor.en.html" title="Riemann Tensor">its curvature operator</a>, and <span class="mx">$\nabla$</span> its <a class="pn-xlink" data-xlink="def.levi-civita-connection" href="def.levi-civita-connection.en.html" title="Levi-Civita connection">Levi-Civita connection</a>. Then</p><p><strong>First Bianchi identity</strong> (algebraic, a consequence of torsion-freeness)</p><div class="mx mx-d" data-mg-linked-tex="\href{def.curvature-tensor.en.html}{R(X,Y)Z}+R(Y,Z)X+R(Z,X)Y = 0 ;" data-mg-part-links="[{&quot;href&quot;:&quot;def.curvature-tensor.en.html&quot;,&quot;target&quot;:&quot;def.curvature-tensor&quot;}]">$$R(X,Y)Z+R(Y,Z)X+R(Z,X)Y = 0 ;$$</div><p><strong>Second Bianchi identity</strong> (differential)</p><div class="mx mx-d">$$(\nabla_{X}R)(Y,Z)+(\nabla_{Y}R)(Z,X)+(\nabla_{Z}R)(X,Y) = 0 ,$$</div><p>where <span class="mx">$(\nabla_{X}R)(Y,Z)W := \nabla_{X}\bigl(R(Y,Z)W\bigr)-R(\nabla_{X}Y,Z)W-R(Y,\nabla_{X}Z)W-R(Y,Z)\nabla_{X}W$</span>.</p><p><strong>Contracted form.</strong> Write <span class="mx">$R_{abcd}=\langle R(\partial_a,\partial_b)\partial_c,\partial_d\rangle$</span>, <span class="mx">$\operatorname{Ric}_{bc}=R_{bc}=g^{ad}R_{abcd}$</span>, <span class="mx">$S=g^{bc}R_{bc}$</span>, and <span class="mx">$\nabla^i=g^{ij}\nabla_j$</span>. Then</p><div class="mx mx-d" data-mg-linked-tex="\nabla^{i}\Bigl(\href{def.ricci-curvature.en.html}{R_{ij}}-\frac{1}{2}\href{def.ricci-curvature.en.html}{S}\,\href{def.riemannian-metric.en.html}{g_{ij}}\Bigr) = 0 ," data-mg-part-links="[{&quot;href&quot;:&quot;def.ricci-curvature.en.html&quot;,&quot;target&quot;:&quot;def.ricci-curvature&quot;},{&quot;href&quot;:&quot;def.ricci-curvature.en.html&quot;,&quot;target&quot;:&quot;def.ricci-curvature&quot;},{&quot;href&quot;:&quot;def.riemannian-metric.en.html&quot;,&quot;target&quot;:&quot;def.riemannian-metric&quot;}]">$$\nabla^{i}\Bigl(R_{ij}-\frac{1}{2}S\,g_{ij}\Bigr) = 0 ,$$</div><p>that is, the Einstein tensor <span class="mx">$G_{ij} := R_{ij}-\frac{1}{2}S\,g_{ij}$</span> has zero divergence.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>The first identity constrains curvature algebraically at each point. The second also involves its covariant derivative. Reversing the overall sign of the curvature operator changes the signs of the Ricci tensor and scalar curvature together, leaving the relative coefficients in the contracted identity unchanged.</p><p>The Einstein tensor has zero divergence. Thus if <span class="mx">$G=8\pi T$</span>, then <span class="mx">$T$</span> must also have zero divergence. This condition alone gives no uniqueness. For instance, adding any constant multiple of the metric to <span class="mx">$G$</span> preserves zero divergence.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
 <ul class="edges"><li class="edge" data-kind="implication" id="e-imp.schur-sectional-curvature">
@@ -111,14 +119,14 @@
       <a href="../browse/diffgeom.intrinsic.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="thm.bianchi-identity.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="thm.bianchi-identity.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>thm.bianchi-identity</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

@@ -1,4 +1,4 @@
-# dep.s59-sheaf-constant-sheaf · definition · draft translation
+# dep.s59-sheaf-constant-sheaf · definition · reviewed translation
 
 def.sheaf used by def.constant-sheaf
 

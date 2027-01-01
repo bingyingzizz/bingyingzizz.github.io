@@ -1,4 +1,4 @@
-# dep.derivative-to-derivative-monotone · definition · draft translation
+# dep.derivative-to-derivative-monotone · definition · reviewed translation
 
 def.derivative used by prop.derivative-monotone
 

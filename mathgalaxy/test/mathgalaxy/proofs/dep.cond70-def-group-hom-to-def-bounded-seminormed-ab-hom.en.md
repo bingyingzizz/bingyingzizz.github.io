@@ -1,4 +1,4 @@
-# dep.cond70-def-group-hom-to-def-bounded-seminormed-ab-hom · definition · draft translation
+# dep.cond70-def-group-hom-to-def-bounded-seminormed-ab-hom · definition · reviewed translation
 
 def.group-hom used by def.bounded-seminormed-ab-hom
 

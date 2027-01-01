@@ -4,7 +4,7 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [def-link.rel-to-preorder](../proofs/def-link.rel-to-preorder.en.md) · definition (draft)
+- [def-link.rel-to-preorder](../proofs/def-link.rel-to-preorder.en.md) · definition (reviewed)
 
 
 Cite: `def.preorder` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

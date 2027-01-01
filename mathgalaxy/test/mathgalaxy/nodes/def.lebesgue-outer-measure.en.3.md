@@ -6,8 +6,8 @@ In `prop.outer-measure-induced` take the family of bounded open intervals togeth
 
 ## Incoming relations and proofs
 
-- [dep.lebesgue-outer-measure-outer-measure](../proofs/dep.lebesgue-outer-measure-outer-measure.en.md) · definition (draft)
+- [dep.lebesgue-outer-measure-outer-measure](../proofs/dep.lebesgue-outer-measure-outer-measure.en.md) · definition (reviewed)
 
-- [dep.lebesgue-outer-measure-interval](../proofs/dep.lebesgue-outer-measure-interval.en.md) · definition (draft)
+- [dep.lebesgue-outer-measure-interval](../proofs/dep.lebesgue-outer-measure-interval.en.md) · definition (reviewed)
 
 > continued in nodes/def.lebesgue-outer-measure.en.4.md

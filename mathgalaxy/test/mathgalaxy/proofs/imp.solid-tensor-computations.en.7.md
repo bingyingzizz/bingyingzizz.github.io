@@ -1,6 +1,7 @@
 # imp.solid-tensor-computations · implication · draft translation
 
-- $a = \ell \ne p$: By $|\ell|_p=1$ and the unit criterion, $\ell \in \mathbb{Z}_p^{\times}$, so $T - \ell = -\ell(1 - \ell^{-1}T)$ is invertible in $\mathbb{Z}_p[[T]]$. Its inverse is $-\sum_{n\ge0}\ell^{-n-1}T^n$, verified by coefficientwise multiplication. Each output coefficient of multiplication by the inverse uses only finitely many input coefficients, hence the inverse map is continuous. The cofiber is $0$, giving $\mathbb{Z}_p \otimes^{L\blacksquare} \mathbb{Z}_\ell = 0$.
-- $a = p$: Apply the case of `prop.solid-padic-evaluation` with $p$-adic integer coefficients directly to get $\operatorname{cofib}(T - p) = \mathbb{Z}_p[[T]]/(T-p) = \mathbb{Z}_p$, that is 
+**Items 2 and 3.** Apply $\mathbb{Z}_p \otimes^{L\blacksquare} (-)$ to the integer-coefficient evaluation sequence of `prop.solid-padic-evaluation` (with the prime renamed $a$). The projective resolution of the previous step also works for any prime $a$. When both sides are resolved in this way, the total complex is the mapping cone taken in the $T-a$ direction, and so it still computes the corresponding cofiber. Substituting Item 4 gives
+
+$$\mathbb{Z}_p \otimes^{L\blacksquare} \mathbb{Z}_{a} = \operatorname{cofib}\bigl(T - a : \mathbb{Z}_p[[T]] \to \mathbb{Z}_p[[T]]\bigr).$$
 
 > continued in proofs/imp.solid-tensor-computations.en.8.md

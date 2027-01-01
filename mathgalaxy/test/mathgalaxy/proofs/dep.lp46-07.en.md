@@ -1,4 +1,4 @@
-# dep.lp46-07 · definition · draft translation
+# dep.lp46-07 · definition · reviewed translation
 
 def.measure used by prop.lp-p-triangle
 

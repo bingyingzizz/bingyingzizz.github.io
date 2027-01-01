@@ -8,6 +8,6 @@ The set $E$ can be infinite. In that case $\mathbb{Z}[E\times S]=\bigoplus_{e\in
 
 - [dep.q1516.derived-internal-hom.prop.rhom-ze-powers](../proofs/dep.q1516.derived-internal-hom.prop.rhom-ze-powers.en.md) · definition (draft)
 
-- [dep.72-product-to-rhom-ze-powers](../proofs/dep.72-product-to-rhom-ze-powers.en.md) · definition (draft)
+- [dep.72-product-to-rhom-ze-powers](../proofs/dep.72-product-to-rhom-ze-powers.en.md) · definition (reviewed)
 
 > continued in nodes/prop.rhom-ze-powers.en.4.md

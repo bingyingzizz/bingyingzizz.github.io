@@ -1,4 +1,4 @@
-# dep.condensation-in-cond-internal-hom · definition · draft translation
+# dep.condensation-in-cond-internal-hom · definition · reviewed translation
 
 def.condensation used by prop.cond-internal-hom
 

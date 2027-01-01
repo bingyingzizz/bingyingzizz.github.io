@@ -1,4 +1,4 @@
-# dep.measure-lebesgue-decomposition · definition · draft translation
+# dep.measure-lebesgue-decomposition · definition · reviewed translation
 
 def.measure used by def.lebesgue-decomposition
 

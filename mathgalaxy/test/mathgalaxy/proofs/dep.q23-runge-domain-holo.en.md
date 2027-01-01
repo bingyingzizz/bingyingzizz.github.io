@@ -1,7 +1,7 @@
-# dep.q23-runge-domain-holo · definition · draft translation
+# dep.q23-runge-domain-holo · definition · reviewed translation
 
 def.holomorphic used by prop.runge-domain-rational-approximation
 
-The function being approximated is holomorphic near the compact set, and the approximant is holomorphic on the open set.
+The function to be approximated must be holomorphic on a neighborhood of the compact set; the approximating function is holomorphic on the open set.
 
 [Chinese original](./dep.q23-runge-domain-holo.md)

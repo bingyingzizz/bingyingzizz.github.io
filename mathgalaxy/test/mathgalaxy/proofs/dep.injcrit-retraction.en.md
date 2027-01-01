@@ -1,4 +1,4 @@
-# dep.injcrit-retraction · definition · draft translation
+# dep.injcrit-retraction · definition · reviewed translation
 
 def.section-retraction used by prop.injective-criterion
 

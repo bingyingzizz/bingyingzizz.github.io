@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.ext-projective-vanishes)　·　[Chinese page (authoritative)](./prop.ext-projective-vanishes.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement reviewed · notes draft · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 29 · proposition · cluster Complexes and Distinguished Triangles (`hom.complex`) · Homological Algebra
 names: `Ext and Projectives` (short) · `Ext Vanishes on Projectives` (full)

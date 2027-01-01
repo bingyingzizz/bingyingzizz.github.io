@@ -1,4 +1,4 @@
-# dep.sheaf66-derived-category · definition · draft translation
+# dep.sheaf66-derived-category · definition · reviewed translation
 
 def.derived-category used by prop.derived-abelian-sheaf-tensor-hom-adjunction
 

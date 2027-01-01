@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=thm.hurwitz)　·　[Chinese page (authoritative)](./thm.hurwitz.md)
 
-The local conclusion allows zeros to move with the index. For example, $f_k(z)=z-1/k$ converges uniformly on compact subsets of the complex plane to $z$. Every term is nonzero at the origin, but any fixed neighborhood of the origin eventually contains its zero.
+The local version permits the locations of zeros to depend on the index. For example, $f_k(z)=z-1/k$ converges uniformly on compact subsets of the complex plane to $z$. None of the terms vanishes at the origin, but eventually every fixed neighborhood of the origin contains a zero of each term.
 
-For holomorphicity of the limit function see `thm.weierstrass-convergence`, and for local stability of zeros counted with multiplicity see `thm.rouche`.
+The holomorphicity of the limit follows from `thm.weierstrass-convergence`, while the local stability of the number of zeros, counted with multiplicities, follows from `thm.rouche`.
 
 ## Incoming relations and proofs
 

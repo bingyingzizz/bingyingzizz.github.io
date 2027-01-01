@@ -1,4 +1,4 @@
-# def-link.roots-of-unity-prime-radical-step · definition · draft translation
+# def-link.roots-of-unity-prime-radical-step · definition · reviewed translation
 
 def.roots-of-unity used by lem.prime-radical-step
 

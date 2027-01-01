@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="全纯函数在导数不为零的地方「保角」—— 两条曲线在那里相交的角度，像里还是同样的角度；反过来，处处实可微且保持有向角的映射一定全纯。 (i) 设 f 在 z0 的邻域内全纯且 f'(z0) ≠ 0 。则 f 在 z0 处保角：任意两条过 z0 且在 z0 处速度非零的光滑曲线，其像曲线在 f(z0) 处的夹角与原… · English: Nonvanishing Derivative and Conformality">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.conformal-iff.html">
 <link rel="alternate" type="text/markdown" href="prop.conformal-iff.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.conformal-iff.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="prop.conformal-iff.en.html">
 <link rel="alternate" hreflang="zh-CN" href="prop.conformal-iff.html">
 <link rel="alternate" hreflang="x-default" href="prop.conformal-iff.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.conformal-iff.html#concept","name":"保角性","alternateName":"Nonvanishing Derivative and Conformality","description":"全纯函数在导数不为零的地方「保角」—— 两条曲线在那里相交的角度，像里还是同样的角度；反过来，处处实可微且保持有向角的映射一定全纯。 (i) 设 f 在 z0 的邻域内全纯且 f'(z0) ≠ 0 。则 f 在 z0 处保角：任意两条过 z0 且在 z0 处速度非零的光滑曲线，其像曲线在 f(z0) 处的夹角与原…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.conformal-iff.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"命题, 保角, 共形映射"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"复变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#complex"},{"@type":"ListItem","position":3,"name":"复变函数基础","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.complex.html"},{"@type":"ListItem","position":4,"name":"保角性","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.conformal-iff.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#3E7FB8">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.conformal-iff.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#complex">复变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.complex.html">复变函数基础</a><span class="sep">›</span><span aria-current="page">保角性</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.conformal-iff.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>保角性<span class="en" lang="en">Nonvanishing Derivative and Conformality</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=prop.conformal-iff">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="prop.conformal-iff.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">导数非零与保角性等价</p>
     <ul class="facts"><li>命题</li><li>依赖深度 layer 29</li><li>复变函数</li><li>复变函数基础</li></ul>
@@ -61,7 +69,7 @@
   
 <section class="sec notes"><h2>说明</h2><p>在一点处保角且保向要求<a class="pn-xlink" data-xlink="def.total-differential" href="def.total-differential.html" title="可微与全微分">实微分</a>把每个非零切向量送到非零向量并保持有向角。这个实<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>必须是乘以某个非零<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a>，即旋转与正比例伸缩的复合。</p><p><a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">共轭映射</a>保持无向角却反转方向。平方映射在原点的微分为零：它把射线的辐角加倍，却把过原点的<a class="pn-xlink" data-xlink="def.regular-curve" href="def.regular-curve.html" title="正则曲线">正则曲线</a>在该点的速度变成零。<a class="pn-xlink" data-xlink="def.mobius" href="def.mobius.html" title="分式线性变换">分式线性变换</a>在有限的非<a class="pn-xlink" data-xlink="def.isolated-singularity" href="def.isolated-singularity.html" title="孤立奇点及其分类">极点</a>处有非零导数 <span class="mx">$(ad-bc)/(cz+d)^2$</span>。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>A <a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.en.html" title="Holomorphic Function">holomorphic function</a> preserves angles where its derivative is nonzero: two intersecting curves and their images meet at the same angle. Conversely, a real-differentiable map preserving oriented angles at every point is holomorphic.</p><p><strong>(i)</strong> Suppose <span class="mx">$f$</span> is holomorphic on a <a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.en.html" title="Neighborhoods and neighborhood bases">neighborhood</a> of <span class="mx">$z_0$</span> and <span class="mx">$f'(z_0) \ne 0$</span>. Then <span class="mx">$f$</span> <strong>preserves angles</strong> at <span class="mx">$z_0$</span>: for any two smooth curves through <span class="mx">$z_0$</span> with <strong>nonzero velocity at <span class="mx">$z_0$</span></strong>, the angle between their images at <span class="mx">$f(z_0)$</span> has <strong>the same magnitude and orientation</strong> as the original angle. (⚠ Nonzero velocity is essential: <span class="mx">$\gamma_{1}(t) = t^{2}$</span> and <span class="mx">$\gamma_{2}(t) = i t^{2}$</span> both have zero velocity at <span class="mx">$t = 0$</span>, so velocity vectors cannot define their angle.)</p><p><strong>(ii)</strong> Conversely, if <span class="mx">$f$</span> is <a class="pn-xlink" data-xlink="def.total-differential" href="def.total-differential.en.html" title="Total Differential">real differentiable</a> at <span class="mx">$z_0$</span> and preserves oriented angles at <span class="mx">$z_0$</span>, then <span class="mx">$f$</span> satisfies the <a class="pn-xlink" data-xlink="thm.cauchy-riemann" href="thm.cauchy-riemann.en.html" title="Cauchy–Riemann Equations">Cauchy–Riemann equations</a> at <span class="mx">$z_0$</span> and is therefore complex differentiable.</p><p>Thus a map <strong>is conformal if and only if it is holomorphic and its derivative is nowhere zero</strong>.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>Conformality with preservation of orientation at a point requires the real differential to send nonzero tangent vectors to nonzero vectors and preserve oriented angles. Such a real <a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.en.html" title="linear map">linear map</a> is multiplication by a nonzero complex number, a rotation followed by a positive scaling.</p><p>Complex conjugation preserves unoriented angles and reverses orientation. The squaring map doubles the arguments of rays, but its differential at the origin vanishes. The image of any regular curve through the origin therefore has zero velocity there. A Möbius transformation has nonzero derivative <span class="mx">$(ad-bc)/(cz+d)^2$</span> at every finite point other than a pole.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>A <a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.en.html" title="Holomorphic Function">holomorphic function</a> preserves angles where its derivative is nonzero: two intersecting curves and their images meet at the same angle. Conversely, a real-differentiable map preserving oriented angles at every point is holomorphic.</p><p><strong>(i)</strong> Suppose <span class="mx">$f$</span> is holomorphic on a <a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.en.html" title="Neighborhoods and neighborhood bases">neighborhood</a> of <span class="mx">$z_0$</span> and <span class="mx">$f'(z_0) \ne 0$</span>. Then <span class="mx">$f$</span> <strong>preserves angles</strong> at <span class="mx">$z_0$</span>: for any two smooth curves through <span class="mx">$z_0$</span> with <strong>nonzero velocity at <span class="mx">$z_0$</span></strong>, the angle between their images at <span class="mx">$f(z_0)$</span> has <strong>the same magnitude and orientation</strong> as the original angle. (⚠ Nonzero velocity is essential: <span class="mx">$\gamma_{1}(t) = t^{2}$</span> and <span class="mx">$\gamma_{2}(t) = i t^{2}$</span> both have zero velocity at <span class="mx">$t = 0$</span>, so velocity vectors cannot define their angle.)</p><p><strong>(ii)</strong> Conversely, if <span class="mx">$f$</span> is <a class="pn-xlink" data-xlink="def.total-differential" href="def.total-differential.en.html" title="Total Differential">real differentiable</a> at <span class="mx">$z_0$</span> and preserves oriented angles at <span class="mx">$z_0$</span> in the velocity-vector sense of (i), so that nonzero tangent vectors have nonzero images under the differential, then <span class="mx">$f$</span> satisfies the <a class="pn-xlink" data-xlink="thm.cauchy-riemann" href="thm.cauchy-riemann.en.html" title="Cauchy–Riemann Equations">Cauchy–Riemann equations</a> at <span class="mx">$z_0$</span> and is therefore complex differentiable.</p><p>Thus a map <strong>is conformal if and only if it is holomorphic and its derivative is nowhere zero</strong>.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>Conformality with preservation of orientation at a point requires the real differential to send nonzero tangent vectors to nonzero vectors and preserve oriented angles. Such a real <a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.en.html" title="linear map">linear map</a> is multiplication by a nonzero complex number, a rotation followed by a positive scaling.</p><p>Complex conjugation preserves unoriented angles and reverses orientation. The squaring map doubles the arguments of rays, but its differential at the origin vanishes. The image of any regular curve through the origin therefore has zero velocity there. A Möbius transformation has nonzero derivative <span class="mx">$(ad-bc)/(cz+d)^2$</span> at every finite point other than a pole.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
 <ul class="edges"><li class="edge" data-kind="implication" id="e-e16.implication">
@@ -113,14 +121,14 @@
       <a href="../browse/analysis.complex.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="prop.conformal-iff.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="prop.conformal-iff.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>prop.conformal-iff</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

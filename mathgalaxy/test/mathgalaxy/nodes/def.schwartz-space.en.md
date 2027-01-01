@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=def.schwartz-space)　·　[Chinese page (authoritative)](./def.schwartz-space.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: abstract draft · statement reviewed · notes reviewed · name derived
 
 layer 25 · definition · cluster Fourier Analysis (`analysis.fourier`) · Functions of a Real Variable
 

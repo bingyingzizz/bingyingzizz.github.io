@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.field-topology-convergence](../proofs/dep.field-topology-convergence.en.md) · definition (draft)
 
-- [dep.net-field-convergence](../proofs/dep.net-field-convergence.en.md) · definition (draft)
+- [dep.net-field-convergence](../proofs/dep.net-field-convergence.en.md) · definition (reviewed)
 
 - [imp.ordered-field-convergence](../proofs/imp.ordered-field-convergence.en.md) · implication (draft)
 

@@ -1,4 +1,4 @@
-# dep.null-set-fubini-tonelli · definition · draft translation
+# dep.null-set-fubini-tonelli · definition · reviewed translation
 
 def.null-set used by thm.fubini-tonelli
 

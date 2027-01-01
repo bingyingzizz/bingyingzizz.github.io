@@ -1,4 +1,4 @@
-# dep.lp46-scope-02 · definition · draft translation
+# dep.lp46-scope-02 · definition · reviewed translation
 
 def.measure used by thm.minkowski
 

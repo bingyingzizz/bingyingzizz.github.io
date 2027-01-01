@@ -1,4 +1,4 @@
-# dep.derconstruct-enough · definition · draft translation
+# dep.derconstruct-enough · definition · reviewed translation
 
 def.enough-injectives used by prop.right-derived-construction
 

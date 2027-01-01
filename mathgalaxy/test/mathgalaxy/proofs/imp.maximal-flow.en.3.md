@@ -1,5 +1,5 @@
-# imp.maximal-flow · implication · draft translation
+# imp.maximal-flow · implication · reviewed translation
 
-he appropriate neighborhoods. The same finite composition is therefore still defined, with a small variation of the final time allowed in the last segment. The domain of the maximal flow is thus open, and the flow is smooth there. Every maximal flow must have exactly these maximal time intervals, and by uniqueness the values also agree. Hence the maximal flow is unique.
+ue neighborhood successively so that the starting points of all segments remain in the appropriate neighborhoods. This ensures that the same finite composition remains defined and that the final time can vary slightly during the last piece. Hence the maximal flow has open domain and is smooth there. Any maximal flow necessarily has these very maximal time intervals, and uniqueness of the integral curves forces its values to coincide. This proves uniqueness of the maximal flow.
 
 > continued in proofs/imp.maximal-flow.en.4.md

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=ex.cg-colimits-not-universal)　·　[Chinese page (authoritative)](./ex.cg-colimits-not-universal.md)
 
-- [dep.cg28-limit-to-cg-colimits-not-universal](../proofs/dep.cg28-limit-to-cg-colimits-not-universal.en.md) · definition (draft)
+- [dep.cg28-limit-to-cg-colimits-not-universal](../proofs/dep.cg28-limit-to-cg-colimits-not-universal.en.md) · definition (reviewed)
 
 - [imp.cg-colimits-not-universal](../proofs/imp.cg-colimits-not-universal.en.md) · implication (draft)
 

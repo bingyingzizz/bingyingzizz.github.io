@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.pontryagin-strict-exact)　·　[Chinese page (authoritative)](./prop.pontryagin-strict-exact.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Closedness is essential. For an arbitrary subgroup $H$, a continuous character trivial on $H$ must be trivial on its closure, so taking the annihilator twice recovers only $\overline H$. The annihilator here is defined by continuous characters with values in the circle group and differs from the linear annihilator in a vector space.
 
 ## Incoming relations and proofs

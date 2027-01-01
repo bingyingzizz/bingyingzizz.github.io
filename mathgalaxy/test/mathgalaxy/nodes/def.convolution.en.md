@@ -15,6 +15,6 @@ a Lebesgue integral; absolute convergence is guaranteed by `prop.convolution-wel
 
 ## Incoming relations and proofs
 
-- [def-link.schwartz-space-convolution](../proofs/def-link.schwartz-space-convolution.en.md) · definition (draft)
+- [def-link.schwartz-space-convolution](../proofs/def-link.schwartz-space-convolution.en.md) · definition (reviewed)
 
 > continued in nodes/def.convolution.en.2.md

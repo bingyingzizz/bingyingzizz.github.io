@@ -6,6 +6,6 @@ Even when the original category has filtered colimits, its embedding need not pr
 
 ## Incoming relations and proofs
 
-- [dep.adjoint-to-ind-reflective](../proofs/dep.adjoint-to-ind-reflective.en.md) · definition (draft)
+- [dep.adjoint-to-ind-reflective](../proofs/dep.adjoint-to-ind-reflective.en.md) · definition (reviewed)
 
 > continued in nodes/prop.ind-reflective.en.4.md

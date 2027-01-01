@@ -7,7 +7,7 @@ Use injective resolutions in the second variable and projective resolutions in t
 
 ## Incoming relations and proofs
 
-- [dep.extrhom-bounded](../proofs/dep.extrhom-bounded.en.md) · definition (draft)
+- [dep.extrhom-bounded](../proofs/dep.extrhom-bounded.en.md) · definition (reviewed)
 
 - [imp.ext-is-rhom](../proofs/imp.ext-is-rhom.en.md) · implication (draft)
 

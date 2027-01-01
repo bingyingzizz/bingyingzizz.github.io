@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.form-splitting)　·　[Chinese page (authoritative)](./prop.form-splitting.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $V$ be a finite-dimensional vector space with a symmetric or alternating bilinear form $\beta$, and let $U$ be a nondegenerate subspace. Then $V=U\perp U^{\perp_\beta}$. If $V$ is nondegenerate, then $U^{\perp_\beta}$ is also nondegenerate.
 
 ## Incoming relations and proofs

@@ -1,4 +1,4 @@
-# dep.21-frob-ind · definition · draft translation
+# dep.21-frob-ind · definition · reviewed translation
 
 def.induction-restriction-representation used by prop.frobenius-reciprocity
 

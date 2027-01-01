@@ -7,7 +7,7 @@ Here $J_0$ is precisely the pairing matrix in a standard symplectic basis. If $n
 
 ## Incoming relations and proofs
 
-- [imp.lagrange-bracket](../proofs/imp.lagrange-bracket.en.md) · implication (draft)
+- [imp.lagrange-bracket](../proofs/imp.lagrange-bracket.en.md) · implication (reviewed)
 
 - [dep.lb-pb](../proofs/dep.lb-pb.en.md) · definition (reviewed)
 

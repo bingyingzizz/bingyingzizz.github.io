@@ -1,4 +1,4 @@
-# dep.skyscraper-set-sheaf · definition · draft translation
+# dep.skyscraper-set-sheaf · definition · reviewed translation
 
 def.sheaf used by def.skyscraper-sheaf-set
 

@@ -1,4 +1,4 @@
-# dep.72-complex-shift-to-rhom-dual-tensor · definition · draft translation
+# dep.72-complex-shift-to-rhom-dual-tensor · definition · reviewed translation
 
 def.complex-shift used by prop.rhom-dual-tensor
 

@@ -1,4 +1,4 @@
-# dep.natural-transformation-to-represented-criterion · definition · draft translation
+# dep.natural-transformation-to-represented-criterion · definition · reviewed translation
 
 def.natural-transformation used by thm.represented-criterion
 

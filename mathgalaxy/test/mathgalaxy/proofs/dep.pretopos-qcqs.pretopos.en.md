@@ -1,4 +1,4 @@
-# dep.pretopos-qcqs.pretopos · definition · draft translation
+# dep.pretopos-qcqs.pretopos · definition · reviewed translation
 
 def.pretopos used by thm.pretopos-qcqs
 

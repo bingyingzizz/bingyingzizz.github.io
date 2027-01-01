@@ -6,7 +6,7 @@ When $A=\emptyset$, $\mathcal P(\emptyset)=\{\emptyset\}$ has exactly one elemen
 
 ## Incoming relations and proofs
 
-- [def-link.bijection-to-cantor](../proofs/def-link.bijection-to-cantor.en.md) · definition (draft)
+- [def-link.bijection-to-cantor](../proofs/def-link.bijection-to-cantor.en.md) · definition (reviewed)
 
 - [dep.cardinal-cantor](../proofs/dep.cardinal-cantor.en.md) · definition (reviewed)
 

@@ -1,4 +1,4 @@
-# dep.cg28-first-countable-to-cg-examples · definition · draft translation
+# dep.cg28-first-countable-to-cg-examples · definition · reviewed translation
 
 def.first-countable used by ex.cg-examples
 

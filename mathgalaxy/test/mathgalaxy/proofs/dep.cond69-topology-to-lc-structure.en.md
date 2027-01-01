@@ -2,6 +2,6 @@
 
 def.topology used by thm.lc-structure
 
-Discrete quotients and open subgroups both use open sets.
+Both the discrete quotient and the open subgroup are described using open sets.
 
 [Chinese original](./dep.cond69-topology-to-lc-structure.md)

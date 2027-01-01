@@ -1,4 +1,4 @@
-# dep.21-tensorrep-to-construction · definition · draft translation
+# dep.21-tensorrep-to-construction · definition · reviewed translation
 
 def.tensor-representation used by prop.tensor-representation-construction
 

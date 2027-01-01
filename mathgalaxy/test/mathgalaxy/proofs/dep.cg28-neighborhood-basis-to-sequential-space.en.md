@@ -1,4 +1,4 @@
-# dep.cg28-neighborhood-basis-to-sequential-space · definition · draft translation
+# dep.cg28-neighborhood-basis-to-sequential-space · definition · reviewed translation
 
 def.neighborhood-basis used by def.sequential-space
 

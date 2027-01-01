@@ -1,8 +1,6 @@
 # 别名 → 节点 · 范畴论
 根 `../../`　·　索引 `../../alias.md`　·　问法在 `../category.md`
 
-- 拓扑斯态射的导出函子 | Proposition 7.4.1 | Prop 7.4.1 | Exercise 7.53 → prop.topos-morphism-derived
-
 - 反射子范畴 | reflective subcategory | 余反射 | 反射函子 | Definition 1.5.8 | Def 1.5.8 → def.reflective-subcategory
 
 - 反射子范畴里的极限 | Exercise 1.64 | Exercise 1.70 → prop.reflective-limits

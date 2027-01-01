@@ -4,9 +4,9 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.skyscraper-set-sheaf](../proofs/dep.skyscraper-set-sheaf.en.md) · definition (draft)
+- [dep.skyscraper-set-sheaf](../proofs/dep.skyscraper-set-sheaf.en.md) · definition (reviewed)
 
-- [dep.skyscraper-set-topology](../proofs/dep.skyscraper-set-topology.en.md) · definition (draft)
+- [dep.skyscraper-set-topology](../proofs/dep.skyscraper-set-topology.en.md) · definition (reviewed)
 
 
 Cite: `def.skyscraper-sheaf-set` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

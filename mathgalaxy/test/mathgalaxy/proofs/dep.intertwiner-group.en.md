@@ -1,4 +1,4 @@
-# dep.intertwiner-group · definition · draft translation
+# dep.intertwiner-group · definition · reviewed translation
 
 def.group-representation used by def.representation-morphism
 

@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.singular-homology-to-homotopy-invariance](../proofs/dep.singular-homology-to-homotopy-invariance.en.md) · definition (draft)
 
-- [e110.implication](../proofs/e110.implication.en.md) · implication (draft)
+- [e110.implication](../proofs/e110.implication.en.md) · implication (reviewed)
 
 - [e111.implication](../proofs/e111.implication.en.md) · definition (reviewed)
 

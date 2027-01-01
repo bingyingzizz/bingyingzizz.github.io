@@ -6,7 +6,7 @@ For the case of simultaneous singularity and absolute continuity see `prop.ac-an
 
 ## Incoming relations and proofs
 
-- [dep.complex-measure-mutually-singular](../proofs/dep.complex-measure-mutually-singular.en.md) · definition (draft)
+- [dep.complex-measure-mutually-singular](../proofs/dep.complex-measure-mutually-singular.en.md) · definition (reviewed)
 
 - [dep.positive-negative-null-mutually-singular](../proofs/dep.positive-negative-null-mutually-singular.en.md) · definition (draft)
 

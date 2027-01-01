@@ -1,5 +1,5 @@
-# imp.lc-ab-preabelian · implication · draft translation
+# imp.lc-ab-preabelian · implication · reviewed translation
 
-$f\ne\ker(\operatorname{coker} f)$ as subobjects.
+al groups, and $f\ne\ker(\operatorname{coker} f)$ (as subobjects).
 
 > continued in proofs/imp.lc-ab-preabelian.en.7.md

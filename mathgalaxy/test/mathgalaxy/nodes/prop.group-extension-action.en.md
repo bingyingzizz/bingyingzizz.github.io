@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.group-extension-action)　·　[Chinese page (authoritative)](./prop.group-extension-action.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 18 · proposition · cluster Group Cohomology (`hom.group`) · Homological Algebra / Abstract Algebra
 names: `Conjugation action on an abelian kernel` (short) · `Quotient-group action induced by a group extension with abelian kernel` (full)

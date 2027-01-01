@@ -8,6 +8,6 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [def-link.prop.choice-forms-choicefn](../proofs/def-link.prop.choice-forms-choicefn.en.md) · definition (draft)
+- [def-link.prop.choice-forms-choicefn](../proofs/def-link.prop.choice-forms-choicefn.en.md) · definition (reviewed)
 
 > continued in nodes/prop.choice-forms.en.3.md

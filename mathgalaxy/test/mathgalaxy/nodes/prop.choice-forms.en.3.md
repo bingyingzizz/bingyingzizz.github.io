@@ -4,9 +4,9 @@ English entry · root `../`
 
 - [def-link.prop.choice-forms-indexed-product](../proofs/def-link.prop.choice-forms-indexed-product.en.md) · definition (draft)
 
-- [dep.union-inter-to-choice-forms](../proofs/dep.union-inter-to-choice-forms.en.md) · definition (draft)
+- [dep.union-inter-to-choice-forms](../proofs/dep.union-inter-to-choice-forms.en.md) · definition (reviewed)
 
-- [imp.choice-forms](../proofs/imp.choice-forms.en.md) · implication (draft)
+- [imp.choice-forms](../proofs/imp.choice-forms.en.md) · implication (reviewed)
 
 
 Cite: `prop.choice-forms` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

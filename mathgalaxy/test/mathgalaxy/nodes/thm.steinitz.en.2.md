@@ -9,7 +9,7 @@ Exchanges are made by position in the spanning list, which may contain repeated 
 
 - [dep.q05-steinitz-span](../proofs/dep.q05-steinitz-span.en.md) · definition (draft)
 
-- [dep.vector-space-for-steinitz](../proofs/dep.vector-space-for-steinitz.en.md) · definition (draft)
+- [dep.vector-space-for-steinitz](../proofs/dep.vector-space-for-steinitz.en.md) · definition (reviewed)
 
 - [dep.vs-for-steinitz](../proofs/dep.vs-for-steinitz.en.md) · definition (draft)
 

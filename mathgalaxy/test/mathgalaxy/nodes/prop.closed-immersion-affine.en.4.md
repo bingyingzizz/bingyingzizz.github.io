@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.closed-immersion-affine)　·　[Chinese page (authoritative)](./prop.closed-immersion-affine.md)
 
-- [dep.q19-closed-immersion-to-affine-criterion](../proofs/dep.q19-closed-immersion-to-affine-criterion.en.md) · definition (draft)
+- [dep.q19-closed-immersion-to-affine-criterion](../proofs/dep.q19-closed-immersion-to-affine-criterion.en.md) · definition (reviewed)
 
-- [dep.q19-scheme-to-affine-criterion](../proofs/dep.q19-scheme-to-affine-criterion.en.md) · definition (draft)
+- [dep.q19-scheme-to-affine-criterion](../proofs/dep.q19-scheme-to-affine-criterion.en.md) · definition (reviewed)
 
-- [dep.q19-affine-spectrum-to-affine-criterion](../proofs/dep.q19-affine-spectrum-to-affine-criterion.en.md) · definition (draft)
+- [dep.q19-affine-spectrum-to-affine-criterion](../proofs/dep.q19-affine-spectrum-to-affine-criterion.en.md) · definition (reviewed)
 
 - [imp.closed-immersion-affine](../proofs/imp.closed-immersion-affine.en.md) · implication (draft)
 

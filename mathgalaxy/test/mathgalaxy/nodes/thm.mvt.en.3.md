@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.mvt)　·　[Chinese page (authoritative)](./thm.mvt.md)
 
-- [dep.metric-continuity-to-mvt](../proofs/dep.metric-continuity-to-mvt.en.md) · definition (draft)
+- [dep.metric-continuity-to-mvt](../proofs/dep.metric-continuity-to-mvt.en.md) · definition (reviewed)
 
 - [imp.mvt](../proofs/imp.mvt.en.md) · implication (draft)
 

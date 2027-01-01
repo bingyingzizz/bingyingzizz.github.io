@@ -1,7 +1,7 @@
-# dep.q26-r2-orientation-section · definition · draft translation
+# dep.q26-r2-orientation-section · definition · reviewed translation
 
 def.continuous-bundle-section used by def.oriented-vector-bundle
 
-Orientation requires a positively oriented continuous frame near each point.
+An orientation requires a continuous positively oriented frame near every point.
 
 [Chinese original](./dep.q26-r2-orientation-section.md)

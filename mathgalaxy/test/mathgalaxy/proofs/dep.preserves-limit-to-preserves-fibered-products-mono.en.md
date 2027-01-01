@@ -1,4 +1,4 @@
-# dep.preserves-limit-to-preserves-fibered-products-mono · definition · draft translation
+# dep.preserves-limit-to-preserves-fibered-products-mono · definition · reviewed translation
 
 def.preserves-limit used by prop.preserves-fibered-products-mono
 

@@ -1,4 +1,4 @@
-# dep.integral41-34 · definition · draft translation
+# dep.integral41-34 · definition · reviewed translation
 
 def.integral-real used by prop.L1-vector-space
 

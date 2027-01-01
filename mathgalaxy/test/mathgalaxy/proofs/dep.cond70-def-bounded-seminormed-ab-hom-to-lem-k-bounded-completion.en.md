@@ -1,4 +1,4 @@
-# dep.cond70-def-bounded-seminormed-ab-hom-to-lem-k-bounded-completion · definition · draft translation
+# dep.cond70-def-bounded-seminormed-ab-hom-to-lem-k-bounded-completion · definition · reviewed translation
 
 def.bounded-seminormed-ab-hom used by lem.k-bounded-completion
 

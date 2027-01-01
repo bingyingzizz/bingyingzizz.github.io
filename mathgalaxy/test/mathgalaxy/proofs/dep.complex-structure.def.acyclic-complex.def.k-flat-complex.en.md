@@ -1,7 +1,7 @@
-# dep.complex-structure.def.acyclic-complex.def.k-flat-complex · definition · draft translation
+# dep.complex-structure.def.acyclic-complex.def.k-flat-complex · definition · reviewed translation
 
 def.acyclic-complex used by def.k-flat-complex
 
-Both the test object and the resulting complex must be acyclic.
+Require acyclicity both of the test object and of the resulting complex.
 
 [Chinese original](./dep.complex-structure.def.acyclic-complex.def.k-flat-complex.md)

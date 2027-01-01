@@ -1,4 +1,4 @@
-# def-link.prop.strict-order-rel · definition · draft translation
+# def-link.prop.strict-order-rel · definition · reviewed translation
 
 def.rel used by prop.strict-order
 

@@ -1,4 +1,4 @@
-# dep.sigma-finite-bounded-functional-gives-lq · definition · draft translation
+# dep.sigma-finite-bounded-functional-gives-lq · definition · reviewed translation
 
 def.sigma-finite-measure used by prop.bounded-functional-gives-lq
 

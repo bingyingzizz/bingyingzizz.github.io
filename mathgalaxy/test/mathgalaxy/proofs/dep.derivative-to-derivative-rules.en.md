@@ -1,4 +1,4 @@
-# dep.derivative-to-derivative-rules · definition · draft translation
+# dep.derivative-to-derivative-rules · definition · reviewed translation
 
 def.derivative used by thm.derivative-rules
 

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="每个闭曲面（非空、紧、连通、无边界的二维拓扑流形）恰与下列一个标准形同胚： 球面 S^2 ，可定向，亏格为零； g≥1 个环面的连通和，可定向，亏格为 g ； k≥1 个实射影平面的连通和，不可定向，不可定向亏格为 k 。 两个闭曲面同胚，当且仅当它们的可定向性相同且 Euler 示性数相等。 · English: classification of closed surfaces">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.classification-surfaces.html">
 <link rel="alternate" type="text/markdown" href="thm.classification-surfaces.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.classification-surfaces.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="thm.classification-surfaces.en.html">
 <link rel="alternate" hreflang="zh-CN" href="thm.classification-surfaces.html">
 <link rel="alternate" hreflang="x-default" href="thm.classification-surfaces.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.classification-surfaces.html#concept","name":"闭曲面分类定理","alternateName":"classification of closed surfaces","description":"每个闭曲面（非空、紧、连通、无边界的二维拓扑流形）恰与下列一个标准形同胚： 球面 S^2 ，可定向，亏格为零； g≥1 个环面的连通和，可定向，亏格为 g ； k≥1 个实射影平面的连通和，不可定向，不可定向亏格为 k 。 两个闭曲面同胚，当且仅当它们的可定向性相同且 Euler 示性数相等。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.classification-surfaces.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"定理, 拓扑, 曲面"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"拓扑学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology"},{"@type":"ListItem","position":3,"name":"曲面的地形","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.surfaces.html"},{"@type":"ListItem","position":4,"name":"闭曲面分类定理","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.classification-surfaces.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#D9649F">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.classification-surfaces.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology">拓扑学</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.surfaces.html">曲面的地形</a><span class="sep">›</span><span aria-current="page">闭曲面分类定理</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.classification-surfaces.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>闭曲面分类定理<span class="en" lang="en">classification of closed surfaces</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=thm.classification-surfaces">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="thm.classification-surfaces.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">闭曲面分类：每个闭曲面是球面、或若干环面 / 射影平面的连通和</p>
     <ul class="facts"><li>定理</li><li>依赖深度 layer 40</li><li>拓扑学</li><li>曲面的地形</li></ul>
@@ -61,7 +69,7 @@
   
 <section class="sec notes"><h2>说明</h2><p>由 <a class="pn-xlink" data-xlink="thm.rado" href="thm.rado.html" title="Radó 定理">Radó 定理</a> 和 <a class="pn-xlink" data-xlink="lem.combinatorial-classification-surfaces" href="lem.combinatorial-classification-surfaces.html" title="曲面的组合分类引理">曲面的组合分类引理</a> 先取得一种标准形。<a class="pn-xlink" data-xlink="prop.standard-polygon-homology" href="prop.standard-polygon-homology.html" title="标准配边多边形的同调">标准配边多边形的同调</a> 给出标准词的不变量，<a class="pn-xlink" data-xlink="prop.surface-connected-sum-homology" href="prop.surface-connected-sum-homology.html" title="连通和的定向性与一阶同调秩">连通和的定向性与一阶同调秩</a> 处理任意坐标盘与接缝选择。<a class="pn-xlink" data-xlink="ex.torus" href="ex.torus.html" title="环面 T²">环面</a>和<a class="pn-xlink" data-xlink="ex.klein-bottle" href="ex.klein-bottle.html" title="克莱因瓶">克莱因瓶</a>的 <a class="pn-xlink" data-xlink="thm.euler-characteristic" href="thm.euler-characteristic.html" title="Euler 示性数">Euler 示性数</a>同为零，说明只看示性数不能区分所有曲面。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement reviewed · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Every closed surface (a nonempty compact connected topological two-manifold without boundary) is homeomorphic to exactly one of the following standard forms.</p><ul><li>The sphere <span class="mx">$S^2$</span>, orientable of genus zero.</li><li>A connected sum of <span class="mx">$g\ge1$</span> tori, orientable of genus <span class="mx">$g$</span>.</li><li>A connected sum of <span class="mx">$k\ge1$</span> real projective planes, nonorientable of nonorientable genus <span class="mx">$k$</span>.</li></ul><p>Two closed surfaces are homeomorphic if and only if they have the same orientability and the same Euler characteristic.</p><h3>Notes <span class="abs-state">draft</span></h3><p>First obtain a standard form by <a class="pn-xlink" data-xlink="thm.rado" href="thm.rado.en.html" title="Rado theorem: every compact surface is triangulable">Rado theorem: every compact surface is triangulable</a> and <a class="pn-xlink" data-xlink="lem.combinatorial-classification-surfaces" href="lem.combinatorial-classification-surfaces.en.html" title="combinatorial classification lemma">combinatorial classification lemma</a>. The invariants of the standard words are given by <a class="pn-xlink" data-xlink="prop.standard-polygon-homology" href="prop.standard-polygon-homology.en.html" title="Homology of polygon models">Homology of polygon models</a>, and <a class="pn-xlink" data-xlink="prop.surface-connected-sum-homology" href="prop.surface-connected-sum-homology.en.html" title="Orientability and first homology rank of connected sums of surfaces">Orientability and first homology rank of connected sums of surfaces</a> handles arbitrary choices of coordinate disks and seams. The torus and Klein bottle both have Euler characteristic zero, illustrating that Euler characteristic alone cannot distinguish all surfaces.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Every closed surface (a nonempty compact connected topological two-manifold without boundary) is homeomorphic to exactly one of the following standard forms.</p><ul><li>The sphere <span class="mx">$S^2$</span>, orientable of genus zero.</li><li>A connected sum of <span class="mx">$g\ge1$</span> tori, orientable of genus <span class="mx">$g$</span>.</li><li>A connected sum of <span class="mx">$k\ge1$</span> real projective planes, nonorientable of nonorientable genus <span class="mx">$k$</span>.</li></ul><p>Two closed surfaces are homeomorphic if and only if they have the same orientability and the same Euler characteristic.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>First obtain a standard form by <a class="pn-xlink" data-xlink="thm.rado" href="thm.rado.en.html" title="Rado theorem: every compact surface is triangulable">Rado theorem: every compact surface is triangulable</a> and <a class="pn-xlink" data-xlink="lem.combinatorial-classification-surfaces" href="lem.combinatorial-classification-surfaces.en.html" title="combinatorial classification lemma">combinatorial classification lemma</a>. The invariants of the standard words are given by <a class="pn-xlink" data-xlink="prop.standard-polygon-homology" href="prop.standard-polygon-homology.en.html" title="Homology of polygon models">Homology of polygon models</a>, and <a class="pn-xlink" data-xlink="prop.surface-connected-sum-homology" href="prop.surface-connected-sum-homology.en.html" title="Orientability and first homology rank of connected sums of surfaces">Orientability and first homology rank of connected sums of surfaces</a> handles arbitrary choices of coordinate disks and seams. The <a class="pn-xlink" data-xlink="ex.torus" href="ex.torus.en.html" title="torus">torus</a> and <a class="pn-xlink" data-xlink="ex.klein-bottle" href="ex.klein-bottle.en.html" title="Klein bottle">Klein bottle</a> both have <a class="pn-xlink" data-xlink="thm.euler-characteristic" href="thm.euler-characteristic.en.html" title="Euler characteristic">Euler characteristic</a> zero, illustrating that Euler characteristic alone cannot distinguish all surfaces.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
 <ul class="edges"><li class="edge" data-kind="implication" id="e-imp.nonorientable-closed-surface-no-embedding-r3">
@@ -138,14 +146,14 @@
       <a href="../browse/topology.surfaces.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="thm.classification-surfaces.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="thm.classification-surfaces.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>thm.classification-surfaces</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

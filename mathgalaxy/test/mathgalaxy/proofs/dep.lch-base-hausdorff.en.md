@@ -1,4 +1,4 @@
-# dep.lch-base-hausdorff · definition · draft translation
+# dep.lch-base-hausdorff · definition · reviewed translation
 
 def.hausdorff used by prop.lch-compact-neighborhood-base
 

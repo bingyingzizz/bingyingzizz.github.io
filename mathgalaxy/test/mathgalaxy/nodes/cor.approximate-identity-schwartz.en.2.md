@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.gaussian-approximation-schwartz](../proofs/dep.gaussian-approximation-schwartz.en.md) · definition (draft)
 
-- [def-link.convolution-approximate-identity-schwartz](../proofs/def-link.convolution-approximate-identity-schwartz.en.md) · definition (draft)
+- [def-link.convolution-approximate-identity-schwartz](../proofs/def-link.convolution-approximate-identity-schwartz.en.md) · definition (reviewed)
 
 - [imp.approximate-identity-schwartz](../proofs/imp.approximate-identity-schwartz.en.md) · implication (draft)
 

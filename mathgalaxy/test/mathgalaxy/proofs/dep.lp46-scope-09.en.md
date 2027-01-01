@@ -1,4 +1,4 @@
-# dep.lp46-scope-09 · definition · draft translation
+# dep.lp46-scope-09 · definition · reviewed translation
 
 def.measure used by def.duality-map
 

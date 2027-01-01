@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=lem.equal-norm-isometry)　·　[Chinese page (authoritative)](./lem.equal-norm-isometry.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The difference vector may be an isotropic vector; in that case one can reflect along the sum vector and then negate every vector.
 
 ## Incoming relations and proofs

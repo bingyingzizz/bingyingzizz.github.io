@@ -15,7 +15,7 @@ layer 17 · 定义 · 基本群 · 拓扑学
 ## 它能推出什么 / 谁在用它
 - …另有出边，续页见 [第 9 页](./def.fundamental-group.9.md)
 
-## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative
+## English abstract · reviewed by Diamond internal /root/en_e_author (2026-12-30) · Chinese is authoritative
 > English abstract 续见 [第 3 页](./def.fundamental-group.3.md)
 
 refs: A. Hatcher, Algebraic Topology, §1.1, Proposition 1.3, pp. 26–27

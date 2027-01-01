@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [def-link.nullset-complete-measurable](../proofs/def-link.nullset-complete-measurable.en.md) · definition (reviewed)
 
-- [dep.ae-convergence-complete-measurable](../proofs/dep.ae-convergence-complete-measurable.en.md) · definition (draft)
+- [dep.ae-convergence-complete-measurable](../proofs/dep.ae-convergence-complete-measurable.en.md) · definition (reviewed)
 
 - [imp.complete-measurable](../proofs/imp.complete-measurable.en.md) · implication (reviewed)
 

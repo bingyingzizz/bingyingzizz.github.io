@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 f:M→ N 是定向 n 维光滑流形之间的微分同胚（允许带边）， ω 是 N 上绝对可积的光滑最高次形式（例如紧支形式）。若 f 处处保向或处处反向，分别令 ε=1 或 -1 ，则 ∫M f^ω=ε∫Nω. 若定向符号随连通分支而异，须在各分支上分别取符号后求和。 在标准定向欧氏开集间作微分同胚 g:U→ V… · English: Change of Variables on Manifolds">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.change-of-variables-manifold.html">
 <link rel="alternate" type="text/markdown" href="thm.change-of-variables-manifold.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.change-of-variables-manifold.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="thm.change-of-variables-manifold.en.html">
 <link rel="alternate" hreflang="zh-CN" href="thm.change-of-variables-manifold.html">
 <link rel="alternate" hreflang="x-default" href="thm.change-of-variables-manifold.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.change-of-variables-manifold.html#concept","name":"流形上的换元公式","alternateName":"Change of Variables on Manifolds","description":"设 f:M→ N 是定向 n 维光滑流形之间的微分同胚（允许带边）， ω 是 N 上绝对可积的光滑最高次形式（例如紧支形式）。若 f 处处保向或处处反向，分别令 ε=1 或 -1 ，则 ∫M f^ω=ε∫Nω. 若定向符号随连通分支而异，须在各分支上分别取符号后求和。 在标准定向欧氏开集间作微分同胚 g:U→ V…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.change-of-variables-manifold.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"定理, 微分几何, 换元公式, 拉回, 积分, Jacobian"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"微分形式、积分与 de Rham","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.form.html"},{"@type":"ListItem","position":4,"name":"流形上的换元公式","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.change-of-variables-manifold.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#C2703F">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.change-of-variables-manifold.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.form.html">微分形式、积分与 de Rham</a><span class="sep">›</span><span aria-current="page">流形上的换元公式</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.change-of-variables-manifold.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>流形上的换元公式<span class="en" lang="en">Change of Variables on Manifolds</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=thm.change-of-variables-manifold">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="thm.change-of-variables-manifold.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     
     <ul class="facts"><li>定理</li><li>依赖深度 layer 38</li><li>微分几何</li><li>微分形式、积分与 de Rham</li></ul>
@@ -61,7 +69,7 @@
   
 <section class="sec notes"><h2>说明</h2><p>正维时，在两张正向<a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.html" title="图卡">坐标卡</a>中，保向映射的<a class="pn-xlink" data-xlink="def.determinant" href="def.determinant.html" title="行列式">雅可比行列式</a>为正，反向映射的为负。一般 <span class="mx">$k$</span>-形式也可沿 <span class="mx">$k$</span>-链换元：若 <span class="mx">$f$</span> 光滑且 <span class="mx">$c$</span> 为光滑 <span class="mx">$k$</span> 维<a class="pn-xlink" data-xlink="def.singular-cube" href="def.singular-cube.html" title="奇异方块">奇异方块</a>，<a class="pn-xlink" data-xlink="prop.pullback-form-manifold" href="prop.pullback-form-manifold.html" title="拉回的光滑性与运算律">拉回的复合律</a>给出 <span class="mx">$\int_c f^*\omega=\int_{f\circ c}\omega$</span>，再对链线性延拓。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$f:M\to N$</span> be a diffeomorphism of oriented <span class="mx">$n$</span>-dimensional smooth manifolds, possibly with boundary, and let <span class="mx">$\omega$</span> be an absolutely integrable smooth top-degree form on <span class="mx">$N$</span> (for example, a compactly supported form). If <span class="mx">$f$</span> is everywhere orientation-preserving or everywhere orientation-reversing, set <span class="mx">$\varepsilon=1$</span> or <span class="mx">$-1$</span>, respectively. Then</p><div class="mx mx-d">$$\int_M f^*\omega=\varepsilon\int_N\omega.$$</div><p>If the orientation signs differ between connected components, the sign must be taken separately on each component before summing.</p><p>For a diffeomorphism <span class="mx">$g:U\to V$</span> between standardly oriented Euclidean open subsets, pulling back <span class="mx">$F\,\mathrm dy^1\wedge\cdots\wedge\mathrm dy^n$</span> gives coefficient <span class="mx">$(F\circ g)\det Dg$</span>. For a nonnegative continuous or absolutely integrable continuous real function <span class="mx">$F$</span>, the scalar change of variables formula is (for a nonnegative function, both sides may equal <span class="mx">$+\infty$</span>)</p><div class="mx mx-d">$$\int_V F(y)\,\mathrm dy=\int_U F(g(x))|\det Dg(x)|\,\mathrm dx.$$</div><h3>Notes <span class="abs-state">draft</span></h3><p>In positive dimension, in two positively oriented charts, the Jacobian determinant of an orientation-preserving map is positive and that of an orientation-reversing map is negative. Change of variables is also possible for a general <span class="mx">$k$</span>-form along a <span class="mx">$k$</span>-chain: if <span class="mx">$f$</span> is smooth and <span class="mx">$c$</span> is a smooth <span class="mx">$k$</span>-dimensional singular cube, the composition law for pullbacks gives <span class="mx">$\int_c f^*\omega=\int_{f\circ c}\omega$</span>, which extends linearly to chains.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$f:M\to N$</span> be a <a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.en.html" title="Smooth Map">diffeomorphism</a> of <a class="pn-xlink" data-xlink="def.orientable-manifold" href="def.orientable-manifold.en.html" title="Orientable Manifold">oriented</a> <span class="mx">$n$</span>-dimensional <a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.en.html" title="Smooth Manifold">smooth manifolds</a>, possibly <a class="pn-xlink" data-xlink="def.boundary-manifold" href="def.boundary-manifold.en.html" title="Manifold with Boundary">with boundary</a>, and let <span class="mx">$\omega$</span> be an <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.en.html" title="integrable">absolutely integrable</a> smooth <a class="pn-xlink" data-xlink="def.form-on-manifold" href="def.form-on-manifold.en.html" title="Differential Form">top-degree form</a> on <span class="mx">$N$</span> (for example, a compactly supported form). If <span class="mx">$f$</span> is everywhere orientation-preserving or everywhere orientation-reversing, set <span class="mx">$\varepsilon=1$</span> or <span class="mx">$-1$</span>, respectively. Then</p><div class="mx mx-d">$$\int_M f^*\omega=\varepsilon\int_N\omega.$$</div><p>If the orientation signs differ between connected components, the sign must be taken separately on each component before summing.</p><p>For a diffeomorphism <span class="mx">$g:U\to V$</span> between standardly oriented Euclidean <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">open subsets</a>, <a class="pn-xlink" data-xlink="def.pullback-form-manifold" href="def.pullback-form-manifold.en.html" title="Pullback of differential forms on manifolds">pulling back</a> <span class="mx">$F\,\mathrm dy^1\wedge\cdots\wedge\mathrm dy^n$</span> gives coefficient <span class="mx">$(F\circ g)\det Dg$</span>. For a nonnegative continuous or absolutely integrable continuous real function <span class="mx">$F$</span>, the scalar change of variables formula is (for a nonnegative function, both sides may equal <span class="mx">$+\infty$</span>)</p><div class="mx mx-d">$$\int_V F(y)\,\mathrm dy=\int_U F(g(x))|\det Dg(x)|\,\mathrm dx.$$</div><h3>Notes <span class="abs-state">reviewed</span></h3><p>In positive dimension, in two positively oriented <a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.en.html" title="Chart">charts</a>, the <a class="pn-xlink" data-xlink="def.determinant" href="def.determinant.en.html" title="determinant">Jacobian determinant</a> of an orientation-preserving map is positive and that of an orientation-reversing map is negative. Change of variables is also possible for a general <span class="mx">$k$</span>-form along a <span class="mx">$k$</span>-chain: if <span class="mx">$f$</span> is smooth and <span class="mx">$c$</span> is a smooth <span class="mx">$k$</span>-dimensional <a class="pn-xlink" data-xlink="def.singular-cube" href="def.singular-cube.en.html" title="Singular Cube">singular cube</a>, the <a class="pn-xlink" data-xlink="prop.pullback-form-manifold" href="prop.pullback-form-manifold.en.html" title="Pullback">composition law for pullbacks</a> gives <span class="mx">$\int_c f^*\omega=\int_{f\circ c}\omega$</span>, which extends linearly to chains.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">4</span></h3>
 <ul class="edges"><li class="edge" data-kind="implication" id="e-imp.spivak-volume-measure">
@@ -151,14 +159,14 @@
       <a href="../browse/diffgeom.form.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="thm.change-of-variables-manifold.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="thm.change-of-variables-manifold.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>thm.change-of-variables-manifold</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

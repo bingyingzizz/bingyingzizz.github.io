@@ -2,6 +2,6 @@
 
 def.metric-space used by def.f-space
 
-A translation-invariant metric inducing the original topology is given on the metric space.
+A translation-invariant metric inducing the original topology is given on the space.
 
 [Chinese original](./dep.51-f-space-metric-space.md)

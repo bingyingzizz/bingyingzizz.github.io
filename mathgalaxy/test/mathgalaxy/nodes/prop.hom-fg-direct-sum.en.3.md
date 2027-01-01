@@ -2,6 +2,6 @@
 English entry · root `../`
 [in graph](../#n=prop.hom-fg-direct-sum)　·　[Chinese page (authoritative)](./prop.hom-fg-direct-sum.md)
 
-ules.
+modules.
 
 > continued in nodes/prop.hom-fg-direct-sum.en.4.md

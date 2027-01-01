@@ -1,4 +1,4 @@
-# def-link.comparison-projobj · definition · draft translation
+# def-link.comparison-projobj · definition · reviewed translation
 
 def.projective-object used by thm.comparison-theorem
 

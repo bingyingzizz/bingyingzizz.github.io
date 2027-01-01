@@ -5,7 +5,7 @@ English entry · root `../`
 ## Statement · **reviewed**
 Suppose $f : \overline{\mathbb{D}} \to \overline{\mathbb{D}}$ is continuous ($\overline{\mathbb{D}} = \{\, |z| \le 1 \,\}$). Then there exists $z \in \overline{\mathbb{D}}$ such that $f(z) = z$.
 
-## Notes · **draft**
+## Notes · **reviewed**
 The map is required to be continuous on the whole closed disk. Assuming there is no fixed point, the proof constructs a retraction along rays which fixes the boundary pointwise, contradicting `thm.no-retraction-disk`. For the holomorphic case see `cor.holomorphic-disk-fixed-point`.
 
 ## Incoming relations and proofs

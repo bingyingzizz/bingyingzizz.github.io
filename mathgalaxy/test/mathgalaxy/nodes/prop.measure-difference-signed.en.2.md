@@ -7,11 +7,11 @@ Let $\mu_1,\mu_2$ be positive measures on the same measurable space, at least on
 
 ## Incoming relations and proofs
 
-- [def-link.fa-signed-diff](../proofs/def-link.fa-signed-diff.en.md) · definition (draft)
+- [def-link.fa-signed-diff](../proofs/def-link.fa-signed-diff.en.md) · definition (reviewed)
 
-- [def-link.fa-signed-diff-measure](../proofs/def-link.fa-signed-diff-measure.en.md) · definition (draft)
+- [def-link.fa-signed-diff-measure](../proofs/def-link.fa-signed-diff-measure.en.md) · definition (reviewed)
 
-- [imp.measure-difference-signed](../proofs/imp.measure-difference-signed.en.md) · implication (draft)
+- [imp.measure-difference-signed](../proofs/imp.measure-difference-signed.en.md) · implication (reviewed)
 
 
 Cite: `prop.measure-difference-signed` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

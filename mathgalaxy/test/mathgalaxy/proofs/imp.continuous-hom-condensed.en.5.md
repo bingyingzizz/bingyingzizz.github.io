@@ -1,5 +1,5 @@
-# imp.continuous-hom-condensed · implication · draft translation
+# imp.continuous-hom-condensed · implication · reviewed translation
 
- $F(s,m)=f(s)(m)$. The two constructions are inverse, preserve group operations, and are natural in $S$, giving an isomorphism of condensed abelian groups.
+ps on $S\times T$. It follows that $F(s,m)=f(s)(m)$ is continuous. The two constructions are inverse, preserve the group operations, and are natural in $S$, yielding an isomorphism of condensed abelian groups.
 
 [Chinese original](./imp.continuous-hom-condensed.md)

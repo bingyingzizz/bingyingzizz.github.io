@@ -1,4 +1,4 @@
-# dep.free-projective-uses-chaus · definition · draft translation
+# dep.free-projective-uses-chaus · definition · reviewed translation
 
 def.chaus used by prop.free-projective
 

@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.echelon-row-basis)　·　[Chinese page (authoritative)](./prop.echelon-row-basis.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 13 · proposition · cluster Matrices and Determinants (`algebra.matrix`) · Abstract Algebra
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $K$ be a field. If a matrix over $K$, denoted by $A$, is transformed by elementary row operations into a row echelon matrix $R$, then the nonzero rows of $R$ form a basis of the row space of $A$.
 
 ## Incoming relations and proofs

@@ -1,4 +1,4 @@
-# dep.power-set-to-cardinal-comparison-laws · definition · draft translation
+# dep.power-set-to-cardinal-comparison-laws · definition · reviewed translation
 
 def.power-set used by prop.cardinal-comparison-laws
 

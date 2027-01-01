@@ -2,12 +2,17 @@
 English entry · root `../`
 [in graph](../#n=def.stiefel-whitney-class)　·　[Chinese page (authoritative)](./def.stiefel-whitney-class.md)
 
-- [dep.sw-pullback-bundle](../proofs/dep.sw-pullback-bundle.en.md) · definition (draft)
+## Notes · **reviewed**
+For the sign cocycle in general rank and reduction of structure group see `prop.orientable-iff-w1`. For Chern classes of the complexification and their relation to mod-two squares see `prop.real-complexification-classes`.
 
-- [dep.sw-bundle-operations](../proofs/dep.sw-bundle-operations.en.md) · definition (draft)
+## Incoming relations and proofs
 
-- [dep.sw-paracompact](../proofs/dep.sw-paracompact.en.md) · definition (draft)
+- [dep.q29-sw-rp1](../proofs/dep.q29-sw-rp1.en.md) · definition (reviewed)
 
+- [dep-sw-cc](../proofs/dep-sw-cc.en.md) · definition (reviewed)
 
-Cite: `def.stiefel-whitney-class` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+- [dep-sw-vector](../proofs/dep-sw-vector.en.md) · definition (reviewed)
 
+- [def-link.sw-cohclass](../proofs/def-link.sw-cohclass.en.md) · definition (draft)
+
+> continued in nodes/def.stiefel-whitney-class.en.5.md

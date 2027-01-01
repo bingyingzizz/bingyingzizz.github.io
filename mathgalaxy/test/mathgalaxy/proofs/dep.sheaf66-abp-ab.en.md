@@ -1,4 +1,4 @@
-# dep.sheaf66-abp-ab · definition · draft translation
+# dep.sheaf66-abp-ab · definition · reviewed translation
 
 def.category-of-abelian-groups used by def.abelian-presheaf
 

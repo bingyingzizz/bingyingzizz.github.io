@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [def-link.ab-sheaf65-chaus-cech-eq-h](../proofs/def-link.ab-sheaf65-chaus-cech-eq-h.en.md) · definition (draft)
 
-- [imp.chaus-cech-eq-h](../proofs/imp.chaus-cech-eq-h.en.md) · implication (draft)
+- [imp.chaus-cech-eq-h](../proofs/imp.chaus-cech-eq-h.en.md) · implication (reviewed)
 
 - [def-dep.chauscech-chaus](../proofs/def-dep.chauscech-chaus.en.md) · definition (reviewed)
 

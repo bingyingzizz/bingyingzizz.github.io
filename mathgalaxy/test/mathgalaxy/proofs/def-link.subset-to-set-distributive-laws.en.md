@@ -1,4 +1,4 @@
-# def-link.subset-to-set-distributive-laws · definition · draft translation
+# def-link.subset-to-set-distributive-laws · definition · reviewed translation
 
 def.subset used by prop.set-distributive-laws
 

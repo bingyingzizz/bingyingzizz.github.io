@@ -1,4 +1,4 @@
-# dep.isomorphism-to-natural-iso-pointwise · definition · draft translation
+# dep.isomorphism-to-natural-iso-pointwise · definition · reviewed translation
 
 def.isomorphism used by prop.natural-iso-pointwise
 

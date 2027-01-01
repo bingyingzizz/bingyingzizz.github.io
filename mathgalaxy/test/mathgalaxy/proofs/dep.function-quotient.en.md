@@ -1,4 +1,4 @@
-# dep.function-quotient · definition · draft translation
+# dep.function-quotient · definition · reviewed translation
 
 def.bijection used by def.quotient-topology
 

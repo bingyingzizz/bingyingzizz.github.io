@@ -7,8 +7,8 @@ The precanonical topology is essential here. With the trivial topology on finite
 
 ## Incoming relations and proofs
 
-- [dep.precanonical-preserves.sheaf](../proofs/dep.precanonical-preserves.sheaf.en.md) · definition (draft)
+- [dep.precanonical-preserves.sheaf](../proofs/dep.precanonical-preserves.sheaf.en.md) · definition (reviewed)
 
-- [dep.precanonical-preserves.effective-equivalence](../proofs/dep.precanonical-preserves.effective-equivalence.en.md) · definition (draft)
+- [dep.precanonical-preserves.effective-equivalence](../proofs/dep.precanonical-preserves.effective-equivalence.en.md) · definition (reviewed)
 
 > continued in nodes/prop.precanonical-preserves.en.4.md

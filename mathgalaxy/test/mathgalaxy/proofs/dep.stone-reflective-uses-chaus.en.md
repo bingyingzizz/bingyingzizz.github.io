@@ -1,4 +1,4 @@
-# dep.stone-reflective-uses-chaus · definition · draft translation
+# dep.stone-reflective-uses-chaus · definition · reviewed translation
 
 def.chaus used by prop.stone-reflective
 

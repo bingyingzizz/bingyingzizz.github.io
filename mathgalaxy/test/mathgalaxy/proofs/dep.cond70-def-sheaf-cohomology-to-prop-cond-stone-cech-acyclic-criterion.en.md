@@ -1,4 +1,4 @@
-# dep.cond70-def-sheaf-cohomology-to-prop-cond-stone-cech-acyclic-criterion · definition · draft translation
+# dep.cond70-def-sheaf-cohomology-to-prop-cond-stone-cech-acyclic-criterion · definition · reviewed translation
 
 def.sheaf-cohomology used by prop.cond-stone-cech-acyclic-criterion
 

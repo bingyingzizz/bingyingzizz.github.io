@@ -2,14 +2,12 @@
 English entry · root `../`
 [in graph](../#n=prop.cg-product-quotient)　·　[Chinese page (authoritative)](./prop.cg-product-quotient.md)
 
-- [dep.cg28-compactly-generated-to-cg-product-quotient](../proofs/dep.cg28-compactly-generated-to-cg-product-quotient.en.md) · definition (draft)
+- [dep.cg28-quotient-topology-to-cg-product-quotient](../proofs/dep.cg28-quotient-topology-to-cg-product-quotient.en.md) · definition (reviewed)
 
-- [dep.cg28-k-topology-to-cg-product-quotient](../proofs/dep.cg28-k-topology-to-cg-product-quotient.en.md) · definition (draft)
+- [dep.cg28-compactly-generated-to-cg-product-quotient](../proofs/dep.cg28-compactly-generated-to-cg-product-quotient.en.md) · definition (reviewed)
 
-- [dep.cg28-product-topology-to-cg-product-quotient](../proofs/dep.cg28-product-topology-to-cg-product-quotient.en.md) · definition (draft)
+- [dep.cg28-k-topology-to-cg-product-quotient](../proofs/dep.cg28-k-topology-to-cg-product-quotient.en.md) · definition (reviewed)
 
-- [imp.cg-product-quotient](../proofs/imp.cg-product-quotient.en.md) · implication (draft)
+- [dep.cg28-product-topology-to-cg-product-quotient](../proofs/dep.cg28-product-topology-to-cg-product-quotient.en.md) · definition (reviewed)
 
-
-Cite: `prop.cg-product-quotient` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/prop.cg-product-quotient.en.5.md

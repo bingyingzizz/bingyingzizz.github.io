@@ -1,4 +1,4 @@
-# dep.diff-lsc-borel-order · definition · draft translation
+# dep.diff-lsc-borel-order · definition · reviewed translation
 
 def.order-topology used by prop.lsc-borel-measurable
 

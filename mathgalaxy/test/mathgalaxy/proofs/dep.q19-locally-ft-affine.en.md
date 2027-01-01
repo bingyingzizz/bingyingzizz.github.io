@@ -1,7 +1,7 @@
-# dep.q19-locally-ft-affine · definition · draft translation
+# dep.q19-locally-ft-affine · definition · reviewed translation
 
 def.affine-scheme used by def.locally-finite-type-scheme-morphism
 
-Locally finite type uses affine open sets in both source and target.
+Local finite type is expressed using affine open sets in the source as well as the target.
 
 [Chinese original](./dep.q19-locally-ft-affine.md)

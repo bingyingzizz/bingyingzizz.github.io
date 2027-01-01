@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.domain-cancellation)　·　[Chinese page (authoritative)](./prop.domain-cancellation.md)
 
-- [imp.domain-cancellation](../proofs/imp.domain-cancellation.en.md) · implication (draft)
+- [imp.domain-cancellation](../proofs/imp.domain-cancellation.en.md) · implication (reviewed)
 
 - [dep.int-domain-for-domain-cancellation](../proofs/dep.int-domain-for-domain-cancellation.en.md) · definition (draft)
 

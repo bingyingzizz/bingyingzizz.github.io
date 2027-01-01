@@ -1,4 +1,4 @@
-# dep.r104-int-domain-for-prime-element · definition · draft translation
+# dep.r104-int-domain-for-prime-element · definition · reviewed translation
 
 def.int-domain used by def.prime-element
 

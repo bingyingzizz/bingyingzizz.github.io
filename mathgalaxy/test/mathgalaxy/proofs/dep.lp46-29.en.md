@@ -1,4 +1,4 @@
-# dep.lp46-29 · definition · draft translation
+# dep.lp46-29 · definition · reviewed translation
 
 def.closed-set used by thm.linf-properties
 

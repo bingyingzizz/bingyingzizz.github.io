@@ -1,4 +1,4 @@
-# dep.s59-presheaf-finest-sheaf-topology · definition · draft translation
+# dep.s59-presheaf-finest-sheaf-topology · definition · reviewed translation
 
 def.presheaf used by prop.finest-sheaf-topology
 

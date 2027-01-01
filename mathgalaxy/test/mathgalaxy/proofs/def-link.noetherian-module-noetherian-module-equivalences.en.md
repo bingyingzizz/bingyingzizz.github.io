@@ -1,4 +1,4 @@
-# def-link.noetherian-module-noetherian-module-equivalences · definition · draft translation
+# def-link.noetherian-module-noetherian-module-equivalences · definition · reviewed translation
 
 def.noetherian-module used by prop.noetherian-module-equivalences
 

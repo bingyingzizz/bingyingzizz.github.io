@@ -6,7 +6,7 @@ In a simplicial set, distinct simplices can have the same ordered list of vertic
 
 ## Incoming relations and proofs
 
-- [dep.simplicial-set-simplicial](../proofs/dep.simplicial-set-simplicial.en.md) · definition (draft)
+- [dep.simplicial-set-simplicial](../proofs/dep.simplicial-set-simplicial.en.md) · definition (reviewed)
 
 - [dep.simplicial-set-simplex-category](../proofs/dep.simplicial-set-simplex-category.en.md) · definition (draft)
 

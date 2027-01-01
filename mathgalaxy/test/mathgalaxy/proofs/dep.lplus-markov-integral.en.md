@@ -1,4 +1,4 @@
-# dep.lplus-markov-integral · definition · draft translation
+# dep.lplus-markov-integral · definition · reviewed translation
 
 def.lplus used by prop.markov-integral
 

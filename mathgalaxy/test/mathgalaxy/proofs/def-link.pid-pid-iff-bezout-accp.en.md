@@ -1,4 +1,4 @@
-# def-link.pid-pid-iff-bezout-accp · definition · draft translation
+# def-link.pid-pid-iff-bezout-accp · definition · reviewed translation
 
 def.pid used by prop.pid-iff-bezout-accp
 

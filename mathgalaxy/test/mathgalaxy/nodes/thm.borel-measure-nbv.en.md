@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=thm.borel-measure-nbv)　·　[Chinese page (authoritative)](./thm.borel-measure-nbv.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 36 · theorem · cluster Bounded Variation and Absolute Continuity (`analysis.bv`) · Functions of a Real Variable / Mathematical Analysis
 
-## Statement · **draft**
+## Statement · **reviewed**
 **(1)** If $\mu$ is a finite complex Borel measure on $\mathbb{R}$ and $F(x) := \mu((-\infty, x])$, then $F \in NBV$.
 
 **(2)** Conversely, if $F \in NBV$, there is a **unique** finite complex Borel measure $\mu_F$ such that

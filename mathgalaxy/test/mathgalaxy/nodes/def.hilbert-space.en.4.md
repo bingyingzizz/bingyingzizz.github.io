@@ -7,7 +7,7 @@ Let $(H, \langle\cdot, \cdot\rangle)$ be an inner product space over $\mathbb{K}
 
 If $(H, \|\cdot\|)$ is complete, it is called a **Hilbert space**.
 
-## Notes · **draft**
+## Notes · **reviewed**
 Keep the norm induced by the inner product and forget the inner product itself to obtain a `def.banach-space`.
 
 Typical examples are $L^2(\Omega,\mu)$ and $\ell^2(I)$. A finite-dimensional inner product space is automatically complete.

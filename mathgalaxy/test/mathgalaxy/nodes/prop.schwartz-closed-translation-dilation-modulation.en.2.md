@@ -8,6 +8,6 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [def-link.schwartz-space-schwartz-closed-translation-dilation-modulatio](../proofs/def-link.schwartz-space-schwartz-closed-translation-dilation-modulatio.en.md) · definition (draft)
+- [def-link.schwartz-space-schwartz-closed-translation-dilation-modulatio](../proofs/def-link.schwartz-space-schwartz-closed-translation-dilation-modulatio.en.md) · definition (reviewed)
 
 > continued in nodes/prop.schwartz-closed-translation-dilation-modulation.en.3.md

@@ -4,11 +4,11 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.product-to-sieve-covering-equivalent](../proofs/dep.product-to-sieve-covering-equivalent.en.md) · definition (draft)
+- [dep.product-to-sieve-covering-equivalent](../proofs/dep.product-to-sieve-covering-equivalent.en.md) · definition (reviewed)
 
-- [dep.limit-to-sieve-covering-equivalent](../proofs/dep.limit-to-sieve-covering-equivalent.en.md) · definition (draft)
+- [dep.limit-to-sieve-covering-equivalent](../proofs/dep.limit-to-sieve-covering-equivalent.en.md) · definition (reviewed)
 
-- [dep.mono-to-sieve-covering-equivalent](../proofs/dep.mono-to-sieve-covering-equivalent.en.md) · definition (draft)
+- [dep.mono-to-sieve-covering-equivalent](../proofs/dep.mono-to-sieve-covering-equivalent.en.md) · definition (reviewed)
 
 - [def-dep.sieveequiv-sieve](../proofs/def-dep.sieveequiv-sieve.en.md) · definition (reviewed)
 

@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.module-to-ext-zmod-four](../proofs/dep.module-to-ext-zmod-four.en.md) · definition (draft)
 
-- [imp.ext-zmod-four](../proofs/imp.ext-zmod-four.en.md) · implication (draft)
+- [imp.ext-zmod-four](../proofs/imp.ext-zmod-four.en.md) · implication (reviewed)
 
 
 Cite: `prop.ext-zmod-four` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

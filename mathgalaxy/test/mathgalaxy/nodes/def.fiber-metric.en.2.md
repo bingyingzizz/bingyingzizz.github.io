@@ -4,7 +4,7 @@ English entry · root `../`
 
 Taking $E=TM$, a fiber metric is a Riemannian metric.
 
-## Notes · **draft**
+## Notes · **reviewed**
 Fiber metrics always exist; see `prop.bundle-metric`. Applying pointwise Gram–Schmidt to a smooth local frame divides by positive smooth functions and gives a smooth local orthonormal frame. Transition matrices between orthonormal frames take values in $\mathrm O(k)$; see `prop.structure-group-associated`.
 
 A fiber metric measures vectors within fibers only, unlike a Riemannian metric on the tangent bundle of total space $E$.

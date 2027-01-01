@@ -1,4 +1,4 @@
-# imp.analytic-examples · implication · draft translation
+# imp.analytic-examples · implication · reviewed translation
 
 $$\begin{aligned}
 \underline{\operatorname{RHom}}_A(\mathcal A[S],C)
@@ -6,6 +6,6 @@ $$\begin{aligned}
 &\simeq\underline{\operatorname{RHom}}(\mathbb Z[S],C)\\
 &\simeq\underline{\operatorname{RHom}}_A(A[S],C).
 \end{aligned}$$
-The internal Hom comparison in the first adjunction is identified with underlying condensed Hom using evaluation of internal derived Hom on test spaces and full faithfulness of the solid derived category. All generator maps are induced by the same map $\underline S\to U(\mathcal A[S])$, so the composite is exactly the required comparison map.
+Evaluation of internal derived Hom on test spaces, together with full faithfulness of the solid derived category, identifies the internal Hom comparison in the first adjunction with the underlying condensed Hom. The generators all come from the same map $\underline S\to U(\mathcal A[S])$; hence the composite is precisely the comparison required.
 
 [Chinese original](./imp.analytic-examples.md)

@@ -1,4 +1,4 @@
-# dep.lp46-30 · definition · draft translation
+# dep.lp46-30 · definition · reviewed translation
 
 def.norm used by thm.linf-properties
 

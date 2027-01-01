@@ -4,7 +4,7 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [def-link.prop.positive-set-closure-signed-measure](../proofs/def-link.prop.positive-set-closure-signed-measure.en.md) · definition (draft)
+- [def-link.prop.positive-set-closure-signed-measure](../proofs/def-link.prop.positive-set-closure-signed-measure.en.md) · definition (reviewed)
 
 - [imp.signed-positive-union](../proofs/imp.signed-positive-union.en.md) · implication (reviewed)
 

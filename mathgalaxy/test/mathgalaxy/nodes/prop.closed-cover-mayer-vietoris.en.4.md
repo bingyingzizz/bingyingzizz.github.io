@@ -4,7 +4,7 @@ English entry · root `../`
 
 In particular, two sections of $F$ on $Z_1,Z_2$ agreeing on $Z_{12}$ glue uniquely to a section on $X$.
 
-## Notes · **draft**
+## Notes · **reviewed**
 The degree-zero part expresses gluing sections over two closed subsets. For continuous maps defined pointwise, the corresponding assertion is `prop.pasting-closed-cover`. The de Rham cohomology result `thm.mayer-vietoris` instead uses an open cover, whose intersection is also open.
 
 ## Incoming relations and proofs

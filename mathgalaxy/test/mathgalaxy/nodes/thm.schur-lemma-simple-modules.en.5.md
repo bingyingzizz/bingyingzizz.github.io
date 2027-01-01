@@ -6,7 +6,7 @@ Over an algebraically closed field $k$, if $R$ is a $k$-algebra and the simple m
 
 ## Incoming relations and proofs
 
-- [def-link.simple-module-schur-lemma-simple-modules](../proofs/def-link.simple-module-schur-lemma-simple-modules.en.md) · definition (draft)
+- [def-link.simple-module-schur-lemma-simple-modules](../proofs/def-link.simple-module-schur-lemma-simple-modules.en.md) · definition (reviewed)
 
 - [def-link.module-hom-schur-lemma-simple-modules](../proofs/def-link.module-hom-schur-lemma-simple-modules.en.md) · definition (draft)
 

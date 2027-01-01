@@ -1,4 +1,4 @@
-# dep.r104-polynomial-ring-over-ring-for-primitive-normalization · definition · draft translation
+# dep.r104-polynomial-ring-over-ring-for-primitive-normalization · definition · reviewed translation
 
 def.polynomial-ring-over-ring used by prop.primitive-normalization
 

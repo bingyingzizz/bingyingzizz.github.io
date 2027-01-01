@@ -1,4 +1,4 @@
-# dep.72-condensed-abelian-group-to-chaus-banach-rhom · definition · draft translation
+# dep.72-condensed-abelian-group-to-chaus-banach-rhom · definition · reviewed translation
 
 def.condensed-abelian-group used by ex.chaus-banach-rhom
 

@@ -2,6 +2,6 @@
 
 def.measure used by prop.integral-zero-iff
 
-A zero integral corresponds to a null set with respect to the given measure.
+For the nonnegative integrand, its integral is zero exactly when the set on which it is positive is null with respect to the given measure.
 
 [Chinese original](./dep.integral41-07.md)

@@ -10,6 +10,6 @@ See `thm.universal-coefficients-cohomology` for the universal coefficient theore
 
 - [dep.hg81.016](../proofs/dep.hg81.016.en.md) · definition (draft)
 
-- [dep.hg81.017](../proofs/dep.hg81.017.en.md) · definition (draft)
+- [dep.hg81.017](../proofs/dep.hg81.017.en.md) · definition (reviewed)
 
 > continued in nodes/prop.h2-trivial-coefficients.en.6.md

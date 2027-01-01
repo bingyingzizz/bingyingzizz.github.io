@@ -9,7 +9,7 @@ The indexing category is fixed here. In the forward construction, first choose a
 
 ## Incoming relations and proofs
 
-- [dep.limit-adjoint-adjoint](../proofs/dep.limit-adjoint-adjoint.en.md) · definition (draft)
+- [dep.limit-adjoint-adjoint](../proofs/dep.limit-adjoint-adjoint.en.md) · definition (reviewed)
 
 - [imp.limit-adjoint](../proofs/imp.limit-adjoint.en.md) · implication (draft)
 

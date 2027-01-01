@@ -10,7 +10,7 @@ English entry · root `../`
 
 - [dep.hg81.089](../proofs/dep.hg81.089.en.md) · definition (draft)
 
-- [dep.hg81.090](../proofs/dep.hg81.090.en.md) · definition (draft)
+- [dep.hg81.090](../proofs/dep.hg81.090.en.md) · definition (reviewed)
 
 - [dep.hg81.091](../proofs/dep.hg81.091.en.md) · definition (draft)
 

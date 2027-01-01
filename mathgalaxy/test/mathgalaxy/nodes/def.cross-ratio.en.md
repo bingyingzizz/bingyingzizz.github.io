@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.cross-ratio)　·　[Chinese page (authoritative)](./def.cross-ratio.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 21 · definition · cluster Conformal Maps and Normal Families (`analysis.mapping`) · Complex Analysis
 
-## Statement · **draft**
+## Statement · **reviewed**
 For pairwise distinct $z_{1}, z_{2}, z_{3}, z_{4} \in \widehat{\mathbb{C}}$, define their **cross-ratio**
 
 $$(z_{1}, z_{2}; z_{3}, z_{4}) := \frac{N}{D},$$

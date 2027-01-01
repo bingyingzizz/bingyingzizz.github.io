@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=def.function-limit)　·　[Chinese page (authoritative)](./def.function-limit.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement draft · notes reviewed · name derived
 
 layer 21 · definition · cluster Real Numbers and Limits (`analysis.real`) · Mathematical Analysis
 

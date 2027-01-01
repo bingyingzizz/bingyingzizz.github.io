@@ -1,4 +1,4 @@
-# dep.s59-topology-sheaf-stalk-iso · definition · draft translation
+# dep.s59-topology-sheaf-stalk-iso · definition · reviewed translation
 
 def.topology used by prop.sheaf-stalk-iso
 

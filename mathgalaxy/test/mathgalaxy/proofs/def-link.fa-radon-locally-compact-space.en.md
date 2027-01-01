@@ -1,4 +1,4 @@
-# def-link.fa-radon-locally-compact-space · definition · draft translation
+# def-link.fa-radon-locally-compact-space · definition · reviewed translation
 
 def.locally-compact-space used by def.radon-measure
 

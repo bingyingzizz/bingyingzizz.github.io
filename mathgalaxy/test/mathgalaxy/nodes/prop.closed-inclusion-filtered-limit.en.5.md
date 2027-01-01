@@ -4,8 +4,8 @@ English entry · root `../`
 
 - [dep.cg28-filtered-category-to-closed-inclusion-filtered-limit](../proofs/dep.cg28-filtered-category-to-closed-inclusion-filtered-limit.en.md) · definition (draft)
 
-- [dep.cg28-limit-to-closed-inclusion-filtered-limit](../proofs/dep.cg28-limit-to-closed-inclusion-filtered-limit.en.md) · definition (draft)
+- [dep.cg28-limit-to-closed-inclusion-filtered-limit](../proofs/dep.cg28-limit-to-closed-inclusion-filtered-limit.en.md) · definition (reviewed)
 
-- [dep.cg28-homeomorphism-to-closed-inclusion-filtered-limit](../proofs/dep.cg28-homeomorphism-to-closed-inclusion-filtered-limit.en.md) · definition (draft)
+- [dep.cg28-homeomorphism-to-closed-inclusion-filtered-limit](../proofs/dep.cg28-homeomorphism-to-closed-inclusion-filtered-limit.en.md) · definition (reviewed)
 
 > continued in nodes/prop.closed-inclusion-filtered-limit.en.6.md

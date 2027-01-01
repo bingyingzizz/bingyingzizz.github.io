@@ -1,4 +1,4 @@
-# imp.differentiable-continuous · implication · draft translation
+# imp.differentiable-continuous · implication · reviewed translation
 
 def.derivative + def.metric-continuity + prop.complex-field + prop.complex-triangle ⇒ prop.differentiable-implies-continuous
 

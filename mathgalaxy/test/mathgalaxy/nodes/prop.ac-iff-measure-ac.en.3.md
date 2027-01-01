@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [def-link.ac-function-ift](../proofs/def-link.ac-function-ift.en.md) · definition (reviewed)
 
-- [def-link.ac-measure-ift](../proofs/def-link.ac-measure-ift.en.md) · definition (draft)
+- [def-link.ac-measure-ift](../proofs/def-link.ac-measure-ift.en.md) · definition (reviewed)
 
 
 Cite: `prop.ac-iff-measure-ac` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

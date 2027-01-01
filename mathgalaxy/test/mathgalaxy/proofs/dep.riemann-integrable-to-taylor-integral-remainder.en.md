@@ -1,4 +1,4 @@
-# dep.riemann-integrable-to-taylor-integral-remainder · definition · draft translation
+# dep.riemann-integrable-to-taylor-integral-remainder · definition · reviewed translation
 
 def.riemann-integrable used by thm.taylor-integral-remainder
 

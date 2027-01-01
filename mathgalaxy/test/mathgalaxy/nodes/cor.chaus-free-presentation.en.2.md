@@ -9,7 +9,7 @@ The first free space covers the given space, and the second covers the kernel pa
 
 - [imp.chaus-free-presentation](../proofs/imp.chaus-free-presentation.en.md) · implication (draft)
 
-- [dep.chaus-free-presentation-uses-chaus](../proofs/dep.chaus-free-presentation-uses-chaus.en.md) · definition (draft)
+- [dep.chaus-free-presentation-uses-chaus](../proofs/dep.chaus-free-presentation-uses-chaus.en.md) · definition (reviewed)
 
 - [def-dep.free-presentation-cor](../proofs/def-dep.free-presentation-cor.en.md) · definition (reviewed)
 

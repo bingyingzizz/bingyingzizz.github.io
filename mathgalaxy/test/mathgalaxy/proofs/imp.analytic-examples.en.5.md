@@ -1,6 +1,6 @@
-# imp.analytic-examples · implication · draft translation
+# imp.analytic-examples · implication · reviewed translation
 
-By the monoidal reflective structure of the solid tensor product, extension of scalars on solid modules over underlying condensed rings is left adjoint to forgetting. Take the complex $C$ in the definition of analyticity. Its terms are direct sums of solid objects; the solid subcategory is closed under direct sums, so by `thm.solid-derived`, $C$ is a solid complex. Successively using the adjunction for solid extension of scalars, assertion (4) of `cor.solid-compact-generators`, and the adjunction for free $A$-modules gives
+The monoidal reflective structure of the solid tensor product provides the free-forgetful adjunction for scalar extension on solid modules over the underlying condensed ring. Consider the complex $C$ occurring in the definition of analyticity. Each term is a direct sum of solid objects, and the solid subcategory is closed under direct sums. By `thm.solid-derived`, $C$ is therefore a solid complex. Apply the adjunction for solid extension of scalars, the fourth assertion of `cor.solid-compact-generators`, and the free $A$-module adjunction in succession:
 
 
 > continued in proofs/imp.analytic-examples.en.6.md

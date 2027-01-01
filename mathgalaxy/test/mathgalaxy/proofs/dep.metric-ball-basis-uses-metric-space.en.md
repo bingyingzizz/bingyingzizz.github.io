@@ -1,4 +1,4 @@
-# dep.metric-ball-basis-uses-metric-space · definition · draft translation
+# dep.metric-ball-basis-uses-metric-space · definition · reviewed translation
 
 def.metric-space used by prop.metric-ball-basis
 

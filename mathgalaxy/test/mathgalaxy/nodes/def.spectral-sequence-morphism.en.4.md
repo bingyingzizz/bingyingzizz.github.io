@@ -7,6 +7,6 @@ A morphism on the stable page does not determine a morphism between the abutment
 
 ## Incoming relations and proofs
 
-- [dep.q1516.spectral-sequence-convergence.def.spectral-sequence-morphism](../proofs/dep.q1516.spectral-sequence-convergence.def.spectral-sequence-morphism.en.md) · definition (draft)
+- [dep.q1516.spectral-sequence-convergence.def.spectral-sequence-morphism](../proofs/dep.q1516.spectral-sequence-convergence.def.spectral-sequence-morphism.en.md) · definition (reviewed)
 
 > continued in nodes/def.spectral-sequence-morphism.en.5.md

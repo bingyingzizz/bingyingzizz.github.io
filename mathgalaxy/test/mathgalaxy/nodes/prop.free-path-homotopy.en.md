@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.free-path-homotopy)　·　[Chinese page (authoritative)](./prop.free-path-homotopy.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 16 · proposition · cluster The Fundamental Group (`topology.fg`) · Topology
 
-## Statement · **draft**
+## Statement · **reviewed**
 Two paths are homotopic as maps from the interval if and only if their initial points can be joined by a path.
 
 ## Incoming relations and proofs

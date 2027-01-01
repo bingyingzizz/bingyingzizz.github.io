@@ -6,7 +6,7 @@ Let $r > 0$, and let $b$ be a continuous real-valued function on the circle $|\z
 
 $$h(z) = \frac{1}{2\pi}\int_0^{2\pi} \frac{r^2 - |z|^2}{|r e^{i\theta} - z|^2}\, b(r e^{i\theta})\,\mathrm{d}\theta.$$
 
-## Notes · **draft**
-A disk centered at $a$ reduces to this case by translation $z\mapsto z-a$. The value of the solution at the center is the circle average of the boundary data $b$.
+## Notes · **reviewed**
+Translate a disk centered at $a$ by $z\mapsto z-a$ to reduce to the present case. At the center, the solution has value equal to the circular average of the boundary data $b$.
 
 > continued in nodes/thm.dirichlet-disk.en.3.md

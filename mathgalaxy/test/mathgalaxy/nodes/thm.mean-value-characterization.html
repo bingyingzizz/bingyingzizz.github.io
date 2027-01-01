@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 u 是平面区域 Ω 上的连续实值函数。若对每个含于 Ω 的闭圆盘 B(a, r) 都有 u(a) = (1)/(2π)∫0^2π u(a + r e^iθ) dθ, 则 u 在 Ω 上调和。 · English: Continuous functions satisfying the circle mean-value formula are harmonic">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.mean-value-characterization.html">
 <link rel="alternate" type="text/markdown" href="thm.mean-value-characterization.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.mean-value-characterization.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="thm.mean-value-characterization.en.html">
 <link rel="alternate" hreflang="zh-CN" href="thm.mean-value-characterization.html">
 <link rel="alternate" hreflang="x-default" href="thm.mean-value-characterization.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.mean-value-characterization.html#concept","name":"均值公式刻画调和函数","alternateName":"Continuous functions satisfying the circle mean-value formula are harmonic","description":"设 u 是平面区域 Ω 上的连续实值函数。若对每个含于 Ω 的闭圆盘 B(a, r) 都有 u(a) = (1)/(2π)∫0^2π u(a + r e^iθ) dθ, 则 u 在 Ω 上调和。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.mean-value-characterization.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"定理, 均值性质, 调和函数"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"复变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#complex"},{"@type":"ListItem","position":3,"name":"调和函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.harmonic.html"},{"@type":"ListItem","position":4,"name":"均值公式刻画调和函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.mean-value-characterization.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#3E7FB8">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.mean-value-characterization.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#complex">复变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.harmonic.html">调和函数</a><span class="sep">›</span><span aria-current="page">均值公式刻画调和函数</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.mean-value-characterization.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>均值公式刻画调和函数<span class="en" lang="en">Continuous functions satisfying the circle mean-value formula are harmonic</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=thm.mean-value-characterization">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="thm.mean-value-characterization.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">满足圆周均值公式的连续函数调和</p>
     <ul class="facts"><li>定理</li><li>依赖深度 layer 48</li><li>复变函数</li><li>调和函数</li></ul>
@@ -61,7 +69,7 @@
   
 <section class="sec notes"><h2>说明</h2><p>假设中没有要求 <span class="mx">$u$</span> 可微，二阶<a class="pn-xlink" data-xlink="def.partial-derivative" href="def.partial-derivative.html" title="偏导数">偏导数</a>存在且<a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">连续</a>是结论的一部分。反方向是<a class="pn-xlink" data-xlink="thm.harmonic-mean-value" href="thm.harmonic-mean-value.html" title="调和函数的均值性质">调和函数的均值性质</a>，两者合起来说明，区域上的连续<a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.html" title="函数">实值函数</a><a class="pn-xlink" data-xlink="def.harmonic" href="def.harmonic.html" title="调和函数">调和</a>，当且仅当它满足圆周均值公式。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$u$</span> be a <a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.en.html" title="continuity between metric spaces">continuous</a> <a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.en.html" title="function">real-valued function</a> on the plane domain <span class="mx">$\Omega$</span>. If for every closed disk <span class="mx">$\overline{B(a, r)}$</span> contained in <span class="mx">$\Omega$</span> one has</p><a class="pn-xlink" data-xlink="def.riemann-integrable" href="def.riemann-integrable.en.html" title="Riemann Integrable"><div class="mx mx-d">$$u(a) = \frac{1}{2\pi}\int_0^{2\pi} u(a + r e^{i\theta})\,\mathrm{d}\theta,$$</div></a><p>then <span class="mx">$u$</span> is <a class="pn-xlink" data-xlink="def.harmonic" href="def.harmonic.en.html" title="harmonic function">harmonic</a> on <span class="mx">$\Omega$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>The hypothesis does not require <span class="mx">$u$</span> to be differentiable; existence and <a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.en.html" title="continuity between metric spaces">continuity</a> of second-order <a class="pn-xlink" data-xlink="def.partial-derivative" href="def.partial-derivative.en.html" title="Partial Derivative">partial derivatives</a> are part of the conclusion. The converse is the <a class="pn-xlink" data-xlink="thm.harmonic-mean-value" href="thm.harmonic-mean-value.en.html" title="mean value property of harmonic functions">mean value property of harmonic functions</a>. Together they show that a <a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.en.html" title="continuity between metric spaces">continuous</a> <a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.en.html" title="function">real-valued function</a> on a domain is <a class="pn-xlink" data-xlink="def.harmonic" href="def.harmonic.en.html" title="harmonic function">harmonic</a> if and only if it satisfies the <a class="pn-xlink" data-xlink="thm.harmonic-mean-value" href="thm.harmonic-mean-value.en.html" title="mean value property of harmonic functions">circle mean value formula</a>.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Suppose <span class="mx">$u$</span> is a <a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.en.html" title="continuity between metric spaces">continuous</a> <a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.en.html" title="function">real-valued function</a> on the plane domain <span class="mx">$\Omega$</span>. If for every closed disk contained in <span class="mx">$\Omega$</span>, written <span class="mx">$\overline{B(a, r)}$</span>, one has</p><a class="pn-xlink" data-xlink="def.riemann-integrable" href="def.riemann-integrable.en.html" title="Riemann Integrable"><div class="mx mx-d">$$u(a) = \frac{1}{2\pi}\int_0^{2\pi} u(a + r e^{i\theta})\,\mathrm{d}\theta,$$</div></a><p>then <span class="mx">$u$</span> is <a class="pn-xlink" data-xlink="def.harmonic" href="def.harmonic.en.html" title="harmonic function">harmonic</a> on <span class="mx">$\Omega$</span>.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>The assumptions do not impose differentiability on <span class="mx">$u$</span>; existence and <a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.en.html" title="continuity between metric spaces">continuity</a> of second <a class="pn-xlink" data-xlink="def.partial-derivative" href="def.partial-derivative.en.html" title="Partial Derivative">partial derivatives</a> are part of the conclusion. The converse is the <a class="pn-xlink" data-xlink="thm.harmonic-mean-value" href="thm.harmonic-mean-value.en.html" title="mean value property of harmonic functions">mean value property of harmonic functions</a>. Taken together, the two directions characterize a <a class="pn-xlink" data-xlink="def.harmonic" href="def.harmonic.en.html" title="harmonic function">harmonic</a> function among a <a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.en.html" title="continuity between metric spaces">continuous</a> <a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.en.html" title="function">real-valued function</a> on a domain precisely by the <a class="pn-xlink" data-xlink="thm.harmonic-mean-value" href="thm.harmonic-mean-value.en.html" title="mean value property of harmonic functions">circle mean value formula</a>.</p></section>
 
   
   <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
@@ -111,14 +119,14 @@
       <a href="../browse/analysis.harmonic.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="thm.mean-value-characterization.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="thm.mean-value-characterization.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>thm.mean-value-characterization</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

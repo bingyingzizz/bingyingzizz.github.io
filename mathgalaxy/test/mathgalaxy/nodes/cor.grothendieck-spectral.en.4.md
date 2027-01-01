@@ -2,6 +2,8 @@
 English entry · root `../`
 [in graph](../#n=cor.grothendieck-spectral)　·　[Chinese page (authoritative)](./cor.grothendieck-spectral.md)
 
+- [dep.grothss-exact](../proofs/dep.grothss-exact.en.md) · definition (reviewed)
+
 - [imp.grothendieck-two-filtrations](../proofs/imp.grothendieck-two-filtrations.en.md) · implication (draft)
 
 - [def-dep.grothss-ss](../proofs/def-dep.grothss-ss.en.md) · definition (reviewed)

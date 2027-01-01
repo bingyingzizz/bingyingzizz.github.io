@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.second-form-coordinates)　·　[Chinese page (authoritative)](./prop.second-form-coordinates.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 36 · proposition · cluster Theory of Surfaces (`diffgeom.surface`) · Differential Geometry
 names: `Coordinate representation of the second fundamental form` (short) · `Symmetry and coordinate representation of the second fundamental form` (full)

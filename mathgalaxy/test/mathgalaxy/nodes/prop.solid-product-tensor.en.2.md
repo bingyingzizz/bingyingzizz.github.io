@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.solid-product-tensor)　·　[Chinese page (authoritative)](./prop.solid-product-tensor.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The isomorphism above is induced by coordinate projections. Even for infinite index sets, the right side remains a product of integer groups, which allows elements with infinitely many nonzero coordinates.
 
 ## Incoming relations and proofs

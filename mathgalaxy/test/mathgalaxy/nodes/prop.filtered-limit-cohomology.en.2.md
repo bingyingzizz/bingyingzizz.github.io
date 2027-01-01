@@ -9,6 +9,6 @@ For the constant presheaf with value $A$ on nonempty open sets and zero on the e
 
 ## Incoming relations and proofs
 
-- [imp.filtered-limit-cohomology](../proofs/imp.filtered-limit-cohomology.en.md) · implication (draft)
+- [imp.filtered-limit-cohomology](../proofs/imp.filtered-limit-cohomology.en.md) · implication (reviewed)
 
 > continued in nodes/prop.filtered-limit-cohomology.en.3.md

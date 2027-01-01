@@ -1,4 +1,4 @@
-# dep.integral41-37 · definition · draft translation
+# dep.integral41-37 · definition · reviewed translation
 
 def.measurable-function used by def.integrable
 

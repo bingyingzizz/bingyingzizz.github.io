@@ -9,6 +9,6 @@ There exist a continuous function $g:\mathbb R\to\mathbb R$ and a Lebesgue measu
 
 - [dep.lebesgue-measurable-lebesgue-composition](../proofs/dep.lebesgue-measurable-lebesgue-composition.en.md) · definition (draft)
 
-- [dep.continuous-map-lebesgue-composition](../proofs/dep.continuous-map-lebesgue-composition.en.md) · definition (draft)
+- [dep.continuous-map-lebesgue-composition](../proofs/dep.continuous-map-lebesgue-composition.en.md) · definition (reviewed)
 
 > continued in nodes/ex.lebesgue-composition.en.3.md

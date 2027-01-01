@@ -1,4 +1,4 @@
-# dep.quasi-compact.canonical-topology · definition · draft translation
+# dep.quasi-compact.canonical-topology · definition · reviewed translation
 
 def.canonical-topology used by def.quasi-compact
 

@@ -13,10 +13,10 @@ layer 45 · 定理 · 拓扑阿贝尔群 · 凝聚态数学+拓扑学
 ## 它能推出什么 / 谁在用它
 - …另有出边，续页见 [第 12 页](./thm.pontryagin-van-kampen.12.md)
 
-## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative
+## English abstract · reviewed by Diamond historical independent reviewer /root/en_f_second (2026-12-30) · Chinese is authoritative
 > English abstract 续见 [第 3 页](./thm.pontryagin-van-kampen.3.md)
 
-refs: B. Le Stum, An introduction to condensed mathematics (10 March 2025), Theorem 6.2.4, p. 115（陈述）；P. Scholze, Lectures on Condensed Mathematics, Lecture IV, Theorem 4.1(i)–(ii), p. 23（陈述与结构分解）；S. Zamora, Limits of almost homogeneous spaces and their fundamental groups, arXiv:2007.01985v6, Theorem 2.18, p. 11（Gleason–Yamabe 定理）
+> 参考文献与外部资料 [第 13 页](./thm.pontryagin-van-kampen.13.md)
 
 > 说明见 `notes/thm.pontryagin-van-kampen.md`
 

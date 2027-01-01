@@ -1,4 +1,4 @@
-# dep.ind-composition-limit · definition · draft translation
+# dep.ind-composition-limit · definition · reviewed translation
 
 def.limit used by prop.ind-composition
 

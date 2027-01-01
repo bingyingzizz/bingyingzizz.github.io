@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.average-operator)　·　[Chinese page (authoritative)](./def.average-operator.md)
 
-- [dep.metric-space-average-operator](../proofs/dep.metric-space-average-operator.en.md) · definition (draft)
+- [dep.metric-space-average-operator](../proofs/dep.metric-space-average-operator.en.md) · definition (reviewed)
 
 - [def-link.locally-integrable-average](../proofs/def-link.locally-integrable-average.en.md) · definition (reviewed)
 

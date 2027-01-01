@@ -6,7 +6,7 @@ Strict convexity of a normed space means its unit sphere contains no nontrivial 
 
 ## Incoming relations and proofs
 
-- [dep.number-function-to-convex-function](../proofs/dep.number-function-to-convex-function.en.md) · definition (draft)
+- [dep.number-function-to-convex-function](../proofs/dep.number-function-to-convex-function.en.md) · definition (reviewed)
 
 - [dep.interval-convex](../proofs/dep.interval-convex.en.md) · definition (reviewed)
 

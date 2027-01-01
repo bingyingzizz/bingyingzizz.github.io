@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.lagrangian-subspace)　·　[Chinese page (authoritative)](./def.lagrangian-subspace.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The first and second halves of a symplectic basis each span an example. For a criterion involving only dimension and pairing, see `prop.lagrangian-criteria`.
 
 ## Incoming relations and proofs

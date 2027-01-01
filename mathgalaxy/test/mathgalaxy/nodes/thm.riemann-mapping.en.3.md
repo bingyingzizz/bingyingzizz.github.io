@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.riemann-mapping)　·　[Chinese page (authoritative)](./thm.riemann-mapping.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $\Omega \subset \mathbb{C}$ be a **simply connected** domain, with $\Omega \ne \mathbb{C}$ and $z_{0} \in \Omega$. There exists a unique biholomorphic map
 
 $$f : \Omega \longrightarrow \mathbb{D} = \{\, |z| < 1 \,\}$$

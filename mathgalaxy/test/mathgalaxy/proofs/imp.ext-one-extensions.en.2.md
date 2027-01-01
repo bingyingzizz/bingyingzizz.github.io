@@ -1,6 +1,5 @@
-# imp.ext-one-extensions · implication · draft translation
+# imp.ext-one-extensions · implication · reviewed translation
 
-Choose a short exact sequence $0\to N\xrightarrow i I\xrightarrow q C\to0$ with $I$ injective. Append to it an injective resolution of $C$, written $C\to J^0\to J^1\to\cdots$, giving an injective resolution of $N$. Applying $\operatorname{Hom}(M,-)$ to this resolution, its degree-one cocycles are precisely the maps factoring through $C\hookrightarrow J^0$; hence by `prop.ext-is-rhom`,
-$$\operatorname{Ext}^1(M,N)\cong\operatorname{Hom}(M,C)/q_*\operatorname{Hom}(M,I).$$
+Given $u:M\to C$, let $E_u=I\times_C M$. This is the kernel of $(q,-u):I\oplus M\to C$. The projection $p:E_u\to M$ has kernel $(i,0)$, and $p$ is epic. Indeed, if $ap=0$, then $(0,a)$ kills the kernel above; since $(q,-u)$ is epic, by `def.abelian-category` it is the cokernel of its own kernel, so $(0,a)$ factors through it as $b(q,-u)$. From $bq=0$ we get $b=0$, hence $a=0$. If $u+qt$ is taken instead, the block transformation $(x,m)\mapsto(x+tm,m)$ gives an isomorphism that is the identity on both ends.
 
 > continued in proofs/imp.ext-one-extensions.en.3.md

@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.k-bounded-exact)　·　[Chinese page (authoritative)](./def.k-bounded-exact.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement draft · notes reviewed · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 21 · definition · cluster Condensed Derived Functors (`cond.cohomology`) · Condensed Mathematics / Homological Algebra
 

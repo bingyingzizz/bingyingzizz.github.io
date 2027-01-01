@@ -4,7 +4,7 @@ English entry · root `../`
 
 **Off-diagonal expansions:** $\sum_j a_{kj}C_{ij}=0$ for $k\ne i$, and $\sum_i a_{i\ell}C_{ij}=0$ for $\ell\ne j$.
 
-## Notes · **draft**
+## Notes · **reviewed**
 See `def.matrix-cofactor` for minors, positional signs, and cofactors. Arranging the cofactors in transposed order gives `def.adjugate-matrix`.
 
 ## Incoming relations and proofs

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.singular-chain-functor)　·　[Chinese page (authoritative)](./prop.singular-chain-functor.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 On singular chains, $\partial_p\partial_{p+1}=0$. A continuous map $f:X\to Y$ gives a chain map by $f_\#(\sigma)=f\circ\sigma$ and induces a group homomorphism $f_*:H_p(X)\to H_p(Y)$. These preserve identities and composition: $(1_X)_*=1_{H_p(X)}$ and $(g\circ f)_*=g_*\circ f_*$.
 
 ## Incoming relations and proofs

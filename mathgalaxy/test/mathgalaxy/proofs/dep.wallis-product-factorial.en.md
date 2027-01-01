@@ -1,4 +1,4 @@
-# dep.wallis-product-factorial · definition · draft translation
+# dep.wallis-product-factorial · definition · reviewed translation
 
 def.factorial used by thm.wallis-product
 

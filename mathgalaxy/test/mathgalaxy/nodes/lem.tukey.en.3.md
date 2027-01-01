@@ -6,7 +6,7 @@ A maximal linearly independent set is a basis; see `thm.vsbasis` for the full re
 
 ## Incoming relations and proofs
 
-- [dep.bound-to-tukey](../proofs/dep.bound-to-tukey.en.md) · definition (draft)
+- [dep.bound-to-tukey](../proofs/dep.bound-to-tukey.en.md) · definition (reviewed)
 
 - [eq.hausdorff-tukey](../proofs/eq.hausdorff-tukey.en.md) · equivalence (draft)
 

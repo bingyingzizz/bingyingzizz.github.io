@@ -6,9 +6,9 @@ English entry · root `../`
 
 - [dep.harmonic-to-holomorphic-harmonic](../proofs/dep.harmonic-to-holomorphic-harmonic.en.md) · definition (draft)
 
-- [imp.holomorphic-harmonic](../proofs/imp.holomorphic-harmonic.en.md) · implication (draft)
+- [imp.holomorphic-harmonic](../proofs/imp.holomorphic-harmonic.en.md) · implication (reviewed)
 
-- [dep.gap-harmonic-holomorphic](../proofs/dep.gap-harmonic-holomorphic.en.md) · definition (draft)
+- [dep.gap-harmonic-holomorphic](../proofs/dep.gap-harmonic-holomorphic.en.md) · definition (reviewed)
 
 
 Cite: `prop.holomorphic-harmonic` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

@@ -2,16 +2,6 @@
 English entry · root `../`
 [in graph](../#n=prop.distribution-one-form-kernel)　·　[Chinese page (authoritative)](./prop.distribution-one-form-kernel.md)
 
-## Incoming relations and proofs
+ vanish somewhere.
 
-- [dep.distribution-frame-form](../proofs/dep.distribution-frame-form.en.md) · definition (draft)
-
-- [imp.distribution-one-form-kernel](../proofs/imp.distribution-one-form-kernel.en.md) · implication (draft)
-
-- [dep.q25-kernel-linear](../proofs/dep.q25-kernel-linear.en.md) · definition (draft)
-
-- [dep.q25-kernel-distribution](../proofs/dep.q25-kernel-distribution.en.md) · definition (draft)
-
-
-Cite: `prop.distribution-one-form-kernel` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/prop.distribution-one-form-kernel.en.5.md

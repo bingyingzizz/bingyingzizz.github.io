@@ -9,8 +9,8 @@ Every open set in the original topology is $k$-open. For the relation between th
 
 ## Incoming relations and proofs
 
-- [dep.cg28-topology-to-k-topology](../proofs/dep.cg28-topology-to-k-topology.en.md) · definition (draft)
+- [dep.cg28-topology-to-k-topology](../proofs/dep.cg28-topology-to-k-topology.en.md) · definition (reviewed)
 
-- [dep.cg28-continuous-map-to-k-topology](../proofs/dep.cg28-continuous-map-to-k-topology.en.md) · definition (draft)
+- [dep.cg28-continuous-map-to-k-topology](../proofs/dep.cg28-continuous-map-to-k-topology.en.md) · definition (reviewed)
 
 > continued in nodes/def.k-topology.en.3.md

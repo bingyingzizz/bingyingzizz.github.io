@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=thm.det-exists-unique)　·　[Chinese page (authoritative)](./thm.det-exists-unique.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 21 · theorem · cluster Matrices and Determinants (`algebra.matrix`) · Abstract Algebra
 
-## Statement · **draft**
+## Statement · **reviewed**
 Suppose $\dim_K V = n$. Fix an ordered basis $(e_1,\ldots,e_n)$. There exists a **unique** function
 
 $$D : V^{n} \longrightarrow K$$

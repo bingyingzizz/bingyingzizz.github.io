@@ -7,7 +7,7 @@ The first product records a choice at each object. The second records the compat
 
 ## Incoming relations and proofs
 
-- [dep.cone-to-limit-construction](../proofs/dep.cone-to-limit-construction.en.md) · definition (draft)
+- [dep.cone-to-limit-construction](../proofs/dep.cone-to-limit-construction.en.md) · definition (reviewed)
 
 - [imp.limit-construction](../proofs/imp.limit-construction.en.md) · implication (reviewed)
 

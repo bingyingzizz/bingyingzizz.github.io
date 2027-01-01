@@ -9,6 +9,6 @@ A bijection $f:X\to Y$ that is continuous is a homeomorphism if and only if it i
 
 - [dep.homeomorphism-criteria-uses-hausdorff](../proofs/dep.homeomorphism-criteria-uses-hausdorff.en.md) · definition (draft)
 
-- [dep.homeomorphism-criteria-uses-compact](../proofs/dep.homeomorphism-criteria-uses-compact.en.md) · definition (draft)
+- [dep.homeomorphism-criteria-uses-compact](../proofs/dep.homeomorphism-criteria-uses-compact.en.md) · definition (reviewed)
 
 > continued in nodes/prop.homeomorphism-criteria.en.3.md

@@ -1,4 +1,4 @@
-# imp.mct · implication · draft translation
+# imp.mct · implication · reviewed translation
 
 prop.nonnegative-integral-order + prop.simple-integral-props + prop.measure-basic + prop.measurable-closure + def.integral-nonneg ⇒ thm.mct
 

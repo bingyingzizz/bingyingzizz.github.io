@@ -1,4 +1,4 @@
-# dep.topology-connected · definition · draft translation
+# dep.topology-connected · definition · reviewed translation
 
 def.topology used by def.connected
 

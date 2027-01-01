@@ -1,4 +1,4 @@
-# dep.exp-function-to-elementary-derivatives · definition · draft translation
+# dep.exp-function-to-elementary-derivatives · definition · reviewed translation
 
 def.exp-function used by thm.elementary-derivatives
 

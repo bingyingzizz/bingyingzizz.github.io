@@ -1,4 +1,4 @@
-# dep.conjugate-exponents-bounded-functional-gives-lq · definition · draft translation
+# dep.conjugate-exponents-bounded-functional-gives-lq · definition · reviewed translation
 
 def.conjugate-exponents used by prop.bounded-functional-gives-lq
 

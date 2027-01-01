@@ -1,4 +1,4 @@
-# dep.interval-to-convex-secant-slopes · definition · draft translation
+# dep.interval-to-convex-secant-slopes · definition · reviewed translation
 
 def.interval used by prop.convex-secant-slopes
 

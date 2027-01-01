@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.harmonic-mean-value)　·　[Chinese page (authoritative)](./thm.harmonic-mean-value.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement reviewed · notes draft · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 44 · theorem · cluster Harmonic Functions (`analysis.harmonic`) · Complex Analysis
 

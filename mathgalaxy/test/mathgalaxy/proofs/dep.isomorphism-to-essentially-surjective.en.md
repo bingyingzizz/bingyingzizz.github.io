@@ -1,4 +1,4 @@
-# dep.isomorphism-to-essentially-surjective · definition · draft translation
+# dep.isomorphism-to-essentially-surjective · definition · reviewed translation
 
 def.isomorphism used by def.essentially-surjective
 

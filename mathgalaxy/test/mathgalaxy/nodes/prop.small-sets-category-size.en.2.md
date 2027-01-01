@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.small-sets-category-size.category-of-sets](../proofs/dep.small-sets-category-size.category-of-sets.en.md) · definition (draft)
 
-- [dep.small-sets-category-size.category](../proofs/dep.small-sets-category-size.category.en.md) · definition (draft)
+- [dep.small-sets-category-size.category](../proofs/dep.small-sets-category-size.category.en.md) · definition (reviewed)
 
 - [dep.small-sets-category-size.universe](../proofs/dep.small-sets-category-size.universe.en.md) · definition (draft)
 

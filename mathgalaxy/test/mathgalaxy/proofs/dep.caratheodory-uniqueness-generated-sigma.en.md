@@ -1,4 +1,4 @@
-# dep.caratheodory-uniqueness-generated-sigma · definition · draft translation
+# dep.caratheodory-uniqueness-generated-sigma · definition · reviewed translation
 
 def.generated-sigma used by thm.caratheodory-uniqueness
 

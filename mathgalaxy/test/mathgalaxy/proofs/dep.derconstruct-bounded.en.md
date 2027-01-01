@@ -1,4 +1,4 @@
-# dep.derconstruct-bounded · definition · draft translation
+# dep.derconstruct-bounded · definition · reviewed translation
 
 def.bounded-complex used by prop.right-derived-construction
 

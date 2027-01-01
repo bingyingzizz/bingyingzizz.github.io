@@ -1,4 +1,4 @@
-# dep.lp46-26 · definition · draft translation
+# dep.lp46-26 · definition · reviewed translation
 
 def.essential-sup used by thm.holder
 

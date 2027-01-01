@@ -8,6 +8,6 @@ The definition in `def.condensed-set` views Cond as sheaves of sets on a small s
 
 - [dep.regular-epi-in-cond-epi-regular](../proofs/dep.regular-epi-in-cond-epi-regular.en.md) · definition (draft)
 
-- [dep.mono-in-cond-epi-regular](../proofs/dep.mono-in-cond-epi-regular.en.md) · definition (draft)
+- [dep.mono-in-cond-epi-regular](../proofs/dep.mono-in-cond-epi-regular.en.md) · definition (reviewed)
 
 > continued in nodes/prop.cond-epi-regular.en.4.md

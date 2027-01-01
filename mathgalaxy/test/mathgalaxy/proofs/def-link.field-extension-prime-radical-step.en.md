@@ -1,4 +1,4 @@
-# def-link.field-extension-prime-radical-step · definition · draft translation
+# def-link.field-extension-prime-radical-step · definition · reviewed translation
 
 def.field-extension used by lem.prime-radical-step
 

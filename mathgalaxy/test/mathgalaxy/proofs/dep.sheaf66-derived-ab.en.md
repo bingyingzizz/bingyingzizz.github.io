@@ -1,4 +1,4 @@
-# dep.sheaf66-derived-ab · definition · draft translation
+# dep.sheaf66-derived-ab · definition · reviewed translation
 
 def.abelian-sheaf used by prop.derived-abelian-sheaf-tensor-hom-adjunction
 

@@ -1,4 +1,4 @@
-# dep.measurable-function-fubini-complete · definition · draft translation
+# dep.measurable-function-fubini-complete · definition · reviewed translation
 
 def.measurable-function used by thm.fubini-complete
 

@@ -1,4 +1,4 @@
-# dep.radical-tower-for-radical-common-tower · definition · draft translation
+# dep.radical-tower-for-radical-common-tower · definition · reviewed translation
 
 def.radical-tower used by lem.radical-common-tower
 

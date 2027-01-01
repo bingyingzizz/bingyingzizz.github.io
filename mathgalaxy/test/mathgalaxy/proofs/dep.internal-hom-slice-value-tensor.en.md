@@ -2,6 +2,6 @@
 
 def.tensor-abelian-sheaf used by prop.internal-hom-slice-value
 
-The tensor product represents maps from test objects into the internal Hom.
+By the tensor–Hom adjunction, maps from a test object into the internal Hom correspond to maps out of the corresponding tensor product.
 
 [Chinese original](./dep.internal-hom-slice-value-tensor.md)

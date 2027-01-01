@@ -1,4 +1,4 @@
-# dep.diff-density-local · definition · draft translation
+# dep.diff-density-local · definition · reviewed translation
 
 def.locally-integrable used by prop.regular-density
 

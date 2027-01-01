@@ -1,4 +1,4 @@
-# dep.kplus-bounded · definition · draft translation
+# dep.kplus-bounded · definition · reviewed translation
 
 def.bounded-complex used by thm.k-plus-injectives
 

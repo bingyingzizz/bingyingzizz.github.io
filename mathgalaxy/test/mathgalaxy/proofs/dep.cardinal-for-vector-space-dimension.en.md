@@ -1,4 +1,4 @@
-# dep.cardinal-for-vector-space-dimension · definition · draft translation
+# dep.cardinal-for-vector-space-dimension · definition · reviewed translation
 
 def.cardinal used by def.vector-space-dimension
 

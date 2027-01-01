@@ -1,4 +1,4 @@
-# dep.lp46-15 · definition · draft translation
+# dep.lp46-15 · definition · reviewed translation
 
 def.essential-sup used by ex.l1-dual-semifinite
 

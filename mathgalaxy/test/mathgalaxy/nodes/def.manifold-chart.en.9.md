@@ -2,9 +2,10 @@
 English entry · root `../`
 [in graph](../#n=def.manifold-chart)　·　[Chinese page (authoritative)](./def.manifold-chart.md)
 
-For $S^{n} \subseteq \mathbb{R}^{n+1}$ use two stereographic projection charts (remove the north or south pole and project to $\mathbb{R}^{n}$). Their transition $x \mapsto x/\lVert x\rVert^{2}$ is smooth.
+It changes $\varphi$ coordinates into $\psi$ coordinates. They are **$C^{\infty}$-compatible** when the transition and its inverse are $C^{\infty}$ on their respective domains (open sets of $\mathbb{R}^{n}$, where smoothness is tested using partial derivatives). If $U \cap V = \emptyset$, compatibility is stipulated.
 
-## Notes · **draft**
-A coordinate map is a homeomorphism, not merely a bijection, so openness and continuity in coordinates agree with the original space. Each $x^i$ is a real-valued function; $(x^1(p),\ldots,x^n(p))$ is the coordinate tuple of point $p$.
+A pairwise compatible family covering $M$, denoted $\mathcal{A} = \{(U_{\alpha},\varphi_{\alpha})\}$, is a **smooth atlas** of $M$ of dimension $n$.
+
+**Examples:** On $\mathbb{R}^{n}$ take $U = \mathbb{R}^{n}$; $\varphi = \operatorname{id}$ is a one-chart atlas.
 
 > continued in nodes/def.manifold-chart.en.10.md

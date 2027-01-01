@@ -1,7 +1,7 @@
-# def-link.residue-contour · definition · draft translation
+# def-link.residue-contour · definition · reviewed translation
 
 def.contour-integral used by def.residue
 
-A residue is given by the contour integral along a sufficiently small positively oriented circle divided by $2\pi i$. At infinity use a large circle and reverse the sign after normalization.
+Compute the residue by dividing the contour integral along a sufficiently small positively oriented circle by $2\pi i$. For a residue at infinity, use a large circle instead and take the negative of the normalized value.
 
 [Chinese original](./def-link.residue-contour.md)

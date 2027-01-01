@@ -1,4 +1,4 @@
-# dep.net-field-convergence · definition · draft translation
+# dep.net-field-convergence · definition · reviewed translation
 
 def.topological-convergence used by prop.ordered-field-convergence
 

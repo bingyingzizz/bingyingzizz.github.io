@@ -1,7 +1,7 @@
-# def-link.fourier-transform-schwartz-fourier-multiplication-formula · definition · draft translation
+# def-link.fourier-transform-schwartz-fourier-multiplication-formula · definition · reviewed translation
 
 def.fourier-transform-schwartz used by prop.fourier-multiplication-formula
 
-Take the Fourier transform of one factor and integrate the product with the other; the transform can be moved to the other factor.
+After transforming one factor and integrating its product with the other factor, the Fourier transform may instead be placed on the other factor.
 
 [Chinese original](./def-link.fourier-transform-schwartz-fourier-multiplication-formula.md)

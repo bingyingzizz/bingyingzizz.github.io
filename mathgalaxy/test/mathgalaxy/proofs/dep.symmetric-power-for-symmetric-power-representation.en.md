@@ -1,4 +1,4 @@
-# dep.symmetric-power-for-symmetric-power-representation · definition · draft translation
+# dep.symmetric-power-for-symmetric-power-representation · definition · reviewed translation
 
 def.symmetric-power used by def.symmetric-power-representation
 

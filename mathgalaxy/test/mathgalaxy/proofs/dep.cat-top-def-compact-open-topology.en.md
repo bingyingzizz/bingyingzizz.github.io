@@ -1,4 +1,4 @@
-# dep.cat-top-def-compact-open-topology · definition · draft translation
+# dep.cat-top-def-compact-open-topology · definition · reviewed translation
 
 def.category-of-topological-spaces used by def.compact-open-topology
 

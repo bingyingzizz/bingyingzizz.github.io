@@ -4,7 +4,7 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.diff-euclidean-lebesgue-ham](../proofs/dep.diff-euclidean-lebesgue-ham.en.md) · definition (draft)
+- [dep.diff-euclidean-lebesgue-ham](../proofs/dep.diff-euclidean-lebesgue-ham.en.md) · definition (reviewed)
 
 - [dep.caratheodory-measurable-to-ham-sandwich](../proofs/dep.caratheodory-measurable-to-ham-sandwich.en.md) · definition (draft)
 

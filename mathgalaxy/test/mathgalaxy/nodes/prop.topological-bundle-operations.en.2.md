@@ -2,8 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.topological-bundle-operations)　·　[Chinese page (authoritative)](./prop.topological-bundle-operations.md)
 
-## Statement · **draft**
-Let $E,E'$ be topological vector bundles over the same base with the same scalar field. Take local linear trivializations on a common open cover, and denote their transition matrices on an overlap by $g,h$. The trivializations of the direct sum, dual, tensor product, and exterior power bundles induced from these trivializations are all homeomorphisms, and their corresponding transition matrices are
-
+## Statement · **reviewed**
+Suppose $E,E'$ are topological vector bundles with the same base and the same scalar field. Choose local linear trivializations over a common open cover and denote the transition matrices on a given overlap by $g,h$. The induced trivializations of the direct sum, dual, tensor product, and exterior power bundles are all homeomorphisms. The corresponding transition matrices are
+$$g\oplus h,\qquad (g^{-1})^{\mathsf T},\qquad g\otimes h,\qquad \Lambda^j g.$$
+The 
 
 > continued in nodes/prop.topological-bundle-operations.en.3.md

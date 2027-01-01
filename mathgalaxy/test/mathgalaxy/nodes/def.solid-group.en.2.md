@@ -4,7 +4,7 @@ English entry · root `../`
 
 $$\operatorname{Hom}(\mathbb Z[S]^{\blacksquare},A)\xrightarrow{\sim}A(S).$$
 
-## Notes · **draft**
+## Notes · **reviewed**
 View $f$ as a family of elements parametrized by $S$. The extension $\widetilde f$ then explains how to integrate that family against integer-valued measures. Here $f$ must respect the condensed structure. For the construction of free solid groups, see `def.free-solid-group`; for solid complexes, see `def.solid-complex`, and their cohomological criterion in `thm.solid-derived`.
 
 ## Incoming relations and proofs

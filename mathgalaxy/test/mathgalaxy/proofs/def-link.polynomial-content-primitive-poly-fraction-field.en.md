@@ -1,4 +1,4 @@
-# def-link.polynomial-content-primitive-poly-fraction-field · definition · draft translation
+# def-link.polynomial-content-primitive-poly-fraction-field · definition · reviewed translation
 
 def.polynomial-content used by prop.primitive-poly-fraction-field
 

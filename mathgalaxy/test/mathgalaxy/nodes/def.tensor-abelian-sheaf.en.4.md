@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.tensor-abelian-sheaf)　·　[Chinese page (authoritative)](./def.tensor-abelian-sheaf.md)
 
-- [dep.sheaf66-tensor-topos](../proofs/dep.sheaf66-tensor-topos.en.md) · definition (draft)
+- [dep.sheaf66-tensor-topos](../proofs/dep.sheaf66-tensor-topos.en.md) · definition (reviewed)
 
 - [dep.free-sheaf-tensor](../proofs/dep.free-sheaf-tensor.en.md) · definition (reviewed)
 

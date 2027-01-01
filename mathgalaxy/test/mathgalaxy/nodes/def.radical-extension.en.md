@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.radical-extension)　·　[Chinese page (authoritative)](./def.radical-extension.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 16 · definition · cluster Cyclotomic and Radical Extensions (`algebra.radical-extensions`) · Abstract Algebra
 

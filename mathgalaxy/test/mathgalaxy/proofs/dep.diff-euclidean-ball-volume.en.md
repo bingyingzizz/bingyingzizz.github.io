@@ -1,4 +1,4 @@
-# dep.diff-euclidean-ball-volume · definition · draft translation
+# dep.diff-euclidean-ball-volume · definition · reviewed translation
 
 def.lebesgue-measure-euclidean used by prop.ball-volume-scaling
 

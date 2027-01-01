@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.matrix-operations)　·　[Chinese page (authoritative)](./def.matrix-operations.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 9 · definition · cluster Matrices and Determinants (`algebra.matrix`) · Abstract Algebra
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $K$ be a ring with identity, let $c\in K$ be a scalar acting on the left, and let $A = (a_{ij})$ and $B = (b_{ij})$ have the same size (both $m \times n$).
 
 **Addition and scalar multiplication** (entrywise):

@@ -1,4 +1,4 @@
-# dep.mono-to-five-lemma · definition · draft translation
+# dep.mono-to-five-lemma · definition · reviewed translation
 
 def.mono used by thm.five-lemma
 

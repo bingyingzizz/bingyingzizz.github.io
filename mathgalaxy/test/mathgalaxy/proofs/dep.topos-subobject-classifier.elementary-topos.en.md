@@ -1,4 +1,4 @@
-# dep.topos-subobject-classifier.elementary-topos · definition · draft translation
+# dep.topos-subobject-classifier.elementary-topos · definition · reviewed translation
 
 def.elementary-topos used by prop.topos-subobject-classifier
 

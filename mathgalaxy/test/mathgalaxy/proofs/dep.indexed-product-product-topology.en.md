@@ -1,4 +1,4 @@
-# dep.indexed-product-product-topology · definition · draft translation
+# dep.indexed-product-product-topology · definition · reviewed translation
 
 def.indexed-product used by def.product-topology
 

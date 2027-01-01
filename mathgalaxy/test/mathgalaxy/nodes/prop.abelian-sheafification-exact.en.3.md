@@ -7,7 +7,7 @@ Kernels are computed objectwise. To compute cokernels, take the group cokernel o
 
 ## Incoming relations and proofs
 
-- [dep.sheaf66-sheafification-abp](../proofs/dep.sheaf66-sheafification-abp.en.md) · definition (draft)
+- [dep.sheaf66-sheafification-abp](../proofs/dep.sheaf66-sheafification-abp.en.md) · definition (reviewed)
 
 - [dep.ab-sheafification-additive](../proofs/dep.ab-sheafification-additive.en.md) · definition (draft)
 

@@ -7,6 +7,6 @@ Universality means that a colimit remains a colimit after arbitrary base change.
 
 ## Incoming relations and proofs
 
-- [dep.s59-limit-universal-colimit](../proofs/dep.s59-limit-universal-colimit.en.md) · definition (draft)
+- [dep.s59-limit-universal-colimit](../proofs/dep.s59-limit-universal-colimit.en.md) · definition (reviewed)
 
 > continued in nodes/def.universal-colimit.en.3.md

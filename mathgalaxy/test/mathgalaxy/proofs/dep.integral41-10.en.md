@@ -1,4 +1,4 @@
-# dep.integral41-10 · definition · draft translation
+# dep.integral41-10 · definition · reviewed translation
 
 def.measure used by cor.fatou
 

@@ -3,6 +3,6 @@
 
 ## 为什么成立（入边，证明在 proofs/）（续）
 - [`def.module-kernel`](../nodes/def.module-kernel.md) 模同态的核：用到了定义 模同态的核　[proofs/dep.module-kernel-for-quotient-ralgebra-universal.md](../proofs/dep.module-kernel-for-quotient-ralgebra-universal.md)
-- [`def.coequalizer`](../nodes/def.coequalizer.md) 余等化子：用到了定义 余等化子　[proofs/dep.equalizer-for-quotient-ralgebra-universal.md](../proofs/dep.equalizer-for-quotient-ralgebra-universal.md)
+- [`def.equalizer`](../nodes/def.equalizer.md) 等化子 / 余等化子：用到了定义 等化子 / 余等化子　[proofs/dep.equalizer-for-quotient-ralgebra-universal.md](../proofs/dep.equalizer-for-quotient-ralgebra-universal.md)
 
 > 续见 [nodes/prop.quotient-ralgebra-universal.6.md](./prop.quotient-ralgebra-universal.6.md)

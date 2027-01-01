@@ -1,4 +1,4 @@
-# def-link.fa-local-diff · definition · draft translation
+# def-link.fa-local-diff · definition · reviewed translation
 
 def.locally-integrable used by thm.lebesgue-differentiation
 

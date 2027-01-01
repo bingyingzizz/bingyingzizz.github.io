@@ -2,12 +2,12 @@
 English entry · root `../`
 [in graph](../#n=prop.metric-discrete-base)　·　[Chinese page (authoritative)](./prop.metric-discrete-base.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 21 · proposition · cluster Metrizability (`topology.metrizable`) · Topology
 names: `σ-discrete bases in metric spaces` (short) · `Every metric space has a σ-discrete base` (full)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Every metric space has a $\sigma$-discrete base, that is, a topological base expressed as the union of countably many discrete families.
 
 ## Incoming relations and proofs

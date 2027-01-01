@@ -9,6 +9,6 @@ For the distinct principle of induction, see `thm.wellorder-induction`.
 
 ## Incoming relations and proofs
 
-- [dep.function-to-recursion-wellorder](../proofs/dep.function-to-recursion-wellorder.en.md) · definition (draft)
+- [dep.function-to-recursion-wellorder](../proofs/dep.function-to-recursion-wellorder.en.md) · definition (reviewed)
 
 > continued in nodes/thm.recursion-wellorder.en.3.md

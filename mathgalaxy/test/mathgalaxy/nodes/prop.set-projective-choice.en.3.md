@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.set-projective-choice)　·　[Chinese page (authoritative)](./prop.set-projective-choice.md)
 
-- [dep.set-projective-uses-projective](../proofs/dep.set-projective-uses-projective.en.md) · definition (draft)
+- [dep.set-projective-uses-projective](../proofs/dep.set-projective-uses-projective.en.md) · definition (reviewed)
 
 - [dep.set-projective-uses-choicefn](../proofs/dep.set-projective-uses-choicefn.en.md) · definition (draft)
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.field-rules)　·　[Chinese page (authoritative)](./prop.field-rules.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 These identities also hold in noncommutative rings. Cancelling the same nonzero factor from both sides of an equality requires additional hypotheses; see `prop.domain-cancellation`. For example, in $\mathbb Z/6\mathbb Z$, $2\cdot3=2\cdot0$, but $3\ne0$.
 
 ## Incoming relations and proofs

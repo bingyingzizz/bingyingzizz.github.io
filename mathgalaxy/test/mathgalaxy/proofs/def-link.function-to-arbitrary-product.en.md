@@ -1,4 +1,4 @@
-# def-link.function-to-arbitrary-product · definition · draft translation
+# def-link.function-to-arbitrary-product · definition · reviewed translation
 
 def.function used by def.indexed-product
 

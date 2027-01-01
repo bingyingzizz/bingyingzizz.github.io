@@ -3,10 +3,11 @@ English entry · root `../`
 [in graph](../#n=def.power-set)　·　[Chinese page (authoritative)](./def.power-set.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement reviewed · notes draft · name derived
 
 layer 1 · definition · cluster Constructing Sets (`set.construct`) · Set Theory
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $X$ be a set. The **power set** of $X$ is the set consisting of all subsets of $X$:
 
 $$\mathcal{P}(X) := \{ A : A \subseteq X \}$$

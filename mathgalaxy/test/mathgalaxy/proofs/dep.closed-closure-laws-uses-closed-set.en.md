@@ -1,4 +1,4 @@
-# dep.closed-closure-laws-uses-closed-set · definition · draft translation
+# dep.closed-closure-laws-uses-closed-set · definition · reviewed translation
 
 def.closed-set used by prop.closed-closure-laws
 

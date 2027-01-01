@@ -2,15 +2,12 @@
 English entry · root `../`
 [in graph](../#n=def.cochain-complex)　·　[Chinese page (authoritative)](./def.cochain-complex.md)
 
-## Notes · **draft**
-For morphisms of complexes commuting with the differentials, see `def.category-of-complexes`. For complexes that are nonzero only within a range bounded on one or both sides, see `def.bounded-complex`.
+- [def-dep.diagram-complex](../proofs/def-dep.diagram-complex.en.md) · definition (reviewed)
 
-For example, the alternating sum of the face maps of a (semi-)simplicial object gives a chain complex; see `prop.simplicial-to-chain`.
+- [def-dep.functor-complex](../proofs/def-dep.functor-complex.en.md) · definition (reviewed)
 
-## Incoming relations and proofs
+- [def-dep.category-complex](../proofs/def-dep.category-complex.en.md) · definition (reviewed)
 
-- [def-dep.cochain-sequence](../proofs/def-dep.cochain-sequence.en.md) · definition (reviewed)
 
-- [dep.cochain-additive](../proofs/dep.cochain-additive.en.md) · definition (reviewed)
+Cite: `def.cochain-complex` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 
-> continued in nodes/def.cochain-complex.en.4.md

@@ -1,4 +1,4 @@
-# dep.reflexive-space-linf-dual-strict · definition · draft translation
+# dep.reflexive-space-linf-dual-strict · definition · reviewed translation
 
 def.reflexive-space used by ex.linf-dual-strict
 

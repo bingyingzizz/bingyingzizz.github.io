@@ -4,9 +4,9 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.interval-to-derivative-rules](../proofs/dep.interval-to-derivative-rules.en.md) · definition (draft)
+- [dep.interval-to-derivative-rules](../proofs/dep.interval-to-derivative-rules.en.md) · definition (reviewed)
 
-- [dep.derivative-to-derivative-rules](../proofs/dep.derivative-to-derivative-rules.en.md) · definition (draft)
+- [dep.derivative-to-derivative-rules](../proofs/dep.derivative-to-derivative-rules.en.md) · definition (reviewed)
 
 - [imp.derivative-rules](../proofs/imp.derivative-rules.en.md) · implication (draft)
 

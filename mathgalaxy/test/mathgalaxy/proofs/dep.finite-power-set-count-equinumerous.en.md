@@ -1,4 +1,4 @@
-# dep.finite-power-set-count-equinumerous · definition · draft translation
+# dep.finite-power-set-count-equinumerous · definition · reviewed translation
 
 def.equinumerous used by cor.finite-power-set-count
 

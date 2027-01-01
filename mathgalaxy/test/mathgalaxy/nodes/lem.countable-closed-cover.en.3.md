@@ -2,7 +2,12 @@
 English entry · root `../`
 [in graph](../#n=lem.countable-closed-cover)　·　[Chinese page (authoritative)](./lem.countable-closed-cover.md)
 
-## Notes · **draft**
-If the entire space is only required to be of second category, the conclusion can fail. For example, consider the topological sum of the rational numbers and the real line. The real line is a clopen subspace; if the entire space were meager, restricting each nowhere dense set to the real line would make it meager as well, contrary to the Baire category theorem. Yet the real line together with all the singleton rational points gives a countable closed cover whose union of interiors is just the real line, which is not dense in the topological sum.
+Even under the hypotheses, the union of interiors need not cover the whole space. For example, the two closed half-lines of $\mathbb R$ cover the real line, but neither interior contains the origin. Countability also matters: the real line is covered by all its singletons, each of which has empty interior.
+
+## Incoming relations and proofs
+
+- [dep-link.meager-closedcover](../proofs/dep-link.meager-closedcover.en.md) · definition (draft)
+
+- [def-link.lem.countable-closed-cover-interior](../proofs/def-link.lem.countable-closed-cover-interior.en.md) · definition (draft)
 
 > continued in nodes/lem.countable-closed-cover.en.4.md

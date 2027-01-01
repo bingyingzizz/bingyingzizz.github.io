@@ -1,4 +1,4 @@
-# imp.algebraic-closure-unique · implication · draft translation
+# imp.algebraic-closure-unique · implication · reviewed translation
 
 lem.zorn + prop.algebraic-minimal-polynomial + lem.isomorphism-extension + def.algebraically-closed ⇒ thm.algebraic-closure-unique
 

@@ -1,4 +1,4 @@
-# dep.equinumerous-to-finite-set · definition · draft translation
+# dep.equinumerous-to-finite-set · definition · reviewed translation
 
 def.equinumerous used by def.finite-set
 

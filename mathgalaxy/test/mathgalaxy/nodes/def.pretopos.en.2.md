@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.pretopos)　·　[Chinese page (authoritative)](./def.pretopos.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Finite coproducts include the empty coproduct. For quotients of sets, see `prop.set-effective-quotient`. Compact Hausdorff spaces form a pretopos but not a topos, because not all exponential objects exist in that category.
 
 ## Incoming relations and proofs

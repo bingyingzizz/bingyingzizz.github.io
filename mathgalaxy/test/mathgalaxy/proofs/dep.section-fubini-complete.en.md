@@ -1,4 +1,4 @@
-# dep.section-fubini-complete · definition · draft translation
+# dep.section-fubini-complete · definition · reviewed translation
 
 def.section used by thm.fubini-complete
 

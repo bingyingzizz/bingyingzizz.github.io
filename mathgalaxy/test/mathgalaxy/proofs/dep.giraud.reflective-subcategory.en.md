@@ -1,4 +1,4 @@
-# dep.giraud.reflective-subcategory · definition · draft translation
+# dep.giraud.reflective-subcategory · definition · reviewed translation
 
 def.reflective-subcategory used by thm.giraud
 

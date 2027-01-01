@@ -2,8 +2,8 @@
 English entry · root `../`
 [in graph](../#n=prop.cond-stone-cech-acyclic-criterion)　·　[Chinese page (authoritative)](./prop.cond-stone-cech-acyclic-criterion.md)
 
-- [dep.cond70-def-condensed-abelian-group-category-to-prop-cond-stone-cech-acyclic-criterion](../proofs/dep.cond70-def-condensed-abelian-group-category-to-prop-cond-stone-cech-acyclic-criterion.en.md) · definition (draft)
+- [dep.cond70-def-condensed-abelian-group-category-to-prop-cond-stone-cech-acyclic-criterion](../proofs/dep.cond70-def-condensed-abelian-group-category-to-prop-cond-stone-cech-acyclic-criterion.en.md) · definition (reviewed)
 
-- [dep.cond70-def-stone-space-to-prop-cond-stone-cech-acyclic-criterion](../proofs/dep.cond70-def-stone-space-to-prop-cond-stone-cech-acyclic-criterion.en.md) · definition (draft)
+- [dep.cond70-def-stone-space-to-prop-cond-stone-cech-acyclic-criterion](../proofs/dep.cond70-def-stone-space-to-prop-cond-stone-cech-acyclic-criterion.en.md) · definition (reviewed)
 
 > continued in nodes/prop.cond-stone-cech-acyclic-criterion.en.8.md

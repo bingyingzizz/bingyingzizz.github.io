@@ -1,4 +1,4 @@
-# dep.empty-no-descent-foundation · definition · draft translation
+# dep.empty-no-descent-foundation · definition · reviewed translation
 
 def.empty used by prop.no-descent-foundation
 

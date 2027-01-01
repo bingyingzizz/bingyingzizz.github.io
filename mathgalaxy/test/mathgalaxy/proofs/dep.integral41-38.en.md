@@ -1,4 +1,4 @@
-# dep.integral41-38 · definition · draft translation
+# dep.integral41-38 · definition · reviewed translation
 
 def.extended-real used by def.integrable
 

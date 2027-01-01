@@ -3,6 +3,6 @@
 
 ## 为什么成立（入边，证明在 proofs/）（续）
 - [`def.function`](../nodes/def.function.md) 映射：用到了定义 映射　[proofs/dep.r10-quotient-group-universal-function.md](../proofs/dep.r10-quotient-group-universal-function.md)
-- [`def.coequalizer`](../nodes/def.coequalizer.md) 余等化子：用到了定义 余等化子　[proofs/dep.g10-prop-quotient-group-universal-equalizer.md](../proofs/dep.g10-prop-quotient-group-universal-equalizer.md)
+- [`def.equalizer`](../nodes/def.equalizer.md) 等化子 / 余等化子：用到了定义 等化子 / 余等化子　[proofs/dep.g10-prop-quotient-group-universal-equalizer.md](../proofs/dep.g10-prop-quotient-group-universal-equalizer.md)
 
 > 续见 [nodes/prop.quotient-group-universal.4.md](./prop.quotient-group-universal.4.md)

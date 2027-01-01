@@ -1,4 +1,4 @@
-# dep.r104-ring-unit-for-prime-element · definition · draft translation
+# dep.r104-ring-unit-for-prime-element · definition · reviewed translation
 
 def.ring-unit used by def.prime-element
 

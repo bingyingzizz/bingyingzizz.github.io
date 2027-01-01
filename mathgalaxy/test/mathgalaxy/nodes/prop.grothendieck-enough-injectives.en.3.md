@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.grothendieck-enough-injectives)　·　[Chinese page (authoritative)](./prop.grothendieck-enough-injectives.md)
 
-- [imp.grothendieck-enough-injectives](../proofs/imp.grothendieck-enough-injectives.en.md) · implication (draft)
+- [imp.grothendieck-enough-injectives](../proofs/imp.grothendieck-enough-injectives.en.md) · implication (reviewed)
 
 - [dep.61-projective-object-to-grothendieck-enough-injectives](../proofs/dep.61-projective-object-to-grothendieck-enough-injectives.en.md) · definition (draft)
 

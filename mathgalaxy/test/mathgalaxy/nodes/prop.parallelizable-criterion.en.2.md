@@ -5,8 +5,8 @@ English entry · root `../`
 1. $M$ is parallelizable if and only if there exist smooth vector fields $X_1,\ldots,X_n$ whose values at each point $p$ form a basis of $T_pM$.
 2. A parallelizable manifold is orientable.
 
-## Notes · **draft**
-For the left-invariant global frame of a Lie group, see `prop.lie-group-parallelizable`.
+## Notes · **reviewed**
+See `prop.lie-group-parallelizable` for a Lie group's left-invariant global frame.
 
 ## Incoming relations and proofs
 

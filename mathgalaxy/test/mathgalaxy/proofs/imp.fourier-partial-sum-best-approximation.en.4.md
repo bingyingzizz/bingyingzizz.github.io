@@ -4,6 +4,6 @@
 
 Hence for $|k|\le N$,
 $$\langle f-S_Nf,e_k\rangle=a_k-a_k=0.$$
-so $f-S_Nf$ is orthogonal to $S_Nf-T$. Expand the squared norm of $(f-S_Nf)+(S_Nf-T)$; the cross terms vanish, and by `prop.orthonormal-coordinates` the squared norm of $S_Nf-T$ equals the sum of squared coefficient moduli. This is the desired identity.
+Thus $f-S_Nf$ is orthogonal to $S_Nf-T$. Expand the squared norm of $(f-S_Nf)+(S_Nf-T)$; the cross terms vanish, and by `prop.orthonormal-coordinates` the squared norm of $S_Nf-T$ equals the sum of squared coefficient moduli. This is the desired identity.
 
 > continued in proofs/imp.fourier-partial-sum-best-approximation.en.5.md

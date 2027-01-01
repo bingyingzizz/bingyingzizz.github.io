@@ -1,5 +1,5 @@
-# imp.solid-tensor · implication · draft translation
+# imp.solid-tensor · implication · reviewed translation
 
-s operation agrees with ordinary solid tensor. Taking projective resolutions with the generators and extending by colimits gives the left derived ordinary solid tensor product.
+spaces. Every compact projective object can be written as a retract of a finite direct sum of such generators, so on projective generators this operation agrees with the ordinary solid tensor product. Taking projective resolutions by these generators and extending by colimits gives the left derived functor of the ordinary solid tensor product.
 
 [Chinese original](./imp.solid-tensor.md)

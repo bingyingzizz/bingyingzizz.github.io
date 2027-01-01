@@ -1,4 +1,4 @@
-# dep.lex-reflection-topos.topos · definition · draft translation
+# dep.lex-reflection-topos.topos · definition · reviewed translation
 
 def.topos used by prop.lex-reflection-topos
 

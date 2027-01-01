@@ -1,4 +1,4 @@
-# dep.ss-irr · definition · draft translation
+# dep.ss-irr · definition · reviewed translation
 
 def.irreducible-representation used by def.semisimple-representation
 

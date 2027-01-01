@@ -1,4 +1,4 @@
-# def-link.prop.rn-chain-rule-measure-space · definition · draft translation
+# def-link.prop.rn-chain-rule-measure-space · definition · reviewed translation
 
 def.sigma-finite-measure used by prop.rn-chain-rule
 

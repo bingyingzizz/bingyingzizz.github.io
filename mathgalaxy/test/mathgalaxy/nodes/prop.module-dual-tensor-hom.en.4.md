@@ -8,6 +8,6 @@ English entry · root `../`
 
 - [def-link.module-hom-module-dual-tensor-hom](../proofs/def-link.module-hom-module-dual-tensor-hom.en.md) · definition (draft)
 
-- [def-link.tensor-module-module-dual-tensor-hom](../proofs/def-link.tensor-module-module-dual-tensor-hom.en.md) · definition (draft)
+- [def-link.tensor-module-module-dual-tensor-hom](../proofs/def-link.tensor-module-module-dual-tensor-hom.en.md) · definition (reviewed)
 
 > continued in nodes/prop.module-dual-tensor-hom.en.5.md

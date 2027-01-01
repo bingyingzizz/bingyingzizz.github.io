@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.regular-epi-kernel-pair)　·　[Chinese page (authoritative)](./prop.regular-epi-kernel-pair.md)
 
-- [dep.regular-epi-kernel-pair.fibered-product](../proofs/dep.regular-epi-kernel-pair.fibered-product.en.md) · definition (draft)
+- [dep.regular-epi-kernel-pair.fibered-product](../proofs/dep.regular-epi-kernel-pair.fibered-product.en.md) · definition (reviewed)
 
 - [dep.regular-epi-kernel-pair.equalizer](../proofs/dep.regular-epi-kernel-pair.equalizer.en.md) · definition (draft)
 

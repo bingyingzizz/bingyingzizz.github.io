@@ -1,4 +1,4 @@
-# def-link.lplus-complex · definition · draft translation
+# def-link.lplus-complex · definition · reviewed translation
 
 def.integral-real used by def.integral-complex
 

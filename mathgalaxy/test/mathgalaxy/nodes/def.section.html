@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 E ⊆ X × Y 。对 x ∈ X 、 y ∈ Y 定义 Ex := {y ∈ Y : (x, y) ∈ E} E^y := {x ∈ X : (x, y) ∈ E} 分别叫 E 在 x 处的纵截口与在 y 处的横截口。 对取值于任意集合 S 的函数 f : X × Y → S ，定义 fx(y) := f… · English: Section">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.section.html">
 <link rel="alternate" type="text/markdown" href="def.section.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.section.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="def.section.en.html">
 <link rel="alternate" hreflang="zh-CN" href="def.section.html">
 <link rel="alternate" hreflang="x-default" href="def.section.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.section.html#concept","name":"截口","alternateName":"Section","description":"设 E ⊆ X × Y 。对 x ∈ X 、 y ∈ Y 定义 Ex := {y ∈ Y : (x, y) ∈ E} E^y := {x ∈ X : (x, y) ∈ E} 分别叫 E 在 x 处的纵截口与在 y 处的横截口。 对取值于任意集合 S 的函数 f : X × Y → S ，定义 fx(y) := f…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.section.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.section","keywords":"定义, 截口","abstract":"For $E \\subseteq X \\times Y$, fixing $x \\in X$ or $y \\in Y$ gives its vertical or horizontal section:\n$$E_x := \\{y \\in Y : (x, y) \\in E\\}$$\n$$E^y := \\{x \\in X : (x, y) \\in E\\}$$\nFor a function on the product, fixing either coordinate gives a function of the other coordinate. A section of a set is the collection of possible remaining coordinates after one coordinate is fixed. For example, a section of a planar annulus along a diameter consists of two separated intervals. For arbitrary subsets no regularity of sections is automatic: every vertical section of $X\\times B$ over a nonempty space $X$ is $B$."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"实变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure"},{"@type":"ListItem","position":3,"name":"乘积测度与 Fubini","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.product.html"},{"@type":"ListItem","position":4,"name":"截口","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.section.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#1C86B0">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.section.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure">实变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.product.html">乘积测度与 Fubini</a><span class="sep">›</span><span aria-current="page">截口</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.section.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>截口</h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=def.section">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="def.section.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">截口（Section）<span class="mx">$E_{x}$</span> 与 <span class="mx">$E^{y}$</span></p>
     <ul class="facts"><li>定义</li><li>依赖深度 layer 4</li><li>实变函数</li><li>数学分析</li><li>乘积测度与 Fubini</li></ul>
@@ -58,7 +66,7 @@
     <p>设 <a class="pn-xlink" data-xlink="def.cartesian-product" href="def.cartesian-product.html" title="笛卡尔积"><span class="mx">$E \subseteq X \times Y$</span></a>。对 <span class="mx">$x \in X$</span>、<span class="mx">$y \in Y$</span> 定义</p><div class="mx mx-d">$$E_x := \{y \in Y : (x, y) \in E\}$$</div><div class="mx mx-d">$$E^y := \{x \in X : (x, y) \in E\}$$</div><p>分别叫 <span class="mx">$E$</span> 在 <span class="mx">$x$</span> 处的<strong>纵截口</strong>与在 <span class="mx">$y$</span> 处的<strong>横截口</strong>。</p><p>对取值于任意集合 <span class="mx">$S$</span> 的函数 <span class="mx">$f : X \times Y \to S$</span>，定义</p><div class="mx mx-d">$$f_x(y) := f^y(x) := f(x, y)$$</div>
   </section>
 
-  <section class="sec"><h2>相关性质与结果</h2><a href="prop.section-measurable.html">截口可测</a></section>
+<figure data-mg-figure="F-139" data-v5-figure="def.section" style="margin:1em auto;max-width:440px;overflow-wrap:anywhere"><img loading="lazy" decoding="async" width="400" height="265" style="display:block;background:#f8fbfd;border-radius:10px;width:100%;height:auto" src="../../assets/mg-original-def-section.svg" alt="圆盘 E 中固定横坐标得到竖弦，固定纵坐标得到横弦，分别读取两条弦的纵坐标和横坐标。"><figcaption style="margin-top:.55em;line-height:1.6;font-size:.94em"><span lang="zh-CN">固定 x，竖直线段上的纵坐标组成 Eₓ。固定 y，水平线段上的横坐标组成 Eʸ。两个截口分别属于 Y 和 X 的幂集。</span><small style="display:block;margin-top:.5em">MathGalaxy · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></small></figcaption></figure>  <section class="sec"><h2>相关性质与结果</h2><a href="prop.section-measurable.html">截口可测</a></section>
 <section class="sec notes"><h2>说明</h2><p>截口是固定一个坐标后其余坐标的取值集合。平面圆环沿一条直径的截口由两个分离的区间组成。对任意<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，截口甚至可以是任意给定的集合 <span class="mx">$B$</span>，例如非空空间 <span class="mx">$X$</span> 上的 <a class="pn-xlink" data-xlink="def.cartesian-product" href="def.cartesian-product.html" title="笛卡尔积"><span class="mx">$X\times B$</span></a> 的每个纵截口就是 <span class="mx">$B$</span>。</p></section>
 
   <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (abstract draft · statement draft · notes reviewed) · the Chinese text is authoritative.</p><h3>Abstract <span class="abs-state">draft</span></h3><p>For <a class="pn-xlink" data-xlink="def.cartesian-product" href="def.cartesian-product.en.html" title="Cartesian product of sets"><span class="mx">$E \subseteq X \times Y$</span></a>, fixing <span class="mx">$x \in X$</span> or <span class="mx">$y \in Y$</span> gives its vertical or horizontal section:</p><div class="mx mx-d">$$E_x := \{y \in Y : (x, y) \in E\}$$</div><div class="mx mx-d">$$E^y := \{x \in X : (x, y) \in E\}$$</div><p>For a function on the product, fixing either coordinate gives a function of the other coordinate. A section of a set is the collection of possible remaining coordinates after one coordinate is fixed. For example, a section of a planar annulus along a diameter consists of two separated intervals. For arbitrary subsets no regularity of sections is automatic: every vertical section of <a class="pn-xlink" data-xlink="def.cartesian-product" href="def.cartesian-product.en.html" title="Cartesian product of sets"><span class="mx">$X\times B$</span></a> over a nonempty space <span class="mx">$X$</span> is <span class="mx">$B$</span>.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <a class="pn-xlink" data-xlink="def.cartesian-product" href="def.cartesian-product.en.html" title="Cartesian product of sets"><span class="mx">$E \subseteq X \times Y$</span></a>. For <span class="mx">$x \in X$</span> and <span class="mx">$y \in Y$</span>, define</p><div class="mx mx-d">$$E_x := \{y \in Y : (x, y) \in E\}$$</div><div class="mx mx-d">$$E^y := \{x \in X : (x, y) \in E\}$$</div><p>These are called, respectively, the <strong>vertical section</strong> of <span class="mx">$E$</span> at <span class="mx">$x$</span> and the <strong>horizontal section</strong> at <span class="mx">$y$</span>.</p><p>For a function <span class="mx">$f : X \times Y \to S$</span> taking values in an arbitrary set <span class="mx">$S$</span>, define</p><div class="mx mx-d">$$f_x(y) := f^y(x) := f(x, y)$$</div><h3>Notes <span class="abs-state">reviewed</span></h3><p>A section is the set of possible remaining coordinates once one coordinate is fixed. The section of a planar annulus along a diameter consists of two disjoint intervals. For arbitrary subsets, a section can even be any prescribed set <span class="mx">$B$</span>. For example, given a nonempty space <span class="mx">$X$</span>, every vertical section of <a class="pn-xlink" data-xlink="def.cartesian-product" href="def.cartesian-product.en.html" title="Cartesian product of sets"><span class="mx">$X\times B$</span></a> is <span class="mx">$B$</span>.</p></section>
@@ -141,14 +149,14 @@
       <a href="../browse/analysis.product.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="def.section.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="def.section.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>def.section</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

@@ -1,4 +1,4 @@
-# dep.measure-to-convergence-in-measure · definition · draft translation
+# dep.measure-to-convergence-in-measure · definition · reviewed translation
 
 def.measure used by def.convergence-in-measure
 

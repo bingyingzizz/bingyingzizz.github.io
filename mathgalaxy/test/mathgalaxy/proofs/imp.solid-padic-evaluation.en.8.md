@@ -1,5 +1,5 @@
 # imp.solid-padic-evaluation · implication · draft translation
 
-short exact in solid abelian groups.
+s are therefore short exact sequences of solid abelian groups.
 
 [Chinese original](./imp.solid-padic-evaluation.md)

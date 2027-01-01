@@ -1,4 +1,4 @@
-# dep.interval-to-taylor-integral-remainder · definition · draft translation
+# dep.interval-to-taylor-integral-remainder · definition · reviewed translation
 
 def.interval used by thm.taylor-integral-remainder
 

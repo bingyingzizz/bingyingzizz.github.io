@@ -12,6 +12,6 @@ If $F_{1} \dashv G$ and $F_{2} \dashv G$, then $F_{1} \cong F_{2}$ (dually: the 
 
 ## Incoming relations and proofs
 
-- [dep.left-adjoint-unique.natural](../proofs/dep.left-adjoint-unique.natural.en.md) · definition (draft)
+- [dep.left-adjoint-unique.natural](../proofs/dep.left-adjoint-unique.natural.en.md) · definition (reviewed)
 
 > continued in nodes/prop.left-adjoint-unique.en.2.md

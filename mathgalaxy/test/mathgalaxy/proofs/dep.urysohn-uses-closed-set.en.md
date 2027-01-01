@@ -1,4 +1,4 @@
-# dep.urysohn-uses-closed-set · definition · draft translation
+# dep.urysohn-uses-closed-set · definition · reviewed translation
 
 def.closed-set used by lem.urysohn
 

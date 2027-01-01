@@ -1,4 +1,4 @@
-# def-link.union-inter-to-family-intersection · definition · draft translation
+# def-link.union-inter-to-family-intersection · definition · reviewed translation
 
 def.union-inter used by prop.family-intersection
 

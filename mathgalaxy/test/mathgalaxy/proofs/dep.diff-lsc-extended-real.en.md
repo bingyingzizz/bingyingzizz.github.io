@@ -1,4 +1,4 @@
-# dep.diff-lsc-extended-real · definition · draft translation
+# dep.diff-lsc-extended-real · definition · reviewed translation
 
 def.extended-real used by def.lower-semicontinuous
 

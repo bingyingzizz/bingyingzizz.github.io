@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=def.section-functor)　·　[Chinese page (authoritative)](./def.section-functor.md)
 
-- [dep.grothendieck-topology-to-section-functor](../proofs/dep.grothendieck-topology-to-section-functor.en.md) · definition (draft)
+- [dep.grothendieck-topology-to-section-functor](../proofs/dep.grothendieck-topology-to-section-functor.en.md) · definition (reviewed)
 
-- [dep.final-initial-to-section-functor](../proofs/dep.final-initial-to-section-functor.en.md) · definition (draft)
+- [dep.final-initial-to-section-functor](../proofs/dep.final-initial-to-section-functor.en.md) · definition (reviewed)
 
 - [dep.cat-sets-def-section-functor](../proofs/dep.cat-sets-def-section-functor.en.md) · definition (reviewed)
 

@@ -1,4 +1,4 @@
-# dep.splitting-field-for-cyclotomic-field · definition · draft translation
+# dep.splitting-field-for-cyclotomic-field · definition · reviewed translation
 
 def.splitting-field used by def.cyclotomic-field
 

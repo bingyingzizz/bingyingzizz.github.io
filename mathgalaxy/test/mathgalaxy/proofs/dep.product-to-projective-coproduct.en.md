@@ -1,4 +1,4 @@
-# dep.product-to-projective-coproduct · definition · draft translation
+# dep.product-to-projective-coproduct · definition · reviewed translation
 
 def.product used by prop.projective-coproduct
 

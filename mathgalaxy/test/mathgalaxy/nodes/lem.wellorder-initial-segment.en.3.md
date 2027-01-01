@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=lem.wellorder-initial-segment)　·　[Chinese page (authoritative)](./lem.wellorder-initial-segment.md)
 
-- [def-link.wellorder-to-wellorder-initial-segment](../proofs/def-link.wellorder-to-wellorder-initial-segment.en.md) · definition (draft)
+- [def-link.wellorder-to-wellorder-initial-segment](../proofs/def-link.wellorder-to-wellorder-initial-segment.en.md) · definition (reviewed)
 
 - [def-link.order-iso-to-wellorder-initial-segment](../proofs/def-link.order-iso-to-wellorder-initial-segment.en.md) · definition (draft)
 

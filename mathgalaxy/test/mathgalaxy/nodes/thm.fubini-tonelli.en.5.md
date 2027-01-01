@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=thm.fubini-tonelli)　·　[Chinese page (authoritative)](./thm.fubini-tonelli.md)
 
-- [dep.measurable-function-fubini-tonelli](../proofs/dep.measurable-function-fubini-tonelli.en.md) · definition (draft)
+- [dep.measurable-function-fubini-tonelli](../proofs/dep.measurable-function-fubini-tonelli.en.md) · definition (reviewed)
 
-- [dep.null-set-fubini-tonelli](../proofs/dep.null-set-fubini-tonelli.en.md) · definition (draft)
+- [dep.null-set-fubini-tonelli](../proofs/dep.null-set-fubini-tonelli.en.md) · definition (reviewed)
 
 ## Elsewhere
 Wikipedia: https://en.wikipedia.org/wiki/Fubini%27s_theorem · Mathlib: https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Integral/Prod.html

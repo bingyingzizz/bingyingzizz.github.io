@@ -1,4 +1,4 @@
-# dep.power-series-taylor-series-remainder · definition · draft translation
+# dep.power-series-taylor-series-remainder · definition · reviewed translation
 
 def.power-series used by def.taylor-series-remainder
 

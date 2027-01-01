@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.scalar-extension-coproduct)　·　[Chinese page (authoritative)](./prop.scalar-extension-coproduct.md)
 
-- [dep.scalar-extension-coproduct-tensor-module](../proofs/dep.scalar-extension-coproduct-tensor-module.en.md) · definition (draft)
+- [dep.scalar-extension-coproduct-tensor-module](../proofs/dep.scalar-extension-coproduct-tensor-module.en.md) · definition (reviewed)
 
 - [dep.scalar-extension-coproduct-fibered-product](../proofs/dep.scalar-extension-coproduct-fibered-product.en.md) · definition (draft)
 

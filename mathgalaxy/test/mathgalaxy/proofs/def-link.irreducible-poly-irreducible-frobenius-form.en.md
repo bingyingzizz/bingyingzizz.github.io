@@ -1,4 +1,4 @@
-# def-link.irreducible-poly-irreducible-frobenius-form · definition · draft translation
+# def-link.irreducible-poly-irreducible-frobenius-form · definition · reviewed translation
 
 def.irreducible-poly used by thm.irreducible-frobenius-form
 

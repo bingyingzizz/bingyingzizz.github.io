@@ -1,5 +1,5 @@
-# imp.pontryagin-finite-dim-banach · implication · draft translation
+# imp.pontryagin-finite-dim-banach · implication · reviewed translation
 
-For each $x$, choose a sufficiently large positive integer $n$ and define $\ell(x)=n a(x/n)$. To compare two allowed integers $n,m$, repeatedly add $x/(nm)$ along the line segment in the ball, respectively $m$ times or $n$ times, to obtain the same value $nm a(x/(nm))$. For $x,y,x+y$, choose a common $n$, showing that $\ell$ is additive. On $B$ it equals $a$, so it is continuous and therefore real-linear by rational homogeneity and continuity. Clearly $\chi(x)=e^{2\pi i\ell(x)}$. The difference of two lifts is linear with integer values, hence zero.
+Let $\chi$ be a continuous character. By `prop.circle-group-quotient`, the arc of the unit circle with positive real part is homeomorphic, via the exponential parametrization, to the open interval $(-1/4,1/4)$. By continuity, on some open ball $B$ around the origin one can write $\chi(x)=e^{2\pi i a(x)}$, with $a$ continuous and $|a(x)|<1/4$. If $x,y,x+y\in B$, then $a(x+y)-a(x)-a(y)$ is an integer of absolute value less than one, hence zero.
 
 > continued in proofs/imp.pontryagin-finite-dim-banach.en.3.md

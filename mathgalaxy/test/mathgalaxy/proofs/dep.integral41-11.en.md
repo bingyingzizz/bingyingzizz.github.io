@@ -1,4 +1,4 @@
-# dep.integral41-11 · definition · draft translation
+# dep.integral41-11 · definition · reviewed translation
 
 def.measure used by prop.finite-integral-consequences
 

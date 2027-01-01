@@ -1,4 +1,4 @@
-# dep.wellorder-to-ordinal-trichotomy · definition · draft translation
+# dep.wellorder-to-ordinal-trichotomy · definition · reviewed translation
 
 def.wellorder used by thm.ordinal-trichotomy
 

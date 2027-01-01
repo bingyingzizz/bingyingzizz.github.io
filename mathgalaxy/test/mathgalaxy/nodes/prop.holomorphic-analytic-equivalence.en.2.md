@@ -2,13 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.holomorphic-analytic-equivalence)　·　[Chinese page (authoritative)](./prop.holomorphic-analytic-equivalence.md)
 
-## Notes · **draft**
-The hypothesis requires complex differentiability at every point of the open set, not merely at one point. See `thm.taylor-complex` for the explicit Taylor coefficients and uniform convergence on compact subsets of the disk.
+## Notes · **reviewed**
+The condition requires complex differentiability at every point of the open set, not just at a single point. The explicit Taylor coefficients and uniform convergence on compact subsets inside the disk are given in `thm.taylor-complex`.
 
 ## Incoming relations and proofs
 
 - [imp.q22-holomorphic-analytic](../proofs/imp.q22-holomorphic-analytic.en.md) · implication (draft)
-
-- [dep.q22q23-analytic-eq-holomorphic](../proofs/dep.q22q23-analytic-eq-holomorphic.en.md) · definition (draft)
 
 > continued in nodes/prop.holomorphic-analytic-equivalence.en.3.md

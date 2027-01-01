@@ -1,4 +1,4 @@
-# dep.72-right-derived-functor-to-rhom-compact-circle · definition · draft translation
+# dep.72-right-derived-functor-to-rhom-compact-circle · definition · reviewed translation
 
 def.right-derived-functor used by prop.rhom-compact-circle
 

@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.regular-countability-normal-uses-second-countable](../proofs/dep.regular-countability-normal-uses-second-countable.en.md) · definition (draft)
 
-- [dep.regular-countability-normal-uses-perfectly-normal-space](../proofs/dep.regular-countability-normal-uses-perfectly-normal-space.en.md) · definition (draft)
+- [dep.regular-countability-normal-uses-perfectly-normal-space](../proofs/dep.regular-countability-normal-uses-perfectly-normal-space.en.md) · definition (reviewed)
 
 - [dep.regular-countability-normal-uses-regular-space](../proofs/dep.regular-countability-normal-uses-regular-space.en.md) · definition (draft)
 

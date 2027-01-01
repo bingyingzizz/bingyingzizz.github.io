@@ -1,4 +1,4 @@
-# def-link.thm.caratheodory-uniqueness-measure-space · definition · draft translation
+# def-link.thm.caratheodory-uniqueness-measure-space · definition · reviewed translation
 
 def.sigma-finite-measure used by thm.caratheodory-uniqueness
 

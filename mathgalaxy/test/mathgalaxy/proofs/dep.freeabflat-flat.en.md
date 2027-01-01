@@ -1,4 +1,4 @@
-# dep.freeabflat-flat · definition · draft translation
+# dep.freeabflat-flat · definition · reviewed translation
 
 def.flat-abelian-sheaf used by prop.free-abelian-sheaf-flat
 

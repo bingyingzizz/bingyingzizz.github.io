@@ -1,7 +1,6 @@
-# imp.combinatorial-classification-surfaces · implication · draft translation
+# imp.combinatorial-classification-surfaces · implication · reviewed translation
 
-**4. Extract commutator blocks.** Write $W$ for the processed prefix and read the remaining word linearly. First remove adjacent inverse pairs inside the remaining word, terminating with the sphere case only when the entire word consists of that one pair. If the remaining word is still nonempty, choose a pair whose two occurrences have the shortest distance between them. At least one letter lies between them, and its other occurrence is not between them, by minimality. The two pairs must alternate. Name them in order of their first occurrences and choose arrows to obtain
-
+**4. Extracting commutator blocks.** Denote the processed prefix by $W$ and read the remaining word in linear order. First cancel consecutive inverse pairs inside the remaining word; only when the whole word consists of just this one pair does one stop with the sphere case. If the remaining word is still nonempty, choose a pair whose two occurrences are at the shortest distance. Between them there is at least one letter whose other occurrence is not between them, for otherwise minimality would be contradicted. The two pairs must therefore interlace; naming them by the order of their first occurrences and choosing arrows gives
 $$W P a Q b R\bar a S\bar b T.$$
 
 > continued in proofs/imp.combinatorial-classification-surfaces.en.13.md

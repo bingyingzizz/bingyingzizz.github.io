@@ -1,4 +1,4 @@
-# dep.finite-set-to-infinite-cardinal-square · definition · draft translation
+# dep.finite-set-to-infinite-cardinal-square · definition · reviewed translation
 
 def.finite-set used by lem.infinite-cardinal-square
 

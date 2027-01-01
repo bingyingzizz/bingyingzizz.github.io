@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.cocycle-2)　·　[Chinese page (authoritative)](./def.cocycle-2.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 These formulas are the expansions of $\delta c=0$ and $c=\delta u$ in the standard cochain complex. For the quotient giving second cohomology and normalized representatives see `prop.cocycle-2-quotient`. With coefficients an abelian group with a group action, the cocycle identity corresponds to associativity of twisted multiplication, and coboundaries correspond to a change of set-theoretic section; see `thm.h2-group-extensions`.
 
 ## Incoming relations and proofs

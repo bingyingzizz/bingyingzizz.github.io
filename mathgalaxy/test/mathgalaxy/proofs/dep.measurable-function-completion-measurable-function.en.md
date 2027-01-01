@@ -1,4 +1,4 @@
-# dep.measurable-function-completion-measurable-function · definition · draft translation
+# dep.measurable-function-completion-measurable-function · definition · reviewed translation
 
 def.measurable-function used by prop.completion-measurable-function
 

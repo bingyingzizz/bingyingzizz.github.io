@@ -1,4 +1,4 @@
-# dep.cg28-hausdorff-to-weak-hausdorff-basic · definition · draft translation
+# dep.cg28-hausdorff-to-weak-hausdorff-basic · definition · reviewed translation
 
 def.hausdorff used by prop.weak-hausdorff-basic
 

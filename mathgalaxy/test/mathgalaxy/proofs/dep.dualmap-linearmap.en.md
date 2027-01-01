@@ -2,6 +2,6 @@
 
 def.linear-map used by def.dual-map
 
-By precomposition, the linear map $T$ sends each functional $\varphi$ to $\varphi\circ T$.
+The linear map $T$ induces the dual map by precomposition, sending each functional $\varphi$ to $\varphi\circ T$.
 
 [Chinese original](./dep.dualmap-linearmap.md)

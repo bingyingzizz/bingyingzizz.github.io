@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="若欧氏三维空间中的光滑正则曲面在每一点附近都与欧氏平面的开集等距，就称它为可展曲面。 圆柱面可沿一条母线剪开后摊平。若不剪开，绕圆柱一周会回到同一点。局部可展并不保证整个曲面可以等距嵌入平面。考察锥面或空间曲线的切线面时，还要先限制到正则参数片。do Carmo 在直纹面上用行列式条件定义可展性，本条采用局部等距… · English: developable surface">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.developable-surface.html">
 <link rel="alternate" type="text/markdown" href="def.developable-surface.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.developable-surface.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="def.developable-surface.en.html">
 <link rel="alternate" hreflang="zh-CN" href="def.developable-surface.html">
 <link rel="alternate" hreflang="x-default" href="def.developable-surface.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.developable-surface.html#concept","name":"可展曲面","alternateName":"developable surface","description":"若欧氏三维空间中的光滑正则曲面在每一点附近都与欧氏平面的开集等距，就称它为可展曲面。 圆柱面可沿一条母线剪开后摊平。若不剪开，绕圆柱一周会回到同一点。局部可展并不保证整个曲面可以等距嵌入平面。考察锥面或空间曲线的切线面时，还要先限制到正则参数片。do Carmo 在直纹面上用行列式条件定义可展性，本条采用局部等距…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.developable-surface.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.developable-surface","keywords":"定义, 微分几何, 可展曲面, 高斯曲率, 直纹面"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"曲面论","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.surface.html"},{"@type":"ListItem","position":4,"name":"可展曲面","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.developable-surface.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#C2703F">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.developable-surface.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.surface.html">曲面论</a><span class="sep">›</span><span aria-current="page">可展曲面</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.developable-surface.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>可展曲面<span class="en" lang="en">developable surface</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=def.developable-surface">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="def.developable-surface.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">可展曲面与平面的局部等距</p>
     <ul class="facts"><li>定义</li><li>依赖深度 layer 30</li><li>微分几何</li><li>曲面论</li></ul>
@@ -61,7 +69,7 @@
   <section class="sec"><h2>相关性质与结果</h2><a href="prop.developable-flat.html">可展曲面的零曲率判据</a> · <a href="thm.developable-iff-flat.html">直纹曲面的可展判据</a></section>
 <section class="sec notes"><h2>说明</h2><p>圆柱面可沿一条<a class="pn-xlink" data-xlink="def.ruled-surface" href="def.ruled-surface.html" title="直纹面">母线</a>剪开后摊平。若不剪开，绕圆柱一周会回到同一点。局部可展并不保证整个曲面可以<a class="pn-xlink" data-xlink="def.isometry-surface" href="def.isometry-surface.html" title="等距">等距</a>嵌入平面。考察锥面或空间曲线的切线面时，还要先限制到正则参数片。do Carmo 在<a class="pn-xlink" data-xlink="def.ruled-surface" href="def.ruled-surface.html" title="直纹面">直纹面</a>上用<a class="pn-xlink" data-xlink="def.determinant" href="def.determinant.html" title="行列式">行列式</a>条件定义可展性，本条采用<a class="pn-xlink" data-xlink="def.isometry-surface" href="def.isometry-surface.html" title="等距">局部等距</a>的定义。零曲率判据见 <a class="pn-xlink" data-xlink="prop.developable-flat" href="prop.developable-flat.html" title="可展曲面的零曲率判据">可展曲面的零曲率判据</a>，直纹曲面的母线判据见 <a class="pn-xlink" data-xlink="thm.developable-iff-flat" href="thm.developable-iff-flat.html" title="直纹曲面的可展判据">直纹曲面的可展判据</a>。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>A smooth <a class="pn-xlink" data-xlink="def.regular-surface" href="def.regular-surface.en.html" title="Regular Surface">regular surface</a> in three-dimensional Euclidean space is called a <strong>developable surface</strong> if near every point it is isometric to an <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">open</a> <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subset</a> of the Euclidean plane.</p><h3>Notes <span class="abs-state">draft</span></h3><p>A cylinder can be cut along a ruling and unfolded. Without cutting it, going around the cylinder returns to the same point. Local developability does not guarantee that the entire surface admits an isometric embedding into the plane. For a cone or the tangent surface of a space curve, one must first restrict to a regular parameter patch. Do Carmo defines developability for ruled surfaces by a <a class="pn-xlink" data-xlink="def.determinant" href="def.determinant.en.html" title="determinant">determinant</a> condition; this entry uses the definition by local <a class="pn-xlink" data-xlink="def.isometry-surface" href="def.isometry-surface.en.html" title="Isometry">isometry</a>. For the zero-curvature criterion see <a class="pn-xlink" data-xlink="prop.developable-flat" href="prop.developable-flat.en.html" title="Zero curvature criterion for developable surfaces">Zero curvature criterion for developable surfaces</a>, and for the ruling criterion for ruled surfaces see <a class="pn-xlink" data-xlink="thm.developable-iff-flat" href="thm.developable-iff-flat.en.html" title="criterion for developable surfaces">criterion for developable surfaces</a>.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>A smooth <a class="pn-xlink" data-xlink="def.regular-surface" href="def.regular-surface.en.html" title="Regular Surface">regular surface</a> in three-dimensional Euclidean space is called a <strong>developable surface</strong> if near every point it is <a class="pn-xlink" data-xlink="def.isometry-surface" href="def.isometry-surface.en.html" title="Isometry">isometric</a> to an <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">open</a> <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subset</a> of the Euclidean plane.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>A cylinder can be cut along <a class="pn-xlink" data-xlink="def.ruled-surface" href="def.ruled-surface.en.html" title="ruled surface">a ruling</a> and unfolded. Without cutting it, going around the cylinder returns to the same point. Local developability does not guarantee that the entire surface admits an <a class="pn-xlink" data-xlink="def.isometry-surface" href="def.isometry-surface.en.html" title="Isometry">isometric embedding</a> into the plane. For a cone or the tangent surface of a space curve, one must first restrict to a regular parameter patch. Do Carmo defines developability for <a class="pn-xlink" data-xlink="def.ruled-surface" href="def.ruled-surface.en.html" title="ruled surface">ruled surfaces</a> by a <a class="pn-xlink" data-xlink="def.determinant" href="def.determinant.en.html" title="determinant">determinant</a> condition; this entry uses the definition by local <a class="pn-xlink" data-xlink="def.isometry-surface" href="def.isometry-surface.en.html" title="Isometry">isometry</a>. For the zero-curvature criterion see <a class="pn-xlink" data-xlink="prop.developable-flat" href="prop.developable-flat.en.html" title="Zero curvature criterion for developable surfaces">Zero curvature criterion for developable surfaces</a>, and for the ruling criterion for ruled surfaces see <a class="pn-xlink" data-xlink="thm.developable-iff-flat" href="thm.developable-iff-flat.en.html" title="criterion for developable surfaces">criterion for developable surfaces</a>.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">定义引用 <span class="n">2</span></h3>
 <ul class="edges"><li class="edge" data-kind="definition" id="e-dep.developable-surface-for-developable-flat">
@@ -103,14 +111,14 @@
       <a href="../browse/diffgeom.surface.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="def.developable-surface.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="def.developable-surface.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>def.developable-surface</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

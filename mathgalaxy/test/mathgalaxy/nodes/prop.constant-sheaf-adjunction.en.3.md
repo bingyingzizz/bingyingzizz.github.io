@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.constant-sheaf-adjunction)　·　[Chinese page (authoritative)](./prop.constant-sheaf-adjunction.md)
 
-- [dep.s59-constant-sheaf-constant-sheaf-adjunction](../proofs/dep.s59-constant-sheaf-constant-sheaf-adjunction.en.md) · definition (draft)
+- [dep.s59-constant-sheaf-constant-sheaf-adjunction](../proofs/dep.s59-constant-sheaf-constant-sheaf-adjunction.en.md) · definition (reviewed)
 
 - [imp.constant-sheaf-adjunction](../proofs/imp.constant-sheaf-adjunction.en.md) · implication (reviewed)
 

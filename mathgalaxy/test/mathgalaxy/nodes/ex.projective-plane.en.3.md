@@ -10,7 +10,7 @@ There is no topological embedding of the real projective plane into Euclidean th
 
 - [dep.quotient-rp2](../proofs/dep.quotient-rp2.en.md) · definition (draft)
 
-- [dep.q29-rpn-rp2](../proofs/dep.q29-rpn-rp2.en.md) · definition (draft)
+- [dep.q29-rpn-rp2](../proofs/dep.q29-rpn-rp2.en.md) · definition (reviewed)
 
 
 Cite: `ex.projective-plane` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

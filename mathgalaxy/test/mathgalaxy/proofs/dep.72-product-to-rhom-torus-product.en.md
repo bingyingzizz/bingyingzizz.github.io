@@ -1,4 +1,4 @@
-# dep.72-product-to-rhom-torus-product · definition · draft translation
+# dep.72-product-to-rhom-torus-product · definition · reviewed translation
 
 def.product used by lem.rhom-torus-product
 

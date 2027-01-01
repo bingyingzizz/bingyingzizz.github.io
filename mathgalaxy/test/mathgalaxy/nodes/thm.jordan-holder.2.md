@@ -1,7 +1,7 @@
 # Jordan–Hölder 定理　`thm.jordan-holder`　·　续页（第 2 页）
 [在星图里打开](../#n=thm.jordan-holder)　·　第 1 页 [nodes/thm.jordan-holder.md](./thm.jordan-holder.md)
 
-## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative（续）
+## English abstract · reviewed by dot-internal-astra/en_d_author-historical-independent-V9-B1 (2026-12-30) · Chinese is authoritative（续）
 Suppose a group $G$ has two finite composition series
 
 $$

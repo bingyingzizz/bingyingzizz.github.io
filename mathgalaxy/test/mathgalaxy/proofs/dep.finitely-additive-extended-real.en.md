@@ -1,4 +1,4 @@
-# dep.finitely-additive-extended-real · definition · draft translation
+# dep.finitely-additive-extended-real · definition · reviewed translation
 
 def.extended-real used by def.finitely-additive
 

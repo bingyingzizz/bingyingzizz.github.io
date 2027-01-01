@@ -1,4 +1,4 @@
-# dep.cg28-topology-base-to-compact-open-topology · definition · draft translation
+# dep.cg28-topology-base-to-compact-open-topology · definition · reviewed translation
 
 def.topology-base used by def.compact-open-topology
 

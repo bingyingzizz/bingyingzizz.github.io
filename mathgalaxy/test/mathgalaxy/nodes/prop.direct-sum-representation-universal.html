@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 (Vi)i∈ I 与 U 均为同一代数的表示，或均为同一群的表示。记 ιi:Vi→⨁j Vj 为分量嵌入。给定一族交织映射 fi:Vi→ U ，存在唯一的交织映射 f:⨁i Vi→ U 使 fιi=fi 。因此直和连同分量嵌入是表示范畴中的余积。 · English: Direct sums are coproducts in the category of representations">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.direct-sum-representation-universal.html">
 <link rel="alternate" type="text/markdown" href="prop.direct-sum-representation-universal.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.direct-sum-representation-universal.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="prop.direct-sum-representation-universal.en.html">
 <link rel="alternate" hreflang="zh-CN" href="prop.direct-sum-representation-universal.html">
 <link rel="alternate" hreflang="x-default" href="prop.direct-sum-representation-universal.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.direct-sum-representation-universal.html#concept","name":"直和表示的泛性质","alternateName":"Direct sums are coproducts in the category of representations","description":"设 (Vi)i∈ I 与 U 均为同一代数的表示，或均为同一群的表示。记 ιi:Vi→⨁j Vj 为分量嵌入。给定一族交织映射 fi:Vi→ U ，存在唯一的交织映射 f:⨁i Vi→ U 使 fιi=fi 。因此直和连同分量嵌入是表示范畴中的余积。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.direct-sum-representation-universal.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"表示论, 直和, 余积"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"群与代数表示","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.representation.html"},{"@type":"ListItem","position":4,"name":"直和表示的泛性质","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.direct-sum-representation-universal.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#E08A3C">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.direct-sum-representation-universal.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.representation.html">群与代数表示</a><span class="sep">›</span><span aria-current="page">直和表示的泛性质</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.direct-sum-representation-universal.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>直和表示的泛性质<span class="en" lang="en">Direct sums are coproducts in the category of representations</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=prop.direct-sum-representation-universal">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="prop.direct-sum-representation-universal.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">直和是表示范畴中的余积</p>
     <ul class="facts"><li>命题</li><li>依赖深度 layer 14</li><li>抽象代数</li><li>群与代数表示</li></ul>
@@ -61,7 +69,7 @@
   <section class="sec"><h2>所属主题</h2><a href="def.direct-sum-representation.html">表示的直和</a></section>
 
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Suppose <span class="mx">$(V_i)_{i\in I}$</span> and <span class="mx">$U$</span> are all representations of the same algebra, or all representations of the same group. Write <span class="mx" data-mg-linked-tex="\iota_i:V_i\to\href{def.direct-sum-representation.en.html}{\bigoplus_j V_j}" data-mg-part-links="[{&quot;href&quot;:&quot;def.direct-sum-representation.en.html&quot;,&quot;target&quot;:&quot;def.direct-sum-representation&quot;}]">$\iota_i:V_i\to\bigoplus_j V_j$</span> for the <a class="pn-xlink" data-xlink="def.direct-sum-representation" href="def.direct-sum-representation.en.html" title="Direct sum rep">component inclusions</a>. Given a family of <a class="pn-xlink" data-xlink="def.representation-morphism" href="def.representation-morphism.en.html" title="Intertwiner">intertwining maps</a> <span class="mx">$f_i:V_i\to U$</span>, there is a unique <a class="pn-xlink" data-xlink="def.representation-morphism" href="def.representation-morphism.en.html" title="Intertwiner">intertwining map</a> <span class="mx" data-mg-linked-tex="f:\href{def.direct-sum-representation.en.html}{\bigoplus_i V_i}\to U" data-mg-part-links="[{&quot;href&quot;:&quot;def.direct-sum-representation.en.html&quot;,&quot;target&quot;:&quot;def.direct-sum-representation&quot;}]">$f:\bigoplus_i V_i\to U$</span> satisfying <span class="mx">$f\iota_i=f_i$</span>. Thus the <a class="pn-xlink" data-xlink="def.direct-sum-representation" href="def.direct-sum-representation.en.html" title="Direct sum rep">direct sum</a> together with its component inclusions is the <a class="pn-xlink" data-xlink="def.product" href="def.product.en.html" title="product and coproduct">coproduct</a> in the <a class="pn-xlink" data-xlink="def.representation-morphism" href="def.representation-morphism.en.html" title="Intertwiner">category of representations</a>.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Suppose <span class="mx">$(V_i)_{i\in I}$</span> and <span class="mx">$U$</span> are all representations of the same algebra, or all representations of the same group. Write <span class="mx" data-mg-linked-tex="\iota_i:V_i\to\href{def.direct-sum-representation.en.html}{\bigoplus_j V_j}" data-mg-part-links="[{&quot;href&quot;:&quot;def.direct-sum-representation.en.html&quot;,&quot;target&quot;:&quot;def.direct-sum-representation&quot;}]">$\iota_i:V_i\to\bigoplus_j V_j$</span> for the <a class="pn-xlink" data-xlink="def.direct-sum-representation" href="def.direct-sum-representation.en.html" title="Direct sum rep">component inclusions</a>. Given a family of <a class="pn-xlink" data-xlink="def.representation-morphism" href="def.representation-morphism.en.html" title="Intertwiner">intertwining maps</a> <span class="mx">$f_i:V_i\to U$</span>, there is a unique <a class="pn-xlink" data-xlink="def.representation-morphism" href="def.representation-morphism.en.html" title="Intertwiner">intertwining map</a> <span class="mx" data-mg-linked-tex="f:\href{def.direct-sum-representation.en.html}{\bigoplus_i V_i}\to U" data-mg-part-links="[{&quot;href&quot;:&quot;def.direct-sum-representation.en.html&quot;,&quot;target&quot;:&quot;def.direct-sum-representation&quot;}]">$f:\bigoplus_i V_i\to U$</span> satisfying <span class="mx">$f\iota_i=f_i$</span>. Thus the <a class="pn-xlink" data-xlink="def.direct-sum-representation" href="def.direct-sum-representation.en.html" title="Direct sum rep">direct sum</a> together with its component inclusions is the <a class="pn-xlink" data-xlink="def.product" href="def.product.en.html" title="product and coproduct">coproduct</a> in the <a class="pn-xlink" data-xlink="def.representation-morphism" href="def.representation-morphism.en.html" title="Intertwiner">category of representations</a>.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
 <ul class="edges"><li class="edge" data-kind="derived" id="e-imp.regular-character-hom">
@@ -112,14 +120,14 @@
       <a href="../browse/algebra.representation.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="prop.direct-sum-representation-universal.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="prop.direct-sum-representation-universal.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>prop.direct-sum-representation-universal</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

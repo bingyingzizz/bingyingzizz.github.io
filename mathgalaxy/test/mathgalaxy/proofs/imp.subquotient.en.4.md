@@ -1,5 +1,5 @@
-# imp.subquotient · implication · draft translation
+# imp.subquotient · implication · reviewed translation
 
-d can be added. Hence the direct sum is all of $W$.
+lly and can be added. Hence the direct sum is all of $W$.
 
 [Chinese original](./imp.subquotient.md)

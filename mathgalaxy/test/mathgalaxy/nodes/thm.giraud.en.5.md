@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.giraud.topologically-generating](../proofs/dep.giraud.topologically-generating.en.md) · definition (reviewed)
 
-- [dep.giraud.reflective-subcategory](../proofs/dep.giraud.reflective-subcategory.en.md) · definition (draft)
+- [dep.giraud.reflective-subcategory](../proofs/dep.giraud.reflective-subcategory.en.md) · definition (reviewed)
 
 - [dep.giraud.exact-functor](../proofs/dep.giraud.exact-functor.en.md) · definition (reviewed)
 

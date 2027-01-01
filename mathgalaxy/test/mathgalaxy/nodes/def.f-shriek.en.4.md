@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.adic75-proper-scheme-morphism-to-f-shriek](../proofs/dep.adic75-proper-scheme-morphism-to-f-shriek.en.md) · definition (draft)
 
-- [dep.q19-finite-type-to-f-shriek](../proofs/dep.q19-finite-type-to-f-shriek.en.md) · definition (draft)
+- [dep.q19-finite-type-to-f-shriek](../proofs/dep.q19-finite-type-to-f-shriek.en.md) · definition (reviewed)
 
 - [dep.six-functors-to-f-shriek](../proofs/dep.six-functors-to-f-shriek.en.md) · definition (draft)
 

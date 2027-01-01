@@ -1,7 +1,7 @@
-# dep.q26-r2-w1-section · definition · draft translation
+# dep.q26-r2-w1-section · definition · reviewed translation
 
 def.continuous-bundle-section used by prop.orientable-iff-w1
 
-Sections of the orientation double cover and the top exterior covector bundle are taken to be continuous sections.
+For both the orientation double cover and the top exterior covector bundle, the sections are required to be continuous.
 
 [Chinese original](./dep.q26-r2-w1-section.md)

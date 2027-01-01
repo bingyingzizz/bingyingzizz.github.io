@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.liouville-formula)　·　[Chinese page (authoritative)](./thm.liouville-formula.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement draft · notes reviewed · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 34 · theorem · cluster Intrinsic Geometry (`diffgeom.intrinsic`) · Differential Geometry
 

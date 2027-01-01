@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 E,E' 是 M 上同一标量域 mathbb K 的拓扑向量丛，秩分别为 k,l 。在每点 p∈ M 处对纤维作线性代数运算，规定下列丛的纤维。 直和 E⊕ E' ，也称 Whitney 和，纤维为 Ep⊕ E'p ，秩为 k+l 。 对偶丛 E^ ，纤维为 (Ep)^ ，秩为 k 。 张量积 E⊗ E'… · English: Direct sums, duals, tensor products, and exterior powers of topological vector bundles">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.topological-bundle-operations.html">
 <link rel="alternate" type="text/markdown" href="def.topological-bundle-operations.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.topological-bundle-operations.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="def.topological-bundle-operations.en.html">
 <link rel="alternate" hreflang="zh-CN" href="def.topological-bundle-operations.html">
 <link rel="alternate" hreflang="x-default" href="def.topological-bundle-operations.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.topological-bundle-operations.html#concept","name":"拓扑向量丛的逐纤维运算","alternateName":"Direct sums, duals, tensor products, and exterior powers of topological vector bundles","description":"设 E,E' 是 M 上同一标量域 mathbb K 的拓扑向量丛，秩分别为 k,l 。在每点 p∈ M 处对纤维作线性代数运算，规定下列丛的纤维。 直和 E⊕ E' ，也称 Whitney 和，纤维为 Ep⊕ E'p ，秩为 k+l 。 对偶丛 E^ ，纤维为 (Ep)^ ，秩为 k 。 张量积 E⊗ E'…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.topological-bundle-operations.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.topological-bundle-operations","keywords":"拓扑向量丛, Whitney 和, 行列式线丛, 对偶丛"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"流形与向量丛","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.manifold.html"},{"@type":"ListItem","position":4,"name":"拓扑向量丛的逐纤维运算","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.topological-bundle-operations.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#C2703F">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.topological-bundle-operations.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.manifold.html">流形与向量丛</a><span class="sep">›</span><span aria-current="page">拓扑向量丛的逐纤维运算</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.topological-bundle-operations.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>拓扑向量丛的逐纤维运算<span class="en" lang="en">Direct sums, duals, tensor products, and exterior powers of topological vector bundles</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=def.topological-bundle-operations">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="def.topological-bundle-operations.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">拓扑向量丛的直和、对偶、张量积与外幂</p>
     <ul class="facts"><li>定义</li><li>依赖深度 layer 24</li><li>微分几何</li><li>流形与向量丛</li></ul>
@@ -61,7 +69,7 @@
   <section class="sec"><h2>特例</h2><a href="def.bundle-operations.html">向量丛的逐纤维运算</a></section><section class="sec"><h2>相关性质与结果</h2><a href="prop.topological-bundle-operations.html">逐纤维运算的连续换图</a></section>
 <section class="sec notes"><h2>说明</h2><p>这些坐标确实给出<a class="pn-xlink" data-xlink="def.topological-vector-bundle" href="def.topological-vector-bundle.html" title="拓扑向量丛">拓扑向量丛</a>，见 <a class="pn-xlink" data-xlink="prop.topological-bundle-operations" href="prop.topological-bundle-operations.html" title="逐纤维运算的连续换图">逐纤维运算的连续换图</a>。有光滑结构时的相应运算见 <a class="pn-xlink" data-xlink="def.bundle-operations" href="def.bundle-operations.html" title="向量丛的逐纤维运算">向量丛的逐纤维运算</a>。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$E,E'$</span> be <a class="pn-xlink" data-xlink="def.topological-vector-bundle" href="def.topological-vector-bundle.en.html" title="Topological vector bundle">topological vector bundles</a> over <span class="mx">$M$</span> with the same scalar field <span class="mx">$\mathbb K$</span>, of ranks <span class="mx">$k,l$</span> respectively. Perform linear algebra operations on the fibers at each <span class="mx">$p\in M$</span> to define the fibers of the following bundles.</p><ul><li>The <strong>direct sum</strong> <span class="mx">$E\oplus E'$</span>, also called the <strong>Whitney sum</strong>, has fiber <span class="mx">$E_p\oplus E'_p$</span> and rank <span class="mx">$k+l$</span>.</li><li>The <strong>dual bundle</strong> <span class="mx">$E^*$</span> has fiber <span class="mx">$(E_p)^*$</span> and rank <span class="mx">$k$</span>.</li><li>The <strong>tensor product</strong> <span class="mx">$E\otimes E'$</span> has fiber <span class="mx">$E_p\otimes_{\mathbb K}E'_p$</span> and rank <span class="mx">$kl$</span>.</li><li>The <strong><a class="pn-xlink" data-xlink="def.exterior-power" href="def.exterior-power.en.html" title="exterior power">exterior power</a></strong> <span class="mx">$\Lambda^jE$</span> has fiber <span class="mx">$\Lambda^j(E_p)$</span>, for <span class="mx">$0\le j\le k$</span>, and rank <span class="mx">$\binom kj$</span>. The line bundle <span class="mx">$\Lambda^kE$</span> is called the <strong>determinant line bundle</strong> of <span class="mx">$E$</span>.</li></ul><p>Take the disjoint union of these fibers as the total space. On an <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">open set</a> where <span class="mx">$E,E'$</span> both have local linear trivializations, use their induced coordinates on the new fibers. Declare a <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subset</a> open if and only if its portion in each such local coordinate system corresponds to an open set in the product space.</p><h3>Notes <span class="abs-state">draft</span></h3><p>These coordinates indeed define <a class="pn-xlink" data-xlink="def.topological-vector-bundle" href="def.topological-vector-bundle.en.html" title="Topological vector bundle">topological vector bundles</a>; see <a class="pn-xlink" data-xlink="prop.topological-bundle-operations" href="prop.topological-bundle-operations.en.html" title="Continuous coordinate transitions for fiberwise operations">Continuous coordinate transitions for fiberwise operations</a>. For the corresponding operations in the smooth setting, see <a class="pn-xlink" data-xlink="def.bundle-operations" href="def.bundle-operations.en.html" title="Fiberwise operations on vector bundles">Fiberwise operations on vector bundles</a>.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$E,E'$</span> be <a class="pn-xlink" data-xlink="def.topological-vector-bundle" href="def.topological-vector-bundle.en.html" title="Topological vector bundle">topological vector bundles</a> on <span class="mx">$M$</span> over the same scalar field <span class="mx">$\mathbb K$</span>, with respective ranks <span class="mx">$k,l$</span>. At each point <span class="mx">$p\in M$</span>, use the linear algebra of the two fibers to prescribe the fibers of the following bundles.</p><ul><li>The <strong>direct sum</strong> <span class="mx">$E\oplus E'$</span>, also called the <strong>Whitney sum</strong>, has fiber <span class="mx">$E_p\oplus E'_p$</span> and rank <span class="mx">$k+l$</span>.</li><li>The <strong>dual bundle</strong> <span class="mx">$E^*$</span> has fiber <span class="mx">$(E_p)^*$</span> and rank <span class="mx">$k$</span>.</li><li>The <strong><a class="pn-xlink" data-xlink="def.tensor-product-vs" href="def.tensor-product-vs.en.html" title="tensor product">tensor product</a></strong> <span class="mx">$E\otimes E'$</span> has fiber <span class="mx">$E_p\otimes_{\mathbb K}E'_p$</span> and rank <span class="mx">$kl$</span>.</li><li>The <strong><a class="pn-xlink" data-xlink="def.exterior-power" href="def.exterior-power.en.html" title="exterior power">exterior power</a></strong> <span class="mx">$\Lambda^jE$</span> has fiber <span class="mx">$\Lambda^j(E_p)$</span>, where <span class="mx">$0\le j\le k$</span>, and rank <span class="mx">$\binom kj$</span>. The line bundle <span class="mx">$\Lambda^kE$</span> is the <strong>determinant line bundle</strong> of <span class="mx">$E$</span>.</li></ul><p>The total space is the disjoint union of the prescribed fibers. On an <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">open set</a> over which <span class="mx">$E,E'$</span> both admit <a class="pn-xlink" data-xlink="def.local-trivialization" href="def.local-trivialization.en.html" title="Local Trivialization">local linear trivializations</a>, use the coordinates they induce in the new fibers. A <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subset</a> is declared open exactly when its portion in every such local coordinate system corresponds to an open set in the product space.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>The fact that these coordinates define <a class="pn-xlink" data-xlink="def.topological-vector-bundle" href="def.topological-vector-bundle.en.html" title="Topological vector bundle">topological vector bundles</a> is proved in <a class="pn-xlink" data-xlink="prop.topological-bundle-operations" href="prop.topological-bundle-operations.en.html" title="Continuous coordinate transitions for fiberwise operations">Continuous coordinate transitions for fiberwise operations</a>. The analogous operations for smooth bundles are described in <a class="pn-xlink" data-xlink="def.bundle-operations" href="def.bundle-operations.en.html" title="Fiberwise operations on vector bundles">Fiberwise operations on vector bundles</a>.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
 <ul class="edges"><li class="edge" data-kind="implication" id="e-imp.topological-bundle-operations">
@@ -153,14 +161,14 @@
       <a href="../browse/diffgeom.manifold.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="def.topological-bundle-operations.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="def.topological-bundle-operations.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>def.topological-bundle-operations</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

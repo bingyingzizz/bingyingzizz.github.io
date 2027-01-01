@@ -8,7 +8,7 @@ $$[X,Y] \in \Gamma(\mathcal{D}|_{U}),$$
 
 where $[\cdot,\cdot]$ is the Lie bracket of vector fields. For the local frame criterion, see `prop.involutive-frame`; for the relation with integrability, see `thm.frobenius`.
 
-## Notes · **draft**
+## Notes · **reviewed**
 **Counterexample (Heisenberg contact distribution).** On $\mathbb{R}^{3}$ set $\mathcal{D} = \ker\omega$ with $\omega = \mathrm{d}z - x\,\mathrm{d}y$.
 
 > continued in nodes/def.involutive-distribution.en.3.md

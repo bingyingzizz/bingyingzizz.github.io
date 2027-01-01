@@ -1,4 +1,4 @@
-# imp.binunion · implication · draft translation
+# imp.binunion · implication · reviewed translation
 
 ax.pair + ax.union + ax.ext ⇒ thm.binunion
 

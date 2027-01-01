@@ -1,4 +1,4 @@
-# dep.restriction-scalar-exact · definition · draft translation
+# dep.restriction-scalar-exact · definition · reviewed translation
 
 def.scalar-restriction used by prop.scalar-restriction-exact
 

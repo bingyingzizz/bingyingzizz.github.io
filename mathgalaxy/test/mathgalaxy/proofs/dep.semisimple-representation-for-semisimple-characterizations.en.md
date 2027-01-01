@@ -1,4 +1,4 @@
-# dep.semisimple-representation-for-semisimple-characterizations · definition · draft translation
+# dep.semisimple-representation-for-semisimple-characterizations · definition · reviewed translation
 
 def.semisimple-representation used by thm.semisimple-characterizations
 

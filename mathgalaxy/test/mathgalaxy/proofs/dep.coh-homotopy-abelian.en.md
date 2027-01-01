@@ -1,4 +1,4 @@
-# dep.coh-homotopy-abelian · definition · draft translation
+# dep.coh-homotopy-abelian · definition · reviewed translation
 
 def.abelian-category used by prop.cohomology-on-homotopy
 

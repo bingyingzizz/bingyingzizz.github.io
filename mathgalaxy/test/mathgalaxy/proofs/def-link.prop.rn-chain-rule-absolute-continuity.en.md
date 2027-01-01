@@ -1,4 +1,4 @@
-# def-link.prop.rn-chain-rule-absolute-continuity · definition · draft translation
+# def-link.prop.rn-chain-rule-absolute-continuity · definition · reviewed translation
 
 def.absolute-continuity used by prop.rn-chain-rule
 

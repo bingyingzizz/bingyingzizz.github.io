@@ -1,4 +1,4 @@
-# def-link.bv-regularity-thm · definition · draft translation
+# def-link.bv-regularity-thm · definition · reviewed translation
 
 def.bounded-variation used by prop.bv-regularity
 

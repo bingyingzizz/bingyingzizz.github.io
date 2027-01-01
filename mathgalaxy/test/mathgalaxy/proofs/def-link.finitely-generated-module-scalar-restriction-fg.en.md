@@ -1,4 +1,4 @@
-# def-link.finitely-generated-module-scalar-restriction-fg · definition · draft translation
+# def-link.finitely-generated-module-scalar-restriction-fg · definition · reviewed translation
 
 def.finitely-generated-module used by prop.scalar-restriction-fg
 

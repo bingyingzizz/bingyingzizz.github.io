@@ -1,4 +1,4 @@
-# def-link.splitting-field-irreducible-frobenius-form · definition · draft translation
+# def-link.splitting-field-irreducible-frobenius-form · definition · reviewed translation
 
 def.splitting-field used by thm.irreducible-frobenius-form
 

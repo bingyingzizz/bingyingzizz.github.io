@@ -1,4 +1,4 @@
-# def-link.first-order-language-to-unique-readability · definition · draft translation
+# def-link.first-order-language-to-unique-readability · definition · reviewed translation
 
 def.first-order-language used by lem.unique-readability
 

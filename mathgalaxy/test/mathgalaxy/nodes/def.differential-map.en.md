@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=def.differential-map)　·　[Chinese page (authoritative)](./def.differential-map.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement draft · notes reviewed · name derived
 
 layer 27 · definition · cluster Vector Fields and Lie Structures (`diffgeom.vector`) · Differential Geometry
 names: `Differential` (short) · `Differential of a Smooth Map` (full)

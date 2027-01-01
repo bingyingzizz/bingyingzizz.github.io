@@ -1,5 +1,5 @@
-# imp.pullback-bundle-smooth · implication · draft translation
+# imp.pullback-bundle-smooth · implication · reviewed translation
 
-For composition, in $h^*(f^*E)$ the element $(y,(h(y),e))$ corresponds to the element of $(f\circ h)^*E$ given by $(y,e)$; in the induced local trivializations the correspondence and its inverse both take the form $(y,v)\mapsto(y,v)$, so it is a smooth bundle isomorphism. For the identity map, the same argument applies using $(p,e)\mapsto e$ and its inverse.
+For composition, an element of $h^*(f^*E)$ of the form $(y,(h(y),e))$ corresponds to the element of $(f\circ h)^*E$ given by $(y,e)$. In the induced local trivializations both this correspondence and its inverse are written $(y,v)\mapsto(y,v)$, so it is an isomorphism of smooth bundles. For the identity map, the same reasoning applies to $(p,e)\mapsto e$ and its inverse.
 
 [Chinese original](./imp.pullback-bundle-smooth.md)

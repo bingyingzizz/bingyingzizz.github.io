@@ -5,7 +5,7 @@
 
 - cat.basic　范畴与图 / Categories and Diagrams　中心天体 def.category　47 点
 - cat.functor　函子与自然变换 / Functors and Natural Transformations　中心天体 def.natural-transformation　26 点
-- cat.limit　图与极限 / Diagrams and Limits　中心天体 def.limit　42 点
+- cat.limit　图与极限 / Diagrams and Limits　中心天体 def.limit　41 点
 - cat.structure　单满、子对象与像 / Monos, Epis, Subobjects and Images　中心天体 def.subobject　23 点
 - cat.algebra　范畴里的代数结构 / Algebraic Structures in a Category　中心天体 def.group-object　15 点
 - cat.yoneda　预层与米田 / Presheaves and Yoneda　中心天体 lem.yoneda　23 点

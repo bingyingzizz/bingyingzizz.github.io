@@ -1,4 +1,4 @@
-# def-link.fa-signed-diff-measure · definition · draft translation
+# def-link.fa-signed-diff-measure · definition · reviewed translation
 
 def.measure used by prop.measure-difference-signed
 

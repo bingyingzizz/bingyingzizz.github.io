@@ -1,4 +1,4 @@
-# def-link.exact-sequence-module-localization-exact · definition · draft translation
+# def-link.exact-sequence-module-localization-exact · definition · reviewed translation
 
 def.exact-sequence used by thm.module-localization-exact
 

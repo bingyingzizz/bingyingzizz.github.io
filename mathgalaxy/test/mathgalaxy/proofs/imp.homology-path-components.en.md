@@ -2,6 +2,6 @@
 
 def.singular-homology + def.standard-simplex + prop.path-components ⇒ prop.homology-path-components
 
-The simplex image is path-connected, so singular chains decompose by pieces
+The image of a simplex is path-connected, so the singular chain complex decomposes over the path components
 
 > continued in proofs/imp.homology-path-components.en.2.md

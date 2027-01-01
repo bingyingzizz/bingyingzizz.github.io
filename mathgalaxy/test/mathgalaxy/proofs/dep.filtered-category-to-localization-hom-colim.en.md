@@ -1,4 +1,4 @@
-# dep.filtered-category-to-localization-hom-colim · definition · draft translation
+# dep.filtered-category-to-localization-hom-colim · definition · reviewed translation
 
 def.filtered-category used by prop.localization-hom-colim
 

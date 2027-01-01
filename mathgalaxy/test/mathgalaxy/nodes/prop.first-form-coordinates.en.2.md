@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.first-form-coordinates)　·　[Chinese page (authoritative)](./prop.first-form-coordinates.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 The first fundamental form $I$ of a regular parametrized surface patch is positive definite.
 With respect to the parameters $(u,v)$ it is written as $I = E\,\mathrm{d}u^{2}+2F\,\mathrm{d}u\,\mathrm{d}v+G\,\mathrm{d}v^{2}$, where $E = \langle r_{u}, r_{u}\rangle$, $F = \langle r_{u}, r_{v}\rangle$, and $G = \langle r_{v}, r_{v}\rangle$;
 

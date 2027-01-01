@@ -1,4 +1,4 @@
-# imp.normal-shrink · implication · draft translation
+# imp.normal-shrink · implication · reviewed translation
 
 def.normal-space + prop.closed-closure-laws ⇒ prop.normal-shrink
 

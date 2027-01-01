@@ -1,4 +1,4 @@
-# dep.canonical-sheaf-representability.generator · definition · draft translation
+# dep.canonical-sheaf-representability.generator · definition · reviewed translation
 
 def.generator used by prop.canonical-sheaf-representability
 

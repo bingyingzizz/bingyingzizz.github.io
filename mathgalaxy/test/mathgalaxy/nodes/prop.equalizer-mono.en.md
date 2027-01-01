@@ -11,7 +11,7 @@ If $e:E\to X$ is an equalizer of the parallel morphisms $f,g:X\rightrightarrows 
 
 ## Incoming relations and proofs
 
-- [imp.equalizer-mono](../proofs/imp.equalizer-mono.en.md) · implication (draft)
+- [imp.equalizer-mono](../proofs/imp.equalizer-mono.en.md) · implication (reviewed)
 
 - [dep.equalizer-to-equalizer-mono](../proofs/dep.equalizer-to-equalizer-mono.en.md) · definition (draft)
 

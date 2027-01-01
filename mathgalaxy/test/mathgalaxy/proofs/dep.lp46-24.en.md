@@ -1,4 +1,4 @@
-# dep.lp46-24 · definition · draft translation
+# dep.lp46-24 · definition · reviewed translation
 
 def.complete used by thm.lp-banach
 

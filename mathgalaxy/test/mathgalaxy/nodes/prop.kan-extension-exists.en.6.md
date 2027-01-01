@@ -7,6 +7,6 @@ The left extension takes colimits over $p\downarrow X'$, and the right extension
 
 ## Incoming relations and proofs
 
-- [dep.kan-extension-exists.limit](../proofs/dep.kan-extension-exists.limit.en.md) · definition (draft)
+- [dep.kan-extension-exists.limit](../proofs/dep.kan-extension-exists.limit.en.md) · definition (reviewed)
 
 > continued in nodes/prop.kan-extension-exists.en.7.md

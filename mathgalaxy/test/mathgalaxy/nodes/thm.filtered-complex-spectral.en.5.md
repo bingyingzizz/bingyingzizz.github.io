@@ -6,8 +6,8 @@ The condition on the $p\gg0$ side cannot be omitted. The example in `prop.induce
 
 ## Incoming relations and proofs
 
-- [dep.q1516.spectral-sequence-convergence.thm.filtered-complex-spectral](../proofs/dep.q1516.spectral-sequence-convergence.thm.filtered-complex-spectral.en.md) · definition (draft)
+- [dep.q1516.spectral-sequence-convergence.thm.filtered-complex-spectral](../proofs/dep.q1516.spectral-sequence-convergence.thm.filtered-complex-spectral.en.md) · definition (reviewed)
 
-- [imp.filtered-zero-page](../proofs/imp.filtered-zero-page.en.md) · implication (draft)
+- [imp.filtered-zero-page](../proofs/imp.filtered-zero-page.en.md) · implication (reviewed)
 
 > continued in nodes/thm.filtered-complex-spectral.en.6.md

@@ -2,6 +2,6 @@
 
 def.injective-module used by prop.divisible-quotient
 
-Injectivity of integer modules gives the corollary.
+Injectivity as a $\mathbb Z$-module gives the corollary.
 
 [Chinese original](./dep.divisible-quotient-injective-module.md)

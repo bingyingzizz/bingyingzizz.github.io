@@ -7,7 +7,7 @@ The angle cannot be a globally continuous real function on the circle, but local
 
 ## Incoming relations and proofs
 
-- [imp.h1-circle-period](../proofs/imp.h1-circle-period.en.md) · implication (draft)
+- [imp.h1-circle-period](../proofs/imp.h1-circle-period.en.md) · implication (reviewed)
 
 - [dep.h1-singular](../proofs/dep.h1-singular.en.md) · definition (reviewed)
 

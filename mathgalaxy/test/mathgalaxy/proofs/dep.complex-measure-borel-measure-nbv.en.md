@@ -1,4 +1,4 @@
-# dep.complex-measure-borel-measure-nbv · definition · draft translation
+# dep.complex-measure-borel-measure-nbv · definition · reviewed translation
 
 def.complex-measure used by thm.borel-measure-nbv
 

@@ -1,4 +1,4 @@
-# dep.condab-cat-group-hom · definition · draft translation
+# dep.condab-cat-group-hom · definition · reviewed translation
 
 def.group-hom used by def.condensed-abelian-group-category
 

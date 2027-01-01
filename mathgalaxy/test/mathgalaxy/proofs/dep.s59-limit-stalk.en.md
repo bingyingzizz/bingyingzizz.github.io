@@ -1,4 +1,4 @@
-# dep.s59-limit-stalk · definition · draft translation
+# dep.s59-limit-stalk · definition · reviewed translation
 
 def.limit used by def.stalk
 

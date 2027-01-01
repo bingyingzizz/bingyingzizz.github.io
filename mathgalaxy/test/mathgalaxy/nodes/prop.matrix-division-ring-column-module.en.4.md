@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.matrix-division-ring-column-module)　·　[Chinese page (authoritative)](./prop.matrix-division-ring-column-module.md)
 
-- [def-link.division-ring-matrix-division-ring-column-module](../proofs/def-link.division-ring-matrix-division-ring-column-module.en.md) · definition (draft)
+- [def-link.division-ring-matrix-division-ring-column-module](../proofs/def-link.division-ring-matrix-division-ring-column-module.en.md) · definition (reviewed)
 
-- [def-link.simple-module-matrix-division-ring-column-module](../proofs/def-link.simple-module-matrix-division-ring-column-module.en.md) · definition (draft)
+- [def-link.simple-module-matrix-division-ring-column-module](../proofs/def-link.simple-module-matrix-division-ring-column-module.en.md) · definition (reviewed)
 
 - [def-link.opposite-ring-matrix-column](../proofs/def-link.opposite-ring-matrix-column.en.md) · definition (reviewed)
 

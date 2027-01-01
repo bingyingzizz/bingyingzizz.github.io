@@ -8,7 +8,7 @@ Requiring $h$ to be continuous on $\overline\Omega$ relates interior values to t
 
 - [dep.harmonic-to-dirichlet-problem](../proofs/dep.harmonic-to-dirichlet-problem.en.md) · definition (draft)
 
-- [dep.metric-continuity-to-dirichlet-problem](../proofs/dep.metric-continuity-to-dirichlet-problem.en.md) · definition (draft)
+- [dep.metric-continuity-to-dirichlet-problem](../proofs/dep.metric-continuity-to-dirichlet-problem.en.md) · definition (reviewed)
 
 - [dep.number-function-to-dirichlet-problem](../proofs/dep.number-function-to-dirichlet-problem.en.md) · definition (draft)
 

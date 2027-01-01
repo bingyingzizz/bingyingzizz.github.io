@@ -6,8 +6,8 @@ English entry · root `../`
 
 - [def-link.roots-of-unity-cyclotomic-irreducible](../proofs/def-link.roots-of-unity-cyclotomic-irreducible.en.md) · definition (draft)
 
-- [def-link.algebraic-element-cyclotomic-irreducible](../proofs/def-link.algebraic-element-cyclotomic-irreducible.en.md) · definition (draft)
+- [def-link.algebraic-element-cyclotomic-irreducible](../proofs/def-link.algebraic-element-cyclotomic-irreducible.en.md) · definition (reviewed)
 
-- [def-link.irreducible-poly-cyclotomic-irreducible](../proofs/def-link.irreducible-poly-cyclotomic-irreducible.en.md) · definition (draft)
+- [def-link.irreducible-poly-cyclotomic-irreducible](../proofs/def-link.irreducible-poly-cyclotomic-irreducible.en.md) · definition (reviewed)
 
 > continued in nodes/thm.cyclotomic-irreducible.en.4.md

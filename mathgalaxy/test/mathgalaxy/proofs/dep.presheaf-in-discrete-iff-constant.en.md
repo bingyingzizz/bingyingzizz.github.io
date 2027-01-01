@@ -1,4 +1,4 @@
-# dep.presheaf-in-discrete-iff-constant · definition · draft translation
+# dep.presheaf-in-discrete-iff-constant · definition · reviewed translation
 
 def.constant-presheaf used by prop.discrete-iff-constant
 

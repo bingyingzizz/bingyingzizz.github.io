@@ -1,4 +1,4 @@
-# dep.groupoid-uses-isomorphism · definition · draft translation
+# dep.groupoid-uses-isomorphism · definition · reviewed translation
 
 def.isomorphism used by def.groupoid
 

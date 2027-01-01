@@ -1,4 +1,4 @@
-# dep.euler-phi-to-cyclotomic-irreducible · definition · draft translation
+# dep.euler-phi-to-cyclotomic-irreducible · definition · reviewed translation
 
 def.euler-phi used by thm.cyclotomic-irreducible
 

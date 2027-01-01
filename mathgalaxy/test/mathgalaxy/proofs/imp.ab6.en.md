@@ -1,4 +1,4 @@
-# imp.ab6 · implication · draft translation
+# imp.ab6 · implication · reviewed translation
 
 def.category-of-abelian-groups + def.filtered-category + prop.filtered-finite-cocones + ax.choice + def.module-category + def.limit + def.product ⇒ prop.ab6
 

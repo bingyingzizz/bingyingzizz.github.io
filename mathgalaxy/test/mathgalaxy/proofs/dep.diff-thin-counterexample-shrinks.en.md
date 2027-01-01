@@ -1,4 +1,4 @@
-# dep.diff-thin-counterexample-shrinks · definition · draft translation
+# dep.diff-thin-counterexample-shrinks · definition · reviewed translation
 
 def.shrinks-nicely used by ex.shrinking-without-volume-bound
 

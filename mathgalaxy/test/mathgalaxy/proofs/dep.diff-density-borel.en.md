@@ -1,4 +1,4 @@
-# dep.diff-density-borel · definition · draft translation
+# dep.diff-density-borel · definition · reviewed translation
 
 def.borel used by prop.regular-density
 

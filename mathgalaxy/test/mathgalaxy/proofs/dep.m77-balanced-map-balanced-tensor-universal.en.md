@@ -1,4 +1,4 @@
-# dep.m77-balanced-map-balanced-tensor-universal · definition · draft translation
+# dep.m77-balanced-map-balanced-tensor-universal · definition · reviewed translation
 
 def.balanced-map used by prop.balanced-tensor-universal
 

@@ -1,4 +1,4 @@
-# def-link.cor.lusin-compact · definition · draft translation
+# def-link.cor.lusin-compact · definition · reviewed translation
 
 def.compact used by cor.lusin
 

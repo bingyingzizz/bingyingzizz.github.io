@@ -1,4 +1,4 @@
-# dep.filtered-finite-cocones-cofiltered · definition · draft translation
+# dep.filtered-finite-cocones-cofiltered · definition · reviewed translation
 
 def.cofiltered-category used by prop.filtered-finite-cocones
 

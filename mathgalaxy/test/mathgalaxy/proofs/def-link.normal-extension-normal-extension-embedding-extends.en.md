@@ -1,4 +1,4 @@
-# def-link.normal-extension-normal-extension-embedding-extends · definition · draft translation
+# def-link.normal-extension-normal-extension-embedding-extends · definition · reviewed translation
 
 def.normal-extension used by thm.normal-extension-embedding-extends
 

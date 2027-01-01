@@ -1,4 +1,4 @@
-# dep.metric-continuity-to-higher-derivative · definition · draft translation
+# dep.metric-continuity-to-higher-derivative · definition · reviewed translation
 
 def.metric-continuity used by def.higher-derivative
 

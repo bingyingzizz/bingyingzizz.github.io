@@ -9,7 +9,7 @@ For the self-pullback criterion, see `prop.mono-pullback`. For the relation betw
 
 ## Incoming relations and proofs
 
-- [dep.mono-category](../proofs/dep.mono-category.en.md) · definition (draft)
+- [dep.mono-category](../proofs/dep.mono-category.en.md) · definition (reviewed)
 
 
 Cite: `def.mono` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

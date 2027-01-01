@@ -1,4 +1,4 @@
-# dep.integral41-21 · definition · draft translation
+# dep.integral41-21 · definition · reviewed translation
 
 def.measure used by thm.approximation-L1
 

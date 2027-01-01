@@ -1,4 +1,4 @@
-# dep.diff-ball-metric · definition · draft translation
+# dep.diff-ball-metric · definition · reviewed translation
 
 def.metric-space used by prop.ball-volume-scaling
 

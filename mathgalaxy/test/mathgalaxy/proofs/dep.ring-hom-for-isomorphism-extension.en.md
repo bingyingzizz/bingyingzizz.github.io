@@ -1,4 +1,4 @@
-# dep.ring-hom-for-isomorphism-extension · definition · draft translation
+# dep.ring-hom-for-isomorphism-extension · definition · reviewed translation
 
 def.ring-hom used by lem.isomorphism-extension
 

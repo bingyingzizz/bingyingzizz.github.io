@@ -1,4 +1,4 @@
-# imp.mittag-leffler · implication · draft translation
+# imp.mittag-leffler · implication · reviewed translation
 
 def.countable-choice + def.entire-meromorphic + thm.weierstrass-convergence + prop.weierstrass-m-test + prop.laurent-singularity + prop.planar-runge-exhaustion + prop.runge-domain-rational-approximation ⇒ thm.mittag-leffler
 

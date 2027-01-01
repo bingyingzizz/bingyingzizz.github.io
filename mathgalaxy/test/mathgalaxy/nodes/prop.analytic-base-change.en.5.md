@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [dep.analytic-base-change-derived-category](../proofs/dep.analytic-base-change-derived-category.en.md) · definition (draft)
 
-- [imp.analytic-base-change](../proofs/imp.analytic-base-change.en.md) · implication (draft)
+- [imp.analytic-base-change](../proofs/imp.analytic-base-change.en.md) · implication (reviewed)
 
 
 Cite: `prop.analytic-base-change` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

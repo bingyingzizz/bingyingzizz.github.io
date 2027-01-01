@@ -3,7 +3,7 @@ English entry · root `../`
 [in graph](../#n=def.opposite-category)　·　[Chinese page (authoritative)](./def.opposite-category.md)
 
 ## Notes · **draft**
-Taking the opposite category twice recovers the original category. A functor whose source is the opposite category is called a contravariant functor (see `def.functor`).
+Taking the opposite category twice recovers the original category. A functor from $\mathcal C^{\mathrm{op}}$ to another category is viewed as a contravariant functor on $\mathcal C$ (see `def.functor`).
 
 ## Incoming relations and proofs
 

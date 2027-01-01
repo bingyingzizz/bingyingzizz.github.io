@@ -2,6 +2,6 @@
 
 def.universal-effective-equivalence used by def.chaus-pretopos
 
-The axiom requires internal equivalence relations to be effective and universal.
+The axiom requires internal equivalence relations to be universally effective, meaning that their effective quotients are stable under pullback.
 
 [Chinese original](./dep.q13-effective-chaus-pretopos.md)

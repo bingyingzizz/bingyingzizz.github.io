@@ -1,4 +1,4 @@
-# def-link.thm.nat-arith-laws-nat-arith · definition · draft translation
+# def-link.thm.nat-arith-laws-nat-arith · definition · reviewed translation
 
 def.nat-arith used by thm.nat-arith-laws
 

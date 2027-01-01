@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.cech-functor)　·　[Chinese page (authoritative)](./def.cech-functor.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 13 · definition · cluster Sheaves and Topologies (`cat.sheaf`) · Category Theory
 
-## Statement · **draft**
+## Statement · **reviewed**
 The **Čech functor** on a small site $\mathcal{C}$, denoted by $\widehat{H}$, is defined on presheaves by
 
 $$\widehat{H}(T)(X) \;:=\; \varinjlim_{R \in J(X)} \operatorname{Hom}(R, T)$$

@@ -1,4 +1,4 @@
-# dep.s59-presheaf-stalk · definition · draft translation
+# dep.s59-presheaf-stalk · definition · reviewed translation
 
 def.presheaf used by def.stalk
 

@@ -2,6 +2,6 @@
 
 def.prufer-group used by thm.divisible-group-classification
 
-Every p-component of the direct sum is a Prüfer group.
+In the direct-sum decomposition, the block corresponding to each prime $p$ is a direct sum of copies of the Prüfer $p$-group, with multiplicity possibly zero or infinite.
 
 [Chinese original](./dep.q20-prufer-group-divisible-group-classification.md)

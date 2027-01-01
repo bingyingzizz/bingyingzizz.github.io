@@ -1,4 +1,4 @@
-# dep.lp46-03 · definition · draft translation
+# dep.lp46-03 · definition · reviewed translation
 
 def.metric-space used by def.quasi-norm
 

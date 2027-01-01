@@ -2,7 +2,7 @@
 
 thm.tonelli + prop.nonnegative-improper-lebesgue + prop.integration-substitution + prop.exp-properties + prop.gaussian-first-moment + prop.arctan-half-line-integral ⇒ prop.gaussian-integral
 
-Square, dilate on the half-line, and interchange the integration order
+Square the integral, dilate the half-axis, and interchange the order of integration
 
 Write $g(x)=e^{-\pi x^2}>0$ (by `prop.exp-properties`, the real exponential is the square of a nonzero real number and continuous), $J=\int_{(0,\infty)}g\in(0,\infty]$. By `prop.nonnegative-improper-lebesgue`, each nonnegative continuous half-line integral below is the limit of integrals truncated to finite intervals.
 

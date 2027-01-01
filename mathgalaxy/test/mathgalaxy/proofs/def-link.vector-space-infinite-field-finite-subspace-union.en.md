@@ -1,4 +1,4 @@
-# def-link.vector-space-infinite-field-finite-subspace-union · definition · draft translation
+# def-link.vector-space-infinite-field-finite-subspace-union · definition · reviewed translation
 
 def.vector-space used by lem.infinite-field-finite-subspace-union
 

@@ -1,4 +1,4 @@
-# dep.cg28-compactly-generated-to-cgwh-closed · definition · draft translation
+# dep.cg28-compactly-generated-to-cgwh-closed · definition · reviewed translation
 
 def.compactly-generated used by prop.cgwh-closed
 

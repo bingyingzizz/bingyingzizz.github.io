@@ -1,4 +1,4 @@
-# dep.72-right-derived-functor-to-rhom-chaus-banach-zero · definition · draft translation
+# dep.72-right-derived-functor-to-rhom-chaus-banach-zero · definition · reviewed translation
 
 def.right-derived-functor used by prop.rhom-chaus-banach-zero
 

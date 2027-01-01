@@ -1,4 +1,4 @@
-# dep.diff-euclidean-lebesgue-completion · definition · draft translation
+# dep.diff-euclidean-lebesgue-completion · definition · reviewed translation
 
 def.null-set used by def.lebesgue-measure-euclidean
 

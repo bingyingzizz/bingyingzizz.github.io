@@ -1,4 +1,4 @@
-# dep.cg28-k-topology-to-cg-cartesian-closed · definition · draft translation
+# dep.cg28-k-topology-to-cg-cartesian-closed · definition · reviewed translation
 
 def.k-topology used by prop.cg-cartesian-closed
 

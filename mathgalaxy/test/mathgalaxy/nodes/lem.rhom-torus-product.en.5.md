@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [def-link.condensed-abelian-group-rhom-torus-product](../proofs/def-link.condensed-abelian-group-rhom-torus-product.en.md) · definition (reviewed)
 
-- [imp.rhom-torus-product](../proofs/imp.rhom-torus-product.en.md) · implication (draft)
+- [imp.rhom-torus-product](../proofs/imp.rhom-torus-product.en.md) · implication (reviewed)
 
 - [dep.cond69-circle-group-to-rhom-torus-product](../proofs/dep.cond69-circle-group-to-rhom-torus-product.en.md) · definition (draft)
 

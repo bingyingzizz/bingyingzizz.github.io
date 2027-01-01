@@ -1,4 +1,4 @@
-# dep.deradd-shift · definition · draft translation
+# dep.deradd-shift · definition · reviewed translation
 
 def.complex-shift used by prop.derived-category-additive
 

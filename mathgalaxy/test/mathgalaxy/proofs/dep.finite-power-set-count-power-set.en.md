@@ -1,4 +1,4 @@
-# dep.finite-power-set-count-power-set · definition · draft translation
+# dep.finite-power-set-count-power-set · definition · reviewed translation
 
 def.power-set used by cor.finite-power-set-count
 

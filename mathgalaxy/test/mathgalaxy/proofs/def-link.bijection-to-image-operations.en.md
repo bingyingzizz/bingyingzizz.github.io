@@ -1,4 +1,4 @@
-# def-link.bijection-to-image-operations · definition · draft translation
+# def-link.bijection-to-image-operations · definition · reviewed translation
 
 def.bijection used by prop.image-operations
 

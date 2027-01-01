@@ -1,4 +1,4 @@
-# imp.radical-common-tower · implication · draft translation
+# imp.radical-common-tower · implication · reviewed translation
 
 def.solvable-by-radicals + def.radical-expression + def.radical-tower + def.radical-step + def.splitting-field + thm.splitting-field-unique + lem.adjoin-root + lem.isomorphism-extension + prop.algebraic-minimal-polynomial ⇒ lem.radical-common-tower
 

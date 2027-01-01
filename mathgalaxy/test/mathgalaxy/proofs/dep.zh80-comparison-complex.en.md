@@ -1,4 +1,4 @@
-# dep.zh80-comparison-complex · definition · draft translation
+# dep.zh80-comparison-complex · definition · reviewed translation
 
 def.category-of-complexes used by thm.comparison-theorem
 

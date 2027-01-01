@@ -1,4 +1,4 @@
-# def-link.irreducible-element-polynomial-content · definition · draft translation
+# def-link.irreducible-element-polynomial-content · definition · reviewed translation
 
 def.associate-elements used by def.polynomial-content
 

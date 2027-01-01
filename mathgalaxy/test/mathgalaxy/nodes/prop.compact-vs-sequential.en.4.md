@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [imp.compact-vs-sequential](../proofs/imp.compact-vs-sequential.en.md) · implication (draft)
 
-- [dep.order-topology-compact-vs-sequential](../proofs/dep.order-topology-compact-vs-sequential.en.md) · definition (draft)
+- [dep.order-topology-compact-vs-sequential](../proofs/dep.order-topology-compact-vs-sequential.en.md) · definition (reviewed)
 
 
 Cite: `prop.compact-vs-sequential` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

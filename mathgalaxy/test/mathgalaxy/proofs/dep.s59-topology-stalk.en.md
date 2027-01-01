@@ -1,4 +1,4 @@
-# dep.s59-topology-stalk · definition · draft translation
+# dep.s59-topology-stalk · definition · reviewed translation
 
 def.topology used by def.stalk
 

@@ -1,4 +1,4 @@
-# dep.integral41-01 · definition · draft translation
+# dep.integral41-01 · definition · reviewed translation
 
 def.measure used by prop.nonnegative-integral-order
 

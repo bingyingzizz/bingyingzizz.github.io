@@ -4,8 +4,8 @@ English entry · root `../`
 
 - [def-link.field-of-fractions-primitive-poly-fraction-field](../proofs/def-link.field-of-fractions-primitive-poly-fraction-field.en.md) · definition (draft)
 
-- [def-link.polynomial-content-primitive-poly-fraction-field](../proofs/def-link.polynomial-content-primitive-poly-fraction-field.en.md) · definition (draft)
+- [def-link.polynomial-content-primitive-poly-fraction-field](../proofs/def-link.polynomial-content-primitive-poly-fraction-field.en.md) · definition (reviewed)
 
-- [def-link.irreducible-element-primitive-poly-fraction-field](../proofs/def-link.irreducible-element-primitive-poly-fraction-field.en.md) · definition (draft)
+- [def-link.irreducible-element-primitive-poly-fraction-field](../proofs/def-link.irreducible-element-primitive-poly-fraction-field.en.md) · definition (reviewed)
 
 > continued in nodes/prop.primitive-poly-fraction-field.en.4.md

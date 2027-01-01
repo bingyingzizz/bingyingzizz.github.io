@@ -1,4 +1,4 @@
-# imp.gaussian-integers-euclidean · implication · draft translation
+# imp.gaussian-integers-euclidean · implication · reviewed translation
 
 def.gaussian-integer-norm + def.euclidean-domain + prop.complex-field ⇒ prop.gaussian-integers-euclidean
 

@@ -1,7 +1,7 @@
-# dep.contour-integral-to-residue · definition · draft translation
+# dep.contour-integral-to-residue · definition · reviewed translation
 
 def.contour-integral used by thm.residue
 
-Sum the boundary integrals with the region on the left.
+Add the boundary integrals component by component, each oriented so that the domain remains on the left.
 
 [Chinese original](./dep.contour-integral-to-residue.md)

@@ -1,4 +1,4 @@
-# dep.radon-measure-neighborhood · definition · draft translation
+# dep.radon-measure-neighborhood · definition · reviewed translation
 
 def.neighborhood-basis used by def.radon-measure
 

@@ -1,4 +1,4 @@
-# dep.r104-ring-unit-for-associate-elements · definition · draft translation
+# dep.r104-ring-unit-for-associate-elements · definition · reviewed translation
 
 def.ring-unit used by def.associate-elements
 

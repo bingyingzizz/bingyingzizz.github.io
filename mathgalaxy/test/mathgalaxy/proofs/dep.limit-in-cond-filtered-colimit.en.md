@@ -1,4 +1,4 @@
-# dep.limit-in-cond-filtered-colimit · definition · draft translation
+# dep.limit-in-cond-filtered-colimit · definition · reviewed translation
 
 def.limit used by prop.cond-filtered-colimit
 

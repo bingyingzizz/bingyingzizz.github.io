@@ -1,4 +1,4 @@
-# dep.cg28-homeomorphism-to-cgwh-closed · definition · draft translation
+# dep.cg28-homeomorphism-to-cgwh-closed · definition · reviewed translation
 
 def.homeomorphism used by prop.cgwh-closed
 

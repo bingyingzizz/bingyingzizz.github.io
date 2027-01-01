@@ -1,4 +1,4 @@
-# imp.urysohn · implication · draft translation
+# imp.urysohn · implication · reviewed translation
 
 prop.normal-shrink + def.normal-space + def.t1-space + prop.continuity-subbasis + thm.wellordering ⇒ lem.urysohn
 

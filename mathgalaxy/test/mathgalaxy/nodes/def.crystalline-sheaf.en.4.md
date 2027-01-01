@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.crystalline-sheaf)　·　[Chinese page (authoritative)](./def.crystalline-sheaf.md)
 
-- [dep.s59-topos-morphism-crystalline-sheaf](../proofs/dep.s59-topos-morphism-crystalline-sheaf.en.md) · definition (draft)
+- [dep.s59-topos-morphism-crystalline-sheaf](../proofs/dep.s59-topos-morphism-crystalline-sheaf.en.md) · definition (reviewed)
 
 - [dep.s59-slice-category-crystalline-sheaf](../proofs/dep.s59-slice-category-crystalline-sheaf.en.md) · definition (draft)
 

@@ -2,6 +2,8 @@
 English entry · root `../`
 [in graph](../#n=thm.snake-lemma)　·　[Chinese page (authoritative)](./thm.snake-lemma.md)
 
+## Incoming relations and proofs
+
 - [dep.commutative-diagram-to-snake-lemma](../proofs/dep.commutative-diagram-to-snake-lemma.en.md) · definition (draft)
 
 - [imp.snake-lemma](../proofs/imp.snake-lemma.en.md) · implication (draft)

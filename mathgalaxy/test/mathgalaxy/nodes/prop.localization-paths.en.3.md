@@ -11,6 +11,4 @@ No calculus of fractions is assumed here. If the conditions of `prop.calculus-of
 
 ## Incoming relations and proofs
 
-- [dep.locpaths-functor](../proofs/dep.locpaths-functor.en.md) · definition (draft)
-
 > continued in nodes/prop.localization-paths.en.4.md

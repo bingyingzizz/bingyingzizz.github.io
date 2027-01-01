@@ -1,4 +1,4 @@
-# dep.vector-space-for-coordinate · definition · draft translation
+# dep.vector-space-for-coordinate · definition · reviewed translation
 
 def.vector-space used by def.coordinate
 

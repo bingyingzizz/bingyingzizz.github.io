@@ -1,4 +1,4 @@
-# dep.72-pontryagin-dual-to-rhom-compact-circle · definition · draft translation
+# dep.72-pontryagin-dual-to-rhom-compact-circle · definition · reviewed translation
 
 def.pontryagin-dual used by prop.rhom-compact-circle
 

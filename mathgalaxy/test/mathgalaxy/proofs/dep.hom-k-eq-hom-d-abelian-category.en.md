@@ -1,4 +1,4 @@
-# dep.hom-k-eq-hom-d-abelian-category · definition · draft translation
+# dep.hom-k-eq-hom-d-abelian-category · definition · reviewed translation
 
 def.abelian-category used by prop.hom-k-eq-hom-d
 

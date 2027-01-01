@@ -1,4 +1,4 @@
-# dep.integral41-36 · definition · draft translation
+# dep.integral41-36 · definition · reviewed translation
 
 def.vector-space used by prop.L1-vector-space
 

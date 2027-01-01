@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.ext-one-extensions)　·　[Chinese page (authoritative)](./prop.ext-one-extensions.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 31 · proposition · cluster Complexes and Distinguished Triangles (`hom.complex`) · Homological Algebra
 names: `Ext¹ classifies extensions` (short) · `First extension group and equivalence classes of short exact sequences` (full)

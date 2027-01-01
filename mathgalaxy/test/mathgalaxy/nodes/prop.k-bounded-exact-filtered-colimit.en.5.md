@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.k-bounded-exact-filtered-colimit)　·　[Chinese page (authoritative)](./prop.k-bounded-exact-filtered-colimit.md)
 
-- [dep.cond70-def-bounded-seminormed-ab-hom-to-prop-k-bounded-exact-filtered-colimit](../proofs/dep.cond70-def-bounded-seminormed-ab-hom-to-prop-k-bounded-exact-filtered-colimit.en.md) · definition (draft)
+- [dep.cond70-def-bounded-seminormed-ab-hom-to-prop-k-bounded-exact-filtered-colimit](../proofs/dep.cond70-def-bounded-seminormed-ab-hom-to-prop-k-bounded-exact-filtered-colimit.en.md) · definition (reviewed)
 
 - [def-link.kbfc-filtered](../proofs/def-link.kbfc-filtered.en.md) · definition (reviewed)
 

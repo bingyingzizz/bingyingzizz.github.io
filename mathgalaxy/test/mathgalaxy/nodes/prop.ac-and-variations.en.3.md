@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.ac-and-variations)　·　[Chinese page (authoritative)](./prop.ac-and-variations.md)
 
-- [dep.measure-total-variation-ac-and-variations](../proofs/dep.measure-total-variation-ac-and-variations.en.md) · definition (draft)
+- [dep.measure-total-variation-ac-and-variations](../proofs/dep.measure-total-variation-ac-and-variations.en.md) · definition (reviewed)
 
 - [def-link.ac-variation](../proofs/def-link.ac-variation.en.md) · definition (reviewed)
 

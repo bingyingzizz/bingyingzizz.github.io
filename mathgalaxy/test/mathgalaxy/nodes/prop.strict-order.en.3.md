@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.strict-order)　·　[Chinese page (authoritative)](./prop.strict-order.md)
 
-- [def-link.prop.strict-order-rel](../proofs/def-link.prop.strict-order-rel.en.md) · definition (draft)
+- [def-link.prop.strict-order-rel](../proofs/def-link.prop.strict-order-rel.en.md) · definition (reviewed)
 
 - [def-link.prop.strict-order-poset](../proofs/def-link.prop.strict-order-poset.en.md) · definition (draft)
 
-- [imp.strict-order](../proofs/imp.strict-order.en.md) · implication (draft)
+- [imp.strict-order](../proofs/imp.strict-order.en.md) · implication (reviewed)
 
 - [dep.q04-strict-conversion](../proofs/dep.q04-strict-conversion.en.md) · definition (draft)
 

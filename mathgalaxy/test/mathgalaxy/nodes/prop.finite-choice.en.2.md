@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.finite-set-to-finite-choice](../proofs/dep.finite-set-to-finite-choice.en.md) · definition (draft)
 
-- [imp.finite-choice](../proofs/imp.finite-choice.en.md) · implication (draft)
+- [imp.finite-choice](../proofs/imp.finite-choice.en.md) · implication (reviewed)
 
 
 Cite: `prop.finite-choice` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

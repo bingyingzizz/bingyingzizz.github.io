@@ -1,4 +1,4 @@
-# dep.kernel-cokernel-to-exact-functor-short-exact · definition · draft translation
+# dep.kernel-cokernel-to-exact-functor-short-exact · definition · reviewed translation
 
 def.kernel-cokernel used by prop.exact-functor-short-exact
 

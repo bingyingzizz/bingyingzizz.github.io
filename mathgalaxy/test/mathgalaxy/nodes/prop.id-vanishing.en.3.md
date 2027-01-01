@@ -7,7 +7,7 @@ English entry · root `../`
 3. For every left module $N$ and integer $k>n$, $\operatorname{Ext}^k_R(N,M)=0$;
 4. For every left module $N$, $\operatorname{Ext}^{n+1}_R(N,M)=0$.
 
-## Notes · **draft**
+## Notes · **reviewed**
 Condition (2) holds for every choice of injective resolution or for none. The case $n=0$ is the Ext vanishing criterion for an injective module. For the dual result fixing the first variable, see `prop.pd-vanishing`. For right modules, pass to the opposite ring.
 
 ## Incoming relations and proofs

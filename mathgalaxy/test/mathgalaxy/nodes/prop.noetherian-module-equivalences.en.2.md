@@ -4,7 +4,7 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [def-link.noetherian-module-noetherian-module-equivalences](../proofs/def-link.noetherian-module-noetherian-module-equivalences.en.md) · definition (draft)
+- [def-link.noetherian-module-noetherian-module-equivalences](../proofs/def-link.noetherian-module-noetherian-module-equivalences.en.md) · definition (reviewed)
 
 - [def-link.submodule-noetherian-module-equivalences](../proofs/def-link.submodule-noetherian-module-equivalences.en.md) · definition (draft)
 

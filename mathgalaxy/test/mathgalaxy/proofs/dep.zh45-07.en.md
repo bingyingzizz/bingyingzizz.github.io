@@ -1,4 +1,4 @@
-# dep.zh45-07 · definition · draft translation
+# dep.zh45-07 · definition · reviewed translation
 
 def.complex-measure used by prop.nbv-atom
 

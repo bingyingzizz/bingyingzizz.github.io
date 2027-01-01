@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.exterior-power-representation)　·　[Chinese page (authoritative)](./def.exterior-power-representation.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 17 · definition · cluster Group and Algebra Representations (`algebra.representation`) · Abstract Algebra
 names: `Exterior square` (short) · `Exterior Square Representation` (full)

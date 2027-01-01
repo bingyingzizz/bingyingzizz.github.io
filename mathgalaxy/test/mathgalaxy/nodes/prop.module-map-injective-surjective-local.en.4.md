@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.module-map-injective-surjective-local)　·　[Chinese page (authoritative)](./prop.module-map-injective-surjective-local.md)
 
-- [def-link.module-hom-module-map-injective-surjective-local](../proofs/def-link.module-hom-module-map-injective-surjective-local.en.md) · definition (draft)
+- [def-link.module-hom-module-map-injective-surjective-local](../proofs/def-link.module-hom-module-map-injective-surjective-local.en.md) · definition (reviewed)
 
 - [imp.module-map-injective-surjective-local](../proofs/imp.module-map-injective-surjective-local.en.md) · implication (draft)
 

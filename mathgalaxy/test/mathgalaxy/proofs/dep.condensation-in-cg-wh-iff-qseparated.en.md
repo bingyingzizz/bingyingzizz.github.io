@@ -1,4 +1,4 @@
-# dep.condensation-in-cg-wh-iff-qseparated · definition · draft translation
+# dep.condensation-in-cg-wh-iff-qseparated · definition · reviewed translation
 
 def.condensation used by prop.cg-wh-iff-qseparated
 

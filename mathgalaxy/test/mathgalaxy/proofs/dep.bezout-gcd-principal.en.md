@@ -1,4 +1,4 @@
-# dep.bezout-gcd-principal · definition · draft translation
+# dep.bezout-gcd-principal · definition · reviewed translation
 
 def.principal-ideal used by prop.bezout-gcd
 

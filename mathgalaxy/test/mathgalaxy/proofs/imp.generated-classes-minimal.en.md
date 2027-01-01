@@ -1,4 +1,4 @@
-# imp.generated-classes-minimal · implication · draft translation
+# imp.generated-classes-minimal · implication · reviewed translation
 
 def.generated-sigma + def.sigma-algebra + def.monotone-class ⇒ prop.generated-classes-minimal
 

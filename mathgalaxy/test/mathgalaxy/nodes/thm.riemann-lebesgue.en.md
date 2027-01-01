@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=thm.riemann-lebesgue)　·　[Chinese page (authoritative)](./thm.riemann-lebesgue.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 25 · theorem · cluster The Riemann Integral (`analysis.riemann`) · Mathematical Analysis
 
-## Statement · **draft**
+## Statement · **reviewed**
 Fix an integrable function and consider the integral of its product with a complex exponential as frequency increases.
 
 Let $f$ be **Riemann integrable** on $[a, b]$. Then

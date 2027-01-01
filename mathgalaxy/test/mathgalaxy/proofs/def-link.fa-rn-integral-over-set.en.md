@@ -1,4 +1,4 @@
-# def-link.fa-rn-integral-over-set · definition · draft translation
+# def-link.fa-rn-integral-over-set · definition · reviewed translation
 
 def.integral-over-set used by def.rn-derivative
 

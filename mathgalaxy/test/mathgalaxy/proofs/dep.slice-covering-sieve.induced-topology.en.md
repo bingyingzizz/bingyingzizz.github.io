@@ -1,4 +1,4 @@
-# dep.slice-covering-sieve.induced-topology · definition · draft translation
+# dep.slice-covering-sieve.induced-topology · definition · reviewed translation
 
 def.induced-topology used by prop.slice-covering-sieve
 

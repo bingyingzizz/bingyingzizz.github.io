@@ -1,4 +1,4 @@
-# dep.polynomial-ring-for-cyclotomic-irreducible · definition · draft translation
+# dep.polynomial-ring-for-cyclotomic-irreducible · definition · reviewed translation
 
 def.polynomial-ring used by thm.cyclotomic-irreducible
 

@@ -2,6 +2,8 @@
 English entry · root `../`
 [in graph](../#n=thm.wallis-product)　·　[Chinese page (authoritative)](./thm.wallis-product.md)
 
+- [dep.wallis-product-integer](../proofs/dep.wallis-product-integer.en.md) · definition (reviewed)
+
 - [imp.wallis-product](../proofs/imp.wallis-product.en.md) · implication (draft)
 
 

@@ -1,4 +1,4 @@
-# def-link.irreducible-element-primitive-poly-fraction-field · definition · draft translation
+# def-link.irreducible-element-primitive-poly-fraction-field · definition · reviewed translation
 
 def.irreducible-element used by prop.primitive-poly-fraction-field
 

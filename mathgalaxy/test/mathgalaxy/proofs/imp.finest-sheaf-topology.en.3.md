@@ -1,5 +1,5 @@
-# imp.finest-sheaf-topology · implication · draft translation
+# imp.finest-sheaf-topology · implication · reviewed translation
 
-Taking $u=1_X$ shows that each $F$ is a sheaf. Conversely, for any Grothendieck topology making these presheaves sheaves, every pullback of a covering sieve satisfies the above bijection, so all its covering sieves belong to the constructed topology.
+Taking $u=1_X$ shows that each $F$ is a sheaf. Conversely, for any Grothendieck topology making these presheaves sheaves, all pullbacks of its covering sieves satisfy the bijection above, so the covering sieves of that topology all belong to the topology above.
 
 [Chinese original](./imp.finest-sheaf-topology.md)

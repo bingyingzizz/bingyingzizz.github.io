@@ -1,7 +1,7 @@
 # 逐对象、逐态射验证泛性质
 `imp.cat-final-initial-products` · 推出 · strong 边 · 根 `../`
 
-`def.final-initial` 终对象 / 始对象 + `def.product` 积 / 余积 + `def.equalizer` 等化子 + `def.mor-domain-codomain` 态射范畴上的域与余域函子 → `prop.cat-final-initial-products` Cat 的终始对象与有限积
+`def.final-initial` 终对象 / 始对象 + `def.product` 积 / 余积 + `def.equalizer` 等化子 / 余等化子 + `def.mor-domain-codomain` 态射范畴上的域与余域函子 → `prop.cat-final-initial-products` Cat 的终始对象与有限积
 
 空范畴到任一范畴只有空函子；到题设单对象范畴的函子在对象和态射上都没有选择。有限个小范畴的对象元组与态射元组按分量复合。给定到各分量的函子，把其值按分量排列就得到唯一的配对函子，故满足积的泛性质。
 

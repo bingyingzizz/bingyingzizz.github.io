@@ -1,5 +1,5 @@
-# imp.integer-rational-countable · implication · draft translation
+# imp.integer-rational-countable · implication · reviewed translation
 
-**Rational numbers.** By the construction in `def.rat` each rational number is $a/b$ with $a,b\in\mathbb Z$ and $b\ne0$. For $q\in\mathbb Q$, consider all representations $q=a/b$. Among the corresponding pairs $(a,b)$, take the least value of $c(u(a),u(b))$ as the code for the rational number. By injectivity of $c$ and $u$, the value determines $(a,b)$ and thus $q$, giving an injection $\mathbb Q\to\mathbb N$.
+**Rationals.** In the construction of `def.rat`, every rational number has the form $a/b$ with $a,b\in\mathbb Z$ and $b\ne0$. Associate to $q\in\mathbb Q$ the least value among those satisfying $q=a/b$ for the pairs $(a,b)$, namely among their numbers $c(u(a),u(b))$. Injectivity of $c$ and $u$ means that this value determines $(a,b)$ and hence $q$. Thus we obtain an injection $\mathbb Q\to\mathbb N$.
 
 > continued in proofs/imp.integer-rational-countable.en.3.md

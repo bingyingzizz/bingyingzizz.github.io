@@ -98,7 +98,7 @@
 
   function apply(l) {
     root.setAttribute('data-lang', l);
-    root.lang = l === 'en' ? 'en' : 'zh-CN';
+    if (!root.hasAttribute('data-lang-ui-only')) root.lang = l === 'en' ? 'en' : 'zh-CN';
     syncAttrs(l);
     syncMeta(l);
     syncSwitch(l);

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.integer-divisibility-laws)　·　[Chinese page (authoritative)](./prop.integer-divisibility-laws.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 17 · proposition · cluster Divisibility and Congruences (`number.basic`) · Number Theory
 names: `Basic properties of integer divisibility` (short) · `Transitivity, linear combinations and mutual divisibility for integer divisibility` (full)

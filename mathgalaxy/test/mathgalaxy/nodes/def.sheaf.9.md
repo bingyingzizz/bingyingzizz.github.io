@@ -2,6 +2,7 @@
 [在星图里打开](../#n=def.sheaf)　·　第 1 页 [nodes/def.sheaf.md](./def.sheaf.md)　·　上一页 [nodes/def.sheaf.8.md](./def.sheaf.8.md)
 
 ## 它能推出什么 / 谁在用它（续）
+- 被 [`def.constant-sheaf`](../nodes/def.constant-sheaf.md) 常层 用
 - 被 [`prop.finest-sheaf-topology`](../nodes/prop.finest-sheaf-topology.md) 使给定预层族成为层的最细拓扑 用
 - 被 [`prop.generating-site-comparison`](../nodes/prop.generating-site-comparison.md) 拓扑生成满子景的比较引理 用
 - 被 [`thm.sheafification`](../nodes/thm.sheafification.md) 层化 用

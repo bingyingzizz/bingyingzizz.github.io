@@ -1,4 +1,4 @@
-# imp.module-category-center · implication · draft translation
+# imp.module-category-center · implication · reviewed translation
 
 def.module-category + def.module-hom + def.ring-center + prop.ring-center-subring ⇒ prop.module-category-center
 

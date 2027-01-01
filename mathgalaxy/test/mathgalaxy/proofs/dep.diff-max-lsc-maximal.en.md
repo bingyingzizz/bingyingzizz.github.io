@@ -1,4 +1,4 @@
-# dep.diff-max-lsc-maximal · definition · draft translation
+# dep.diff-max-lsc-maximal · definition · reviewed translation
 
 def.maximal-function used by prop.maximal-lsc
 

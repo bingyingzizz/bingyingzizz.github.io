@@ -1,4 +1,4 @@
-# dep.positive-negative-null-tv-null-sets · definition · draft translation
+# dep.positive-negative-null-tv-null-sets · definition · reviewed translation
 
 def.positive-negative-null used by prop.total-variation-null-sets
 

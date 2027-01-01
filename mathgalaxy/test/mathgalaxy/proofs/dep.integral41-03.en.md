@@ -1,4 +1,4 @@
-# dep.integral41-03 · definition · draft translation
+# dep.integral41-03 · definition · reviewed translation
 
 def.measure used by prop.simple-integral-props
 

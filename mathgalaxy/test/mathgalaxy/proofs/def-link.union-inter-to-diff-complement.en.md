@@ -1,4 +1,4 @@
-# def-link.union-inter-to-diff-complement · definition · draft translation
+# def-link.union-inter-to-diff-complement · definition · reviewed translation
 
 def.union-inter used by def.diff-complement
 

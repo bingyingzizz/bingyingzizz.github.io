@@ -1,4 +1,4 @@
-# dep.cg28-compactly-generated-to-cg-product-quotient · definition · draft translation
+# dep.cg28-compactly-generated-to-cg-product-quotient · definition · reviewed translation
 
 def.compactly-generated used by prop.cg-product-quotient
 

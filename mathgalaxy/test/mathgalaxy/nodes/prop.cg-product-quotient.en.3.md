@@ -7,6 +7,4 @@ Only categorical product (with a fixed object) preserves quotients, not arbitrar
 
 ## Incoming relations and proofs
 
-- [dep.cg28-quotient-topology-to-cg-product-quotient](../proofs/dep.cg28-quotient-topology-to-cg-product-quotient.en.md) · definition (draft)
-
 > continued in nodes/prop.cg-product-quotient.en.4.md

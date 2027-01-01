@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 R 是有乘法单位元的交换环，允许零环。取 X=SpecR 为 R 的所有素理想组成的集合，赋予以 D(f)={mathfrak p∈ X:f∉mathfrak p} (f∈ R) 为基的 Zariski 拓扑。写 Rmathfrak p 表示以 R∖mathfrak p 中元素为分母的局部化。 对开集 U… · English: Affine spectrum of a commutative ring">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.affine-spectrum.html">
 <link rel="alternate" type="text/markdown" href="def.affine-spectrum.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.affine-spectrum.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="def.affine-spectrum.en.html">
 <link rel="alternate" hreflang="zh-CN" href="def.affine-spectrum.html">
 <link rel="alternate" hreflang="x-default" href="def.affine-spectrum.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.affine-spectrum.html#concept","name":"仿射谱","alternateName":"Affine spectrum of a commutative ring","description":"设 R 是有乘法单位元的交换环，允许零环。取 X=SpecR 为 R 的所有素理想组成的集合，赋予以 D(f)={mathfrak p∈ X:f∉mathfrak p} (f∈ R) 为基的 Zariski 拓扑。写 Rmathfrak p 表示以 R∖mathfrak p 中元素为分母的局部化。 对开集 U…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.affine-spectrum.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.affine-spectrum","keywords":"仿射谱"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"解析空间","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analytic"},{"@type":"ListItem","position":3,"name":"adic 空间","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analytic.adic.html"},{"@type":"ListItem","position":4,"name":"仿射谱","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.affine-spectrum.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#7A4E9E">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.affine-spectrum.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analytic">解析空间</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analytic.adic.html">adic 空间</a><span class="sep">›</span><span aria-current="page">仿射谱</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.affine-spectrum.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>仿射谱<span class="en" lang="en">Affine spectrum of a commutative ring</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=def.affine-spectrum">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="def.affine-spectrum.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">交换环的仿射谱（affine spectrum）</p>
     <ul class="facts"><li>定义</li><li>依赖深度 layer 16</li><li>解析空间</li><li>抽象代数</li><li>adic 空间</li></ul>
@@ -58,7 +66,7 @@
     <p>设 <span class="mx">$R$</span> 是<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">有乘法单位元的交换环</a>，允许<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">零环</a>。取 <span class="mx">$X=\operatorname{Spec}R$</span> 为 <span class="mx">$R$</span> 的所有<a class="pn-xlink" data-xlink="def.prime-ideal" href="def.prime-ideal.html" title="素理想">素理想</a>组成的集合，赋予以</p><div class="mx mx-d">$$D(f)=\{\mathfrak p\in X:f\notin\mathfrak p\}\quad(f\in R)$$</div><p>为基的 Zariski 拓扑。写 <span class="mx">$R_{\mathfrak p}$</span> 表示以 <span class="mx">$R\setminus\mathfrak p$</span> 中元素为分母的<a class="pn-xlink" data-xlink="def.ring-localization" href="def.ring-localization.html" title="交换环的局部化">局部化</a>。</p><p>对<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a> <span class="mx">$U$</span>，取 <span class="mx">$\mathcal O_X(U)$</span> 为所有满足下述条件的族 <span class="mx">$(s_{\mathfrak p}\in R_{\mathfrak p})_{\mathfrak p\in U}$</span>。每个点都有<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a> <span class="mx">$W\subseteq U$</span>，存在 <span class="mx">$a,b\in R$</span> 使得 <span class="mx">$W\subseteq D(b)$</span>，且对所有 <span class="mx">$\mathfrak q\in W$</span> 都有 <span class="mx">$s_{\mathfrak q}=a/b$</span>。运算逐点进行，限制就是缩小指标集。空开集上只有空族。</p><p>把 <span class="mx">$X$</span> 连同这套截面与限制称为 <span class="mx">$R$</span> 的<strong>仿射谱</strong>。</p>
   </section>
 
-  <section class="sec"><h2>相关性质与结果</h2><a href="prop.spec-contravariant.html">仿射谱的反变性</a> · <a href="prop.affine-spectrum-stalks.html">仿射谱的茎</a></section>
+<figure data-mg-figure="F-N005" data-v5-figure="def.affine-spectrum" style="margin:1em auto;max-width:440px;overflow-wrap:anywhere"><img loading="lazy" decoding="async" width="400" height="330" style="display:block;background:#f8fbfd;border-radius:10px;width:100%;height:auto" src="../../assets/mg-r3-fn005-def-affine-spectrum.svg" alt="上方泛点通过向下箭头特化到各素数闭点；2、3橙色，其余及泛点绿色。"><figcaption style="margin-top:.55em;line-height:1.6;font-size:.94em"><span lang="zh-CN">以 Spec ℤ 为例：泛点 (0) 的闭包是整个谱；每个非零素理想 (p) 是闭点，箭头表示素理想的包含关系，也就是从泛点到闭点的特化。绿色 D(6) 包含不含 6 的素理想，即 (0) 和所有 p≠2,3 的 (p)；橙色 V(6) 仅含 (2),(3)。省略号表示剩余素数，点间距离不代表拓扑。</span><small style="display:block;margin-top:.5em">MathGalaxy · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></small></figcaption></figure>  <section class="sec"><h2>相关性质与结果</h2><a href="prop.spec-contravariant.html">仿射谱的反变性</a> · <a href="prop.affine-spectrum-stalks.html">仿射谱的茎</a></section>
 
 
   <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$R$</span> be a commutative ring with identity, allowing the <a class="pn-xlink" data-xlink="def.ring" href="def.ring.en.html" title="ring">zero ring</a>. Take <span class="mx">$X=\operatorname{Spec}R$</span> to be the set of all <a class="pn-xlink" data-xlink="def.prime-ideal" href="def.prime-ideal.en.html" title="prime ideal">prime ideals</a> of <span class="mx">$R$</span>, equipped with the Zariski topology. The following sets form a basis for this topology.</p><div class="mx mx-d">$$D(f)=\{\mathfrak p\in X:f\notin\mathfrak p\}\quad(f\in R)$$</div><p>Write <span class="mx">$R_{\mathfrak p}$</span> for <a class="pn-xlink" data-xlink="def.ring-localization" href="def.ring-localization.en.html" title="localization of commutative rings">localization</a> with denominators in <span class="mx">$R\setminus\mathfrak p$</span>.</p><p>For an <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">open set</a> <span class="mx">$U$</span>, let <span class="mx">$\mathcal O_X(U)$</span> consist of all families <span class="mx">$(s_{\mathfrak p}\in R_{\mathfrak p})_{\mathfrak p\in U}$</span> satisfying the following condition. For each point there are an <a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.en.html" title="Neighborhoods and neighborhood bases">open neighborhood</a> <span class="mx">$W\subseteq U$</span> and elements <span class="mx">$a,b\in R$</span> such that <span class="mx">$W\subseteq D(b)$</span> and for every <span class="mx">$\mathfrak q\in W$</span> we have <span class="mx">$s_{\mathfrak q}=a/b$</span>. Operations are pointwise and restriction means shrinking the index set. There is only the empty family on the empty open set.</p><p>The space <span class="mx">$X$</span> with these sections and restriction maps is called the <strong>affine spectrum</strong> of <span class="mx">$R$</span>.</p></section>
@@ -148,14 +156,14 @@
       <a href="../browse/analytic.adic.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="def.affine-spectrum.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="def.affine-spectrum.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>def.affine-spectrum</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

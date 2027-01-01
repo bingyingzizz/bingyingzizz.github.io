@@ -1,4 +1,4 @@
-# dep.21-ind-gring · definition · draft translation
+# dep.21-ind-gring · definition · reviewed translation
 
 def.group-ring used by def.induction-restriction-representation
 

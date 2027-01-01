@@ -1,4 +1,4 @@
-# def-link.ufd-primitive-poly-fraction-field · definition · draft translation
+# def-link.ufd-primitive-poly-fraction-field · definition · reviewed translation
 
 def.ufd used by prop.primitive-poly-fraction-field
 

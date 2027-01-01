@@ -1,4 +1,4 @@
-# dep.hom-functor-category-hom-functor · definition · draft translation
+# dep.hom-functor-category-hom-functor · definition · reviewed translation
 
 def.category used by def.hom-functor
 

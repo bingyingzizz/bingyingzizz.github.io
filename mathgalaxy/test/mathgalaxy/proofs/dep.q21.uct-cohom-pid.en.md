@@ -1,7 +1,7 @@
-# dep.q21.uct-cohom-pid · definition · draft translation
+# dep.q21.uct-cohom-pid · definition · reviewed translation
 
 def.pid used by thm.universal-coefficients-cohomology
 
-The coefficient ring is a principal ideal domain.
+Use a principal ideal domain as the coefficient ring.
 
 [Chinese original](./dep.q21.uct-cohom-pid.md)

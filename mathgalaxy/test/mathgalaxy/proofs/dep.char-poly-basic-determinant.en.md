@@ -2,6 +2,6 @@
 
 def.determinant used by prop.char-poly-basic
 
-The constant term of the characteristic polynomial equals the determinant in even dimension and its negative in odd dimension.
+The constant term of the characteristic polynomial is determined by the determinant.
 
 [Chinese original](./dep.char-poly-basic-determinant.md)

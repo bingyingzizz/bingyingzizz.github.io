@@ -1,4 +1,4 @@
-# dep.semifinite-part-bound · definition · draft translation
+# dep.semifinite-part-bound · definition · reviewed translation
 
 def.bound used by def.semifinite-part
 

@@ -1,4 +1,4 @@
-# dep.bound-to-hausdorff · definition · draft translation
+# dep.bound-to-hausdorff · definition · reviewed translation
 
 def.bound used by thm.hausdorff
 

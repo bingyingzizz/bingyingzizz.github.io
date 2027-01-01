@@ -1,4 +1,4 @@
-# imp.irreducible-frobenius-form · implication · draft translation
+# imp.irreducible-frobenius-form · implication · reviewed translation
 
 **Imperfection.** If $e\ge1$, the preceding step shows that the irreducible polynomial $f$ has a multiple root. By `prop.perfect-field-polynomial-criterion`, the field $F$ is not perfect. Equivalently, irreducible polynomials over perfect fields have no multiple roots.
 

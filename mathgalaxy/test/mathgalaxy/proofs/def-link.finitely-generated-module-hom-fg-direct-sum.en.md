@@ -1,4 +1,4 @@
-# def-link.finitely-generated-module-hom-fg-direct-sum · definition · draft translation
+# def-link.finitely-generated-module-hom-fg-direct-sum · definition · reviewed translation
 
 def.finitely-generated-module used by prop.hom-fg-direct-sum
 

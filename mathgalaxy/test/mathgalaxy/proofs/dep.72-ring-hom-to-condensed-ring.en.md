@@ -1,4 +1,4 @@
-# dep.72-ring-hom-to-condensed-ring · definition · draft translation
+# dep.72-ring-hom-to-condensed-ring · definition · reviewed translation
 
 def.ring-hom used by def.condensed-ring
 

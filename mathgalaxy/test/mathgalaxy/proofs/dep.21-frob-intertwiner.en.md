@@ -1,4 +1,4 @@
-# dep.21-frob-intertwiner · definition · draft translation
+# dep.21-frob-intertwiner · definition · reviewed translation
 
 def.representation-morphism used by prop.frobenius-reciprocity
 

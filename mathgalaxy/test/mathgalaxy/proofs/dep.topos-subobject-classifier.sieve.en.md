@@ -1,4 +1,4 @@
-# dep.topos-subobject-classifier.sieve · definition · draft translation
+# dep.topos-subobject-classifier.sieve · definition · reviewed translation
 
 def.closed-sieve used by prop.topos-subobject-classifier
 

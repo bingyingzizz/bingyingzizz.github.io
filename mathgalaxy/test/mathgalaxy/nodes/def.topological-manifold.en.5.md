@@ -2,14 +2,12 @@
 English entry · root `../`
 [in graph](../#n=def.topological-manifold)　·　[Chinese page (authoritative)](./def.topological-manifold.md)
 
-This definition concerns only manifolds without boundary; for the positive-dimensional version allowing boundary, see `def.topological-manifold-with-boundary`. A smooth manifold additionally specifies a smooth structure. A topological homeomorphism need not be smooth for given structures.
+- [dep.secondcountable-topmanifold](../proofs/dep.secondcountable-topmanifold.en.md) · definition (reviewed)
 
-## Incoming relations and proofs
+- [dep.sym-real-def-topological-manifold](../proofs/dep.sym-real-def-topological-manifold.en.md) · definition (draft)
 
-- [dep.topology-topmanifold](../proofs/dep.topology-topmanifold.en.md) · definition (reviewed)
+- [ana.topo-regsurf](../proofs/ana.topo-regsurf.en.md) · analogy (reviewed)
 
-- [dep.homeomorphism-topmanifold](../proofs/dep.homeomorphism-topmanifold.en.md) · definition (reviewed)
 
-- [dep.hausdorff-topmanifold](../proofs/dep.hausdorff-topmanifold.en.md) · definition (reviewed)
+Cite: `def.topological-manifold` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 
-> continued in nodes/def.topological-manifold.en.6.md

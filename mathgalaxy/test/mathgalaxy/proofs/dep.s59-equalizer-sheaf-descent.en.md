@@ -1,4 +1,4 @@
-# dep.s59-equalizer-sheaf-descent · definition · draft translation
+# dep.s59-equalizer-sheaf-descent · definition · reviewed translation
 
 def.equalizer used by thm.sheaf-descent
 

@@ -1,4 +1,4 @@
-# dep.sym-complex-def-jordan-curve · definition · draft translation
+# dep.sym-complex-def-jordan-curve · definition · reviewed translation
 
 def.complex used by def.jordan-curve
 

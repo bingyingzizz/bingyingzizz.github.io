@@ -2,9 +2,14 @@
 English entry · root `../`
 [in graph](../#n=thm.classification-surfaces)　·　[Chinese page (authoritative)](./thm.classification-surfaces.md)
 
-## Notes · **draft**
-First obtain a standard form by `thm.rado` and `lem.combinatorial-classification-surfaces`. The invariants of the standard words are given by `prop.standard-polygon-homology`, and `prop.surface-connected-sum-homology` handles arbitrary choices of coordinate disks and seams. The torus and Klein bottle both have Euler characteristic zero, illustrating that Euler characteristic alone cannot distinguish all surfaces.
-
 ## Incoming relations and proofs
+
+- [dep.topological-orientability-classification-surfaces](../proofs/dep.topological-orientability-classification-surfaces.en.md) · definition (reviewed)
+
+- [dep.closedsurface-classification](../proofs/dep.closedsurface-classification.en.md) · definition (reviewed)
+
+- [dep.connectedsum-classification](../proofs/dep.connectedsum-classification.en.md) · definition (reviewed)
+
+- [dep.genus-classification](../proofs/dep.genus-classification.en.md) · definition (reviewed)
 
 > continued in nodes/thm.classification-surfaces.en.4.md

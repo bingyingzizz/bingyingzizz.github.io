@@ -1,7 +1,7 @@
-# dep.q19-univ-closed-map · definition · draft translation
+# dep.q19-univ-closed-map · definition · reviewed translation
 
 def.closed-map used by def.universally-closed-scheme-morphism
 
-The underlying map of every base change is closed.
+For every base change, the underlying map is a closed map.
 
 [Chinese original](./dep.q19-univ-closed-map.md)

@@ -4,9 +4,9 @@ English entry · root `../`
 
 - [imp.q23-jordan-small-component](../proofs/imp.q23-jordan-small-component.en.md) · implication (draft)
 
-- [dep.q23-small-component-jordan](../proofs/dep.q23-small-component-jordan.en.md) · definition (draft)
+- [dep.q23-small-component-jordan](../proofs/dep.q23-small-component-jordan.en.md) · definition (reviewed)
 
-- [dep.q23-small-component-connected](../proofs/dep.q23-small-component-connected.en.md) · definition (draft)
+- [dep.q23-small-component-connected](../proofs/dep.q23-small-component-connected.en.md) · definition (reviewed)
 
 
 Cite: `prop.jordan-small-arc-component` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

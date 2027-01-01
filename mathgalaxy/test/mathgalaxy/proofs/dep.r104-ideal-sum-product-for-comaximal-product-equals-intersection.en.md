@@ -1,4 +1,4 @@
-# dep.r104-ideal-sum-product-for-comaximal-product-equals-intersection · definition · draft translation
+# dep.r104-ideal-sum-product-for-comaximal-product-equals-intersection · definition · reviewed translation
 
 def.ideal-sum-product used by prop.comaximal-product-equals-intersection
 

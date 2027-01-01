@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.cg-kclosed-quotient)　·　[Chinese page (authoritative)](./prop.cg-kclosed-quotient.md)
 
-- [dep.cg-kclosed-quotient-uses-k-topology](../proofs/dep.cg-kclosed-quotient-uses-k-topology.en.md) · definition (draft)
+- [dep.cg-kclosed-quotient-uses-k-topology](../proofs/dep.cg-kclosed-quotient-uses-k-topology.en.md) · definition (reviewed)
 
-- [dep.cg-kclosed-quotient-uses-weak-hausdorff](../proofs/dep.cg-kclosed-quotient-uses-weak-hausdorff.en.md) · definition (draft)
+- [dep.cg-kclosed-quotient-uses-weak-hausdorff](../proofs/dep.cg-kclosed-quotient-uses-weak-hausdorff.en.md) · definition (reviewed)
 
 - [imp.cg-kclosed-quotient](../proofs/imp.cg-kclosed-quotient.en.md) · implication (draft)
 

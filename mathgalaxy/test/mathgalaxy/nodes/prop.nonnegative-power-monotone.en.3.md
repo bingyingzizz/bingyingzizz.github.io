@@ -2,6 +2,8 @@
 English entry · root `../`
 [in graph](../#n=prop.nonnegative-power-monotone)　·　[Chinese page (authoritative)](./prop.nonnegative-power-monotone.md)
 
+- [imp.nonnegative-power-monotone](../proofs/imp.nonnegative-power-monotone.en.md) · implication (draft)
+
 - [dep.ordered-field-for-nonnegative-power-monotone](../proofs/dep.ordered-field-for-nonnegative-power-monotone.en.md) · definition (draft)
 
 - [dep.power-for-nonnegative-power-monotone](../proofs/dep.power-for-nonnegative-power-monotone.en.md) · definition (draft)

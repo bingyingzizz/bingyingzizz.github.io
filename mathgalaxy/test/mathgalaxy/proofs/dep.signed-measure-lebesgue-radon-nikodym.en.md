@@ -1,4 +1,4 @@
-# dep.signed-measure-lebesgue-radon-nikodym · definition · draft translation
+# dep.signed-measure-lebesgue-radon-nikodym · definition · reviewed translation
 
 def.signed-measure used by thm.lebesgue-radon-nikodym
 

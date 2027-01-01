@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.kappa-cg-basic)　·　[Chinese page (authoritative)](./prop.kappa-cg-basic.md)
 
-- [dep.first-countable-in-kappa-cg-basic](../proofs/dep.first-countable-in-kappa-cg-basic.en.md) · definition (draft)
+- [dep.first-countable-in-kappa-cg-basic](../proofs/dep.first-countable-in-kappa-cg-basic.en.md) · definition (reviewed)
 
 - [dep.compact-in-kappa-cg-basic](../proofs/dep.compact-in-kappa-cg-basic.en.md) · definition (draft)
 

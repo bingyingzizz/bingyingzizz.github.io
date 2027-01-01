@@ -1,4 +1,4 @@
-# def-link.perfect-positive-char-irreducible-frobenius-form · definition · draft translation
+# def-link.perfect-positive-char-irreducible-frobenius-form · definition · reviewed translation
 
 def.perfect-positive-char used by thm.irreducible-frobenius-form
 

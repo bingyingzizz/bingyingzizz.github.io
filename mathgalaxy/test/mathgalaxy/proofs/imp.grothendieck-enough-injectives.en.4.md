@@ -1,5 +1,5 @@
-# imp.grothendieck-enough-injectives · implication · draft translation
+# imp.grothendieck-enough-injectives · implication · reviewed translation
 
-a $(-u|_H,i_H)$. Thus it descends to the strictly larger subobject $C+\operatorname{im}u$, a contradiction.
+his kernel is given by $H$ via $(-u|_H,i_H)$. Hence it descends to the strictly larger $C+\operatorname{im}u$, a contradiction.
 
 > continued in proofs/imp.grothendieck-enough-injectives.en.5.md

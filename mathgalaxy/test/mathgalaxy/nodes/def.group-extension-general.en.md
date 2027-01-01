@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.group-extension-general)　·　[Chinese page (authoritative)](./def.group-extension-general.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 16 · definition · cluster Group Cohomology (`hom.group`) · Homological Algebra / Abstract Algebra
 names: `Group extension` (short) · `Short exact sequences of groups and group extensions` (full)

@@ -1,4 +1,4 @@
-# dep.bound-to-tukey · definition · draft translation
+# dep.bound-to-tukey · definition · reviewed translation
 
 def.bound used by lem.tukey
 

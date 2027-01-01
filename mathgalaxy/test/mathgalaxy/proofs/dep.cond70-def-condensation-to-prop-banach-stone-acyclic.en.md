@@ -1,4 +1,4 @@
-# dep.cond70-def-condensation-to-prop-banach-stone-acyclic · definition · draft translation
+# dep.cond70-def-condensation-to-prop-banach-stone-acyclic · definition · reviewed translation
 
 def.condensation used by prop.banach-stone-acyclic
 

@@ -1,4 +1,4 @@
-# dep.cg28-compactly-generated-to-cg-colimits-not-universal · definition · draft translation
+# dep.cg28-compactly-generated-to-cg-colimits-not-universal · definition · reviewed translation
 
 def.compactly-generated used by ex.cg-colimits-not-universal
 

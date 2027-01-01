@@ -7,8 +7,8 @@ A group action consists of invertible unary operations. In the disjoint union of
 
 ## Incoming relations and proofs
 
-- [imp.forgetful-exactness](../proofs/imp.forgetful-exactness.en.md) · implication (draft)
+- [imp.forgetful-exactness](../proofs/imp.forgetful-exactness.en.md) · implication (reviewed)
 
-- [imp.forgetful-exactness-adjunction](../proofs/imp.forgetful-exactness-adjunction.en.md) · implication (draft)
+- [imp.forgetful-exactness-adjunction](../proofs/imp.forgetful-exactness-adjunction.en.md) · implication (reviewed)
 
 > continued in nodes/prop.forgetful-exactness.en.3.md

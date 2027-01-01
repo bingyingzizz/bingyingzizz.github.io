@@ -1,4 +1,4 @@
-# dep.null-set-caratheodory · definition · draft translation
+# dep.null-set-caratheodory · definition · reviewed translation
 
 def.complete-measure used by thm.caratheodory
 

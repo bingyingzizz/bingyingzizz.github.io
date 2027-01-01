@@ -7,7 +7,7 @@ Only the columns need to be injective resolutions. A Cartan–Eilenberg resoluti
 
 ## Incoming relations and proofs
 
-- [dep.q1516.total-complex.prop.total-complex-injective-resolution](../proofs/dep.q1516.total-complex.prop.total-complex-injective-resolution.en.md) · definition (draft)
+- [dep.q1516.total-complex.prop.total-complex-injective-resolution](../proofs/dep.q1516.total-complex.prop.total-complex-injective-resolution.en.md) · definition (reviewed)
 
 - [imp.total-complex-injective-resolution](../proofs/imp.total-complex-injective-resolution.en.md) · implication (draft)
 

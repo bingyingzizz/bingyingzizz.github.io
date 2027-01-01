@@ -3,4 +3,4 @@
 
 `def.prufer-group` Prüfer p-群 → `thm.divisible-group-classification` 可除群分类
 
-直和中的每个 p-分量都是 Prüfer 群。
+直和分解中每个素数 $p$ 对应的块由若干个 Prüfer $p$ 群的副本构成，重数可以为零或无限。

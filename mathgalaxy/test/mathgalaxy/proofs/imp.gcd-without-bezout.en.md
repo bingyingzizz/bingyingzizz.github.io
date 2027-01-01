@@ -1,4 +1,4 @@
-# imp.gcd-without-bezout · implication · draft translation
+# imp.gcd-without-bezout · implication · reviewed translation
 
 prop.bezout-gcd + prop.polynomial-over-domain + def.bezout-domain + def.domain-gcd + def.comaximal ⇒ ex.gcd-without-bezout
 

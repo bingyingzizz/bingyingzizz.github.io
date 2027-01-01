@@ -1,4 +1,4 @@
-# dep.empty-replacement-forms · definition · draft translation
+# dep.empty-replacement-forms · definition · reviewed translation
 
 def.empty used by prop.replacement-forms
 

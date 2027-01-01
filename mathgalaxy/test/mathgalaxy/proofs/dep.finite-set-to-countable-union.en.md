@@ -2,6 +2,6 @@
 
 def.finite-set used by prop.countable-union
 
-One sufficient additional condition for the union to be countable is that one set in the family is infinite.
+For a countable family of at most countable sets, the union is countably infinite if at least one member is infinite.
 
 [Chinese original](./dep.finite-set-to-countable-union.md)

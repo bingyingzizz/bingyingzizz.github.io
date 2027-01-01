@@ -1,4 +1,4 @@
-# def-link.field-extension-normal-closure · definition · draft translation
+# def-link.field-extension-normal-closure · definition · reviewed translation
 
 def.field-extension used by def.normal-closure
 

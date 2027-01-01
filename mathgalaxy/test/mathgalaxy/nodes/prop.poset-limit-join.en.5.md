@@ -6,7 +6,7 @@ A poset in which every subset has a supremum and an infimum is called a complete
 
 ## Incoming relations and proofs
 
-- [dep.bound-to-poset-limit-join](../proofs/dep.bound-to-poset-limit-join.en.md) · definition (draft)
+- [dep.bound-to-poset-limit-join](../proofs/dep.bound-to-poset-limit-join.en.md) · definition (reviewed)
 
 - [imp.poset-limit-join](../proofs/imp.poset-limit-join.en.md) · implication (draft)
 

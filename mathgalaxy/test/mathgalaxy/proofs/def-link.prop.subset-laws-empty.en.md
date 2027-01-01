@@ -1,4 +1,4 @@
-# def-link.prop.subset-laws-empty · definition · draft translation
+# def-link.prop.subset-laws-empty · definition · reviewed translation
 
 def.empty used by prop.subset-laws
 

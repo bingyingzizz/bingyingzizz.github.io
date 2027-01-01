@@ -4,11 +4,11 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.metric-completion-thm](../proofs/dep.metric-completion-thm.en.md) · definition (draft)
+- [dep.metric-completion-thm](../proofs/dep.metric-completion-thm.en.md) · definition (reviewed)
 
-- [dep.metric-completion-cauchy](../proofs/dep.metric-completion-cauchy.en.md) · definition (draft)
+- [dep.metric-completion-cauchy](../proofs/dep.metric-completion-cauchy.en.md) · definition (reviewed)
 
-- [dep.metric-completion-quotient](../proofs/dep.metric-completion-quotient.en.md) · definition (draft)
+- [dep.metric-completion-quotient](../proofs/dep.metric-completion-quotient.en.md) · definition (reviewed)
 
 - [dep.metric-completion-real-limit](../proofs/dep.metric-completion-real-limit.en.md) · definition (draft)
 

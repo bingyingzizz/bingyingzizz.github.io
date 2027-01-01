@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.cat-top-def-chaus](../proofs/dep.cat-top-def-chaus.en.md) · definition (reviewed)
 
-- [dep.def-chaus-uses-subcategory](../proofs/dep.def-chaus-uses-subcategory.en.md) · definition (draft)
+- [dep.def-chaus-uses-subcategory](../proofs/dep.def-chaus-uses-subcategory.en.md) · definition (reviewed)
 
 - [def-dep.compact-chaus](../proofs/def-dep.compact-chaus.en.md) · definition (reviewed)
 

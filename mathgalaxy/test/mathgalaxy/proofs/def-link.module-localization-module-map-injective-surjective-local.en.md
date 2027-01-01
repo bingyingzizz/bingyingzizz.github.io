@@ -1,4 +1,4 @@
-# def-link.module-localization-module-map-injective-surjective-local · definition · draft translation
+# def-link.module-localization-module-map-injective-surjective-local · definition · reviewed translation
 
 def.module-localization used by prop.module-map-injective-surjective-local
 

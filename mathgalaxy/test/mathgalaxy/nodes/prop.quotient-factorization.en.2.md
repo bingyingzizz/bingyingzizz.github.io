@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.quotient-factorization)　·　[Chinese page (authoritative)](./prop.quotient-factorization.md)
 
-- [def-link.quotient-set-to-quotient-factorization](../proofs/def-link.quotient-set-to-quotient-factorization.en.md) · definition (draft)
+- [def-link.quotient-set-to-quotient-factorization](../proofs/def-link.quotient-set-to-quotient-factorization.en.md) · definition (reviewed)
 
-- [def-link.function-to-quotient-factorization](../proofs/def-link.function-to-quotient-factorization.en.md) · definition (draft)
+- [def-link.function-to-quotient-factorization](../proofs/def-link.function-to-quotient-factorization.en.md) · definition (reviewed)
 
-- [def-link.equivalence-relation-to-quotient-factorization](../proofs/def-link.equivalence-relation-to-quotient-factorization.en.md) · definition (draft)
+- [def-link.equivalence-relation-to-quotient-factorization](../proofs/def-link.equivalence-relation-to-quotient-factorization.en.md) · definition (reviewed)
 
 - [imp.quotient-factorization](../proofs/imp.quotient-factorization.en.md) · implication (draft)
 

@@ -1,4 +1,4 @@
-# imp.termwise-L1 · implication · draft translation
+# imp.termwise-L1 · implication · reviewed translation
 
 **(4) Use DCT.** We have $s_N \to f$ almost everywhere, dominated by $g$, so
 

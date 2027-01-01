@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.closed-surface)　·　[Chinese page (authoritative)](./def.closed-surface.md)
 
-No embedding in three-space, smooth structure, metric or complex structure is assumed. Examples of closed surfaces include the sphere, torus, real projective plane and Klein bottle.
+An embedding into three-dimensional space, a smooth structure, a metric and a complex structure are not part of the data. The sphere, torus, real projective plane and Klein bottle are examples of closed surfaces.
 
 ## Incoming relations and proofs
 
@@ -14,8 +14,4 @@ No embedding in three-space, smooth structure, metric or complex structure is as
 
 - [e186.analogy](../proofs/e186.analogy.en.md) · analogy (draft)
 
-- [e187.analogy](../proofs/e187.analogy.en.md) · analogy (draft)
-
-
-Cite: `def.closed-surface` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/def.closed-surface.en.4.md

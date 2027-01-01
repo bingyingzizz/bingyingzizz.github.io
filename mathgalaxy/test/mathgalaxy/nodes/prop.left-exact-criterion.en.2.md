@@ -4,7 +4,7 @@ English entry · root `../`
 
 Dually: $F$ is right exact $\iff$ $F$ is additive and sends right exact sequences to right exact sequences.
 
-## Notes · **draft**
+## Notes · **reviewed**
 Additivity can be tested using `prop.additive-iff-preserves-biproduct`. The first arrow of a left exact sequence is characterized by `def.kernel-cokernel`, so given additivity it suffices to check kernels.
 
 ## Incoming relations and proofs

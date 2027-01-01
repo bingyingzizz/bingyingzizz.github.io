@@ -1,4 +1,4 @@
-# dep.integral41-49 · definition · draft translation
+# dep.integral41-49 · definition · reviewed translation
 
 def.integrable used by def.integral-complex
 

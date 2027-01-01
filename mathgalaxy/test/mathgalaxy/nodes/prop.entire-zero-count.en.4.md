@@ -2,6 +2,6 @@
 English entry · root `../`
 [in graph](../#n=prop.entire-zero-count)　·　[Chinese page (authoritative)](./prop.entire-zero-count.md)
 
-alues diverges by the harmonic series.
+e values diverges by the harmonic series.
 
 > continued in nodes/prop.entire-zero-count.en.5.md

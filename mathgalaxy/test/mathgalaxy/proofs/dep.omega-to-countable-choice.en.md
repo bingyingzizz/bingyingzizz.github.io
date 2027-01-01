@@ -1,4 +1,4 @@
-# dep.omega-to-countable-choice · definition · draft translation
+# dep.omega-to-countable-choice · definition · reviewed translation
 
 def.omega used by def.countable-choice
 

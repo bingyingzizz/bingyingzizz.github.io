@@ -1,4 +1,4 @@
-# imp.differentiable-continuous · implication · draft translation
+# imp.differentiable-continuous · implication · reviewed translation
 
 This holds for $x=x_0$ as well. Given $\varepsilon>0$, taking $\delta=\min\{r,\varepsilon/(|f'(x_0)|+1)\}$ gives $|f(x)-f(x_0)|\to0$, that is, $f(x) \to f(x_0)$.
 

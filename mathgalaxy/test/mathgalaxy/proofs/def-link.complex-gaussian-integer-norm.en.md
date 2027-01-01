@@ -1,4 +1,4 @@
-# def-link.complex-gaussian-integer-norm · definition · draft translation
+# def-link.complex-gaussian-integer-norm · definition · reviewed translation
 
 def.complex used by def.gaussian-integer-norm
 

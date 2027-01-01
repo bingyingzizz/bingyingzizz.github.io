@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.simplicial-boundary)　·　[Chinese page (authoritative)](./def.simplicial-boundary.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The boundary of an oriented edge is its terminal vertex minus its initial vertex, namely $\partial_1[v_0,v_1]=[v_1]-[v_0]$. The boundary of a triangle is
 
 $$\partial_2[v_0,v_1,v_2]=[v_1,v_2]-[v_0,v_2]+[v_0,v_1].$$

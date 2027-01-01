@@ -1,4 +1,4 @@
-# dep.dc-order · definition · draft translation
+# dep.dc-order · definition · reviewed translation
 
 def.dependent-choice used by prop.wellorder-descent
 

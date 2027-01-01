@@ -1,4 +1,4 @@
-# dep.s59-constant-sheaf-inverse-image-constant-sheaf · definition · draft translation
+# dep.s59-constant-sheaf-inverse-image-constant-sheaf · definition · reviewed translation
 
 def.constant-sheaf used by prop.inverse-image-constant-sheaf
 

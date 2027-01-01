@@ -1,4 +1,4 @@
-# dep.sheaf-tens-sheaf · definition · draft translation
+# dep.sheaf-tens-sheaf · definition · reviewed translation
 
 def.tensor-abelian-sheaf used by prop.abelian-sheaf-tensor-construction
 

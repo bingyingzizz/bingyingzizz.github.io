@@ -1,4 +1,4 @@
-# dep.group-ring-for-maschke · definition · draft translation
+# dep.group-ring-for-maschke · definition · reviewed translation
 
 def.group-ring used by thm.maschke
 

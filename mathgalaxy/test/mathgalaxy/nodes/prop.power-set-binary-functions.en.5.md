@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.power-set-binary-functions)　·　[Chinese page (authoritative)](./prop.power-set-binary-functions.md)
 
-- [dep.power-set-binary-functions-subset](../proofs/dep.power-set-binary-functions-subset.en.md) · definition (draft)
+- [dep.power-set-binary-functions-subset](../proofs/dep.power-set-binary-functions-subset.en.md) · definition (reviewed)
 
 - [imp.power-set-binary-functions](../proofs/imp.power-set-binary-functions.en.md) · implication (draft)
 

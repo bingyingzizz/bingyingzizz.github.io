@@ -1,4 +1,4 @@
-# imp.measure-difference-signed · implication · draft translation
+# imp.measure-difference-signed · implication · reviewed translation
 
 def.measure + def.signed-measure ⇒ prop.measure-difference-signed
 

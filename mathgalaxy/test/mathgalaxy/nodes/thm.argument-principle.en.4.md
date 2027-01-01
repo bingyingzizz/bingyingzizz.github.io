@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.argument-principle)　·　[Chinese page (authoritative)](./thm.argument-principle.md)
 
-Simplicity of the closed curve guarantees that each interior point is wound around exactly once. For $f(z)=z$, traversing the unit circle twice counterclockwise gives an image winding number of two, although there is only one simple zero inside.
+The simple closed curve condition ensures that the interior points are encircled exactly once. Suppose $f(z)=z$ and go twice around the unit circle in the positive direction. The image curve has winding number two even though the interior contains only one zero of order one.
 
 ## Incoming relations and proofs
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=lem.flat-matrix-system)　·　[Chinese page (authoritative)](./lem.flat-matrix-system.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 32 · lemma · cluster Theory of Surfaces (`diffgeom.surface`) · Differential Geometry
 

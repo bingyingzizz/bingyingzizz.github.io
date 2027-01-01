@@ -8,7 +8,7 @@ An ordinal records the type of a well-order, not the number of elements. Differe
 
 ## Incoming relations and proofs
 
-- [dep.subset-to-ordinal](../proofs/dep.subset-to-ordinal.en.md) · definition (draft)
+- [dep.subset-to-ordinal](../proofs/dep.subset-to-ordinal.en.md) · definition (reviewed)
 
 - [dep.wellorder-ordinal](../proofs/dep.wellorder-ordinal.en.md) · definition (reviewed)
 

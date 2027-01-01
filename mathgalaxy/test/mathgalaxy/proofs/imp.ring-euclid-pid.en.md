@@ -1,4 +1,4 @@
-# imp.ring-euclid-pid · implication · draft translation
+# imp.ring-euclid-pid · implication · reviewed translation
 
 def.euclidean-domain + prop.nat-well-order + def.ideal + def.pid ⇒ prop.euclidean-pid
 

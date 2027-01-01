@@ -1,4 +1,4 @@
-# dep.modes-dominated-L1 · definition · draft translation
+# dep.modes-dominated-L1 · definition · reviewed translation
 
 def.convergence-modes used by cor.dominated-L1-convergence
 

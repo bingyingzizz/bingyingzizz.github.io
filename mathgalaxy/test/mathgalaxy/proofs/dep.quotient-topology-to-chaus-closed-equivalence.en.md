@@ -1,4 +1,4 @@
-# dep.quotient-topology-to-chaus-closed-equivalence · definition · draft translation
+# dep.quotient-topology-to-chaus-closed-equivalence · definition · reviewed translation
 
 def.quotient-topology used by prop.chaus-closed-equivalence
 

@@ -7,8 +7,8 @@ For the proof that singletons are closed, see `prop.weak-hausdorff-basic`. Gener
 
 ## Incoming relations and proofs
 
-- [dep.cg28-chaus-to-weak-hausdorff](../proofs/dep.cg28-chaus-to-weak-hausdorff.en.md) · definition (draft)
+- [dep.cg28-chaus-to-weak-hausdorff](../proofs/dep.cg28-chaus-to-weak-hausdorff.en.md) · definition (reviewed)
 
-- [dep.cg28-closed-set-to-weak-hausdorff](../proofs/dep.cg28-closed-set-to-weak-hausdorff.en.md) · definition (draft)
+- [dep.cg28-closed-set-to-weak-hausdorff](../proofs/dep.cg28-closed-set-to-weak-hausdorff.en.md) · definition (reviewed)
 
 > continued in nodes/def.weak-hausdorff.en.3.md

@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=thm.cramer)　·　[Chinese page (authoritative)](./thm.cramer.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 22 · theorem · cluster Matrices and Determinants (`algebra.matrix`) · Abstract Algebra
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $K$ be a field, let $A \in M_n(K)$ with $\det A \ne 0$, and let $b \in K^{n}$. Then the system $Ax = b$ has a unique solution, and
 
 $$x_j = \frac{\det A_j}{\det A}, \qquad j = 1, \ldots, n$$

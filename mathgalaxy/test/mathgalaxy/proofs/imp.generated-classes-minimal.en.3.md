@@ -1,5 +1,5 @@
-# imp.generated-classes-minimal · implication · draft translation
+# imp.generated-classes-minimal · implication · reviewed translation
 
-ate of their type, so they are minimal.
+didate of their type, so they are minimal.
 
 [Chinese original](./imp.generated-classes-minimal.md)

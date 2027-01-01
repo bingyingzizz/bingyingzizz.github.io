@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=lem.newman-tauberian)　·　[Chinese page (authoritative)](./lem.newman-tauberian.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 41 · lemma · cluster Arithmetic Functions and Distribution of Primes (`number.functions`) · Number Theory
 
-## Statement · **draft**
+## Statement · **reviewed**
 Suppose $f:[0,\infty)\to\mathbb{C}$ is bounded and locally integrable, and its Laplace transform
 
 $$g(z)=\int_{0}^{\infty}f(t)\,e^{-zt}\,\mathrm{d}t\qquad(\operatorname{Re}z>0)$$

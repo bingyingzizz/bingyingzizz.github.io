@@ -1,4 +1,4 @@
-# dep.condab-cat-natural-transformation · definition · draft translation
+# dep.condab-cat-natural-transformation · definition · reviewed translation
 
 def.natural-transformation used by def.condensed-abelian-group-category
 

@@ -7,6 +7,6 @@ If the cardinality of $S$ is less than an infinite cardinal $\kappa$, then $R$ a
 
 ## Incoming relations and proofs
 
-- [dep.chaus-to-chaus-closed-equivalence](../proofs/dep.chaus-to-chaus-closed-equivalence.en.md) · definition (draft)
+- [dep.chaus-to-chaus-closed-equivalence](../proofs/dep.chaus-to-chaus-closed-equivalence.en.md) · definition (reviewed)
 
 > continued in nodes/prop.chaus-closed-equivalence.en.5.md

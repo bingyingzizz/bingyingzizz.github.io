@@ -1,4 +1,4 @@
-# dep.product-to-ab6 · definition · draft translation
+# dep.product-to-ab6 · definition · reviewed translation
 
 def.product used by prop.ab6
 

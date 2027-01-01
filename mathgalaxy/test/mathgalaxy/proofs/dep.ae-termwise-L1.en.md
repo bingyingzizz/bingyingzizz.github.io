@@ -1,4 +1,4 @@
-# dep.ae-termwise-L1 · definition · draft translation
+# dep.ae-termwise-L1 · definition · reviewed translation
 
 def.ae-convergence used by thm.termwise-L1
 

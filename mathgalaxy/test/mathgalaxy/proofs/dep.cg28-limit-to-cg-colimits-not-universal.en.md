@@ -1,4 +1,4 @@
-# dep.cg28-limit-to-cg-colimits-not-universal · definition · draft translation
+# dep.cg28-limit-to-cg-colimits-not-universal · definition · reviewed translation
 
 def.limit used by ex.cg-colimits-not-universal
 

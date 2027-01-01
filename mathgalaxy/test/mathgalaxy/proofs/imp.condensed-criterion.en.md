@@ -1,4 +1,4 @@
-# imp.condensed-criterion · implication · draft translation
+# imp.condensed-criterion · implication · reviewed translation
 
 def.condensed-set + def.chaus-pretopos + prop.chaus-closed-equivalence + prop.chaus-quotient-equiv + prop.precanonical-sheaf ⇒ prop.condensed-criterion
 

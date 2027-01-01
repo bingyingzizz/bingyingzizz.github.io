@@ -4,11 +4,11 @@ English entry · root `../`
 
 - [dep.deradd-additive](../proofs/dep.deradd-additive.en.md) · definition (draft)
 
-- [dep.deradd-functor](../proofs/dep.deradd-functor.en.md) · definition (draft)
+- [dep.deradd-functor](../proofs/dep.deradd-functor.en.md) · definition (reviewed)
 
 - [dep.deradd-quasi](../proofs/dep.deradd-quasi.en.md) · definition (draft)
 
-- [dep.deradd-shift](../proofs/dep.deradd-shift.en.md) · definition (draft)
+- [dep.deradd-shift](../proofs/dep.deradd-shift.en.md) · definition (reviewed)
 
 - [imp.derived-category-additive](../proofs/imp.derived-category-additive.en.md) · implication (draft)
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.semidirect-product)　·　[Chinese page (authoritative)](./def.semidirect-product.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 For the group structure defined by the multiplication and the roles of the two factors, see `prop.semidirect-construction`. For sections of split extensions and their conjugacy, see `thm.h1-semidirect`.
 
 ## Incoming relations and proofs

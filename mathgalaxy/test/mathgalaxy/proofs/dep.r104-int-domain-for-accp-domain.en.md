@@ -1,4 +1,4 @@
-# dep.r104-int-domain-for-accp-domain · definition · draft translation
+# dep.r104-int-domain-for-accp-domain · definition · reviewed translation
 
 def.int-domain used by def.accp-domain
 

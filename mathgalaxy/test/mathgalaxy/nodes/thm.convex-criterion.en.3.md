@@ -6,10 +6,10 @@ Strict convexity does not require $f''>0$ everywhere. For example, the derivativ
 
 ## Incoming relations and proofs
 
-- [dep.higher-derivative-to-convex-criterion](../proofs/dep.higher-derivative-to-convex-criterion.en.md) · definition (draft)
+- [dep.higher-derivative-to-convex-criterion](../proofs/dep.higher-derivative-to-convex-criterion.en.md) · definition (reviewed)
 
-- [dep.convex-criterion](../proofs/dep.convex-criterion.en.md) · definition (draft)
+- [dep.convex-criterion](../proofs/dep.convex-criterion.en.md) · definition (reviewed)
 
-- [dep.derivative-convex](../proofs/dep.derivative-convex.en.md) · definition (draft)
+- [dep.derivative-convex](../proofs/dep.derivative-convex.en.md) · definition (reviewed)
 
 > continued in nodes/thm.convex-criterion.en.4.md

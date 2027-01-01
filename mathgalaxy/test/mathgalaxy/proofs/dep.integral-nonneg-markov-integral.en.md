@@ -1,4 +1,4 @@
-# dep.integral-nonneg-markov-integral · definition · draft translation
+# dep.integral-nonneg-markov-integral · definition · reviewed translation
 
 def.integral-nonneg used by prop.markov-integral
 

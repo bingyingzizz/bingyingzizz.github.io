@@ -1,4 +1,4 @@
-# dep.chaus-not-topos-uses-chaus · definition · draft translation
+# dep.chaus-not-topos-uses-chaus · definition · reviewed translation
 
 def.chaus used by ex.chaus-not-topos
 

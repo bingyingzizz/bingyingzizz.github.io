@@ -1,4 +1,4 @@
-# dep.banach-space-lp-reflexive · definition · draft translation
+# dep.banach-space-lp-reflexive · definition · reviewed translation
 
 def.banach-space used by cor.lp-reflexive
 

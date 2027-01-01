@@ -1,4 +1,4 @@
-# dep.ac-lebesgue-decomposition · definition · draft translation
+# dep.ac-lebesgue-decomposition · definition · reviewed translation
 
 def.absolute-continuity used by def.lebesgue-decomposition
 

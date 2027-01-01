@@ -1,4 +1,4 @@
-# dep.product-to-filtered-finite-colimits · definition · draft translation
+# dep.product-to-filtered-finite-colimits · definition · reviewed translation
 
 def.product used by prop.filtered-finite-colimits
 

@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [def-link.disciffconst-set](../proofs/def-link.disciffconst-set.en.md) · definition (reviewed)
 
-- [imp.discrete-iff-constant](../proofs/imp.discrete-iff-constant.en.md) · implication (draft)
+- [imp.discrete-iff-constant](../proofs/imp.discrete-iff-constant.en.md) · implication (reviewed)
 
 
 Cite: `prop.discrete-iff-constant` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

@@ -11,6 +11,6 @@ For induction and recursion on a given well-ordered set, see `thm.wellorder-indu
 
 ## Incoming relations and proofs
 
-- [dep.ordinal-to-ordinal-induction](../proofs/dep.ordinal-to-ordinal-induction.en.md) · definition (draft)
+- [dep.ordinal-to-ordinal-induction](../proofs/dep.ordinal-to-ordinal-induction.en.md) · definition (reviewed)
 
 > continued in nodes/thm.ordinal-induction.en.4.md

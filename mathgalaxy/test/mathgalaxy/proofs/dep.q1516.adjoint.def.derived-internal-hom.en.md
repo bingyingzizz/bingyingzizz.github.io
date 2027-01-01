@@ -1,7 +1,7 @@
-# dep.q1516.adjoint.def.derived-internal-hom · definition · draft translation
+# dep.q1516.adjoint.def.derived-internal-hom · definition · reviewed translation
 
 def.adjoint used by def.derived-internal-hom
 
-Characterize the object by evaluating the right adjoint.
+The object is characterized by the value of the right adjoint.
 
 [Chinese original](./dep.q1516.adjoint.def.derived-internal-hom.md)

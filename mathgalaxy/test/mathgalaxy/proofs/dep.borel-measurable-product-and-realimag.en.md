@@ -1,4 +1,4 @@
-# dep.borel-measurable-product-and-realimag · definition · draft translation
+# dep.borel-measurable-product-and-realimag · definition · reviewed translation
 
 def.borel used by prop.measurable-product-and-realimag
 

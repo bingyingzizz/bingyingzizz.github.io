@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.r104-ring-unit-for-accp-factorization](../proofs/dep.r104-ring-unit-for-accp-factorization.en.md) · definition (draft)
 
-- [dep.r104-accp-domain-for-accp-factorization](../proofs/dep.r104-accp-domain-for-accp-factorization.en.md) · definition (draft)
+- [dep.r104-accp-domain-for-accp-factorization](../proofs/dep.r104-accp-domain-for-accp-factorization.en.md) · definition (reviewed)
 
 - [imp.accp-factorization](../proofs/imp.accp-factorization.en.md) · implication (draft)
 

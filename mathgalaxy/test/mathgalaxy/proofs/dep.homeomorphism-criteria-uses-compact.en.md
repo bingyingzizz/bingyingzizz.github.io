@@ -1,4 +1,4 @@
-# dep.homeomorphism-criteria-uses-compact · definition · draft translation
+# dep.homeomorphism-criteria-uses-compact · definition · reviewed translation
 
 def.compact used by prop.homeomorphism-criteria
 

@@ -1,4 +1,4 @@
-# def-link.prop.image-preimage-laws-preimage · definition · draft translation
+# def-link.prop.image-preimage-laws-preimage · definition · reviewed translation
 
 def.preimage used by prop.image-preimage-laws
 

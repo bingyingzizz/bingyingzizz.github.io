@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=cor.dirichlet-principal-euler-product)　·　[Chinese page (authoritative)](./cor.dirichlet-principal-euler-product.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 For example, the principal character modulo $2$ satisfies $L(s,\chi_0)=(1-2^{-s})\zeta(s)$. The finite correction factors are all nonzero for $\operatorname{Re}s>1$.
 
 ## Incoming relations and proofs

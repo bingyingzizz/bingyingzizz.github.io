@@ -1,4 +1,4 @@
-# dep.trig-function-to-elementary-derivatives · definition · draft translation
+# dep.trig-function-to-elementary-derivatives · definition · reviewed translation
 
 def.trig-function used by thm.elementary-derivatives
 

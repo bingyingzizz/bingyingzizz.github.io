@@ -1,4 +1,4 @@
-# dep.continuity-subbasis-uses-continuous-map · definition · draft translation
+# dep.continuity-subbasis-uses-continuous-map · definition · reviewed translation
 
 def.continuous-map used by prop.continuity-subbasis
 

@@ -1,4 +1,4 @@
-# dep.chaus-in-condensation · definition · draft translation
+# dep.chaus-in-condensation · definition · reviewed translation
 
 def.chaus used by def.condensation
 

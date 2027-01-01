@@ -1,4 +1,4 @@
-# def-link.bijection-to-quotient-partition · definition · draft translation
+# def-link.bijection-to-quotient-partition · definition · reviewed translation
 
 def.bijection used by prop.quotient-partition
 

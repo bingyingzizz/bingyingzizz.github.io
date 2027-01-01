@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.elementary-factor)　·　[Chinese page (authoritative)](./def.elementary-factor.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 24 · definition · cluster Analytic Continuation and Entire Functions (`analysis.entire`) · Complex Analysis
 
-## Statement · **draft**
+## Statement · **reviewed**
 For an integer $p \ge 0$, define the **elementary factor**
 
 $$E_{p}(z) := \begin{cases} 1 - z, & p = 0,\\ (1 - z)\exp\left(z + \frac{z^{2}}{2} + \cdots + \frac{z^{p}}{p}\right), & p \ge 1.\end{cases}$$

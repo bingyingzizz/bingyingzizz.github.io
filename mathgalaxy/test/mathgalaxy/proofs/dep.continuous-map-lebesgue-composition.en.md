@@ -1,4 +1,4 @@
-# dep.continuous-map-lebesgue-composition · definition · draft translation
+# dep.continuous-map-lebesgue-composition · definition · reviewed translation
 
 def.continuous-map used by ex.lebesgue-composition
 

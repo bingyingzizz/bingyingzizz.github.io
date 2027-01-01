@@ -1,4 +1,4 @@
-# dep.s59-image-sheafification-image · definition · draft translation
+# dep.s59-image-sheafification-image · definition · reviewed translation
 
 def.image used by prop.sheafification-image
 

@@ -7,6 +7,6 @@ The stages are closed subspaces of the union and need not be open. Countability 
 
 ## Incoming relations and proofs
 
-- [dep.condensation-in-countable-colimit-qseparated](../proofs/dep.condensation-in-countable-colimit-qseparated.en.md) · definition (draft)
+- [dep.condensation-in-countable-colimit-qseparated](../proofs/dep.condensation-in-countable-colimit-qseparated.en.md) · definition (reviewed)
 
 > continued in nodes/prop.countable-colimit-qseparated.en.4.md

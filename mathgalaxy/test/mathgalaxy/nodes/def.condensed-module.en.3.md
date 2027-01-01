@@ -2,6 +2,6 @@
 English entry · root `../`
 [in graph](../#n=def.condensed-module)　·　[Chinese page (authoritative)](./def.condensed-module.md)
 
- transformation preserving the respective module structures on sections and compatible with restrictions.
+ansformation that preserves the corresponding module structure on each section and is compatible with restrictions.
 
 > continued in nodes/def.condensed-module.en.4.md

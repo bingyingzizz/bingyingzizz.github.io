@@ -1,4 +1,4 @@
-# def-link.module-localization-module-localization-exact · definition · draft translation
+# def-link.module-localization-module-localization-exact · definition · reviewed translation
 
 def.module-localization used by thm.module-localization-exact
 

@@ -1,4 +1,4 @@
-# imp.algebra-monotone-class · implication · draft translation
+# imp.algebra-monotone-class · implication · reviewed translation
 
 def.set-ring + thm.monotone-class ⇒ cor.algebra-monotone-class
 

@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.homotopy)　·　[Chinese page (authoritative)](./def.homotopy.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 18 · definition · cluster Complexes and Distinguished Triangles (`hom.complex`) · Homological Algebra
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $K,L$ be cochain complexes in an additive category. The morphisms of complexes $f, g : K \to L$ are called **homotopic** if there is a family of morphisms
 
 $$s^{n} : K^{n} \longrightarrow L^{n-1}$$

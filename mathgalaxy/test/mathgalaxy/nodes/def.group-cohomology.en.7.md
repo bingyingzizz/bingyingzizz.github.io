@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [dep.hg81.042](../proofs/dep.hg81.042.en.md) · definition (draft)
 
-- [dep.hg81.043](../proofs/dep.hg81.043.en.md) · definition (draft)
+- [dep.hg81.043](../proofs/dep.hg81.043.en.md) · definition (reviewed)
 
 - [def-link.gmodule-groupcoh](../proofs/def-link.gmodule-groupcoh.en.md) · definition (reviewed)
 

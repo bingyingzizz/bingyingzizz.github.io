@@ -1,4 +1,4 @@
-# dep.natural-composition.category · definition · draft translation
+# dep.natural-composition.category · definition · reviewed translation
 
 def.category used by prop.natural-composition
 

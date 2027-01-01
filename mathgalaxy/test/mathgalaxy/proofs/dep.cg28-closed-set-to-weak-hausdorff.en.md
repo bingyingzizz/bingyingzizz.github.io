@@ -1,4 +1,4 @@
-# dep.cg28-closed-set-to-weak-hausdorff · definition · draft translation
+# dep.cg28-closed-set-to-weak-hausdorff · definition · reviewed translation
 
 def.closed-set used by def.weak-hausdorff
 

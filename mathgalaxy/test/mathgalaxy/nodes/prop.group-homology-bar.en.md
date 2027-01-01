@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.group-homology-bar)　·　[Chinese page (authoritative)](./prop.group-homology-bar.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 32 · proposition · cluster Group Cohomology (`hom.group`) · Homological Algebra / Abstract Algebra
 names: `Standard resolution computes group homology` (short) · `Computing group homology using the standard resolution and first group homology` (full)

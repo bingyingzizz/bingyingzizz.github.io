@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.cauchy-riemann)　·　[Chinese page (authoritative)](./thm.cauchy-riemann.md)
 
-The real Jacobian determinant of a complex differentiable map is the squared modulus of the complex derivative; see `prop.holomorphic-real-jacobian`.
+The real Jacobian determinant of a complex differentiable map equals the squared modulus of its complex derivative; see `prop.holomorphic-real-jacobian`.
 
 ## Incoming relations and proofs
 

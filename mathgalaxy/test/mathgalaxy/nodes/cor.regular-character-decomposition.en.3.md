@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=cor.regular-character-decomposition)　·　[Chinese page (authoritative)](./cor.regular-character-decomposition.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Comparing dimensions gives equality of integers. The character relation, by contrast, takes values in $F$ and in positive characteristic reveals only the residue class of a multiplicity. The actual multiplicity $d_i$ is the number of columns of the matrix block indexed by $i$.
 
 ## Incoming relations and proofs

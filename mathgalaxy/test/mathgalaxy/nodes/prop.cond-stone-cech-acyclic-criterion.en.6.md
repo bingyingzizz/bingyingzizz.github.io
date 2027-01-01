@@ -6,6 +6,6 @@ English entry · root `../`
 
 - [imp.cond-stone-cech-acyclic-criterion](../proofs/imp.cond-stone-cech-acyclic-criterion.en.md) · implication (draft)
 
-- [dep.cond70-def-condensed-set-to-prop-cond-stone-cech-acyclic-criterion](../proofs/dep.cond70-def-condensed-set-to-prop-cond-stone-cech-acyclic-criterion.en.md) · definition (draft)
+- [dep.cond70-def-condensed-set-to-prop-cond-stone-cech-acyclic-criterion](../proofs/dep.cond70-def-condensed-set-to-prop-cond-stone-cech-acyclic-criterion.en.md) · definition (reviewed)
 
 > continued in nodes/prop.cond-stone-cech-acyclic-criterion.en.7.md

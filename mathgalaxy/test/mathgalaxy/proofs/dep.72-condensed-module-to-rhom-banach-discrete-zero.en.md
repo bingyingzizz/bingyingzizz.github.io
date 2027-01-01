@@ -1,4 +1,4 @@
-# dep.72-condensed-module-to-rhom-banach-discrete-zero · definition · draft translation
+# dep.72-condensed-module-to-rhom-banach-discrete-zero · definition · reviewed translation
 
 def.condensed-module used by prop.rhom-banach-discrete-zero
 

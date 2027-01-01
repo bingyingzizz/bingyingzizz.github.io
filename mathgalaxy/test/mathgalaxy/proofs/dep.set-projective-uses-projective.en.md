@@ -1,4 +1,4 @@
-# dep.set-projective-uses-projective · definition · draft translation
+# dep.set-projective-uses-projective · definition · reviewed translation
 
 def.projective-object used by prop.set-projective-choice
 

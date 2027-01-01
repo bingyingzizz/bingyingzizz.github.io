@@ -4,7 +4,7 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.vector-space-dimension-for-divisible-group-classification](../proofs/dep.vector-space-dimension-for-divisible-group-classification.en.md) · definition (draft)
+- [dep.vector-space-dimension-for-divisible-group-classification](../proofs/dep.vector-space-dimension-for-divisible-group-classification.en.md) · definition (reviewed)
 
 - [dep.divclass-div](../proofs/dep.divclass-div.en.md) · definition (draft)
 

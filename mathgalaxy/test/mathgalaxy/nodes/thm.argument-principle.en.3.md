@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.argument-principle)　·　[Chinese page (authoritative)](./thm.argument-principle.md)
 
-## Notes · **draft**
-When $f$ is holomorphic in the interior, $P=0$, so the image curve's winding number gives the number of zeros directly. If a zero is on the boundary, the image curve passes through zero; if a pole is on the boundary, the spherical value of $f$ there is infinity. In both cases $f'/f$ has a pole on the curve, the contour integral is undefined, and this formula does not apply.
+## Notes · **reviewed**
+If $f$ is holomorphic in the interior, then $P=0$, and the winding number of the image curve counts the zeros directly. A boundary zero makes the image curve pass through the origin; at a boundary pole the value of $f$ on the Riemann sphere is infinity. In either case $f'/f$ has a pole on the contour itself. The contour integral is then undefined, so the formula cannot be used.
 
 > continued in nodes/thm.argument-principle.en.4.md

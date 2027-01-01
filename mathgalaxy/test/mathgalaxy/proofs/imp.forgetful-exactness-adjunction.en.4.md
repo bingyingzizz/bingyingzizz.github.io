@@ -1,5 +1,5 @@
-# imp.forgetful-exactness-adjunction · implication (derived) · draft translation
+# imp.forgetful-exactness-adjunction · implication (derived) · reviewed translation
 
-d preservation of colimits follows because it is a left adjoint. The forgetful functor on abelian groups preserves small limits but not binary coproducts; see `prop.set-top-ab-complete`. The coproduct of two zero groups has only one underlying element, while the disjoint union of two singleton sets has two elements. ∎
+ its being a left adjoint gives preservation of colimits. The underlying-set functor for abelian groups preserves small limits but not binary coproducts; see `prop.set-top-ab-complete`. The coproduct of two zero groups has only one underlying element, whereas the disjoint union of two one-point sets has two elements. ∎
 
 [Chinese original](./imp.forgetful-exactness-adjunction.md)

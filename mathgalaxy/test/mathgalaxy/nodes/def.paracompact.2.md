@@ -1,9 +1,10 @@
 # 仿紧空间　`def.paracompact`　·　续页（第 2 页）
 [在星图里打开](../#n=def.paracompact)　·　第 1 页 [nodes/def.paracompact.md](./def.paracompact.md)
 
-## 陈述（续）
-若拓扑空间 $X$ 的每个开覆盖 $\mathcal U$ 都有局部有限的开加细，就称 $X$ **仿紧**。也就是说，存在覆盖 $X$ 的局部有限开集族 $\mathcal V$，使每个 $V\in\mathcal V$ 都包含在某个 $U\in\mathcal U$ 中。
-
-此定义不包含 Hausdorff 分离性。需要这项条件时称为**仿紧 Hausdorff 空间**。
+## 主题与特例（续）
+- 相关性质与结果 · [仿紧空间的闭子空间](./prop.paracompact-closed-subspace.md)
+- 相关性质与结果 · [仿紧 Hausdorff 空间正规](./thm.paracompact-hausdorff-normal.md)
+- 相关性质与结果 · [闭加细](./prop.paracompact-closed-refinement.md)
+- 相关性质与结果 · [Michael 仿紧判别法](./thm.michael-paracompact.md)
 
 > 续见 [nodes/def.paracompact.3.md](./def.paracompact.3.md)

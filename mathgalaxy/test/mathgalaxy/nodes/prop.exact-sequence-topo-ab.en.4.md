@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.abtop-exact-condab](../proofs/dep.abtop-exact-condab.en.md) · definition (draft)
 
-- [imp.abtop-exact-free](../proofs/imp.abtop-exact-free.en.md) · implication (draft)
+- [imp.abtop-exact-free](../proofs/imp.abtop-exact-free.en.md) · implication (reviewed)
 
 - [dep.cond69-exact-sequence-to-exact-sequence-topo-ab](../proofs/dep.cond69-exact-sequence-to-exact-sequence-topo-ab.en.md) · definition (draft)
 

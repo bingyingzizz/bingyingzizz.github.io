@@ -1,4 +1,4 @@
-# dep.freyd-mitchell-ff-faithful · definition · draft translation
+# dep.freyd-mitchell-ff-faithful · definition · reviewed translation
 
 def.ff-faithful used by thm.freyd-mitchell
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=ex.divisible-not-injective)　·　[Chinese page (authoritative)](./ex.divisible-not-injective.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Divisibility ensures that maps from any principal ideal can be extended. The obstruction here is that the images of $x,y$ must be given by the same element. Thus `thm.pid-injective-divisible` cannot be generalized to arbitrary integral domains.
 
 ## Incoming relations and proofs

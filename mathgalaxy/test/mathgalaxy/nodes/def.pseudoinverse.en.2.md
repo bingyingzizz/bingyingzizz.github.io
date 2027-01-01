@@ -4,7 +4,7 @@ English entry · root `../`
 
 $$(AA^{+})^{\dagger} = AA^{+}, \qquad (A^{+}A)^{\dagger} = A^{+}A .$$
 
-## Notes · **draft**
+## Notes · **reviewed**
 For existence, uniqueness, and construction, see `prop.pseudoinverse-svd`; for the full-column-rank case, see `prop.least-squares-pseudoinverse`.
 
 ## Incoming relations and proofs

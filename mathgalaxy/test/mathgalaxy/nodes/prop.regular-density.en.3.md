@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.regular-density)　·　[Chinese page (authoritative)](./prop.regular-density.md)
 
-- [dep.diff-density-local](../proofs/dep.diff-density-local.en.md) · definition (draft)
+- [dep.diff-density-local](../proofs/dep.diff-density-local.en.md) · definition (reviewed)
 
 - [dep.diff-density-integral](../proofs/dep.diff-density-integral.en.md) · definition (draft)
 

@@ -1,5 +1,5 @@
-# imp.cond-slice-topos-morphism · implication · draft translation
+# imp.cond-slice-topos-morphism · implication · reviewed translation
 
-**Left exactness.** Finite limits in $\mathrm{Sh}(X)$ are computed open-set-wise. By `prop.filtered-exact`, directed colimits commute with finite limits, so $F\mapsto PF$ preserves finite limits. Sheafification also preserves finite limits. Thus $c^*$ is left exact, and $(c^*,c_*)$ is a geometric morphism as defined in `def.topos-morphism`. $\blacksquare$
+**Left exactness.** In $\mathrm{Sh}(X)$ finite limits are computed open set by open set. By `prop.filtered-exact`, directed colimits commute with finite limits. Thus $F\mapsto PF$ preserves finite limits, and so does sheafification. Therefore $c^*$ is left exact, and $(c^*,c_*)$ is a topos morphism as defined in `def.topos-morphism`. $\blacksquare$
 
 [Chinese original](./imp.cond-slice-topos-morphism.md)

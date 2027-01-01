@@ -1,4 +1,4 @@
-# def-link.mct-nonneg · definition · draft translation
+# def-link.mct-nonneg · definition · reviewed translation
 
 def.integral-nonneg used by thm.mct
 

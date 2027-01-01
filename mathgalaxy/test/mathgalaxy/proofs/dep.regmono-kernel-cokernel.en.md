@@ -1,4 +1,4 @@
-# dep.regmono-kernel-cokernel · definition · draft translation
+# dep.regmono-kernel-cokernel · definition · reviewed translation
 
 def.kernel-cokernel used by def.regular-monomorphism
 

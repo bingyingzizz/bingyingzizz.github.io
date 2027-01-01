@@ -1,4 +1,4 @@
-# def-link.fixed-field-galois-correspondence-lattice · definition · draft translation
+# def-link.fixed-field-galois-correspondence-lattice · definition · reviewed translation
 
 def.fixed-field used by prop.galois-correspondence-lattice
 

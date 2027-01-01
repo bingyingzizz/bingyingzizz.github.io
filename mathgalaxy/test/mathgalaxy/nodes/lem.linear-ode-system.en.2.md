@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=lem.linear-ode-system)　·　[Chinese page (authoritative)](./lem.linear-ode-system.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Taking $m=1$ gives the usual vector equation. The result `thm.curve-fundamental-theorem` uses the order-three square matrix case to solve for the Frenet frame, and `thm.fundamental-theorem-surfaces` uses the case $m=1$ to show that the Gram matrix of the reconstructed frame is the specified metric.
 
 ## Incoming relations and proofs

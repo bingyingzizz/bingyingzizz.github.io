@@ -1,4 +1,4 @@
-# dep.higher-derivative-to-taylor · definition · draft translation
+# dep.higher-derivative-to-taylor · definition · reviewed translation
 
 def.higher-derivative used by thm.taylor
 

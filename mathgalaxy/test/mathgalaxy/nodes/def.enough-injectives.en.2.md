@@ -2,8 +2,8 @@
 English entry · root `../`
 [in graph](../#n=def.enough-injectives)　·　[Chinese page (authoritative)](./def.enough-injectives.md)
 
-## Notes · **draft**
-This is the dual property of `def.enough-projectives`, not a special case. In an abelian category, one can repeat the above construction successively on cokernels to obtain an injective resolution. For example, see `thm.mod-enough-injectives` for module categories and `prop.grothendieck-enough-injectives` for Grothendieck categories. In a general category, the lifting condition for injective objects does not ensure the existence of cokernels or an exact structure.
+## Notes · **reviewed**
+This property is dual to `def.enough-projectives`, rather than a special case of it. In an abelian category, successively applying the construction to the cokernels produces an injective resolution. For module categories, see `thm.mod-enough-injectives`; for Grothendieck categories, see `prop.grothendieck-enough-injectives`. In a general category, the lifting condition of injective objects by itself does not guarantee cokernels or an exact structure.
 
 ## Incoming relations and proofs
 

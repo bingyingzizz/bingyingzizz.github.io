@@ -1,4 +1,4 @@
-# dep.diff-lsc-borel-domain · definition · draft translation
+# dep.diff-lsc-borel-domain · definition · reviewed translation
 
 def.borel used by prop.lsc-borel-measurable
 

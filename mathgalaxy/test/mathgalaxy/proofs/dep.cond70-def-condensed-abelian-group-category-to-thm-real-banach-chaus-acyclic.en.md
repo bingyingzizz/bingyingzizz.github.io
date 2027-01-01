@@ -1,4 +1,4 @@
-# dep.cond70-def-condensed-abelian-group-category-to-thm-real-banach-chaus-acyclic · definition · draft translation
+# dep.cond70-def-condensed-abelian-group-category-to-thm-real-banach-chaus-acyclic · definition · reviewed translation
 
 def.condensed-abelian-group-category used by thm.real-banach-chaus-acyclic
 

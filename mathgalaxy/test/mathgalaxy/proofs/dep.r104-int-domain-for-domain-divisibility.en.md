@@ -1,4 +1,4 @@
-# dep.r104-int-domain-for-domain-divisibility · definition · draft translation
+# dep.r104-int-domain-for-domain-divisibility · definition · reviewed translation
 
 def.int-domain used by def.domain-divisibility
 

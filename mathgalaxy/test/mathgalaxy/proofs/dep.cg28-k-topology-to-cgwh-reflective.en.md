@@ -1,4 +1,4 @@
-# dep.cg28-k-topology-to-cgwh-reflective · definition · draft translation
+# dep.cg28-k-topology-to-cgwh-reflective · definition · reviewed translation
 
 def.k-topology used by thm.cgwh-reflective
 

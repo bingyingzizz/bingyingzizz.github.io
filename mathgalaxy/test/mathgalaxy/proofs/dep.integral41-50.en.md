@@ -1,4 +1,4 @@
-# dep.integral41-50 · definition · draft translation
+# dep.integral41-50 · definition · reviewed translation
 
 def.integral-nonneg used by cor.fatou
 

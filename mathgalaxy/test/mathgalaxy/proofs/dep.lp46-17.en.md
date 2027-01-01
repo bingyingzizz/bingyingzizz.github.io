@@ -1,4 +1,4 @@
-# dep.lp46-17 · definition · draft translation
+# dep.lp46-17 · definition · reviewed translation
 
 def.dual-banach used by ex.l1-dual-semifinite
 

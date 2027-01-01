@@ -9,7 +9,7 @@ For notation and coordinate projections, see `def.cartesian-product`. There are 
 
 - [dep.cartesian-product-thm-product](../proofs/dep.cartesian-product-thm-product.en.md) · definition (draft)
 
-- [dep.pair-thm-product](../proofs/dep.pair-thm-product.en.md) · definition (draft)
+- [dep.pair-thm-product](../proofs/dep.pair-thm-product.en.md) · definition (reviewed)
 
 - [dep.empty-thm-product](../proofs/dep.empty-thm-product.en.md) · definition (draft)
 

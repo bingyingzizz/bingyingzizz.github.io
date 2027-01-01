@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.integer-congruence-laws)　·　[Chinese page (authoritative)](./prop.integer-congruence-laws.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 For a positive integer $n$, congruence modulo $n$ is an equivalence relation on $\mathbb{Z}$, compatible with addition and multiplication: $a \equiv b$ and $c \equiv d$ imply $a + c \equiv b + d$ and $ac \equiv bd$.
 
 ## Incoming relations and proofs

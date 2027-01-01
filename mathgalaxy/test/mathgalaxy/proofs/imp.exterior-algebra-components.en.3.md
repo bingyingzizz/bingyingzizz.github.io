@@ -1,5 +1,5 @@
-# imp.exterior-algebra-components · implication · draft translation
+# imp.exterior-algebra-components · implication · reviewed translation
 
- The quotient in each degree equals $\Lambda_R^k M$, with degree zero and degree one respectively $R,M$. The same interchange rule when interchanging two pure exterior products of degrees $p,q$ gives the factor $(-1)^{pq}$; extend by linearity to homogeneous elements.
+stic $2$. The quotient in each degree is $\Lambda_R^k M$, with degrees zero and one being $R,M$ respectively. The same swapping rule shows that interchanging two pure exterior products of degrees $p,q$ produces $(-1)^{pq}$, which extends by linearity to homogeneous elements.
 
 > continued in proofs/imp.exterior-algebra-components.en.4.md

@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.m77-bimodule-balanced-hom-tensor-adjunction](../proofs/dep.m77-bimodule-balanced-hom-tensor-adjunction.en.md) · definition (draft)
 
-- [dep.baladj-tensor-module](../proofs/dep.baladj-tensor-module.en.md) · definition (draft)
+- [dep.baladj-tensor-module](../proofs/dep.baladj-tensor-module.en.md) · definition (reviewed)
 
 - [dep.baladj-module-hom](../proofs/dep.baladj-module-hom.en.md) · definition (draft)
 

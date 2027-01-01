@@ -1,4 +1,4 @@
-# dep.freyd-mitchell-small · definition · draft translation
+# dep.freyd-mitchell-small · definition · reviewed translation
 
 def.category used by thm.freyd-mitchell
 

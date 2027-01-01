@@ -8,6 +8,6 @@ English entry · root `../`
 
 - [dep.cond69-circle-group-to-pontryagin-finite-dim-banach](../proofs/dep.cond69-circle-group-to-pontryagin-finite-dim-banach.en.md) · definition (draft)
 
-- [imp.pontryagin-finite-dim-banach](../proofs/imp.pontryagin-finite-dim-banach.en.md) · implication (draft)
+- [imp.pontryagin-finite-dim-banach](../proofs/imp.pontryagin-finite-dim-banach.en.md) · implication (reviewed)
 
 > continued in nodes/prop.pontryagin-finite-dim-banach.en.6.md

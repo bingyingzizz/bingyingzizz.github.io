@@ -1,4 +1,4 @@
-# dep.taylor-remainder-peano · definition · draft translation
+# dep.taylor-remainder-peano · definition · reviewed translation
 
 def.taylor-series-remainder used by prop.taylor-peano
 

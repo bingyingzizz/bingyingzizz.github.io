@@ -1,7 +1,8 @@
 # 基数　`def.cardinal`　·　续页（第 4 页）
 [在星图里打开](../#n=def.cardinal)　·　第 1 页 [nodes/def.cardinal.md](./def.cardinal.md)　·　上一页 [nodes/def.cardinal.3.md](./def.cardinal.3.md)
 
-## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative（续）
-`prop.initial-ordinal`. Choice gives such a representative for every set; without choice, injections and bijections still compare sizes, but ordinal representatives or injections in either direction may fail to exist. For transitivity, antisymmetry and independence of $2^{\#A}$ from representative choice, see `prop.cardinal-comparison-laws`. The notation $2^{\#A}$ comes from subsets corresponding to two-valued maps; see `prop.power-set-binary-functions`.
+## English abstract · reviewed by Diamond / ghost_regularity / Claude E second resume23 independent (2026-12-30) · Chinese is authoritative（续）
+Write $\aleph_0=\#\mathbb N$ and $2^{\#A}=\#\mathcal P(A)$.
+When cardinals are represented by ordinals, the two readings give the same comparisons; see `prop.initial-ordinal`. Under the axiom of choice every set has such a representative. Without the axiom of choice one can still compare sizes by injections and bijections, but some sets have no ordinal representative, and there may be two sets with no injection in either direction.
 
 > 续见 [nodes/def.cardinal.5.md](./def.cardinal.5.md)

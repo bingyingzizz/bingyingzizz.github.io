@@ -1,7 +1,7 @@
-# dep.q19-univ-closed-base-change · definition · draft translation
+# dep.q19-univ-closed-base-change · definition · reviewed translation
 
 def.fibered-product used by def.universally-closed-scheme-morphism
 
-Test all base changes.
+Check the condition after every base change.
 
 [Chinese original](./dep.q19-univ-closed-base-change.md)

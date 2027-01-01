@@ -9,6 +9,6 @@ In a free test space, the pieces of a finite disjoint coproduct decomposition ar
 
 - [imp.free-chaus-clopen](../proofs/imp.free-chaus-clopen.en.md) · implication (draft)
 
-- [dep.clopen-for-free-chaus-clopen](../proofs/dep.clopen-for-free-chaus-clopen.en.md) · definition (draft)
+- [dep.clopen-for-free-chaus-clopen](../proofs/dep.clopen-for-free-chaus-clopen.en.md) · definition (reviewed)
 
 > continued in nodes/prop.free-chaus-clopen.en.5.md

@@ -1,7 +1,7 @@
-# dep.q27-pullback-smooth-pullback · definition · draft translation
+# dep.q27-pullback-smooth-pullback · definition · reviewed translation
 
 def.pullback-bundle used by prop.pullback-bundle-smooth
 
-The underlying set and topology of the pullback along a smooth map agree with the definition of a topological pullback bundle.
+For pullback along a smooth map, the underlying set and topology are those specified in the definition of a topological pullback bundle.
 
 [Chinese original](./dep.q27-pullback-smooth-pullback.md)

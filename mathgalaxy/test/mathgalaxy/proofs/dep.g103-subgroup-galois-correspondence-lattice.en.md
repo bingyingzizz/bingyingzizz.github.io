@@ -1,4 +1,4 @@
-# dep.g103-subgroup-galois-correspondence-lattice · definition · draft translation
+# dep.g103-subgroup-galois-correspondence-lattice · definition · reviewed translation
 
 def.subgroup used by prop.galois-correspondence-lattice
 

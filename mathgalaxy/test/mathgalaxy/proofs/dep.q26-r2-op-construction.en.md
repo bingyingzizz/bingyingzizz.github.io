@@ -1,7 +1,7 @@
-# dep.q26-r2-op-construction · definition · draft translation
+# dep.q26-r2-op-construction · definition · reviewed translation
 
 def.topological-bundle-operations used by prop.topological-bundle-operations
 
-The conclusion gives the transition maps for these four constructions.
+The conclusion specifies the transition maps for the four constructions.
 
 [Chinese original](./dep.q26-r2-op-construction.md)

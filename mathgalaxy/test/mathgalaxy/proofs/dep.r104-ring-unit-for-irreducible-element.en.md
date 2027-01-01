@@ -1,4 +1,4 @@
-# dep.r104-ring-unit-for-irreducible-element · definition · draft translation
+# dep.r104-ring-unit-for-irreducible-element · definition · reviewed translation
 
 def.ring-unit used by def.irreducible-element
 

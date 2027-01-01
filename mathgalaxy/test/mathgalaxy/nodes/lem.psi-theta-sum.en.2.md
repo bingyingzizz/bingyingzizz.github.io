@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=lem.psi-theta-sum)　·　[Chinese page (authoritative)](./lem.psi-theta-sum.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The term for $k=1$ is precisely $\theta(x)$. Thus the difference between $\psi$ and $\theta$ comes only from squares and higher powers of primes. For its size, see `lem.psi-theta-asymptotic`.
 
 ## Incoming relations and proofs

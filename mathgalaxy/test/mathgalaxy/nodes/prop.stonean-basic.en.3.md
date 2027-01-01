@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.stonean-basic)　·　[Chinese page (authoritative)](./prop.stonean-basic.md)
 
-- [dep.stonean-basic-uses-stonean-space](../proofs/dep.stonean-basic-uses-stonean-space.en.md) · definition (draft)
+- [dep.stonean-basic-uses-stonean-space](../proofs/dep.stonean-basic-uses-stonean-space.en.md) · definition (reviewed)
 
 - [imp.stonean-basic](../proofs/imp.stonean-basic.en.md) · implication (draft)
 

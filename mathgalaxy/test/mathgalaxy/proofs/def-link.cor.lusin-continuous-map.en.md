@@ -1,4 +1,4 @@
-# def-link.cor.lusin-continuous-map · definition · draft translation
+# def-link.cor.lusin-continuous-map · definition · reviewed translation
 
 def.continuous-map used by cor.lusin
 

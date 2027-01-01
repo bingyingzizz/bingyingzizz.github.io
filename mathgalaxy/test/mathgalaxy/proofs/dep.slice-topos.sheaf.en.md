@@ -1,4 +1,4 @@
-# dep.slice-topos.sheaf · definition · draft translation
+# dep.slice-topos.sheaf · definition · reviewed translation
 
 def.sheaf used by prop.slice-topos
 

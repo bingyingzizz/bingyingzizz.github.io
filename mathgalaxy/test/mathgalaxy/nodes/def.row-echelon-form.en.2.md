@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.row-echelon-form)　·　[Chinese page (authoritative)](./def.row-echelon-form.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Multiplying a pivot row by a nonzero scalar preserves row echelon form. Further requiring normalized pivots and zeros in every other position of each pivot column gives `def.reduced-row-echelon-form`.
 
 ## Incoming relations and proofs

@@ -1,5 +1,5 @@
 # imp.set-top-ab-cartesian · implication · draft translation
 
- sets has two points. ∎
+ disjoint union of two one-point sets has two points. ∎
 
 [Chinese original](./imp.set-top-ab-cartesian.md)

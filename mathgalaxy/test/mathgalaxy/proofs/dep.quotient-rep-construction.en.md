@@ -1,4 +1,4 @@
-# dep.quotient-rep-construction · definition · draft translation
+# dep.quotient-rep-construction · definition · reviewed translation
 
 def.quotient-representation used by prop.quotient-representation-construction
 

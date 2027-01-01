@@ -2,6 +2,6 @@
 
 def.limsup-liminf used by thm.convergence-radius
 
-When the limsup of the root sequence is zero, the radius is infinite; when the limsup is positive infinity, the radius is zero.
+When the limsup of the sequence of nth roots of the coefficient moduli is zero, the radius of convergence is infinite; when that limsup is positive infinity, the radius is zero.
 
 [Chinese original](./dep.limsup-to-convergence-radius.md)

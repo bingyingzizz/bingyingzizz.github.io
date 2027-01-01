@@ -1,4 +1,4 @@
-# dep.open-closed-quotient-quotient · definition · draft translation
+# dep.open-closed-quotient-quotient · definition · reviewed translation
 
 def.quotient-topology used by prop.open-or-closed-surjection-quotient
 

@@ -1,4 +1,4 @@
-# dep.r104-int-domain-for-finite-domain-field · definition · draft translation
+# dep.r104-int-domain-for-finite-domain-field · definition · reviewed translation
 
 def.int-domain used by lem.finite-domain-field
 

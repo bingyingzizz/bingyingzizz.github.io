@@ -2,6 +2,6 @@
 
 def.inner-product used by def.orthonormal-set
 
-Completeness is defined using closure in the norm induced by the inner product.
+Completeness of the orthonormal family is tested by taking the closure of its linear span in the norm induced by the inner product.
 
 [Chinese original](./dep.hilbert-orthonormal.md)

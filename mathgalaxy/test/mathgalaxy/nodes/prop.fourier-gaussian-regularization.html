@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="令 Kδ(t)=δ^-1/2e^-π t^2/δ 。若 f∈mathcal S(mathbb R) ，则对 δ0 和 x∈mathbb R ， (fKδ)(x)=∫mathbb Rhat f(ξ)e^-πδξ^2e^2π ixξ dξ. · English: A frequency integral formula for Gaussian convolution">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.fourier-gaussian-regularization.html">
 <link rel="alternate" type="text/markdown" href="prop.fourier-gaussian-regularization.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.fourier-gaussian-regularization.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="prop.fourier-gaussian-regularization.en.html">
 <link rel="alternate" hreflang="zh-CN" href="prop.fourier-gaussian-regularization.html">
 <link rel="alternate" hreflang="x-default" href="prop.fourier-gaussian-regularization.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.fourier-gaussian-regularization.html#concept","name":"Gauss 卷积的频率积分公式","alternateName":"A frequency integral formula for Gaussian convolution","description":"令 Kδ(t)=δ^-1/2e^-π t^2/δ 。若 f∈mathcal S(mathbb R) ，则对 δ0 和 x∈mathbb R ， (fKδ)(x)=∫mathbb Rhat f(ξ)e^-πδξ^2e^2π ixξ dξ.","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.fourier-gaussian-regularization.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"Gauss 卷积的频率积分公式"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"实变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure"},{"@type":"ListItem","position":3,"name":"Fourier 分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.fourier.html"},{"@type":"ListItem","position":4,"name":"Gauss 卷积的频率积分公式","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.fourier-gaussian-regularization.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#1C86B0">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.fourier-gaussian-regularization.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure">实变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.fourier.html">Fourier 分析</a><span class="sep">›</span><span aria-current="page">Gauss 卷积的频率积分公式</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.fourier-gaussian-regularization.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>Gauss 卷积的频率积分公式<span class="en" lang="en">A frequency integral formula for Gaussian convolution</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=prop.fourier-gaussian-regularization">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="prop.fourier-gaussian-regularization.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     
     <ul class="facts"><li>命题</li><li>依赖深度 layer 42</li><li>实变函数</li><li>Fourier 分析</li></ul>
@@ -58,10 +66,10 @@
     <p>令 <span class="mx">$K_\delta(t)=\delta^{-1/2}e^{-\pi t^2/\delta}$</span>。若 <span class="mx">$f\in\mathcal S(\mathbb R)$</span>，则对 <span class="mx">$\delta&gt;0$</span> 和 <span class="mx">$x\in\mathbb R$</span>，</p><div class="mx mx-d">$$(f*K_\delta)(x)=\int_{\mathbb R}\hat f(\xi)e^{-\pi\delta\xi^2}e^{2\pi ix\xi}\,d\xi.$$</div>
   </section>
 
-  <section class="sec"><h2>所属主题</h2><a href="def.fourier-transform-schwartz.html">Schwartz 函数的 Fourier 变换</a></section>
+<figure data-mg-figure="F-119" data-v5-figure="prop.fourier-gaussian-regularization" style="margin:1em auto;max-width:440px;overflow-wrap:anywhere"><img loading="lazy" decoding="async" width="400" height="263" style="display:block;background:#f8fbfd;border-radius:10px;width:100%;height:auto" src="../../assets/mg-original-prop-fourier-gaussian-regularization.svg" alt="橙色高斯核比蓝色的窄而高，右图橙色频率窗比蓝色宽，两者峰值相同。"><figcaption style="margin-top:.55em;line-height:1.6;font-size:.94em"><span lang="zh-CN">将 δ 从 1 减小到 ¼。左边的高斯核宽度减半、峰值加倍，积分保持 1。右边频率窗的峰值仍是 1，宽度反而加倍。</span><small style="display:block;margin-top:.5em">MathGalaxy · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></small></figcaption></figure>  <section class="sec"><h2>所属主题</h2><a href="def.fourier-transform-schwartz.html">Schwartz 函数的 Fourier 变换</a></section>
 
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Set <span class="mx">$K_\delta(t)=\delta^{-1/2}e^{-\pi t^2/\delta}$</span>. If <span class="mx" data-mg-linked-tex="f\in\href{def.schwartz-space.en.html}{\mathcal S(\mathbb R)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.schwartz-space.en.html&quot;,&quot;target&quot;:&quot;def.schwartz-space&quot;}]">$f\in\mathcal S(\mathbb R)$</span>, then for <span class="mx">$\delta&gt;0$</span> and <span class="mx">$x\in\mathbb R$</span>,</p><div class="mx mx-d" data-mg-linked-tex="\href{def.convolution.en.html}{(f*K_\delta)(x)}=\int_{\mathbb R}\href{def.fourier-transform-schwartz.en.html}{\hat f(\xi)}e^{-\pi\delta\xi^2}e^{2\pi ix\xi}\,d\xi." data-mg-part-links="[{&quot;href&quot;:&quot;def.convolution.en.html&quot;,&quot;target&quot;:&quot;def.convolution&quot;},{&quot;href&quot;:&quot;def.fourier-transform-schwartz.en.html&quot;,&quot;target&quot;:&quot;def.fourier-transform-schwartz&quot;}]">$$(f*K_\delta)(x)=\int_{\mathbb R}\hat f(\xi)e^{-\pi\delta\xi^2}e^{2\pi ix\xi}\,d\xi.$$</div></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Put <span class="mx">$K_\delta(t)=\delta^{-1/2}e^{-\pi t^2/\delta}$</span>. If <span class="mx" data-mg-linked-tex="f\in\href{def.schwartz-space.en.html}{\mathcal S(\mathbb R)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.schwartz-space.en.html&quot;,&quot;target&quot;:&quot;def.schwartz-space&quot;}]">$f\in\mathcal S(\mathbb R)$</span>, then for <span class="mx">$\delta&gt;0$</span> and <span class="mx">$x\in\mathbb R$</span>,</p><div class="mx mx-d" data-mg-linked-tex="\href{def.convolution.en.html}{(f*K_\delta)(x)}=\int_{\mathbb R}\href{def.fourier-transform-schwartz.en.html}{\hat f(\xi)}e^{-\pi\delta\xi^2}e^{2\pi ix\xi}\,d\xi." data-mg-part-links="[{&quot;href&quot;:&quot;def.convolution.en.html&quot;,&quot;target&quot;:&quot;def.convolution&quot;},{&quot;href&quot;:&quot;def.fourier-transform-schwartz.en.html&quot;,&quot;target&quot;:&quot;def.fourier-transform-schwartz&quot;}]">$$(f*K_\delta)(x)=\int_{\mathbb R}\hat f(\xi)e^{-\pi\delta\xi^2}e^{2\pi ix\xi}\,d\xi.$$</div></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
 <ul class="edges"><li class="edge" data-kind="implication" id="e-imp.fourier-inversion">
@@ -112,14 +120,14 @@
       <a href="../browse/analysis.fourier.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="prop.fourier-gaussian-regularization.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="prop.fourier-gaussian-regularization.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>prop.fourier-gaussian-regularization</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

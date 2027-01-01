@@ -1,4 +1,4 @@
-# dep.lp46-09 · definition · draft translation
+# dep.lp46-09 · definition · reviewed translation
 
 def.essential-sup used by def.ell-p-space
 

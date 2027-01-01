@@ -1,4 +1,4 @@
-# dep.topos-cartesian-closed.power-object · definition · draft translation
+# dep.topos-cartesian-closed.power-object · definition · reviewed translation
 
 def.power-object used by prop.topos-cartesian-closed
 

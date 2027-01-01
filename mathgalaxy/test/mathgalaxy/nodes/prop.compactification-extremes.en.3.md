@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.compactification-extremes)　·　[Chinese page (authoritative)](./prop.compactification-extremes.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The first assertion cannot assume merely complete regularity. For instance, $\mathbb Q$ has a greatest Hausdorff compactification $\beta\mathbb Q$, but is not locally compact. By `prop.one-point-hausdorff` its one-point compactification is not Hausdorff.
 
 ## Incoming relations and proofs

@@ -1,4 +1,4 @@
-# dep.continuous-map-to-category-of-topological-spaces · definition · draft translation
+# dep.continuous-map-to-category-of-topological-spaces · definition · reviewed translation
 
 def.continuous-map used by def.category-of-topological-spaces
 

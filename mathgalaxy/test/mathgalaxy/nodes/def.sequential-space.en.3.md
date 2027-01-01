@@ -7,8 +7,8 @@ This differs from requiring every point in the closure to be the limit of a sequ
 
 ## Incoming relations and proofs
 
-- [dep.cg28-topology-to-sequential-space](../proofs/dep.cg28-topology-to-sequential-space.en.md) · definition (draft)
+- [dep.cg28-topology-to-sequential-space](../proofs/dep.cg28-topology-to-sequential-space.en.md) · definition (reviewed)
 
-- [dep.cg28-net-to-sequential-space](../proofs/dep.cg28-net-to-sequential-space.en.md) · definition (draft)
+- [dep.cg28-net-to-sequential-space](../proofs/dep.cg28-net-to-sequential-space.en.md) · definition (reviewed)
 
 > continued in nodes/def.sequential-space.en.4.md

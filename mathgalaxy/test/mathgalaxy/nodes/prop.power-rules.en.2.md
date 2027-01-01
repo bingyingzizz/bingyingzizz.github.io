@@ -4,7 +4,7 @@ English entry · root `../`
 
 If $K$ is an ordered field and $a>1$, then for any integers $m,n$ one has $m<n\iff a^m<a^n$; when $0<a<1$, the inequality is reversed; when $a=1$, $a^n=1$.
 
-## Notes · **draft**
+## Notes · **reviewed**
 Multiplication of powers with the same base and exponentiation of a power do not involve a second base. Commutativity of the two bases is required only when splitting a power of a product. When $|q|<1$, for the limit of $q^n$, see the proof of `thm.geometric-series`.
 
 ## Incoming relations and proofs

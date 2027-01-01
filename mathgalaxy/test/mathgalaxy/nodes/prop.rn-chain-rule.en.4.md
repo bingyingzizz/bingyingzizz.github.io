@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [def-link.prop.rn-chain-rule-signed-measure](../proofs/def-link.prop.rn-chain-rule-signed-measure.en.md) · definition (draft)
 
-- [def-link.prop.rn-chain-rule-measure-space](../proofs/def-link.prop.rn-chain-rule-measure-space.en.md) · definition (draft)
+- [def-link.prop.rn-chain-rule-measure-space](../proofs/def-link.prop.rn-chain-rule-measure-space.en.md) · definition (reviewed)
 
 - [imp.rn-chain-rule](../proofs/imp.rn-chain-rule.en.md) · implication (draft)
 

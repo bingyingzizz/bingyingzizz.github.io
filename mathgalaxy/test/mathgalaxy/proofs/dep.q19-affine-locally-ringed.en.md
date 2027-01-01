@@ -1,7 +1,7 @@
-# dep.q19-affine-locally-ringed · definition · draft translation
+# dep.q19-affine-locally-ringed · definition · reviewed translation
 
 def.locally-ringed-space used by def.affine-scheme
 
-The isomorphism of affine spectra is in the category of locally ringed spaces.
+Isomorphisms of affine spectra are taken in the category of locally ringed spaces.
 
 [Chinese original](./dep.q19-affine-locally-ringed.md)

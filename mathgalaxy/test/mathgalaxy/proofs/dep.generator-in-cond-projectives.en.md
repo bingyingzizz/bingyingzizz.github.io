@@ -1,4 +1,4 @@
-# dep.generator-in-cond-projectives · definition · draft translation
+# dep.generator-in-cond-projectives · definition · reviewed translation
 
 def.generator used by prop.cond-projectives
 

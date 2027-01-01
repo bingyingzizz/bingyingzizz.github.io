@@ -1,4 +1,4 @@
-# dep.leray-bounded · definition · draft translation
+# dep.leray-bounded · definition · reviewed translation
 
 def.bounded-complex used by prop.leray-acyclicity
 

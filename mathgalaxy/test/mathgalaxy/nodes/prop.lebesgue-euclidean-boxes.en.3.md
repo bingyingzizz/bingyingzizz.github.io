@@ -9,7 +9,7 @@ Uniqueness refers to extension on the Borel sigma-algebra and its completion, no
 
 - [imp.lebesgue-euclidean-boxes](../proofs/imp.lebesgue-euclidean-boxes.en.md) · implication (draft)
 
-- [dep.diff-boxes-lebesgue](../proofs/dep.diff-boxes-lebesgue.en.md) · definition (draft)
+- [dep.diff-boxes-lebesgue](../proofs/dep.diff-boxes-lebesgue.en.md) · definition (reviewed)
 
 
 Cite: `prop.lebesgue-euclidean-boxes` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

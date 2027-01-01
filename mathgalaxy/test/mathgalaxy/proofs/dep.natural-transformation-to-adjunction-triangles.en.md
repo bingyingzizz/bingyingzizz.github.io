@@ -1,4 +1,4 @@
-# dep.natural-transformation-to-adjunction-triangles · definition · draft translation
+# dep.natural-transformation-to-adjunction-triangles · definition · reviewed translation
 
 def.natural-transformation used by prop.adjunction-triangles
 

@@ -1,4 +1,4 @@
-# dep.interval-to-taylor · definition · draft translation
+# dep.interval-to-taylor · definition · reviewed translation
 
 def.interval used by thm.taylor
 

@@ -1,4 +1,4 @@
-# dep.diff-boxes-lebesgue · definition · draft translation
+# dep.diff-boxes-lebesgue · definition · reviewed translation
 
 def.lebesgue-measure-euclidean used by prop.lebesgue-euclidean-boxes
 

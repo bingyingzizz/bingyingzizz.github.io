@@ -1,4 +1,4 @@
-# dep.subrepresentation-for-semisimple-characterizations · definition · draft translation
+# dep.subrepresentation-for-semisimple-characterizations · definition · reviewed translation
 
 def.subrepresentation used by thm.semisimple-characterizations
 

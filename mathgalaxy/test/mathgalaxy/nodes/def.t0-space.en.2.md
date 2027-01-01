@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.t0-space)　·　[Chinese page (authoritative)](./def.t0-space.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 In the Sierpiński space, the constant sequence with value $1$ also converges to $0$. Thus $T_0$ does not guarantee uniqueness of limits. See `prop.t0-criteria` for a criterion using closures of singletons and `prop.kolmogorov-quotient` for the quotient obtained by identifying topologically indistinguishable points.
 
 ## Incoming relations and proofs

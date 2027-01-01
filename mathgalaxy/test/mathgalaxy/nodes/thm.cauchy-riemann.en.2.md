@@ -2,8 +2,6 @@
 English entry · root `../`
 [in graph](../#n=thm.cauchy-riemann)　·　[Chinese page (authoritative)](./thm.cauchy-riemann.md)
 
-**(i)** $f$ is complex differentiable at $z_0$;
-
 **(ii)** $f$ is real differentiable at $z_0$ and
 
 $$\frac{\partial u}{\partial x} = \frac{\partial v}{\partial y}, \qquad \frac{\partial u}{\partial y} = -\frac{\partial v}{\partial x};$$

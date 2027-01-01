@@ -1,4 +1,4 @@
-# dep.pi-to-stirling-with-remainder · definition · draft translation
+# dep.pi-to-stirling-with-remainder · definition · reviewed translation
 
 def.pi used by thm.stirling-with-remainder
 

@@ -4,7 +4,7 @@ English entry · root `../`
 
 Moreover, if in a morphism $(u,v,w)$ of distinguished triangles, $u,v$ are isomorphisms, then $w$ is also an isomorphism.
 
-## Notes · **draft**
+## Notes · **reviewed**
 Short exact sequences of complexes all give distinguished triangles in $D(\mathcal A)$; see `prop.exact-to-triangle`. In the homotopy category, only sequences isomorphic to cone triangles qualify.
 
 ## Incoming relations and proofs

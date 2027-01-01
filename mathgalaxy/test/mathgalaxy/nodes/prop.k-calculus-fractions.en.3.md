@@ -2,12 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.k-calculus-fractions)　·　[Chinese page (authoritative)](./prop.k-calculus-fractions.md)
 
-- [dep.gap-k-calculus-fractions-quasi-iso](../proofs/dep.gap-k-calculus-fractions-quasi-iso.en.md) · definition (reviewed)
+## Notes · **draft**
+For the cone criterion used in the calculus of fractions, see `prop.quasi-iso-cone-acyclic`. For quasi-isomorphism $w:L'\to L$ and $f:K\to L$, the projection $g:N\to K$ from the common refinement is a quasi-isomorphism, but the other projection $t:N\to L'$ need not be. In fact, $H(t)=H(w)^{-1}H(f)H(g)$. The fraction conditions in the opposite direction follow by the same construction in the opposite category after reindexing.
 
-- [def-dep.kfrac-fractions](../proofs/def-dep.kfrac-fractions.en.md) · implication (draft)
+## Incoming relations and proofs
 
-- [def-dep.kfrac-kcat](../proofs/def-dep.kfrac-kcat.en.md) · definition (reviewed)
+- [dep.kfrac-abelian](../proofs/dep.kfrac-abelian.en.md) · definition (draft)
 
-
-Cite: `prop.k-calculus-fractions` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/prop.k-calculus-fractions.en.4.md

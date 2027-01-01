@@ -4,7 +4,7 @@ English entry · root `../`
 
 By convention, when $k = 0$ set $\partial c := 0$ (a point is zero-dimensional and has no faces). Thus $\partial : C_{k}(M)\to C_{k-1}(M)$ is a group homomorphism.
 
-## Notes · **draft**
+## Notes · **reviewed**
 The boundary formula has $2k$ indexed face terms, but the corresponding maps may coincide. Opposite faces of a constant cube give the same map with opposite coefficients, so its boundary is zero.
 
 This is the boundary in the cubical model; the boundary of a simplex is the alternating sum obtained by deleting vertices.

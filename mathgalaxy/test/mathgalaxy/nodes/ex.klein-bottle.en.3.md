@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=ex.klein-bottle)　·　[Chinese page (authoritative)](./ex.klein-bottle.md)
 
-A closed nonorientable surface cannot be embedded in $\mathbb R^3$. For the general topological obstruction to such an embedding, see `prop.nonorientable-closed-surface-no-embedding-r3`.
+A closed nonorientable surface does not embed in $\mathbb R^3$. The general obstruction to topological embedding is given in `prop.nonorientable-closed-surface-no-embedding-r3`.
 
 ## Incoming relations and proofs
 

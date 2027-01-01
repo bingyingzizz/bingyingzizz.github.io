@@ -1,4 +1,4 @@
-# dep.diff-density-measure · definition · draft translation
+# dep.diff-density-measure · definition · reviewed translation
 
 def.lebesgue-measure-euclidean used by prop.regular-density
 

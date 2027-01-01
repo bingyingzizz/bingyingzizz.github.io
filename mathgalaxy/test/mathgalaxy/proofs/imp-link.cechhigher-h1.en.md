@@ -1,4 +1,4 @@
-# imp-link.cechhigher-h1 · implication · draft translation
+# imp-link.cechhigher-h1 · implication · reviewed translation
 
 cor.section-functor-limits + prop.left-exact-iff-R0 + cor.cech-cohomology-spectral + prop.cech-higher-cohomology-presheaf + prop.five-term-spectral-sequence ⇒ prop.cech-h1-equals-h1
 

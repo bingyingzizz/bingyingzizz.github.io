@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 A 为含幺环， M 为左 A -模， {Ni}i∈ I 是 M 的带指标子模族（ I 是集合，允许 I=∅ ；允许 Ni=Nj 但 i≠ j ）。 外直和 ⨁i∈ INi 是满足「只有有限多个 xi≠0 」的族 (xi)i∈ I （ xi∈ Ni ）全体，加法与 A 的作用逐分量进行。和映射 σ:⨁i∈ IN… · English: Internal direct sum of modules">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.module-internal-direct-sum.html">
 <link rel="alternate" type="text/markdown" href="def.module-internal-direct-sum.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.module-internal-direct-sum.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="def.module-internal-direct-sum.en.html">
 <link rel="alternate" hreflang="zh-CN" href="def.module-internal-direct-sum.html">
 <link rel="alternate" hreflang="x-default" href="def.module-internal-direct-sum.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.module-internal-direct-sum.html#concept","name":"模的内直和","alternateName":"Internal direct sum of modules","description":"设 A 为含幺环， M 为左 A -模， {Ni}i∈ I 是 M 的带指标子模族（ I 是集合，允许 I=∅ ；允许 Ni=Nj 但 i≠ j ）。 外直和 ⨁i∈ INi 是满足「只有有限多个 xi≠0 」的族 (xi)i∈ I （ xi∈ Ni ）全体，加法与 A 的作用逐分量进行。和映射 σ:⨁i∈ IN…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.module-internal-direct-sum.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.module-internal-direct-sum","keywords":"定义, 模, 直和, 子模"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"同调代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology"},{"@type":"ListItem","position":3,"name":"模的张量积与标量限制","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.module.html"},{"@type":"ListItem","position":4,"name":"模的内直和","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.module-internal-direct-sum.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#C89A2B">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.module-internal-direct-sum.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology">同调代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.module.html">模的张量积与标量限制</a><span class="sep">›</span><span aria-current="page">模的内直和</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.module-internal-direct-sum.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>模的内直和<span class="en" lang="en">Internal direct sum of modules</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=def.module-internal-direct-sum">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="def.module-internal-direct-sum.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">子模族的内直和</p>
     <ul class="facts"><li>定义</li><li>依赖深度 layer 11</li><li>同调代数</li><li>模的张量积与标量限制</li></ul>
@@ -61,7 +69,7 @@
   <section class="sec"><h2>特例</h2><a href="def.direct-sum.html">直和与补空间</a></section>
 <section class="sec notes"><h2>说明</h2><p>独立性只涉及<strong>有限个</strong>下标的关系（<span class="mx">$\sigma$</span> 的<a class="pn-xlink" data-xlink="def.module-kernel" href="def.module-kernel.html" title="模同态的核">核里的元素</a>有有限支撑），这是 <a class="pn-xlink" data-xlink="lem.zorn" href="lem.zorn.html" title="Zorn 引理">Zorn 引理</a>论证里「链的并仍独立」的依据。因为族是带指标的，<span class="mx">$N_i=N_j$</span>（<span class="mx">$i\ne j$</span>）的两个分量只有在 <span class="mx">$N_i=0$</span> 时才独立。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$A$</span> be a unital ring, <span class="mx">$M$</span> a left <span class="mx">$A$</span>-module, and <span class="mx">$\{N_i\}_{i\in I}$</span> an <strong>indexed</strong> family of <a class="pn-xlink" data-xlink="def.submodule" href="def.submodule.en.html" title="submodule">submodules</a> of <span class="mx">$M$</span> (<span class="mx">$I$</span> is a set, allowing <span class="mx">$I=\emptyset$</span>; it is also possible that <span class="mx">$N_i=N_j$</span> with <span class="mx">$i\ne j$</span>).</p><p>The <strong><a class="pn-xlink" data-xlink="def.module-constructions" href="def.module-constructions.en.html" title="Products, direct sums, and restriction of scalars">external direct sum</a></strong> <span class="mx">$\bigoplus_{i\in I}N_i$</span> is the set of all families with only finitely many <span class="mx">$x_i\ne0$</span>, written <span class="mx">$(x_i)_{i\in I}$</span> (<span class="mx">$x_i\in N_i$</span>); addition and the action of <span class="mx">$A$</span> are componentwise. The <strong>summation map</strong> <span class="mx">$\sigma:\bigoplus_{i\in I}N_i\to M$</span>, given by <span class="mx">$\sigma((x_i))=\sum_ix_i$</span>, is a <a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.en.html" title="module hom">module homomorphism</a> with image <span class="mx">$\sum_iN_i$</span>.</p><p>The family <span class="mx">$\{N_i\}$</span> is called <strong>independent</strong> if <span class="mx">$\sigma$</span> is injective; in terms of elements, for distinct <span class="mx">$i_1,\cdots,i_r\in I$</span> and <span class="mx">$x_{i_s}\in N_{i_s}$</span>, <span class="mx">$x_{i_1}+\cdots+x_{i_r}=0$</span> implies <span class="mx">$x_{i_1}=\cdots=x_{i_r}=0$</span>. If <span class="mx">$\{N_i\}$</span> is independent and <span class="mx">$\sum_iN_i=M$</span>, then <span class="mx">$\sigma$</span> is both injective and surjective, hence an isomorphism. We say that <span class="mx">$M$</span> is the <strong>internal direct sum</strong> of this family of submodules, written <span class="mx">$M=\bigoplus_{i\in I}N_i$</span>; each <span class="mx">$x\in M$</span> then has a unique finitely supported sum representation <span class="mx">$x=\sum_ix_i$</span>.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>Independence involves relations among only <strong>finitely many</strong> indices, since elements of the kernel of <span class="mx">$\sigma$</span> have finite support. This explains why a union along a chain remains independent in the <a class="pn-xlink" data-xlink="lem.zorn" href="lem.zorn.en.html" title="Zorn's lemma">Zorn’s lemma</a> argument. Because the family is indexed, if <span class="mx">$N_i=N_j$</span> for <span class="mx">$i\ne j$</span> the two components are independent only when <span class="mx">$N_i=0$</span>.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$A$</span> be a unital ring, <span class="mx">$M$</span> a left <span class="mx">$A$</span>-module, and <span class="mx">$\{N_i\}_{i\in I}$</span> an <strong>indexed</strong> family of <a class="pn-xlink" data-xlink="def.submodule" href="def.submodule.en.html" title="submodule">submodules</a> of <span class="mx">$M$</span> (<span class="mx">$I$</span> is a set, allowing <span class="mx">$I=\emptyset$</span>; it is also possible that <span class="mx">$N_i=N_j$</span> with <span class="mx">$i\ne j$</span>).</p><p>The <strong><a class="pn-xlink" data-xlink="def.module-constructions" href="def.module-constructions.en.html" title="Products, direct sums, and restriction of scalars">external direct sum</a></strong> <span class="mx">$\bigoplus_{i\in I}N_i$</span> is the set of all families with only finitely many <span class="mx">$x_i\ne0$</span>, written <span class="mx">$(x_i)_{i\in I}$</span> (<span class="mx">$x_i\in N_i$</span>); addition and the action of <span class="mx">$A$</span> are componentwise. The <strong>summation map</strong> <span class="mx">$\sigma:\bigoplus_{i\in I}N_i\to M$</span>, given by <span class="mx">$\sigma((x_i))=\sum_ix_i$</span>, is a <a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.en.html" title="module hom">module homomorphism</a> with image <span class="mx">$\sum_iN_i$</span>.</p><p>The family <span class="mx">$\{N_i\}$</span> is called <strong>independent</strong> if <span class="mx">$\sigma$</span> is injective; in terms of elements, for distinct <span class="mx">$i_1,\cdots,i_r\in I$</span> and <span class="mx">$x_{i_s}\in N_{i_s}$</span>, <span class="mx">$x_{i_1}+\cdots+x_{i_r}=0$</span> implies <span class="mx">$x_{i_1}=\cdots=x_{i_r}=0$</span>. If <span class="mx">$\{N_i\}$</span> is independent and <span class="mx">$\sum_iN_i=M$</span>, then <span class="mx">$\sigma$</span> is both injective and surjective, hence an isomorphism. We say that <span class="mx">$M$</span> is the <strong>internal direct sum</strong> of this family of submodules, written <span class="mx">$M=\bigoplus_{i\in I}N_i$</span>; each <span class="mx">$x\in M$</span> then has a unique finitely supported sum representation <span class="mx">$x=\sum_ix_i$</span>.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>Independence involves relations among only <strong>finitely many</strong> indices, since elements of the kernel of <span class="mx">$\sigma$</span> have finite support. This explains why a union along a chain remains independent in the <a class="pn-xlink" data-xlink="lem.zorn" href="lem.zorn.en.html" title="Zorn's lemma">Zorn’s lemma</a> argument. Because the family is indexed, if <span class="mx">$N_i=N_j$</span> for <span class="mx">$i\ne j$</span> the two components are independent only when <span class="mx">$N_i=0$</span>.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">3</span></h3>
 <ul class="edges"><li class="edge" data-kind="implication" id="e-imp.semisimple-middle-exact-sequence-splits">
@@ -155,14 +163,14 @@
       <a href="../browse/hom.module.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="def.module-internal-direct-sum.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="def.module-internal-direct-sum.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>def.module-internal-direct-sum</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

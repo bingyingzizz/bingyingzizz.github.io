@@ -1,4 +1,4 @@
-# dep.integral-nonneg-finite-integral-consequences · definition · draft translation
+# dep.integral-nonneg-finite-integral-consequences · definition · reviewed translation
 
 def.integral-nonneg used by prop.finite-integral-consequences
 

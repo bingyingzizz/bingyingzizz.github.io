@@ -1,4 +1,4 @@
-# dep.continuous-composition-uses-continuous-map · definition · draft translation
+# dep.continuous-composition-uses-continuous-map · definition · reviewed translation
 
 def.continuous-map used by prop.continuous-composition
 

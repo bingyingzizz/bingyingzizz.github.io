@@ -1,4 +1,4 @@
-# dep.abcrit-abelian · definition · draft translation
+# dep.abcrit-abelian · definition · reviewed translation
 
 def.abelian-category used by prop.abelian-category-criteria
 

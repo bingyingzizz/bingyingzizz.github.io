@@ -1,4 +1,4 @@
-# def-link.thm.differentiate-under-integral-derivative · definition · draft translation
+# def-link.thm.differentiate-under-integral-derivative · definition · reviewed translation
 
 def.derivative used by thm.differentiate-under-integral
 

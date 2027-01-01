@@ -4,7 +4,7 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.q22q23-analytic-series](../proofs/dep.q22q23-analytic-series.en.md) · definition (draft)
+- [dep.q22q23-analytic-series](../proofs/dep.q22q23-analytic-series.en.md) · definition (reviewed)
 
 
 Cite: `def.complex-analytic` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

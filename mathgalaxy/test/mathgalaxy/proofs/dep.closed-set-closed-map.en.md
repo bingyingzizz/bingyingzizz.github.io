@@ -1,4 +1,4 @@
-# dep.closed-set-closed-map · definition · draft translation
+# dep.closed-set-closed-map · definition · reviewed translation
 
 def.closed-set used by def.closed-map
 

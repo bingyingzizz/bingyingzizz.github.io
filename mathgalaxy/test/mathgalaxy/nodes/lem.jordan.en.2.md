@@ -2,11 +2,15 @@
 English entry · root `../`
 [in graph](../#n=lem.jordan)　·　[Chinese page (authoritative)](./lem.jordan.md)
 
-Then for any $a > 0$, writing $C_R$ for the upper-half-plane semicircular arc of radius $R$ (from $R$ to $-R$ counterclockwise),
+Assume that $f$ is continuous on $\{\, \operatorname{Im} z \ge 0,\ |z| \ge R_0 \,\}$ and satisfies
+
+$$\lim_{R \to \infty}\ \max_{|z| = R,\ \operatorname{Im} z \ge 0} |f(z)| = 0.$$
+
+For any $a > 0$, let $C_R$ denote the semicircle of radius $R$ in the upper half-plane, traversed counterclockwise from $R$ to $-R$. Then
 
 $$\lim_{R \to \infty} \int_{C_R} f(z)\, e^{i a z}\,\mathrm{d}z = 0.$$
 
-Quantitatively, if $|f(z)| \le M_R$ on $C_R$, then
+More precisely, under the bound $|f(z)| \le M_R$ on $C_R$,
 
 $$\left| \int_{C_R} f(z)\, e^{i a z}\,\mathrm{d}z \right| \le \frac{\pi M_R}{a}.$$
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.field-category-limits)　·　[Chinese page (authoritative)](./prop.field-category-limits.md)
 
-- [imp.field-category-limits](../proofs/imp.field-category-limits.en.md) · implication (draft)
+- [imp.field-category-limits](../proofs/imp.field-category-limits.en.md) · implication (reviewed)
 
 - [dep.category-of-fields-to-field-category-limits](../proofs/dep.category-of-fields-to-field-category-limits.en.md) · definition (reviewed)
 

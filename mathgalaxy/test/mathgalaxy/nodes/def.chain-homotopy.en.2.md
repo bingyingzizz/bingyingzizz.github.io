@@ -4,7 +4,7 @@ English entry · root `../`
 
 For its effect on induced maps see `prop.chain-homotopy-induced`.
 
-## Notes · **draft**
+## Notes · **reviewed**
 In cochain notation $C^i=C_{-i}$, the degree of $P$ becomes $-1$; since `def.homotopy` takes the difference $f-g$, the corresponding homotopy is $-P$. For composition and invertibility of homotopy classes see `def.homotopy-category`.
 
 ## Incoming relations and proofs

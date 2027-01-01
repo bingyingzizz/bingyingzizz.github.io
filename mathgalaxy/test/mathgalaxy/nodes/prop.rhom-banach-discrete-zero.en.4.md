@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.rhom-banach-discrete-zero)　·　[Chinese page (authoritative)](./prop.rhom-banach-discrete-zero.md)
 
-- [dep.72-condensed-module-to-rhom-banach-discrete-zero](../proofs/dep.72-condensed-module-to-rhom-banach-discrete-zero.en.md) · definition (draft)
+- [dep.72-condensed-module-to-rhom-banach-discrete-zero](../proofs/dep.72-condensed-module-to-rhom-banach-discrete-zero.en.md) · definition (reviewed)
 
 - [dep.rhom-banach-discrete-zero-uses-internal-hom](../proofs/dep.rhom-banach-discrete-zero-uses-internal-hom.en.md) · definition (draft)
 

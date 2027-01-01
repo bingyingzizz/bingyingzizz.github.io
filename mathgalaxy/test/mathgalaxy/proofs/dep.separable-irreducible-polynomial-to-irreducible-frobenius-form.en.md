@@ -1,4 +1,4 @@
-# dep.separable-irreducible-polynomial-to-irreducible-frobenius-form · definition · draft translation
+# dep.separable-irreducible-polynomial-to-irreducible-frobenius-form · definition · reviewed translation
 
 def.separable-irreducible-polynomial used by thm.irreducible-frobenius-form
 

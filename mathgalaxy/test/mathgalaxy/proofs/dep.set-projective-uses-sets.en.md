@@ -1,4 +1,4 @@
-# dep.set-projective-uses-sets · definition · draft translation
+# dep.set-projective-uses-sets · definition · reviewed translation
 
 def.category-of-sets used by prop.set-projective-choice
 

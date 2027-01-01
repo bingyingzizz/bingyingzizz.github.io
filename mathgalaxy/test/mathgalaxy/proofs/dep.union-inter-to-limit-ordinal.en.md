@@ -1,4 +1,4 @@
-# dep.union-inter-to-limit-ordinal · definition · draft translation
+# dep.union-inter-to-limit-ordinal · definition · reviewed translation
 
 def.union-inter used by def.limit-ordinal
 

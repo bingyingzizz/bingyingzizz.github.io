@@ -1,4 +1,4 @@
-# def-link.abs-real-metric-space · definition · draft translation
+# def-link.abs-real-metric-space · definition · reviewed translation
 
 def.abs used by def.real-metric-space
 

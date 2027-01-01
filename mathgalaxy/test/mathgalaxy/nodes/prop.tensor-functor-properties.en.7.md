@@ -2,12 +2,8 @@
 English entry · root `../`
 [in graph](../#n=prop.tensor-functor-properties)　·　[Chinese page (authoritative)](./prop.tensor-functor-properties.md)
 
-- [dep.m77-bimodule-tensor-functor-properties](../proofs/dep.m77-bimodule-tensor-functor-properties.en.md) · definition (draft)
+Tensor products need not preserve kernels. For instance, multiplication on $\mathbb Z$ by $2$ is injective; after tensoring with $\mathbb Z/2\mathbb Z$, the map identified by the unit isomorphism is zero. Tensor products also need not preserve infinite products. For example, every sequence in the image of $(\prod_{n\ge1}\mathbb Z)\otimes_{\mathbb Z}\mathbb Q\to\prod_{n\ge1}\mathbb Q$ has a common denominator, since every tensor is a finite sum of pure tensors. The sequence $(1/n)_{n\ge1}$ does not satisfy this condition.
 
-- [dep.module-constructions-to-tensor-functor-properties](../proofs/dep.module-constructions-to-tensor-functor-properties.en.md) · definition (draft)
-
-- [dep.additive-functor-to-tensor-functor-properties](../proofs/dep.additive-functor-to-tensor-functor-properties.en.md) · definition (draft)
-
-- [imp.tensor-functor-properties](../proofs/imp.tensor-functor-properties.en.md) · implication (draft)
+## Incoming relations and proofs
 
 > continued in nodes/prop.tensor-functor-properties.en.8.md

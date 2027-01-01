@@ -5,6 +5,6 @@ $$\left\|\sum_{k=m}^{n}u^k\right\|\le\sum_{k=m}^{n}\|u\|^k\longrightarrow0\quad(
 By completeness the partial sums converge to $v$, with $\|v\|\le (1-\|u\|)^{-1}$. Put $s_n=\sum_{k=0}^{n-1}u^k$. Associativity and distributivity give
 $$(1-u)s_n=s_n(1-u)=1-u^n.$$
 Since $\|u^n\|\to0$, passing to the limit using `prop.banach-product-continuous` gives $(1-u)v=v(1-u)=1$. Both identities hold, so $v=(1-u)^{-1}$.
-If $b$ is invertible, take $u=b^{-1}h$. Then $b-h=b(1-u)$, so $b-h$
+For the perturbation assertion, suppose $b$ is invertible and 
 
 > continued in proofs/imp.banach-algebra-neumann.en.3.md

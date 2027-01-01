@@ -1,4 +1,4 @@
-# dep.s59-pretopology-sheaf-descent · definition · draft translation
+# dep.s59-pretopology-sheaf-descent · definition · reviewed translation
 
 def.pretopology used by thm.sheaf-descent
 

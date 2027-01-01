@@ -1,4 +1,4 @@
-# def-link.lem.nbv-variation-bounded-variation · definition · draft translation
+# def-link.lem.nbv-variation-bounded-variation · definition · reviewed translation
 
 def.bounded-variation used by lem.nbv-variation
 

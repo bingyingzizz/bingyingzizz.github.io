@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.underlying-preserves-coproduct)　·　[Chinese page (authoritative)](./prop.underlying-preserves-coproduct.md)
 
-- [dep.condensation-in-underlying-preserves-coproduct](../proofs/dep.condensation-in-underlying-preserves-coproduct.en.md) · definition (draft)
+- [dep.condensation-in-underlying-preserves-coproduct](../proofs/dep.condensation-in-underlying-preserves-coproduct.en.md) · definition (reviewed)
 
 - [dep.product-in-underlying-preserves-coproduct](../proofs/dep.product-in-underlying-preserves-coproduct.en.md) · definition (draft)
 

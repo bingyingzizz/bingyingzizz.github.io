@@ -7,7 +7,7 @@ Suppose $F:\mathcal C\to\mathcal D$ is fully faithful. If a morphism $f:X\to Y$ 
 
 ## Incoming relations and proofs
 
-- [imp.fully-faithful-reflects-iso](../proofs/imp.fully-faithful-reflects-iso.en.md) · implication (draft)
+- [imp.fully-faithful-reflects-iso](../proofs/imp.fully-faithful-reflects-iso.en.md) · implication (reviewed)
 
 - [dep.ff-faithful-to-fully-faithful-reflects-iso](../proofs/dep.ff-faithful-to-fully-faithful-reflects-iso.en.md) · definition (draft)
 

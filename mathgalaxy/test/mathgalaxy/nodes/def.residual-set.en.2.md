@@ -3,7 +3,7 @@ English entry · root `../`
 [in graph](../#n=def.residual-set)　·　[Chinese page (authoritative)](./def.residual-set.md)
 
 ## Notes · **draft**
-Category here must be relative to the ambient space $X$; see `def.meager-set`. For the relation between residual sets and dense $G_\delta$ sets, see `prop.baire-characterizations`; that characterization applies in Baire spaces. Residuality is not the measure-theoretic notion of almost everywhere.
+The Baire-category notions here are relative to the ambient space $X$; see `def.meager-set`. For the relation between residual sets and dense $G_\delta$ sets, see `prop.baire-characterizations`; that characterization applies in Baire spaces. Residuality is not the measure-theoretic notion of almost everywhere.
 
 ## Incoming relations and proofs
 

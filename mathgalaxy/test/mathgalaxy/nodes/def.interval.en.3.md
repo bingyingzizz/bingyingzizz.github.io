@@ -6,7 +6,7 @@ In the construction of Lebesgue–Stieltjes measure, a right-continuous nondecre
 
 ## Incoming relations and proofs
 
-- [dep.real-interval](../proofs/dep.real-interval.en.md) · definition (draft)
+- [dep.real-interval](../proofs/dep.real-interval.en.md) · definition (reviewed)
 
 
 Cite: `def.interval` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

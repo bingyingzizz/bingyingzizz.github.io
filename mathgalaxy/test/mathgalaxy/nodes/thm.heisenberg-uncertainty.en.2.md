@@ -4,9 +4,9 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [def-link.schwartz-space-heisenberg-uncertainty](../proofs/def-link.schwartz-space-heisenberg-uncertainty.en.md) · definition (draft)
+- [def-link.schwartz-space-heisenberg-uncertainty](../proofs/def-link.schwartz-space-heisenberg-uncertainty.en.md) · definition (reviewed)
 
-- [def-link.fourier-transform-schwartz-heisenberg-uncertainty](../proofs/def-link.fourier-transform-schwartz-heisenberg-uncertainty.en.md) · definition (draft)
+- [def-link.fourier-transform-schwartz-heisenberg-uncertainty](../proofs/def-link.fourier-transform-schwartz-heisenberg-uncertainty.en.md) · definition (reviewed)
 
 - [imp.heisenberg-uncertainty](../proofs/imp.heisenberg-uncertainty.en.md) · implication (draft)
 

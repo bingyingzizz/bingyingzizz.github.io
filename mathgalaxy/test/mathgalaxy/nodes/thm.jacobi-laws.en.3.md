@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.jacobi-laws)　·　[Chinese page (authoritative)](./thm.jacobi-laws.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Multiplicativity in the numerator follows from `prop.legendre-multiplicativity`, and multiplicativity in the denominator follows from `def.jacobi-symbol`. The sign in reciprocity is given by `thm.quadratic-reciprocity` at each pair of prime factors.
 
 ## Incoming relations and proofs

@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.completely-normal-separated)　·　[Chinese page (authoritative)](./prop.completely-normal-separated.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 7 · proposition · cluster Separation Axioms (`topology.separation`) · Topology
 
-## Statement · **draft**
+## Statement · **reviewed**
 A space $X$ is completely normal if and only if it satisfies $T_1$ and every pair of separated sets has disjoint open neighborhoods.
 
 ## Incoming relations and proofs

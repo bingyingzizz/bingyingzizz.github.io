@@ -1,7 +1,7 @@
-# dep.q19-scheme-to-affine-criterion · definition · draft translation
+# dep.q19-scheme-to-affine-criterion · definition · reviewed translation
 
 def.scheme used by prop.closed-immersion-affine
 
-The conditions are checked on affine open sets of the target scheme and their inverse images.
+Check the conditions on affine opens of the target scheme and on their inverse images.
 
 [Chinese original](./dep.q19-scheme-to-affine-criterion.md)

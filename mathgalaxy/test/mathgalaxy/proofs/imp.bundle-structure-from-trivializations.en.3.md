@@ -1,5 +1,5 @@
-# imp.bundle-structure-from-trivializations · implication · draft translation
+# imp.bundle-structure-from-trivializations · implication · reviewed translation
 
-$Q$ along the bijection; the resulting local trivializations are exactly the specified maps $L_\alpha$. These trivializations cover the total space. Its topology is determined by the open sets in the local products, and its smooth atlas is determined by these products together with charts on the base manifold. Hence both structures are unique.
+ and smooth structure of $Q$ back along the bijection, the resulting local trivializations are exactly the prescribed $L_\alpha$. The prescribed local trivializations cover the total space, the topology is determined by the open sets of these local products, and the smooth atlas is determined by them together with the charts of the base manifold, so both structures are unique.
 
 [Chinese original](./imp.bundle-structure-from-trivializations.md)

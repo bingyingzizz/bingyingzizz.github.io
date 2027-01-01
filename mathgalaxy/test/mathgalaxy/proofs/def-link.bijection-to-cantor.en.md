@@ -1,4 +1,4 @@
-# def-link.bijection-to-cantor · definition · draft translation
+# def-link.bijection-to-cantor · definition · reviewed translation
 
 def.bijection used by thm.cantor
 

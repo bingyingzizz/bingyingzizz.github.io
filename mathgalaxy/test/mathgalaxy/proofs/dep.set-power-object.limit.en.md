@@ -1,4 +1,4 @@
-# dep.set-power-object.limit · definition · draft translation
+# dep.set-power-object.limit · definition · reviewed translation
 
 def.limit used by prop.set-power-object
 

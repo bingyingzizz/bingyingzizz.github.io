@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=thm.sheaf-descent)　·　[Chinese page (authoritative)](./thm.sheaf-descent.md)
 
-- [dep.s59-equalizer-sheaf-descent](../proofs/dep.s59-equalizer-sheaf-descent.en.md) · definition (draft)
+- [dep.s59-equalizer-sheaf-descent](../proofs/dep.s59-equalizer-sheaf-descent.en.md) · definition (reviewed)
 
-- [dep.s59-pretopology-sheaf-descent](../proofs/dep.s59-pretopology-sheaf-descent.en.md) · definition (draft)
+- [dep.s59-pretopology-sheaf-descent](../proofs/dep.s59-pretopology-sheaf-descent.en.md) · definition (reviewed)
 
 - [imp.sheaf-descent](../proofs/imp.sheaf-descent.en.md) · implication (draft)
 

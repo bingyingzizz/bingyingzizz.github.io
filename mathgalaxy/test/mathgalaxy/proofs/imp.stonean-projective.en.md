@@ -1,4 +1,4 @@
-# imp.stonean-projective · implication · draft translation
+# imp.stonean-projective · implication · reviewed translation
 
 prop.free-abelian-sheaf-adjunction + lem.yoneda + prop.condab-section + def.finitely-presented-abelian ⇒ lem.stonean-projective
 

@@ -1,4 +1,4 @@
-# dep.hecone-contractible · definition · draft translation
+# dep.hecone-contractible · definition · reviewed translation
 
 def.contractible-complex used by prop.homotopy-equivalence-cone
 

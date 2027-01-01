@@ -1,4 +1,4 @@
-# dep.r104-associate-elements-for-associates-principal-ideals · definition · draft translation
+# dep.r104-associate-elements-for-associates-principal-ideals · definition · reviewed translation
 
 def.associate-elements used by prop.associates-principal-ideals
 

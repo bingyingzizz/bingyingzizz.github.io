@@ -1,4 +1,4 @@
-# dep.zh45-08 · definition · draft translation
+# dep.zh45-08 · definition · reviewed translation
 
 def.measure-total-variation used by prop.nbv-atom
 

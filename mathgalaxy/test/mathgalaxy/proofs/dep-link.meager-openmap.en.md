@@ -2,6 +2,6 @@
 
 def.meager-set used by thm.open-mapping-banach
 
-The second-category condition is imposed on the entire image, ruling out its expression as a countable union of nowhere dense sets.
+The entire image must be of second category in the codomain: it cannot be expressed as a countable union of sets nowhere dense there.
 
 [Chinese original](./dep-link.meager-openmap.md)

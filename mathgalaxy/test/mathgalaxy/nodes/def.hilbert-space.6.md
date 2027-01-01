@@ -1,14 +1,9 @@
 # Hilbert 空间　`def.hilbert-space`　·　续页（第 6 页）
 [在星图里打开](../#n=def.hilbert-space)　·　第 1 页 [nodes/def.hilbert-space.md](./def.hilbert-space.md)　·　上一页 [nodes/def.hilbert-space.5.md](./def.hilbert-space.5.md)
 
-## 它能推出什么 / 谁在用它（续）
-- 被 [`prop.orthogonal-family-summation`](../nodes/prop.orthogonal-family-summation.md) 正交族的可求和判据 用
-- 被 [`prop.ell2-hilbert`](../nodes/prop.ell2-hilbert.md) 平方可和族的可数支撑与完备性 用
-- ⇒ [`prop.ell2-hilbert`](../nodes/prop.ell2-hilbert.md) 平方可和族的可数支撑与完备性
-- 被 [`thm.orthonormal-basis-exists`](../nodes/thm.orthonormal-basis-exists.md) 正交基存在 用
-- 被 [`def.unitary-operator`](../nodes/def.unitary-operator.md) 酉算子 用
-- 被 [`def.partial-isometry`](../nodes/def.partial-isometry.md) 部分等距 用
-- 被 [`thm.riesz-hilbert`](../nodes/thm.riesz-hilbert.md) Riesz 表示定理（Hilbert 空间） 用
-- 被 [`thm.projection-subspace`](../nodes/thm.projection-subspace.md) 闭子空间的正交投影 用
+## 为什么成立（入边，证明在 proofs/）（续）
+- [`def.induced-norm`](../nodes/def.induced-norm.md) 诱导范数与距离：用到了定义 诱导范数与距离　[proofs/dep.hilbert-induced.md](../proofs/dep.hilbert-induced.md)
+- [`def.inner-product`](../nodes/def.inner-product.md) 内积：用到了定义 内积　[proofs/def-link.fa-inner-hilbert.md](../proofs/def-link.fa-inner-hilbert.md)
+- [`def.banach-space`](../nodes/def.banach-space.md) Banach 空间：用到了定义 Banach 空间　[proofs/def-link.fa-banachspace-hilbert.md](../proofs/def-link.fa-banachspace-hilbert.md)
 
 > 续见 [nodes/def.hilbert-space.7.md](./def.hilbert-space.7.md)

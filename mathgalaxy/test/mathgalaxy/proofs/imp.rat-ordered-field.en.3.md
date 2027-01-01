@@ -1,10 +1,10 @@
-# imp.rat-ordered-field · implication · draft translation
+# imp.rat-ordered-field · implication · reviewed translation
 
-For addition, multiply the first identity by $dd'$ and the second by $bb'$, then add to obtain $(ad + bc)b'd' = (a'd' + b'c')bd$.
+Addition: multiplying the first equation by $dd'$ and the second by $bb'$ and adding gives $(ad + bc)b'd' = (a'd' + b'c')bd$.
 
-For multiplication, multiply the identities to obtain $(ac)(b'd') = (a'c')(bd)$.
-**② Field axioms.** On representatives, associativity, commutativity, and distributivity reduce term by term to the ring axioms of $\mathbb{Z}$ (`thm.int-ring`).
+Multiplication: multiplying the two equations gives $(ac)(b'd') = (a'c')(bd)$.
+**② Field axioms.** Associativity, commutativity and distributivity carry over term by term to representatives and all reduce to the ring axioms of $\mathbb{Z}$ (`thm.int-ring`).
 
-The additive identity is $0/1$, the multiplicative identity is $1/1$, and the additive inverse is $(-a)/b$. We have $0/1 \ne 1/1$ because $0 \cdot 1 \ne 1 \cdot 1$.
+The zero is $0/1$, the identity is $1/1$, and the additive inverse is $(-a)/b$; $0/1 \ne 1/1$ because $0 \cdot 1 \ne 1 \cdot 1$.
 
 > continued in proofs/imp.rat-ordered-field.en.4.md

@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.grothendieck-complete)　·　[Chinese page (authoritative)](./prop.grothendieck-complete.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 20 · proposition · cluster Additive and Abelian Categories (`hom.ab`) · Homological Algebra
 
-## Statement · **draft**
+## Statement · **reviewed**
 Every Grothendieck category has all small limits, i.e. satisfies AB3*.
 
 ## Incoming relations and proofs

@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.crt-rings)　·　[Chinese page (authoritative)](./thm.crt-rings.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement reviewed · notes draft · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 21 · theorem · cluster Integral Domains and Factorisation (`algebra.rings`) · Abstract Algebra
 

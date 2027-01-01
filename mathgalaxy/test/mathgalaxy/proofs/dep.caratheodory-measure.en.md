@@ -1,4 +1,4 @@
-# dep.caratheodory-measure · definition · draft translation
+# dep.caratheodory-measure · definition · reviewed translation
 
 def.measure used by thm.caratheodory
 

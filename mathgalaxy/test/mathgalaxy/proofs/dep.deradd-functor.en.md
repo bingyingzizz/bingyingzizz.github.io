@@ -1,4 +1,4 @@
-# dep.deradd-functor · definition · draft translation
+# dep.deradd-functor · definition · reviewed translation
 
 def.additive-functor used by prop.derived-category-additive
 

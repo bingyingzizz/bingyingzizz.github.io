@@ -6,11 +6,11 @@
 - 被 [`def.final-initial`](../nodes/def.final-initial.md) 终对象 / 始对象 用
 - 被 [`def.product`](../nodes/def.product.md) 积 / 余积 用
 - 被 [`def.fibered-product`](../nodes/def.fibered-product.md) 纤维积 / 纤维余积 用
-- 被 [`def.equalizer`](../nodes/def.equalizer.md) 等化子 用
-- 被 [`def.coequalizer`](../nodes/def.coequalizer.md) 余等化子 用
+- 被 [`def.equalizer`](../nodes/def.equalizer.md) 等化子 / 余等化子 用
 - 被 [`def.profinite`](../nodes/def.profinite.md) 投射有限空间 用
 - 被 [`def.topos-morphism`](../nodes/def.topos-morphism.md) 拓扑斯的态射 用
 - 被 [`def.compactly-generated`](../nodes/def.compactly-generated.md) 紧生成空间 用
 - 被 [`def.ab-axioms`](../nodes/def.ab-axioms.md) Grothendieck 的 AB 公理 用
+- 被 [`thm.cofinal-colimit`](../nodes/thm.cofinal-colimit.md) 共尾函子不改变余极限 用
 
 > 续见 [nodes/def.limit.25.md](./def.limit.25.md)

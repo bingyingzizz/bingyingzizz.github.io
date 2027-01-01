@@ -1,4 +1,4 @@
-# dep.union-inter-def-omega · definition · draft translation
+# dep.union-inter-def-omega · definition · reviewed translation
 
 def.union-inter used by def.omega
 

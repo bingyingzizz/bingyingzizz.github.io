@@ -1,4 +1,4 @@
-# def-link.metric-lp-banach · definition · draft translation
+# def-link.metric-lp-banach · definition · reviewed translation
 
 def.metric-space used by thm.lp-banach
 

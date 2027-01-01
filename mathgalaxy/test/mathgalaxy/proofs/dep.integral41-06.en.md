@@ -1,4 +1,4 @@
-# dep.integral41-06 · definition · draft translation
+# dep.integral41-06 · definition · reviewed translation
 
 def.measure used by thm.termwise-integration
 

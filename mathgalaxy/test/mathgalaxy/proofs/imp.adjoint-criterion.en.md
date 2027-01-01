@@ -2,7 +2,7 @@
 
 lem.yoneda + ax.choice + def.adjoint + def.representable ⇒ thm.right-adjoint-criterion
 
-Read off the action of the right adjoint on morphisms using the Yoneda lemma
+Apply Yoneda to determine how the right adjoint acts on morphisms
 
 **($\Longrightarrow$)** Suppose $F \dashv G$. Then for each $Y \in \mathcal{D}$,
 

@@ -1,5 +1,5 @@
 # imp.flat-matrix-system · implication · draft translation
 
-wo ends of the homotopy have the same terminal value. By `prop.simply-connected-paths`, any two paths from the fixed base point to the same point are homotopic relative to their endpoints, giving a path-independent solution. Continuing within any small rectangle from a point already reached gives the same values as the local solution determined by that point, so the global solution is still $C^2$. Every other solution agrees with it segment by segment along the chosen subdivision, proving global uniqueness.
+**Global continuation.** Along any continuous path, choose such rectangles piece by piece, using the terminal value of each piece as the initial value of the next. A nonempty intersection of two rectangles is again a rectangle, and in the intersection the solution is uniquely determined by its initial value at one point, so subdividing or changing the cover does not change the terminal value. For a path homotopy with fixed endpoints, pull the rectangle cover back to the unit square and, by `lem.lebesgue-number`, subdivide the grid so that the image of each small square lies in a single rectangle. In each square, the two ways of going along adjacent sides to the opposite corner give the same terminal value, and replacing squa
 
-[Chinese original](./imp.flat-matrix-system.md)
+> continued in proofs/imp.flat-matrix-system.en.9.md

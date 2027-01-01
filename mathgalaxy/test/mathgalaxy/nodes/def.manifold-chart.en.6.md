@@ -2,13 +2,6 @@
 English entry · root `../`
 [in graph](../#n=def.manifold-chart)　·　[Chinese page (authoritative)](./def.manifold-chart.md)
 
-## Statement · **draft**
-A chart assigns coordinates to points in an open set. Overlapping coordinate neighborhoods have a transition map relating the two coordinates of each common point.
-
-Let $M$ be a topological space, with $n \ge 0$.
-
-On $M$ an **$n$-dimensional chart** is a pair $(U,\varphi)$, where $U \subseteq M$ is open and $\varphi : U \to \varphi(U) \subseteq \mathbb{R}^{n}$ is a homeomorphism with $\varphi(U)$ open in $\mathbb{R}^{n}$.
-
-The set $U$ is the **coordinate neighborhood**, and $\varphi$ the **coordinate map**.
+A regular surface parametrization, restricted to a sufficiently small neighborhood of each parameter point, is an embedding onto its local image; its inverse gives a chart of that local surface branch. If the entire parametrization is a homeomorphism onto a relatively open subset of the surface, its inverse gives a chart on that subset. Regularity alone does not guarantee global injectivity; see `def.regular-surface`. If the surface is merely $C^2$, transitions are generally only $C^2$, not necessarily smooth.
 
 > continued in nodes/def.manifold-chart.en.7.md

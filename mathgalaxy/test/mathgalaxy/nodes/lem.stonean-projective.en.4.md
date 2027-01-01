@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [dep.gap-stonean-projective-condensed-abelian-group](../proofs/dep.gap-stonean-projective-condensed-abelian-group.en.md) · definition (reviewed)
 
-- [imp.stonean-projective](../proofs/imp.stonean-projective.en.md) · implication (draft)
+- [imp.stonean-projective](../proofs/imp.stonean-projective.en.md) · implication (reviewed)
 
 - [def-dep.stonean-projective](../proofs/def-dep.stonean-projective.en.md) · definition (reviewed)
 

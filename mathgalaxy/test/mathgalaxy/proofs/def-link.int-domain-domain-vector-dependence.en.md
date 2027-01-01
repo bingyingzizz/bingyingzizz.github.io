@@ -1,4 +1,4 @@
-# def-link.int-domain-domain-vector-dependence · definition · draft translation
+# def-link.int-domain-domain-vector-dependence · definition · reviewed translation
 
 def.int-domain used by lem.domain-vector-dependence
 

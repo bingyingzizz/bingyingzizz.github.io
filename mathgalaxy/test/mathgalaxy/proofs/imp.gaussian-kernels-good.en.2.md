@@ -1,4 +1,4 @@
-# imp.gaussian-kernels-good · implication · draft translation
+# imp.gaussian-kernels-good · implication · reviewed translation
 
 By the series and addition formula in `def.exp-function` we have $e^s\ge 1+s$ for $s\ge0$ and $e^{-s}=1/e^s>0$, so $K_\delta>0$. By `cor.gaussian-kernel-fourier` at frequency zero and `def.fourier-transform-schwartz`,
 $$\int_{\mathbb R}K_\delta(x)\,dx=\widehat{K_\delta}(0)=1.$$

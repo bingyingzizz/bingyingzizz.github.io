@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.condensed-ring)　·　[Chinese page (authoritative)](./def.condensed-ring.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 20 · definition · cluster Condensed Abelian Groups (`cond.ab`) · Condensed Mathematics
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.topos-is-pretopos)　·　[Chinese page (authoritative)](./prop.topos-is-pretopos.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Compared with the axioms of a pretopos, what remains to prove is regularity and universality of epimorphisms; the other axioms are included directly in `def.topos`. Thus the epi-mono factorization and subobject lattice results apply to topoi; see `prop.pretopos-factorization` and `prop.subobject-lattice`. A pretopos need not be a topos; see `ex.chaus-not-topos`.
 
 ## Incoming relations and proofs

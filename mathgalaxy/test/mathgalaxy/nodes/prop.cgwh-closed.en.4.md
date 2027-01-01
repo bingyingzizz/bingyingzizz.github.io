@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.cgwh-closed)　·　[Chinese page (authoritative)](./prop.cgwh-closed.md)
 
-- [dep.cg28-limit-to-cgwh-closed](../proofs/dep.cg28-limit-to-cgwh-closed.en.md) · definition (draft)
+- [dep.cg28-limit-to-cgwh-closed](../proofs/dep.cg28-limit-to-cgwh-closed.en.md) · definition (reviewed)
 
-- [dep.cg28-homeomorphism-to-cgwh-closed](../proofs/dep.cg28-homeomorphism-to-cgwh-closed.en.md) · definition (draft)
+- [dep.cg28-homeomorphism-to-cgwh-closed](../proofs/dep.cg28-homeomorphism-to-cgwh-closed.en.md) · definition (reviewed)
 
 - [imp.cgwh-closed](../proofs/imp.cgwh-closed.en.md) · implication (draft)
 

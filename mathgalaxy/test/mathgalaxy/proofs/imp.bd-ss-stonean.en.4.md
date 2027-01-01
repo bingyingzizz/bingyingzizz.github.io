@@ -1,5 +1,5 @@
-# imp.bd-ss-stonean · implication · draft translation
+# imp.bd-ss-stonean · implication · reviewed translation
 
-ion in the slice.
+on in the slice.
 
 > continued in proofs/imp.bd-ss-stonean.en.5.md

@@ -1,4 +1,4 @@
-# dep.continuous-map-in-condensation · definition · draft translation
+# dep.continuous-map-in-condensation · definition · reviewed translation
 
 def.continuous-map used by def.condensation
 

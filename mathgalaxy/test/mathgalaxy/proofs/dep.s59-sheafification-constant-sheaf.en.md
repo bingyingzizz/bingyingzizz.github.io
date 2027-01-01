@@ -1,4 +1,4 @@
-# dep.s59-sheafification-constant-sheaf · definition · draft translation
+# dep.s59-sheafification-constant-sheaf · definition · reviewed translation
 
 def.adjoint used by def.constant-sheaf
 

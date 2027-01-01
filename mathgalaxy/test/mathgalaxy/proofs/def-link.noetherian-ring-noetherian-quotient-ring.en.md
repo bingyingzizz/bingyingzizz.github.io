@@ -1,4 +1,4 @@
-# def-link.noetherian-ring-noetherian-quotient-ring · definition · draft translation
+# def-link.noetherian-ring-noetherian-quotient-ring · definition · reviewed translation
 
 def.noetherian-ring used by cor.noetherian-quotient-ring
 

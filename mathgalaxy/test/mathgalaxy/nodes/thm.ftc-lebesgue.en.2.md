@@ -11,6 +11,6 @@ The integral identity must hold pointwise. For example, change the zero function
 
 ## Incoming relations and proofs
 
-- [dep.zh45-18](../proofs/dep.zh45-18.en.md) · definition (draft)
+- [dep.zh45-18](../proofs/dep.zh45-18.en.md) · definition (reviewed)
 
 > continued in nodes/thm.ftc-lebesgue.en.3.md

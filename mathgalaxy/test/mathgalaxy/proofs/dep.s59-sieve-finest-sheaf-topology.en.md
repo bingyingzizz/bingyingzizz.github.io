@@ -1,4 +1,4 @@
-# dep.s59-sieve-finest-sheaf-topology · definition · draft translation
+# dep.s59-sieve-finest-sheaf-topology · definition · reviewed translation
 
 def.sieve used by prop.finest-sheaf-topology
 

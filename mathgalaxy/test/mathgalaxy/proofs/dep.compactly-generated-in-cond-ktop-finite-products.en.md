@@ -1,4 +1,4 @@
-# dep.compactly-generated-in-cond-ktop-finite-products · definition · draft translation
+# dep.compactly-generated-in-cond-ktop-finite-products · definition · reviewed translation
 
 def.compactly-generated used by cor.cond-ktop-finite-products
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.schwarz-pick)　·　[Chinese page (authoritative)](./thm.schwarz-pick.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Taking $z_0=f(z_0)=0$ gives Schwarz's lemma. The differential form means that the map never increases hyperbolic length along a piecewise smooth path. The normalization here takes the curvature to be $-1$ and the length element to be $2|dz|/(1-|z|^2)$; see `prop.poincare-disk`.
 
 ## Incoming relations and proofs

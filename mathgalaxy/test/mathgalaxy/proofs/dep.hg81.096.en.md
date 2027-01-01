@@ -1,4 +1,4 @@
-# dep.hg81.096 · definition · draft translation
+# dep.hg81.096 · definition · reviewed translation
 
 def.group used by def.crossed-homomorphism
 

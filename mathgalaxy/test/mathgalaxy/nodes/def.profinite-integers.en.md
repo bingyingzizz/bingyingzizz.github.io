@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=def.profinite-integers)　·　[Chinese page (authoritative)](./def.profinite-integers.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement draft · notes reviewed · name derived
 
 layer 19 · definition · cluster Stone and Stonean Spaces (`topo.stone`) · Topology / Number Theory
 

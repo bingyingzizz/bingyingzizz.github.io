@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.sheafification-slice-colimit)　·　[Chinese page (authoritative)](./prop.sheafification-slice-colimit.md)
 
-- [dep.s59-slice-category-sheafification-slice-colimit](../proofs/dep.s59-slice-category-sheafification-slice-colimit.en.md) · definition (draft)
+- [dep.s59-slice-category-sheafification-slice-colimit](../proofs/dep.s59-slice-category-sheafification-slice-colimit.en.md) · definition (reviewed)
 
-- [dep.s59-limit-sheafification-slice-colimit](../proofs/dep.s59-limit-sheafification-slice-colimit.en.md) · definition (draft)
+- [dep.s59-limit-sheafification-slice-colimit](../proofs/dep.s59-limit-sheafification-slice-colimit.en.md) · definition (reviewed)
 
 - [imp.sheafification-slice-colimit](../proofs/imp.sheafification-slice-colimit.en.md) · implication (draft)
 

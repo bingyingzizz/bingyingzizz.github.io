@@ -1,4 +1,4 @@
-# dep.regular-epi-kernel-pair.regular-epi · definition · draft translation
+# dep.regular-epi-kernel-pair.regular-epi · definition · reviewed translation
 
 def.regular-epi used by prop.regular-epi-kernel-pair
 

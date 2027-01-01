@@ -1,7 +1,7 @@
-# dep.t3-shrink-uses-t3-space · definition · draft translation
+# dep.t3-shrink-uses-t3-space · definition · reviewed translation
 
 def.t3-space used by prop.t3-shrink
 
-The neighborhood shrinking criterion characterizes separation by disjoint open sets of any point from any closed set not containing it.
+Shrinking neighborhoods characterizes the point-versus-closed-set separation condition: a point and a closed set not containing it admit disjoint open neighborhoods.
 
 [Chinese original](./dep.t3-shrink-uses-t3-space.md)

@@ -7,9 +7,9 @@ Apply `ax.inf` to obtain an inductive set, then use `ax.sep` to carve out the na
 
 ## Incoming relations and proofs
 
-- [dep.omega-thm-omega](../proofs/dep.omega-thm-omega.en.md) · definition (draft)
+- [dep.omega-thm-omega](../proofs/dep.omega-thm-omega.en.md) · definition (reviewed)
 
-- [imp.inf-to-omega](../proofs/imp.inf-to-omega.en.md) · implication (draft)
+- [imp.inf-to-omega](../proofs/imp.inf-to-omega.en.md) · implication (reviewed)
 
 - [ana.sep-container](../proofs/ana.sep-container.en.md) · analogy (draft)
 

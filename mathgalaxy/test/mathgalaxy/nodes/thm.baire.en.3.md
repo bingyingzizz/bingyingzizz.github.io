@@ -5,7 +5,7 @@ English entry · root `../`
 1. the union of countably many nowhere dense closed sets has empty interior;
 2. every nonempty open set is of the **second category**.
 
-## Notes · **draft**
+## Notes · **reviewed**
 Completeness is sufficient but not necessary for the Baire property. The space $(0,1)$ with its usual metric is not complete, yet is locally compact Hausdorff. Conversely, arbitrary metric spaces need not have the property: for example, with its usual metric, $\mathbb Q$ is in itself a countable union of nowhere dense singletons (no point is isolated).
 
 ## Incoming relations and proofs

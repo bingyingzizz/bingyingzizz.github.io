@@ -1,4 +1,4 @@
-# dep.21-ind-intertwiner · definition · draft translation
+# dep.21-ind-intertwiner · definition · reviewed translation
 
 def.representation-morphism used by def.induction-restriction-representation
 

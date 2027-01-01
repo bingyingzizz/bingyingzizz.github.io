@@ -1,4 +1,4 @@
-# dep.pair-thm-product · definition · draft translation
+# dep.pair-thm-product · definition · reviewed translation
 
 def.pair used by thm.product
 

@@ -1,4 +1,4 @@
-# def-link.prop.lp-inclusion-finite-essential-sup · definition · draft translation
+# def-link.prop.lp-inclusion-finite-essential-sup · definition · reviewed translation
 
 def.essential-sup used by prop.lp-inclusion-finite
 

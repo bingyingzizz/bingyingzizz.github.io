@@ -1,4 +1,4 @@
-# def-link.bijection-to-bijection-inverse · definition · draft translation
+# def-link.bijection-to-bijection-inverse · definition · reviewed translation
 
 def.bijection used by prop.bijection-inverse
 

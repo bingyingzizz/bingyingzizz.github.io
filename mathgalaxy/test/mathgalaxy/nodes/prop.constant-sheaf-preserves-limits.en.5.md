@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.cat-sets-prop-constant-sheaf-preserves-limits](../proofs/dep.cat-sets-prop-constant-sheaf-preserves-limits.en.md) · definition (reviewed)
 
-- [imp.constant-sheaf-preserves-limits](../proofs/imp.constant-sheaf-preserves-limits.en.md) · implication (draft)
+- [imp.constant-sheaf-preserves-limits](../proofs/imp.constant-sheaf-preserves-limits.en.md) · implication (reviewed)
 
 
 Cite: `prop.constant-sheaf-preserves-limits` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

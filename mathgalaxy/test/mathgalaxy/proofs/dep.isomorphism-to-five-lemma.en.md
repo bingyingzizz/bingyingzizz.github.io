@@ -1,4 +1,4 @@
-# dep.isomorphism-to-five-lemma · definition · draft translation
+# dep.isomorphism-to-five-lemma · definition · reviewed translation
 
 def.isomorphism used by thm.five-lemma
 

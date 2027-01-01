@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.ordered-field-neighborhood-basis)　·　[Chinese page (authoritative)](./prop.ordered-field-neighborhood-basis.md)
 
-- [dep.field-topology-neighborhood-basis](../proofs/dep.field-topology-neighborhood-basis.en.md) · definition (draft)
+- [dep.field-topology-neighborhood-basis](../proofs/dep.field-topology-neighborhood-basis.en.md) · definition (reviewed)
 
-- [dep.neighborhood-basis-ordered-field](../proofs/dep.neighborhood-basis-ordered-field.en.md) · definition (draft)
+- [dep.neighborhood-basis-ordered-field](../proofs/dep.neighborhood-basis-ordered-field.en.md) · definition (reviewed)
 
 - [dep.abs-ordered-field-neighborhood-basis](../proofs/dep.abs-ordered-field-neighborhood-basis.en.md) · definition (draft)
 

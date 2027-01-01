@@ -1,4 +1,4 @@
-# dep.metric-convergence-equiv-uses-net · definition · draft translation
+# dep.metric-convergence-equiv-uses-net · definition · reviewed translation
 
 def.topological-convergence used by prop.metric-convergence-equiv
 

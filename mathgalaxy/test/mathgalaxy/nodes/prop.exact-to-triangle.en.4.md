@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.exact-to-triangle)　·　[Chinese page (authoritative)](./prop.exact-to-triangle.md)
 
-- [dep.exacttri-exact](../proofs/dep.exacttri-exact.en.md) · definition (draft)
+- [dep.exacttri-exact](../proofs/dep.exacttri-exact.en.md) · definition (reviewed)
 
 - [dep.exacttri-dercat](../proofs/dep.exacttri-dercat.en.md) · definition (draft)
 
-- [imp.exact-to-triangle](../proofs/imp.exact-to-triangle.en.md) · implication (draft)
+- [imp.exact-to-triangle](../proofs/imp.exact-to-triangle.en.md) · implication (reviewed)
 
 - [def-dep.exacttri-triangle](../proofs/def-dep.exacttri-triangle.en.md) · definition (reviewed)
 

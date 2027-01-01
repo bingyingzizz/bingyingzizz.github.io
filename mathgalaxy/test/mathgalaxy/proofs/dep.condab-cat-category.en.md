@@ -1,4 +1,4 @@
-# dep.condab-cat-category · definition · draft translation
+# dep.condab-cat-category · definition · reviewed translation
 
 def.category used by def.condensed-abelian-group-category
 

@@ -2,10 +2,14 @@
 English entry · root `../`
 [in graph](../#n=def.standard-simplex)　·　[Chinese page (authoritative)](./def.standard-simplex.md)
 
-$$d_{j} \circ d_{i} = d_{i} \circ d_{j-1} : \Delta^{p-2} \to \Delta^{p}.$$
+**Use of convexity.** The simplex $\Delta^{p}$ is convex, so the segment joining any two points lies inside it and straight-line homotopy contracts it to a point. Homotopy invariance shows that every positive-degree singular cycle in $\Delta^{p}$ is a boundary. Simplicial approximation likewise uses straight-line homotopies inside simplices.
 
-Both sides insert two zeros among the original $p-1$ components, finally at positions $i$ and $j$.
+## Incoming relations and proofs
 
-**Difference from cubical chains.** Face $i$ of a simplex is obtained by deleting vertex $i$, and the corresponding boundary sign is $(-1)^i$. For singular cubes the $0$ face and $1$ face of each coordinate must be distinguished. The two boundary formulas differ. Ordinary singular homology may also be computed by the cubical chain complex modulo degenerate cubes.
+- [dep.subspace-standard-simplex](../proofs/dep.subspace-standard-simplex.en.md) · definition (draft)
+
+- [e46.definition](../proofs/e46.definition.en.md) · definition (reviewed)
+
+- [e75.analogy](../proofs/e75.analogy.en.md) · analogy (reviewed)
 
 > continued in nodes/def.standard-simplex.en.5.md

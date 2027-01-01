@@ -1,4 +1,4 @@
-# dep.21-intertwiner-to-tensor-construction · definition · draft translation
+# dep.21-intertwiner-to-tensor-construction · definition · reviewed translation
 
 def.representation-morphism used by prop.tensor-representation-construction
 

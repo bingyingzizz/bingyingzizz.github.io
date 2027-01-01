@@ -2,12 +2,11 @@
 English entry · root `../`
 [in graph](../#n=thm.bernoulli)　·　[Chinese page (authoritative)](./thm.bernoulli.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement draft · notes reviewed · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 10 · theorem · cluster Arithmetic and Inequalities on the Reals (`analysis.real-calc`) · Mathematical Analysis
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $K$ be an ordered field, $x\in K$ with $x \ge -1$, and $n \in \mathbb{N}$. Then
 
 $$(1 + x)^{n} \ge 1 + n x.$$

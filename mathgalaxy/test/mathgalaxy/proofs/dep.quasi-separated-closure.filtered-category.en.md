@@ -1,4 +1,4 @@
-# dep.quasi-separated-closure.filtered-category · definition · draft translation
+# dep.quasi-separated-closure.filtered-category · definition · reviewed translation
 
 def.filtered-category used by prop.quasi-separated-closure
 

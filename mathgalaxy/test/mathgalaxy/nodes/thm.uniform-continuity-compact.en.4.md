@@ -4,7 +4,7 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.metric-space-to-uniform-continuity-compact](../proofs/dep.metric-space-to-uniform-continuity-compact.en.md) · definition (draft)
+- [dep.metric-space-to-uniform-continuity-compact](../proofs/dep.metric-space-to-uniform-continuity-compact.en.md) · definition (reviewed)
 
 - [dep.compact-to-uniform-continuity-compact](../proofs/dep.compact-to-uniform-continuity-compact.en.md) · definition (draft)
 

@@ -1,5 +1,5 @@
-# imp.etale-examples · implication · draft translation
+# imp.etale-examples · implication · reviewed translation
 
-Thus it suffices to check after tensoring that $R\to B$ is the equalizer of $B\rightrightarrows B\otimes_R B$. The difference is $b\mapsto b\otimes1-1\otimes b$. Tensor with $B$: the first arrow $b\mapsto b\otimes1$ has multiplication as left inverse. If $\sum_i x_i\otimes y_i\otimes1=\sum_i x_i\otimes1\otimes y_i$, multiplying the first two factors gives $\sum_i x_iy_i\otimes1=\sum_i x_i\otimes y_i$; hence the kernel of the difference is the image of the first arrow.
+For this ring map, tensoring with $B$ reflects exactness. Indeed, in a nonzero module $M$ take a nonzero element $x$. The kernel of the map $r\mapsto rx$ is a proper ideal $I$, and by the first isomorphism theorem for modules, $Rx\cong R/I$. Take a maximal ideal containing $I$; there is a prime ideal of $B$ over it, so $IB\ne B$. Tensoring the inclusion of the cyclic submodule $Rx\hookrightarrow M$ with $B$, flatness and the tensor formula for quotient modules show that $B/IB$ embeds in $B\otimes_R M$, so a nonzero module stays nonzero after tensoring. Flatness also makes tensoring compatible with taking kernels and images, so this conclusion can be applied to the quotient of a kernel by an image.
 
 > continued in proofs/imp.etale-examples.en.6.md

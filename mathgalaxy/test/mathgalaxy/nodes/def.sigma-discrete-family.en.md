@@ -2,12 +2,12 @@
 English entry · root `../`
 [in graph](../#n=def.sigma-discrete-family)　·　[Chinese page (authoritative)](./def.sigma-discrete-family.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 8 · definition · cluster Paracompact Spaces and Partitions of Unity (`topology.paracompact`) · Topology
 names: `σ-discrete family` (short) · `σ-discrete families of sets` (full)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $X$ be a topological space. If a family of subsets $\mathcal A$ can be expressed as a union of at most countably many discrete families,
 
 $$\mathcal A=\bigcup_{n\ge1}\mathcal A_n,$$

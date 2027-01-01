@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [imp.harmonic-mean-value](../proofs/imp.harmonic-mean-value.en.md) · implication (draft)
 
-- [def-link.meanvalue-harmonic](../proofs/def-link.meanvalue-harmonic.en.md) · definition (draft)
+- [def-link.meanvalue-harmonic](../proofs/def-link.meanvalue-harmonic.en.md) · definition (reviewed)
 
 - [dep.riemann-integrable-to-harmonic-mean-value](../proofs/dep.riemann-integrable-to-harmonic-mean-value.en.md) · definition (draft)
 

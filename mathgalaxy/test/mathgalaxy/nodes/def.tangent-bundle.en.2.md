@@ -2,6 +2,8 @@
 English entry · root `../`
 [in graph](../#n=def.tangent-bundle)　·　[Chinese page (authoritative)](./def.tangent-bundle.md)
 
+Take the following local coordinates on the tangent bundle, where $U$ is the domain of the chart $\varphi$:
+
 $$\Phi : \pi^{-1}(U) \longrightarrow \varphi(U) \times \mathbb{R}^{n},\qquad \Phi(v) := \bigl(\varphi(\pi(v)),\ \mathrm{d}\varphi_{\pi(v)}(v)\bigr),$$
 
 Replacing the first coordinate with the base point using $\varphi^{-1}$ gives the local trivialization over $U$.

@@ -8,6 +8,6 @@ Let $f$ be holomorphic on the punctured neighborhood $B(a, \varepsilon) \setminu
 
 **(2) Pole:** $\lim_{z \to a} f(z) = \infty$;
 
-**(3) Essential singularity:** $\lim_{z \to a} f(z)$ does not exist and is not $\infty$.
+**(3) Essential singularity:** $\lim_{z \to a} f(z)$ does not exist as a finite value and is not $\infty$.
 
 > continued in nodes/def.isolated-singularity.en.3.md

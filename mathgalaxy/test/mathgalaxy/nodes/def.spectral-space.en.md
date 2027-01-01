@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.spectral-space)　·　[Chinese page (authoritative)](./def.spectral-space.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement draft · notes reviewed · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 9 · definition · cluster Adic Spaces (`analytic.adic`) · Analytic Spaces / Topology
 names: `spectral space` (short) · `Spectral space` (full)

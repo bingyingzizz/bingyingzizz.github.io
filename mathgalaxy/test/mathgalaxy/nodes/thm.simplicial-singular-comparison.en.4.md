@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.simplicial-singular-comparison)　·　[Chinese page (authoritative)](./thm.simplicial-singular-comparison.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The relative version reduces local homology calculations to computations in chain groups containing only specified simplices; see `lem.triangulated-surface-local`.
 
 ## Incoming relations and proofs

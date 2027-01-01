@@ -1,4 +1,4 @@
-# dep.interior-local-extremum · definition · draft translation
+# dep.interior-local-extremum · definition · reviewed translation
 
 def.interior used by def.local-extremum
 

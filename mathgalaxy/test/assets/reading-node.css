@@ -305,3 +305,18 @@ html[data-lang="en"] .bi .cl > h3 .en{display:inline}
 .katex a.mg-formula-part { position: relative; z-index: 1; color: inherit; text-decoration: underline; text-decoration-style: dotted; text-underline-offset: .12em; cursor: pointer; }
 .katex a.mg-formula-part:hover { text-decoration-style: solid; color: var(--accent, #1664a8); }
 .katex a.mg-formula-part:focus-visible { outline: 1px solid currentColor; outline-offset: 1px; }
+
+/* R5 site.css common header above current reading DOM; no second sticky toolbar. */
+html[data-reading-shell] .crumb.crumb-top{
+ position:static;max-width:1040px;padding:14px 28px 0;border:0;background:transparent;flex-wrap:wrap;gap:8px 14px
+}
+html[data-reading-shell] .crumb.crumb-top .crumb-path{white-space:normal;overflow:visible}
+html[data-reading-shell] .bar{border-bottom-color:var(--line)}
+html[data-reading-shell] .bar .brand-name{color:var(--ink)}
+html[data-reading-shell] .bar .lang-switch{margin:0}
+html[data-reading-shell] .atlas-page{background:radial-gradient(ellipse 80% 300px at 50% 0,var(--accent-soft),transparent 78%),var(--paper)}
+html[data-reading-shell] .atlas-page .at-head{border-bottom-color:var(--line-strong)}
+html[data-reading-shell][data-theme="dark"] .sk,html[data-reading-shell][data-theme="dark"] .cov-note{color:var(--brass)}
+@media(prefers-color-scheme:dark){html[data-reading-shell]:not([data-theme="light"]) .sk,html[data-reading-shell]:not([data-theme="light"]) .cov-note{color:var(--brass)}}
+@media(max-width:820px){html[data-reading-shell] body{padding-bottom:var(--dock)}html[data-reading-shell] .crumb.crumb-top{padding:12px 16px 0}}
+@media print{html[data-reading-shell] .bar,html[data-reading-shell] .skip{display:none!important}html[data-reading-shell] body{padding-bottom:0}}

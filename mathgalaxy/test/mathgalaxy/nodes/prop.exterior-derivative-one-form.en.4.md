@@ -2,14 +2,10 @@
 English entry · root `../`
 [in graph](../#n=prop.exterior-derivative-one-form)　·　[Chinese page (authoritative)](./prop.exterior-derivative-one-form.md)
 
-- [dep.d-one-form-exterior](../proofs/dep.d-one-form-exterior.en.md) · definition (draft)
+The individual terms on the right depend on first derivatives of $X,Y$; together all three depend only on the values of the two fields at the point. For example, replacing $Y$ by $fY$ makes $X(f\theta(Y))$ acquire the additional term $(Xf)\theta(Y)$, which cancels the extra term in $\theta([X,fY])$.
 
-- [dep.d-one-form-bracket](../proofs/dep.d-one-form-bracket.en.md) · definition (draft)
+## Incoming relations and proofs
 
-- [dep.d-one-form-form](../proofs/dep.d-one-form-form.en.md) · definition (draft)
+- [imp.exterior-derivative-one-form](../proofs/imp.exterior-derivative-one-form.en.md) · implication (reviewed)
 
-- [dep.d-one-form-field](../proofs/dep.d-one-form-field.en.md) · definition (draft)
-
-
-Cite: `prop.exterior-derivative-one-form` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/prop.exterior-derivative-one-form.en.5.md

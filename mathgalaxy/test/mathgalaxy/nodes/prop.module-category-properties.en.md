@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.module-category-properties)　·　[Chinese page (authoritative)](./prop.module-category-properties.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 22 · proposition · cluster Additive and Abelian Categories (`hom.ab`) · Homological Algebra / Abstract Algebra
 names: `exactness and generators in module categories` (short) · `The category of left modules is a Grothendieck category satisfying AB6 and AB4*` (full)

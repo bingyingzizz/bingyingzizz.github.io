@@ -1,4 +1,4 @@
-# dep.empty-ax-found · definition · draft translation
+# dep.empty-ax-found · definition · reviewed translation
 
 def.empty used by ax.found
 

@@ -2,6 +2,6 @@
 English entry · root `../`
 [in graph](../#n=def.hausdorff)　·　[Chinese page (authoritative)](./def.hausdorff.md)
 
-borhoods under a continuous map with distinct image points gives a contradiction. See `prop.hausdorff-reflective`.
+**Distinguishing the two quotients.** The Sierpiński space already satisfies $T_0$, so its Kolmogorov quotient retains both points. But any two nonempty open sets in it intersect. If a continuous map took its two points to distinct points of a Hausdorff space, pulling back disjoint open neighborhoods would give a contradiction. Its Hausdorff reflection therefore consists of a single point; see `prop.hausdorff-reflective`.
 
 > continued in nodes/def.hausdorff.en.4.md

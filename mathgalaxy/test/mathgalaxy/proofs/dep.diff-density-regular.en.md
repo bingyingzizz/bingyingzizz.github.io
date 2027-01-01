@@ -1,4 +1,4 @@
-# dep.diff-density-regular · definition · draft translation
+# dep.diff-density-regular · definition · reviewed translation
 
 def.regular-measure used by prop.regular-density
 

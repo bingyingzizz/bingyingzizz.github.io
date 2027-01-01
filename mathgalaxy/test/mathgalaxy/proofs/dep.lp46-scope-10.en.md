@@ -1,4 +1,4 @@
-# dep.lp46-scope-10 · definition · draft translation
+# dep.lp46-scope-10 · definition · reviewed translation
 
 def.measure used by prop.duality-isometry
 

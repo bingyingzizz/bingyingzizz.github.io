@@ -1,4 +1,4 @@
-# dep.cg28-category-of-topological-spaces-to-cg-limits-colimits · definition · draft translation
+# dep.cg28-category-of-topological-spaces-to-cg-limits-colimits · definition · reviewed translation
 
 def.category-of-topological-spaces used by prop.cg-limits-colimits
 

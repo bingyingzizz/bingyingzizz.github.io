@@ -1,4 +1,4 @@
-# imp.cond-quotient-topological · implication · draft translation
+# imp.cond-quotient-topological · implication · reviewed translation
 
 def.quotient-topology + def.topo-ab-group + prop.cond-epi-open-surjective + def.condensed-abelian-group + def.condensed-abelian-group-category + thm.condab-ab ⇒ prop.cond-quotient-topological
 

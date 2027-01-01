@@ -1,5 +1,5 @@
-# imp.cohomology-of-coproduct · implication · draft translation
+# imp.cohomology-of-coproduct · implication · reviewed translation
 
-tors, each computed using the same injective resolution.
+ohomology of the right-hand side is the product of the cohomologies of the factors. These factors compute the respective sheaf cohomology groups from the same injective resolution.
 
 [Chinese original](./imp.cohomology-of-coproduct.md)

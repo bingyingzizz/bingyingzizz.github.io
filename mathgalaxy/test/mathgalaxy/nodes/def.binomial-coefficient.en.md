@@ -2,12 +2,12 @@
 English entry · root `../`
 [in graph](../#n=def.binomial-coefficient)　·　[Chinese page (authoritative)](./def.binomial-coefficient.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 4 · definition · cluster Arithmetic and Inequalities on the Reals (`analysis.real-calc`) · Mathematical Analysis / Abstract Algebra
 names: `Binomial coefficient` (short) · `Binomial coefficient (combination number)` (full)
 
-## Statement · **draft**
+## Statement · **reviewed**
 For nonnegative integers $n,k$ satisfying $k\le n$, define the binomial coefficient
 
 $$\binom nk:=\frac{n!}{k!(n-k)!}.$$

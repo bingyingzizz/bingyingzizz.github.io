@@ -1,4 +1,4 @@
-# dep.limit-to-pro-object · definition · draft translation
+# dep.limit-to-pro-object · definition · reviewed translation
 
 def.limit used by def.pro-object
 

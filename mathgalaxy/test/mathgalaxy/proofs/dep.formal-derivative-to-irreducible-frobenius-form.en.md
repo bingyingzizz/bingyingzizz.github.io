@@ -1,4 +1,4 @@
-# dep.formal-derivative-to-irreducible-frobenius-form · definition · draft translation
+# dep.formal-derivative-to-irreducible-frobenius-form · definition · reviewed translation
 
 def.formal-derivative used by thm.irreducible-frobenius-form
 

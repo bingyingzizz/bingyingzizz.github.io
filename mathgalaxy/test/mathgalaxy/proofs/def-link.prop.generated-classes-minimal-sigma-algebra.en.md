@@ -1,4 +1,4 @@
-# def-link.prop.generated-classes-minimal-sigma-algebra · definition · draft translation
+# def-link.prop.generated-classes-minimal-sigma-algebra · definition · reviewed translation
 
 def.sigma-algebra used by prop.generated-classes-minimal
 

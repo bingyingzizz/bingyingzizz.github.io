@@ -1,4 +1,4 @@
-# dep.algebraic-extension-for-radical-extension-finite · definition · draft translation
+# dep.algebraic-extension-for-radical-extension-finite · definition · reviewed translation
 
 def.algebraic-extension used by prop.radical-extension-finite
 

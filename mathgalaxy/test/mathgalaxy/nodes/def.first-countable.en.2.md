@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.first-countable)　·　[Chinese page (authoritative)](./def.first-countable.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Replace $B_n$ by $B_1\cap\cdots\cap B_n$ to obtain a decreasing countable local basis. For metric spaces use open balls of radius $1/n$. See `prop.first-countable-closure` for the sequential criterion for closure.
 
 ## Incoming relations and proofs

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.second-fundamental-form)　·　[Chinese page (authoritative)](./def.second-fundamental-form.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 For symmetry and coordinate expressions see `prop.second-form-coordinates`. For a unit tangent vector $X$, $II(X,X)$ is the normal curvature. If $X$ is not normalized, divide by $\langle X,X\rangle$. Reversing the unit normal reverses the sign of $II$.
 
 ## Incoming relations and proofs

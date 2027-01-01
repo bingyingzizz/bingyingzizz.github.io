@@ -1,4 +1,4 @@
-# dep.cg28-limit-to-closed-inclusion-filtered-limit · definition · draft translation
+# dep.cg28-limit-to-closed-inclusion-filtered-limit · definition · reviewed translation
 
 def.limit used by prop.closed-inclusion-filtered-limit
 

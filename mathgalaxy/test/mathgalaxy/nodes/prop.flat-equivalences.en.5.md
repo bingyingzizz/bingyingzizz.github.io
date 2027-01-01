@@ -10,7 +10,7 @@ English entry · root `../`
 
 - [dep.flat-equiv-exact-sequence](../proofs/dep.flat-equiv-exact-sequence.en.md) · definition (draft)
 
-- [imp.flat-equivalences](../proofs/imp.flat-equivalences.en.md) · implication (draft)
+- [imp.flat-equivalences](../proofs/imp.flat-equivalences.en.md) · implication (reviewed)
 
 - [dep.flat-equiv-flatmodule](../proofs/dep.flat-equiv-flatmodule.en.md) · definition (reviewed)
 

@@ -1,7 +1,7 @@
-# dep.number-function-to-mean-value-characterization · definition · draft translation
+# dep.number-function-to-mean-value-characterization · definition · reviewed translation
 
 def.number-function used by thm.mean-value-characterization
 
-The assumption is that $u$ is a continuous real-valued function.
+The hypothesis requires $u$ to be a continuous real-valued function.
 
 [Chinese original](./dep.number-function-to-mean-value-characterization.md)

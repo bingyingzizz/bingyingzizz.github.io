@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.metrizable)　·　[Chinese page (authoritative)](./def.metrizable.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 See `prop.metrizable-homeomorphism` for the homeomorphism criterion. If the space is regular and has a countable base, use `thm.urysohn-metrization`; for more general criteria, see `thm.nagata-smirnov` and `thm.bing-metrization`.
 
 ## Incoming relations and proofs

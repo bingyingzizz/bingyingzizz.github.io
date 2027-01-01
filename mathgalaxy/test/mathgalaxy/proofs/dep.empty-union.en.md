@@ -1,4 +1,4 @@
-# dep.empty-union · definition · draft translation
+# dep.empty-union · definition · reviewed translation
 
 def.empty used by def.union-inter
 

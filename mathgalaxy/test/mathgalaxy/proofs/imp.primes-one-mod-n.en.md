@@ -1,4 +1,4 @@
-# imp.primes-one-mod-n · implication · draft translation
+# imp.primes-one-mod-n · implication · reviewed translation
 
 lem.cyclotomic-factorization + prop.root-bound + prop.cyclotomic-reduction-roots + thm.lagrange + thm.fundamental-arithmetic ⇒ lem.primes-one-mod-n
 

@@ -1,4 +1,4 @@
-# imp.algebraic-closure-unique · implication · draft translation
+# imp.algebraic-closure-unique · implication · reviewed translation
 
 If $E$ is also algebraically closed, take any $b\in\Omega$. Its minimal polynomial over $K$ splits over $E$. Applying any $K$-embedding $E\to\Omega$ to this factorization gives linear factors of the same polynomial. Thus $b$ must be a root of one of these factors and belongs to the image field.
 

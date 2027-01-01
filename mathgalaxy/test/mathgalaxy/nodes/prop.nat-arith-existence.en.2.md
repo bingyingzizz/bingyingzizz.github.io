@@ -9,7 +9,7 @@ There is a unique pair of operations $+,\cdot:\omega\times\omega\to\omega$ satis
 
 - [def-link.prop.nat-arith-existence-nat-arith](../proofs/def-link.prop.nat-arith-existence-nat-arith.en.md) · definition (draft)
 
-- [imp.nat-arith-existence](../proofs/imp.nat-arith-existence.en.md) · implication (draft)
+- [imp.nat-arith-existence](../proofs/imp.nat-arith-existence.en.md) · implication (reviewed)
 
 
 Cite: `prop.nat-arith-existence` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

@@ -1,4 +1,4 @@
-# imp.termwise-L1 · implication · draft translation
+# imp.termwise-L1 · implication · reviewed translation
 
 thm.termwise-integration + thm.absolute-implies-convergent + prop.measurable-closure + prop.finite-integral-consequences + thm.dct + prop.L1-vector-space + prop.integrability-criteria + prop.integral-abs-ineq ⇒ thm.termwise-L1
 

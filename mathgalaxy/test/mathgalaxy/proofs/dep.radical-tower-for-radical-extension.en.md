@@ -1,4 +1,4 @@
-# dep.radical-tower-for-radical-extension · definition · draft translation
+# dep.radical-tower-for-radical-extension · definition · reviewed translation
 
 def.radical-tower used by def.radical-extension
 

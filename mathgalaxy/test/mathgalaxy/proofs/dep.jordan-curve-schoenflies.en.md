@@ -1,4 +1,4 @@
-# dep.jordan-curve-schoenflies · definition · draft translation
+# dep.jordan-curve-schoenflies · definition · reviewed translation
 
 def.jordan-curve used by thm.jordan-schoenflies
 

@@ -2,12 +2,12 @@
 [在星图里打开](../#n=def.abelian-category)　·　第 1 页 [nodes/def.abelian-category.md](./def.abelian-category.md)　·　上一页 [nodes/def.abelian-category.10.md](./def.abelian-category.10.md)
 
 ## 它能推出什么 / 谁在用它（续）
-- 被 [`prop.exact-to-triangle`](../nodes/prop.exact-to-triangle.md) 正合列给出导出三角 用
-- ⇒ [`prop.ext-one-extensions`](../nodes/prop.ext-one-extensions.md) 一次 Ext 分类扩张
-- 被 [`prop.hom-k-eq-hom-d`](../nodes/prop.hom-k-eq-hom-d.md) 以有界一侧的逐项内射或投射复形计算导出范畴的 Hom 用
-- 被 [`thm.derived-long-exact`](../nodes/thm.derived-long-exact.md) 导出函子的长正合列 用
-- ⇒ [`prop.ab-axioms-examples`](../nodes/prop.ab-axioms-examples.md) AB 公理的例子表
-- 被 [`prop.ab5-dual-zero`](../nodes/prop.ab5-dual-zero.md) AB5 与其对偶同时成立的情形 用
-- ⇒ [`prop.grothendieck-complete`](../nodes/prop.grothendieck-complete.md) Grothendieck 范畴的完备性
+- 被 [`def.ordinary-derived-hom`](../nodes/def.ordinary-derived-hom.md) 普通导出 Hom 用
+- 被 [`def.finitely-presented-abelian`](../nodes/def.finitely-presented-abelian.md) 阿贝尔范畴中的有限可表示对象 用
+- 被 [`prop.exact-functor-short-exact`](../nodes/prop.exact-functor-short-exact.md) 正合函子的短正合列判据 用
+- ⇒ [`prop.exact-functor-short-exact`](../nodes/prop.exact-functor-short-exact.md) 正合函子的短正合列判据
+- 被 [`def.split-exact`](../nodes/def.split-exact.md) 分裂短正合列 用
+- 被 [`def.derived-category`](../nodes/def.derived-category.md) 导出范畴 用
+- 被 [`prop.k-calculus-fractions`](../nodes/prop.k-calculus-fractions.md) K(A) 允许分式演算 用
 
 > 续见 [nodes/def.abelian-category.12.md](./def.abelian-category.12.md)

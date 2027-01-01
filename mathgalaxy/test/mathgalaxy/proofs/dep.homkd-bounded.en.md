@@ -1,4 +1,4 @@
-# dep.homkd-bounded · definition · draft translation
+# dep.homkd-bounded · definition · reviewed translation
 
 def.bounded-complex used by prop.hom-k-eq-hom-d
 

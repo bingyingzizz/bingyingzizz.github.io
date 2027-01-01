@@ -1,4 +1,4 @@
-# dep.pretopos-factorization.balanced-category · definition · draft translation
+# dep.pretopos-factorization.balanced-category · definition · reviewed translation
 
 def.balanced-category used by prop.pretopos-factorization
 

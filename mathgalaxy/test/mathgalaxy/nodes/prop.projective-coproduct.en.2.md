@@ -2,12 +2,12 @@
 English entry · root `../`
 [in graph](../#n=prop.projective-coproduct)　·　[Chinese page (authoritative)](./prop.projective-coproduct.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The axiom of choice is used to select lifts in all components simultaneously. A finite family requires only finitely many choices.
 
 ## Incoming relations and proofs
 
-- [dep.product-to-projective-coproduct](../proofs/dep.product-to-projective-coproduct.en.md) · definition (draft)
+- [dep.product-to-projective-coproduct](../proofs/dep.product-to-projective-coproduct.en.md) · definition (reviewed)
 
 - [imp.projective-coproduct](../proofs/imp.projective-coproduct.en.md) · implication (draft)
 

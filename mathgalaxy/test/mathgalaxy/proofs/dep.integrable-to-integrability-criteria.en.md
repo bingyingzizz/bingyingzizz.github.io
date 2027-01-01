@@ -1,4 +1,4 @@
-# dep.integrable-to-integrability-criteria · definition · draft translation
+# dep.integrable-to-integrability-criteria · definition · reviewed translation
 
 def.integrable used by prop.integrability-criteria
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.ftc-lebesgue)　·　[Chinese page (authoritative)](./thm.ftc-lebesgue.md)
 
-- [dep.derivative-ftc-lebesgue](../proofs/dep.derivative-ftc-lebesgue.en.md) · definition (draft)
+- [dep.derivative-ftc-lebesgue](../proofs/dep.derivative-ftc-lebesgue.en.md) · definition (reviewed)
 
 - [imp.ftc](../proofs/imp.ftc.en.md) · implication (draft)
 

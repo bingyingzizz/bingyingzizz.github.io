@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.closed-form)　·　[Chinese page (authoritative)](./def.closed-form.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 32 · definition · cluster Differential Forms, Integration and de Rham Cohomology (`diffgeom.form`) · Differential Geometry
 
-## Statement · **draft**
+## Statement · **reviewed**
 Closed forms are **cocycles** of the de Rham complex. De Rham cohomology measures the difference between closed and exact forms.
 
 Let $M$ be a smooth manifold and let $\omega \in \Omega^{k}(M)$. We call $\omega$ a **closed form** if

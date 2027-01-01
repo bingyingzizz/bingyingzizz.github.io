@@ -1,4 +1,4 @@
-# imp.eisenstein-integers-euclidean · implication · draft translation
+# imp.eisenstein-integers-euclidean · implication · reviewed translation
 
 Let $a,b\in\mathbb{Z}[\omega]$, with $b\ne0$. We have $a/b=a\bar b/N(b)=x+y\omega$, where $x,y\in\mathbb{Q}$. Choose integers $m,n$ satisfying $|x-m|\le\frac12$ and $|y-n|\le\frac12$, and set $q=m+n\omega$ and $r=a-qb\in\mathbb{Z}[\omega]$. Write $u=x-m$ and $v=y-n$. Then
 $$|u+v\omega|^2=u^2-uv+v^2\le\tfrac34 .$$

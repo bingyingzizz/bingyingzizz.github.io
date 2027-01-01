@@ -1,4 +1,4 @@
-# dep.contractible-homotopy · definition · draft translation
+# dep.contractible-homotopy · definition · reviewed translation
 
 def.homotopy used by def.contractible-complex
 

@@ -1,7 +1,7 @@
-# def-dep.limit-equalizer · definition · reviewed translation
+# def-dep.limit-equalizer · definition · draft translation
 
 def.limit used by def.equalizer
 
-An equalizer is the limit of a **parallel pair** $f, g : X \rightrightarrows Y$.
+The equalizer and coequalizer are the limit and colimit, respectively, of a **parallel pair** $f, g : X \rightrightarrows Y$.
 
 [Chinese original](./def-dep.limit-equalizer.md)

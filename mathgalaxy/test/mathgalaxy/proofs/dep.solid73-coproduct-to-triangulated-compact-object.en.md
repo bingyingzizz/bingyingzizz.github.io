@@ -1,4 +1,4 @@
-# dep.solid73-coproduct-to-triangulated-compact-object · definition · draft translation
+# dep.solid73-coproduct-to-triangulated-compact-object · definition · reviewed translation
 
 def.product used by def.triangulated-compact-object
 

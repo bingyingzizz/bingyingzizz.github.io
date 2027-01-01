@@ -1,8 +1,8 @@
-# imp.solid-tensor · implication · draft translation
+# imp.solid-tensor · implication · reviewed translation
 
-is an isomorphism. By `thm.solid-abelian`, inclusion of solid objects preserves colimits; both the reflector and tensoring are left adjoints. The two sides preserve colimits in each variable and every object is a cokernel of a map between sums of generators. Thus test on the free generators $M=\mathbb Z[S]$ and $N=\mathbb Z[T]$, where $S,T$ are extremally disconnected compact Hausdorff. By adjunction, testing against any solid group $B$ amounts to showing
+**Replacing one factor at a time.** First we show that
+$$L(M\otimes N)\longrightarrow L(LM\otimes N)$$
+is an isomorphism. By `thm.solid-abelian`, the inclusion of solid objects preserves colimits; the reflection and the tensor product are each left adjoints. Both sides preserve colimits in each variable, and every object is the cokernel of some map between direct sums of generators, so it can be checked on free generators $M=\mathbb Z[S]$, $N=\mathbb Z[T]$ with $S,T$ extremally disconnected and compact Hausdorff. By adjunction, testing against an arbitrary solid group $B$ means proving that
 
-$$\underline{\operatorname{Hom}}(\mathbb Z[S]^{\blacksquare},B)(T)
-\longrightarrow \underline{\operatorname{Hom}}(\mathbb Z[S],B)(T)$$
 
 > continued in proofs/imp.solid-tensor.en.3.md

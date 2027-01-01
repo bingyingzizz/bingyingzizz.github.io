@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.poincare-solid)　·　[Chinese page (authoritative)](./thm.poincare-solid.md)
 
-- [dep.q19-finite-type-to-poincare-solid](../proofs/dep.q19-finite-type-to-poincare-solid.en.md) · definition (draft)
+- [dep.q19-finite-type-to-poincare-solid](../proofs/dep.q19-finite-type-to-poincare-solid.en.md) · definition (reviewed)
 
 - [dep.dual-core-16](../proofs/dep.dual-core-16.en.md) · definition (draft)
 

@@ -1,4 +1,4 @@
-# dep.chaus-free-presentation-uses-chaus · definition · draft translation
+# dep.chaus-free-presentation-uses-chaus · definition · reviewed translation
 
 def.chaus used by cor.chaus-free-presentation
 

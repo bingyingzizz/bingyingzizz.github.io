@@ -1,4 +1,4 @@
-# def-link.thm.caratheodory-uniqueness-premeasure · definition · draft translation
+# def-link.thm.caratheodory-uniqueness-premeasure · definition · reviewed translation
 
 def.premeasure used by thm.caratheodory-uniqueness
 

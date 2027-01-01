@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=def.condensed-set)　·　[Chinese page (authoritative)](./def.condensed-set.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: abstract draft · statement draft · notes reviewed · name derived
 
 layer 19 · definition · cluster Condensed Sets (`cond.set`) · Condensed Mathematics
 

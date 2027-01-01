@@ -1,4 +1,4 @@
-# def-link.prop.positive-set-closure-signed-measure · definition · draft translation
+# def-link.prop.positive-set-closure-signed-measure · definition · reviewed translation
 
 def.signed-measure used by prop.positive-set-closure
 

@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.fundamental-group)　·　[Chinese page (authoritative)](./def.fundamental-group.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 17 · definition · cluster The Fundamental Group (`topology.fg`) · Topology
 
-## Abstract · **draft**
+## Abstract · **reviewed**
 Fix a basepoint $x_{0} \in X$. Let
 
 $$\Omega(X, x_{0}) := \{\, \alpha : \alpha(0) = \alpha(1) = x_{0} \,\},$$

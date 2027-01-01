@@ -1,4 +1,4 @@
-# dep.bezout-domain-for-gcd-without-bezout · definition · draft translation
+# dep.bezout-domain-for-gcd-without-bezout · definition · reviewed translation
 
 def.bezout-domain used by ex.gcd-without-bezout
 

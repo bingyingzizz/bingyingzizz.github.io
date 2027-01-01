@@ -2,6 +2,8 @@
 English entry · root `../`
 [in graph](../#n=def.torsion-free-module)　·　[Chinese page (authoritative)](./def.torsion-free-module.md)
 
+## Incoming relations and proofs
+
 - [dep.torsion-free-module-torsion-element](../proofs/dep.torsion-free-module-torsion-element.en.md) · definition (draft)
 
 - [dep.torsion-free-module-module](../proofs/dep.torsion-free-module-module.en.md) · definition (draft)

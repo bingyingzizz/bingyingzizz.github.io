@@ -9,6 +9,4 @@ This isomorphism is contravariantly natural for inclusions of nonzero submodules
 
 ## Incoming relations and proofs
 
-- [dep.m77-module-dual-fraction-field-submodule-dual](../proofs/dep.m77-module-dual-fraction-field-submodule-dual.en.md) · definition (draft)
-
 > continued in nodes/prop.fraction-field-submodule-dual.en.3.md

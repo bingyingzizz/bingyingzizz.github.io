@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.derived-category-triangulated)　·　[Chinese page (authoritative)](./prop.derived-category-triangulated.md)
 
-- [dep.dertri-dercat](../proofs/dep.dertri-dercat.en.md) · definition (draft)
+- [dep.dertri-dercat](../proofs/dep.dertri-dercat.en.md) · definition (reviewed)
 
 - [dep.dertri-shift](../proofs/dep.dertri-shift.en.md) · definition (draft)
 

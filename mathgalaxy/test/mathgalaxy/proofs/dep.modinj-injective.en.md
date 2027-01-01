@@ -2,6 +2,6 @@
 
 def.injective-module used by thm.mod-enough-injectives
 
-The target of the embedding of each left module is an injective left module.
+For each left module, the embedding in the conclusion has an injective left module as its target.
 
 [Chinese original](./dep.modinj-injective.md)

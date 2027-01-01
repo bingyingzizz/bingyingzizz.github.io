@@ -1,4 +1,4 @@
-# dep.irreducible-poly-for-isomorphism-extension · definition · draft translation
+# dep.irreducible-poly-for-isomorphism-extension · definition · reviewed translation
 
 def.irreducible-poly used by lem.isomorphism-extension
 

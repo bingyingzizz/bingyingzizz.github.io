@@ -1,4 +1,4 @@
-# dep.cone-to-limit-construction · definition · draft translation
+# dep.cone-to-limit-construction · definition · reviewed translation
 
 def.cone used by prop.limit-construction
 

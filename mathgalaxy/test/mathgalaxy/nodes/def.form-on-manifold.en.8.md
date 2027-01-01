@@ -2,6 +2,6 @@
 English entry · root `../`
 [in graph](../#n=def.form-on-manifold)　·　[Chinese page (authoritative)](./def.form-on-manifold.md)
 
-The space $\Omega^k(M)$ is a module over $C^\infty(M)$. Wedge product is bilinear over smooth functions, and interior multiplication by a fixed vector field is a module homomorphism. Pullback also pulls back the coefficient functions. The exterior derivative is only $\mathbb R$-linear, $\mathrm d(f\omega)=\mathrm df\wedge\omega+f\,\mathrm d\omega$; see `prop.exterior-derivative-manifold` for compatibility between charts.
+the evaluations of these covectors on the input vectors. The resulting alternating form is one on the corresponding increasing tuple of tangent basis vectors and zero on the other increasing tuples. These values determine the alternating form uniquely, so the correspondence is an isomorphism. In degree zero it identifies real scalars; in degrees above the tangent dimension both sides vanish.
 
 > continued in nodes/def.form-on-manifold.en.9.md

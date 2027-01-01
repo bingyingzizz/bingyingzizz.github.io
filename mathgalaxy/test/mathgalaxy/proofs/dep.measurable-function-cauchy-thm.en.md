@@ -1,4 +1,4 @@
-# dep.measurable-function-cauchy-thm · definition · draft translation
+# dep.measurable-function-cauchy-thm · definition · reviewed translation
 
 def.measurable-function used by thm.cauchy-in-measure
 

@@ -1,7 +1,7 @@
-# dep.q19-affine-spectrum-to-affine-criterion · definition · draft translation
+# dep.q19-affine-spectrum-to-affine-criterion · definition · reviewed translation
 
 def.affine-spectrum used by prop.closed-immersion-affine
 
-The conclusion expresses the inverse image as the affine spectrum of a quotient ring.
+The conclusion presents the inverse image as the affine spectrum of a quotient ring.
 
 [Chinese original](./dep.q19-affine-spectrum-to-affine-criterion.md)

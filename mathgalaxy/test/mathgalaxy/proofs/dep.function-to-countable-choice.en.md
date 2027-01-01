@@ -1,4 +1,4 @@
-# dep.function-to-countable-choice · definition · draft translation
+# dep.function-to-countable-choice · definition · reviewed translation
 
 def.function used by def.countable-choice
 

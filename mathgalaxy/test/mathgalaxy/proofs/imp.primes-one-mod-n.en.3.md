@@ -1,4 +1,4 @@
-# imp.primes-one-mod-n · implication · draft translation
+# imp.primes-one-mod-n · implication · reviewed translation
 
 **Proof that $q\nmid P$.** Since $P\mid x$, we have $\Phi_n(x)\equiv\Phi_n(0)=1\pmod P$. If $q\mid P$, then $q\mid 1$, a contradiction. Hence $q\nmid n$ and $q\notin S$.
 

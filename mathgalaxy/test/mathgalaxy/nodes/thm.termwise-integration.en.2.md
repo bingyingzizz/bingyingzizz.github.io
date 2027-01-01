@@ -7,9 +7,9 @@ Nonnegativity makes the partial sums increasing. Termwise integration can also h
 
 ## Incoming relations and proofs
 
-- [dep.integral41-06](../proofs/dep.integral41-06.en.md) · definition (draft)
+- [dep.integral41-06](../proofs/dep.integral41-06.en.md) · definition (reviewed)
 
-- [imp.termwise](../proofs/imp.termwise.en.md) · implication (draft)
+- [imp.termwise](../proofs/imp.termwise.en.md) · implication (reviewed)
 
 - [def-link.lplus-dct](../proofs/def-link.lplus-dct.en.md) · definition (reviewed)
 

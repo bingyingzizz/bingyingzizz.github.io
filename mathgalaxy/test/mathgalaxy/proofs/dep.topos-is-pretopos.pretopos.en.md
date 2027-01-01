@@ -1,4 +1,4 @@
-# dep.topos-is-pretopos.pretopos · definition · draft translation
+# dep.topos-is-pretopos.pretopos · definition · reviewed translation
 
 def.pretopos used by prop.topos-is-pretopos
 

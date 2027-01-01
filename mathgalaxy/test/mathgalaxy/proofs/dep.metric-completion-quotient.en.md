@@ -1,4 +1,4 @@
-# dep.metric-completion-quotient · definition · draft translation
+# dep.metric-completion-quotient · definition · reviewed translation
 
 def.quotient-set used by thm.metric-completion
 

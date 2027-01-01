@@ -1,4 +1,4 @@
-# dep.sheaf66-section-abp · definition · draft translation
+# dep.sheaf66-section-abp · definition · reviewed translation
 
 def.abelian-presheaf used by prop.abelian-sheaf-section-test
 

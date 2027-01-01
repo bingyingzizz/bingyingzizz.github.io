@@ -2,7 +2,7 @@
 
 prop.laurent-singularity + prop.zero-isolated + thm.identity ⇒ prop.meromorphic-quotient
 
-Removing poles by multiplication and comparing orders of vanishing
+Remove poles by multiplying by suitable powers, then compare orders of vanishing.
 
 At a holomorphic point take denominator $1$. If $a$ is a pole of order $m$, by the principal part criterion take $q=(z-a)^m$ and $p=qf$ and extend $p$ holomorphically to $a$, obtaining the required representation.
 

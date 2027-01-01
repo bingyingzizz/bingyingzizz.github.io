@@ -1,4 +1,4 @@
-# dep.number-function-to-convex-function · definition · draft translation
+# dep.number-function-to-convex-function · definition · reviewed translation
 
 def.number-function used by def.convex-function
 

@@ -11,6 +11,6 @@ Compact lifting requires only that the image cover the given compact set, not th
 
 ## Incoming relations and proofs
 
-- [dep.abtop-exact-groups](../proofs/dep.abtop-exact-groups.en.md) · definition (draft)
+- [dep.abtop-exact-groups](../proofs/dep.abtop-exact-groups.en.md) · definition (reviewed)
 
 > continued in nodes/prop.exact-sequence-topo-ab.en.4.md

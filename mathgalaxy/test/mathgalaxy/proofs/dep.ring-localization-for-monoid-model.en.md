@@ -2,6 +2,6 @@
 
 def.ring-localization used by prop.ring-localization
 
-The multiplicative monoid of the ring of fractions gives the target category.
+The target category is the one-object category associated with the multiplicative monoid of the ring of fractions.
 
 [Chinese original](./dep.ring-localization-for-monoid-model.md)

@@ -2,6 +2,6 @@
 
 def.int used by thm.euler-criterion
 
-The integer is not divisible by the odd prime.
+The integer $a$ is not divisible by the odd prime $p$.
 
 [Chinese original](./dep.eulercrit-int.md)

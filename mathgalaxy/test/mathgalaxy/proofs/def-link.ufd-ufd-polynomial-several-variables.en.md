@@ -1,4 +1,4 @@
-# def-link.ufd-ufd-polynomial-several-variables · definition · draft translation
+# def-link.ufd-ufd-polynomial-several-variables · definition · reviewed translation
 
 def.ufd used by cor.ufd-polynomial-several-variables
 

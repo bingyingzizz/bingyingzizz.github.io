@@ -1,4 +1,4 @@
-# dep.basis-unique-expansion-vector-space · definition · draft translation
+# dep.basis-unique-expansion-vector-space · definition · reviewed translation
 
 def.vector-space used by prop.basis-unique-expansion
 

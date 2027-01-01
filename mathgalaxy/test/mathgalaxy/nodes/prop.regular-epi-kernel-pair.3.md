@@ -3,6 +3,6 @@
 
 ## 为什么成立（入边，证明在 proofs/）（续）
 - [`def.fibered-product`](../nodes/def.fibered-product.md) 纤维积 / 纤维余积：用到了定义 纤维积 / 纤维余积　[proofs/dep.regular-epi-kernel-pair.fibered-product.md](../proofs/dep.regular-epi-kernel-pair.fibered-product.md)
-- [`def.equalizer`](../nodes/def.equalizer.md) 等化子：用到了定义 等化子　[proofs/dep.regular-epi-kernel-pair.equalizer.md](../proofs/dep.regular-epi-kernel-pair.equalizer.md)
+- [`def.equalizer`](../nodes/def.equalizer.md) 等化子 / 余等化子：用到了定义 等化子 / 余等化子　[proofs/dep.regular-epi-kernel-pair.equalizer.md](../proofs/dep.regular-epi-kernel-pair.equalizer.md)
 
 > 续见 [nodes/prop.regular-epi-kernel-pair.4.md](./prop.regular-epi-kernel-pair.4.md)

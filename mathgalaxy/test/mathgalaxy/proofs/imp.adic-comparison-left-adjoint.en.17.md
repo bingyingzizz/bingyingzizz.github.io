@@ -1,5 +1,5 @@
-# imp.adic-comparison-left-adjoint · implication · draft translation
+# imp.adic-comparison-left-adjoint · implication · stale translation
 
-on discrete perfect complexes. For finite free modules both give finite direct sums of the unit, and one extends the result to each variable in turn by shifts, finite cones, and direct summands. Thus in $D(C_\blacksquare)$ the two objects still tensor to the unit, so invertibility is preserved. The affine theorem already constructs $p^!$ as a right adjoint, and tensoring with an invertible object is an equivalence. Hence $p^*$ preserves products. Taking $Q=B$ proves (1). Only the polynomial case of Lecture 8 is used here, without invoking the general six-functor formalism.
+乘积。绝对一侧已可逐仿射图计算。于是两侧基底下降图的过渡都保乘积，乘积逐项计算，故全局 $j^*$ 也保乘积。
 
 > continued in proofs/imp.adic-comparison-left-adjoint.en.18.md

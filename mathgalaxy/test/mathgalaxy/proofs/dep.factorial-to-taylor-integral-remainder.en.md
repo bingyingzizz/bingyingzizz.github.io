@@ -1,4 +1,4 @@
-# dep.factorial-to-taylor-integral-remainder · definition · draft translation
+# dep.factorial-to-taylor-integral-remainder · definition · reviewed translation
 
 def.factorial used by thm.taylor-integral-remainder
 

@@ -1,4 +1,4 @@
-# dep.vector-space-for-steinitz · definition · draft translation
+# dep.vector-space-for-steinitz · definition · reviewed translation
 
 def.vector-space used by thm.steinitz
 

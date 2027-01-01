@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.real-power)　·　[Chinese page (authoritative)](./def.real-power.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 17 · definition · cluster Arithmetic and Inequalities on the Reals (`analysis.real-calc`) · Mathematical Analysis
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $a\in\mathbb R$ and $a>0$. First, for rational $r=m/n$, where $m\in\mathbb Z$ and $n$ is a positive integer, define
 $$a^r=\sqrt[n]{a^m}.$$
 For real $x$, when $a>1$ put

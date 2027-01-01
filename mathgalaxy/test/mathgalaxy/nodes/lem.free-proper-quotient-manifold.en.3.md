@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=lem.free-proper-quotient-manifold)　·　[Chinese page (authoritative)](./lem.free-proper-quotient-manifold.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 For a finite group, freeness already implies proper discontinuity. For infinite groups, freeness is not sufficient. For example, the integer group acts freely on a circle by rotation through an irrational angle (as a fraction of a full turn), but each orbit is dense, and the quotient space is not Hausdorff.
 
 ## Incoming relations and proofs

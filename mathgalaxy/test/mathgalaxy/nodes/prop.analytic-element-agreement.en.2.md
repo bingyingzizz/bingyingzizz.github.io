@@ -12,7 +12,7 @@ English entry · root `../`
 
 - [e22.implication](../proofs/e22.implication.en.md) · implication (draft)
 
-- [dep.q22q23-agreement-element](../proofs/dep.q22q23-agreement-element.en.md) · definition (draft)
+- [dep.q22q23-agreement-element](../proofs/dep.q22q23-agreement-element.en.md) · definition (reviewed)
 
 
 Cite: `prop.analytic-element-agreement` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

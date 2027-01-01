@@ -1,4 +1,4 @@
-# def-link.fa-local-finite-hausdorff · definition · draft translation
+# def-link.fa-local-finite-hausdorff · definition · reviewed translation
 
 def.hausdorff used by prop.borel-local-finite
 

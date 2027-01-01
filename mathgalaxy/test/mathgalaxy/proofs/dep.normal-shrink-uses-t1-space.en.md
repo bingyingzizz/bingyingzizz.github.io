@@ -1,4 +1,4 @@
-# dep.normal-shrink-uses-t1-space · definition · draft translation
+# dep.normal-shrink-uses-t1-space · definition · reviewed translation
 
 def.t1-space used by prop.normal-shrink
 

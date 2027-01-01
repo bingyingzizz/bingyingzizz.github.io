@@ -1,4 +1,4 @@
-# dep.group-character-for-regular-character-decomposition · definition · draft translation
+# dep.group-character-for-regular-character-decomposition · definition · reviewed translation
 
 def.group-character used by cor.regular-character-decomposition
 

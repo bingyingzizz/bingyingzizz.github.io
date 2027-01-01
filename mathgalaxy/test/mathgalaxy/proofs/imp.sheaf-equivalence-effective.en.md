@@ -1,6 +1,6 @@
 # imp.sheaf-equivalence-effective · implication · draft translation
 
-prop.site-properties + thm.sheafification + prop.cech-properties + lem.yoneda + prop.set-effective-quotient + def.effective-equivalence + def.fibered-product + def.kernel-pair + def.coequalizer ⇒ prop.sheaf-equivalence-effective
+prop.site-properties + thm.sheafification + prop.cech-properties + lem.yoneda + prop.set-effective-quotient + def.effective-equivalence + def.fibered-product + def.kernel-pair + def.equalizer ⇒ prop.sheaf-equivalence-effective
 
 Pointwise effective quotients and left exactness of sheafification
 

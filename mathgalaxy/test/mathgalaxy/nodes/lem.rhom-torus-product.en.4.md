@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.72-right-derived-functor-to-rhom-torus-product](../proofs/dep.72-right-derived-functor-to-rhom-torus-product.en.md) · definition (draft)
 
-- [dep.72-product-to-rhom-torus-product](../proofs/dep.72-product-to-rhom-torus-product.en.md) · definition (draft)
+- [dep.72-product-to-rhom-torus-product](../proofs/dep.72-product-to-rhom-torus-product.en.md) · definition (reviewed)
 
 - [dep.72-complex-shift-to-rhom-torus-product](../proofs/dep.72-complex-shift-to-rhom-torus-product.en.md) · definition (draft)
 

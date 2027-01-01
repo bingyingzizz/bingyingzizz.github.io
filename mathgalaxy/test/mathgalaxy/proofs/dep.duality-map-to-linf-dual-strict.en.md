@@ -1,4 +1,4 @@
-# dep.duality-map-to-linf-dual-strict · definition · draft translation
+# dep.duality-map-to-linf-dual-strict · definition · reviewed translation
 
 def.duality-map used by ex.linf-dual-strict
 

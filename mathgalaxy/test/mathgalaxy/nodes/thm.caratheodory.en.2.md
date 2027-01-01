@@ -7,10 +7,10 @@ An outer measure assigns values to all subsets but need not be additive on disjo
 
 ## Incoming relations and proofs
 
-- [dep.null-set-caratheodory](../proofs/dep.null-set-caratheodory.en.md) · definition (draft)
+- [dep.null-set-caratheodory](../proofs/dep.null-set-caratheodory.en.md) · definition (reviewed)
 
-- [dep.caratheodory-sigma-algebra](../proofs/dep.caratheodory-sigma-algebra.en.md) · definition (draft)
+- [dep.caratheodory-sigma-algebra](../proofs/dep.caratheodory-sigma-algebra.en.md) · definition (reviewed)
 
-- [dep.caratheodory-measure](../proofs/dep.caratheodory-measure.en.md) · definition (draft)
+- [dep.caratheodory-measure](../proofs/dep.caratheodory-measure.en.md) · definition (reviewed)
 
 > continued in nodes/thm.caratheodory.en.3.md

@@ -1,4 +1,4 @@
-# dep.topos-is-pretopos.regular-epi · definition · draft translation
+# dep.topos-is-pretopos.regular-epi · definition · reviewed translation
 
 def.regular-epi used by prop.topos-is-pretopos
 

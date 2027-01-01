@@ -4,6 +4,6 @@ If $U\ne X$, append $c(X\setminus U)$ as the last element. The resulting well-or
 
 Well-ordering theorem ⇒ axiom of choice
 
-Let $F$ be a family of nonempty sets (that is, $\emptyset \notin F$).
+Let $F$ be any family of nonempty sets, that is, $\emptyset \notin F$.
 
 > continued in proofs/eq.ac-wo.en.6.md

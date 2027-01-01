@@ -1,4 +1,4 @@
-# dep.sym2-arep · definition · draft translation
+# dep.sym2-arep · definition · reviewed translation
 
 def.g-module used by def.symmetric-power-representation
 

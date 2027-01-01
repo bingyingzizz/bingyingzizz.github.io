@@ -4,7 +4,7 @@ English entry · root `../`
 
 $$g(n) = \sum_{d \mid n} f(d)\quad \forall n \qquad \iff \qquad f(n) = \sum_{d \mid n} \mu(d)\, g\!\left(\frac{n}{d}\right) \quad \forall n .$$
 
-## Notes · **draft**
+## Notes · **reviewed**
 The inversion formula recovers a function from its sums over positive divisors. For example, by `prop.euler-phi-divisor-sum` we have $\sum_{d\mid n}\varphi(d)=n$, so
 $$\varphi(n)=\sum_{d\mid n}\mu(d)\frac{n}{d}.$$
 All sums here are finite; no interchange of infinite series is involved.

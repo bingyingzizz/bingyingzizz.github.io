@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 mathcal L 是任意一阶语言， Σ 是 mathcal L 的语句集。 若对每个自然数 N ， Σ 都有至少含 N 个元素的有限模型，则 Σ 有无限模型。 没有一个语句集，其模型恰为所有论域有限的 mathcal L 结构。特别地，在只含等号的语言中，没有一个一阶语句恰好在所有有限非空集合上成立。 论域… · English: Finiteness cannot be characterized by first-order sentences">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/cor.finiteness-not-first-order.html">
 <link rel="alternate" type="text/markdown" href="cor.finiteness-not-first-order.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="cor.finiteness-not-first-order.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="cor.finiteness-not-first-order.en.html">
 <link rel="alternate" hreflang="zh-CN" href="cor.finiteness-not-first-order.html">
 <link rel="alternate" hreflang="x-default" href="cor.finiteness-not-first-order.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/cor.finiteness-not-first-order.html#concept","name":"有限性不能由一阶语句刻画","alternateName":"Finiteness cannot be characterized by first-order sentences","description":"设 mathcal L 是任意一阶语言， Σ 是 mathcal L 的语句集。 若对每个自然数 N ， Σ 都有至少含 N 个元素的有限模型，则 Σ 有无限模型。 没有一个语句集，其模型恰为所有论域有限的 mathcal L 结构。特别地，在只含等号的语言中，没有一个一阶语句恰好在所有有限非空集合上成立。 论域…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/cor.finiteness-not-first-order.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"有限性不能由一阶语句刻画"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"数理逻辑","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#logic"},{"@type":"ListItem","position":3,"name":"一阶语言与公式","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/logic.fol.html"},{"@type":"ListItem","position":4,"name":"有限性不能由一阶语句刻画","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/cor.finiteness-not-first-order.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#8A63E8">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="cor.finiteness-not-first-order.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#logic">数理逻辑</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/logic.fol.html">一阶语言与公式</a><span class="sep">›</span><span aria-current="page">有限性不能由一阶语句刻画</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="cor.finiteness-not-first-order.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>有限性不能由一阶语句刻画<span class="en" lang="en">Finiteness cannot be characterized by first-order sentences</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=cor.finiteness-not-first-order">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="cor.finiteness-not-first-order.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     
     <ul class="facts"><li>推论</li><li>依赖深度 layer 18</li><li>数理逻辑</li><li>一阶语言与公式</li></ul>
@@ -61,7 +69,7 @@
   <section class="sec"><h2>所属主题</h2><a href="thm.compactness.html">紧致性定理</a></section>
 <section class="sec notes"><h2>说明</h2><p>第 1 条要求有限<a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">模型</a>可以任意大。若 <span class="mx">$\Sigma$</span> 含有“至多有 <span class="mx">$N$</span> 个元素”这一语句，它的模型就全都有限，但这些模型没有包括全部有限<a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">结构</a>。</p><p>第 3 条要求模型是全部论域无限的 <span class="mx">$\mathcal L$</span> 结构。在含二元关系符号 <span class="mx">$&lt;$</span> 的语言中，一个语句可以规定 <span class="mx">$&lt;$</span> 是没有最大元的严格全序。它的每个模型都无限，但无限论域上的关系 <span class="mx">$&lt;$</span> 未必满足这个语句。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$\mathcal L$</span> be an arbitrary first-order language and <span class="mx">$\Sigma$</span> a set of <span class="mx">$\mathcal L$</span>-sentences.</p><ol><li value="1">If for every <a class="pn-xlink" data-xlink="def.omega" href="def.omega.en.html" title="Natural numbers and inductive sets">natural number</a> <span class="mx">$N$</span>, <span class="mx">$\Sigma$</span> has a finite <a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.en.html" title="satisfaction">model</a> of at least <span class="mx">$N$</span> elements, then <span class="mx">$\Sigma$</span> has an infinite model.</li><li value="2">No sentence set has as its <a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.en.html" title="satisfaction">models</a> exactly the <span class="mx">$\mathcal L$</span>-structures with finite domains. In particular, in the language of equality alone, no first-order sentence holds on exactly all finite nonempty sets.</li><li value="3">An infinite domain can be characterized by a sentence set, but not by a single sentence.</li></ol><h3>Notes <span class="abs-state">draft</span></h3><p>The first assertion requires arbitrarily large finite <a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.en.html" title="satisfaction">models</a>. If <span class="mx">$\Sigma$</span> contains the sentence &#39;at most <span class="mx">$N$</span> elements exist&#39;, all its models are finite, but they do not include all finite structures.</p><p>The third assertion requires the models to be all <span class="mx">$\mathcal L$</span>-structures with infinite domains. In a language with a binary relation symbol <span class="mx">$&lt;$</span>, one sentence can state that <span class="mx">$&lt;$</span> is a strict total order without greatest element. Every <a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.en.html" title="satisfaction">model</a> is infinite, but a relation <span class="mx">$&lt;$</span> on an infinite domain need not satisfy that sentence.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$\mathcal L$</span> be any <a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.en.html" title="first-order logic">first-order language</a> and <span class="mx">$\Sigma$</span> a set of <span class="mx">$\mathcal L$</span>-sentences.</p><ol><li value="1">If for every <a class="pn-xlink" data-xlink="def.omega" href="def.omega.en.html" title="Natural numbers and inductive sets">natural number</a> <span class="mx">$N$</span> the set <span class="mx">$\Sigma$</span> has a finite <a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.en.html" title="satisfaction">model</a> with at least <span class="mx">$N$</span> elements, then <span class="mx">$\Sigma$</span> has an infinite model.</li><li value="2">There is no set of sentences whose <a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.en.html" title="satisfaction">models</a> are exactly the <span class="mx">$\mathcal L$</span>-structures with finite domain. In particular, in the language containing only equality, there is no <a class="pn-xlink" data-xlink="def.formula" href="def.formula.en.html" title="well-formed formula">first-order sentence</a> that holds exactly in all finite nonempty sets.</li><li value="3">Having an infinite domain can be characterized by a set of sentences, but not by a single sentence.</li></ol><h3>Notes <span class="abs-state">reviewed</span></h3><p>The first assertion requires arbitrarily large finite <a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.en.html" title="satisfaction">models</a>. If <span class="mx">$\Sigma$</span> contains the sentence &#39;at most <span class="mx">$N$</span> elements exist&#39;, all its models are finite, but they do not include all finite <a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.en.html" title="satisfaction">structures</a>.</p><p>The third assertion requires the models to be all <span class="mx">$\mathcal L$</span>-structures with infinite domains. In a language with a binary relation symbol <span class="mx">$&lt;$</span>, one sentence can state that <span class="mx">$&lt;$</span> is a strict total order without greatest element. Every <a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.en.html" title="satisfaction">model</a> is infinite, but a relation <span class="mx">$&lt;$</span> on an infinite domain need not satisfy that sentence.</p></section>
 
   
   <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
@@ -105,14 +113,14 @@
       <a href="../browse/logic.fol.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="cor.finiteness-not-first-order.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="cor.finiteness-not-first-order.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>cor.finiteness-not-first-order</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

@@ -1,7 +1,7 @@
-# dep.q1516.spectral-sequence-convergence.prop.bicomplex-spectral · definition · draft translation
+# dep.q1516.spectral-sequence-convergence.prop.bicomplex-spectral · definition · reviewed translation
 
 def.spectral-sequence-convergence used by prop.bicomplex-spectral
 
-Convergence identifies the stable terms with the filtration's graded pieces of the target.
+Convergence matches the stable terms with the graded pieces of the target's filtration.
 
 [Chinese original](./dep.q1516.spectral-sequence-convergence.prop.bicomplex-spectral.md)

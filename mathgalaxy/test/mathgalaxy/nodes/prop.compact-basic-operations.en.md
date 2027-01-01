@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.compact-basic-operations)　·　[Chinese page (authoritative)](./prop.compact-basic-operations.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 9 · proposition · cluster Convergence and Compactness (`topology.convergence`) · Topology
 
-## Statement · **draft**
+## Statement · **reviewed**
 1. A **closed subspace** of a compact space is compact;
 2. the **continuous image** of a compact space is compact.
 

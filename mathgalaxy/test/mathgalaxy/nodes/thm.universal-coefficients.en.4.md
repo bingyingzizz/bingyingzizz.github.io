@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.universal-coefficients)　·　[Chinese page (authoritative)](./thm.universal-coefficients.md)
 
-For the corresponding short exact sequence in cohomology, which uses Ext and Hom, see `thm.universal-coefficients-cohomology`.
+The corresponding short exact sequence for cohomology uses Ext and Hom; see `thm.universal-coefficients-cohomology`.
 
 ## Incoming relations and proofs
 

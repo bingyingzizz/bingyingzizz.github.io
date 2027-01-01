@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=lem.schanuel)　·　[Chinese page (authoritative)](./lem.schanuel.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 22 · lemma · cluster Resolutions and Dimensions (`hom.resolution`) · Homological Algebra
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $M$ be an $R$-module, with two short exact sequences
 
 $$0 \to K \to P \xrightarrow{\ \pi\ } M \to 0, \qquad 0 \to K_{1} \to P_{1} \xrightarrow{\ \pi_{1}\ } M \to 0,$$

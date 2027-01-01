@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.set-effective-quotient)　·　[Chinese page (authoritative)](./prop.set-effective-quotient.md)
 
-- [dep.set-effective-quotient.effective-equivalence](../proofs/dep.set-effective-quotient.effective-equivalence.en.md) · definition (draft)
+- [dep.set-effective-quotient.effective-equivalence](../proofs/dep.set-effective-quotient.effective-equivalence.en.md) · definition (reviewed)
 
 - [imp.set-effective-quotient](../proofs/imp.set-effective-quotient.en.md) · implication (draft)
 

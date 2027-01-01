@@ -1,4 +1,4 @@
-# dep.integral41-24 · definition · draft translation
+# dep.integral41-24 · definition · reviewed translation
 
 def.measure used by prop.nonnegative-integral-linearity
 

@@ -1,4 +1,4 @@
-# dep.cg28-bound-to-continuous-map-space-metric · definition · draft translation
+# dep.cg28-bound-to-continuous-map-space-metric · definition · reviewed translation
 
 def.bound used by prop.continuous-map-space-metric
 

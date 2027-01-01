@@ -1,4 +1,4 @@
-# dep.cg-kclosed-quotient-uses-weak-hausdorff · definition · draft translation
+# dep.cg-kclosed-quotient-uses-weak-hausdorff · definition · reviewed translation
 
 def.weak-hausdorff used by prop.cg-kclosed-quotient
 

@@ -1,9 +1,7 @@
-# imp.fp-module-abelian-hom-equivalence · implication · draft translation
+# imp.fp-module-abelian-hom-equivalence · implication · reviewed translation
 
-By `prop.finitely-presented-module-criterion`, this is also equivalent to the existence of nonnegative integers $m,n$ and an exact sequence
-
+By the established `prop.finitely-presented-module-criterion`, this is further equivalent to the existence of finite nonnegative integers $m,n$ and an exact sequence
 $$R^m\xrightarrow{d}R^n\xrightarrow{p}M\longrightarrow 0.$$
-
-The only requirements are that $p$ be surjective and that $\operatorname{im}d=\ker p$. There is no requirement that $d$ be injective. For the full proof in both directions, see `imp.finitely-presented-module-criterion`. A finite free presentation expresses Hom as the solution set of finitely many equations. The converse factors the identity twice through stages of filtered diagrams.
+Only that $p$ is surjective and $\operatorname{im}d=\ker p$ is required; $d$ need not be injective. The complete proof in both directions is given by `imp.finitely-presented-module-criterion`: from a finite free presentation, Hom is written as the solution set of finitely many equations, and in the reverse direction the identity map is factored twice through stages of filtered diagrams.
 
 [Chinese original](./imp.fp-module-abelian-hom-equivalence.md)

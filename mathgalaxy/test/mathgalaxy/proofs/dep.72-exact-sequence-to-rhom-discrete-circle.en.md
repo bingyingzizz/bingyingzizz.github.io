@@ -1,4 +1,4 @@
-# dep.72-exact-sequence-to-rhom-discrete-circle · definition · draft translation
+# dep.72-exact-sequence-to-rhom-discrete-circle · definition · reviewed translation
 
 def.exact-sequence used by prop.rhom-discrete-circle
 

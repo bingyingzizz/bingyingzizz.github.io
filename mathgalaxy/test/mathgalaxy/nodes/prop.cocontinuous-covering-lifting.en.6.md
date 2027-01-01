@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.cocontinuous-covering-lifting)　·　[Chinese page (authoritative)](./prop.cocontinuous-covering-lifting.md)
 
-- [dep.cocontinuous-covering-lifting.topos-morphism](../proofs/dep.cocontinuous-covering-lifting.topos-morphism.en.md) · definition (draft)
+- [dep.cocontinuous-covering-lifting.topos-morphism](../proofs/dep.cocontinuous-covering-lifting.topos-morphism.en.md) · definition (reviewed)
 
 - [dep.cocontinuous-covering-lifting.kan-extension](../proofs/dep.cocontinuous-covering-lifting.kan-extension.en.md) · definition (draft)
 

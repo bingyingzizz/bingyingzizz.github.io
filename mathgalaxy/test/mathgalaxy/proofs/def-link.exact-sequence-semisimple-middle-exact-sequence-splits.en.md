@@ -1,4 +1,4 @@
-# def-link.exact-sequence-semisimple-middle-exact-sequence-splits · definition · draft translation
+# def-link.exact-sequence-semisimple-middle-exact-sequence-splits · definition · reviewed translation
 
 def.exact-sequence used by prop.semisimple-middle-exact-sequence-splits
 

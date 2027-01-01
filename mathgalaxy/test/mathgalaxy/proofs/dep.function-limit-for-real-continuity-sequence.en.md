@@ -1,4 +1,4 @@
-# dep.function-limit-for-real-continuity-sequence · definition · draft translation
+# dep.function-limit-for-real-continuity-sequence · definition · reviewed translation
 
 def.function-limit used by prop.real-continuity-sequence
 

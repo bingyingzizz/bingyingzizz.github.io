@@ -1,4 +1,4 @@
-# dep.diff-lsc-topology · definition · draft translation
+# dep.diff-lsc-topology · definition · reviewed translation
 
 def.topology used by def.lower-semicontinuous
 

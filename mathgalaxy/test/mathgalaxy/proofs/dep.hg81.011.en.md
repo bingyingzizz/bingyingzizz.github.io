@@ -2,6 +2,6 @@
 
 def.ext used by prop.invariants-evaluation
 
-The representation of the right derived groups uses Ext for left modules on the same side.
+The values of the right derived functors are expressed as Ext groups in the category of left modules.
 
 [Chinese original](./dep.hg81.011.md)

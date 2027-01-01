@@ -1,4 +1,4 @@
-# dep.bound-to-poset-limit-join · definition · draft translation
+# dep.bound-to-poset-limit-join · definition · reviewed translation
 
 def.bound used by prop.poset-limit-join
 

@@ -1,4 +1,4 @@
-# dep.product-to-sieve-covering-equivalent · definition · draft translation
+# dep.product-to-sieve-covering-equivalent · definition · reviewed translation
 
 def.product used by prop.sieve-covering-equivalent
 

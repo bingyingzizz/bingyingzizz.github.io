@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.homotopy-category-triangulated)　·　[Chinese page (authoritative)](./prop.homotopy-category-triangulated.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 26 · proposition · cluster Complexes and Distinguished Triangles (`hom.complex`) · Homological Algebra
 names: `triangulated structure on the homotopy category` (short) · `The homotopy category of complexes over an additive category is triangulated` (full)

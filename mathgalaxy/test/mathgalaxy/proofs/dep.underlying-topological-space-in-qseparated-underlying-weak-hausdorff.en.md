@@ -1,4 +1,4 @@
-# dep.underlying-topological-space-in-qseparated-underlying-weak-hausdorff · definition · draft translation
+# dep.underlying-topological-space-in-qseparated-underlying-weak-hausdorff · definition · reviewed translation
 
 def.underlying-topological-space used by lem.qseparated-underlying-weak-hausdorff
 

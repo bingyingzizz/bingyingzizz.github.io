@@ -1,4 +1,4 @@
-# dep.integral41-04 · definition · draft translation
+# dep.integral41-04 · definition · reviewed translation
 
 def.measure used by def.integral-nonneg
 

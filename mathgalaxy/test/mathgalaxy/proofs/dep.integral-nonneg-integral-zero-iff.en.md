@@ -1,4 +1,4 @@
-# dep.integral-nonneg-integral-zero-iff · definition · draft translation
+# dep.integral-nonneg-integral-zero-iff · definition · reviewed translation
 
 def.integral-nonneg used by prop.integral-zero-iff
 

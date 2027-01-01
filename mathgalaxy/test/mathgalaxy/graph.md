@@ -1,7 +1,7 @@
 # 数学星图 · 全量导出
 
-> 由 `tools/build.mjs` 自动生成于 2026-12-29T11:18:35.294Z
-> 15 星系 / 115 星团 / 3433 节点 / 14232 连线（强边 14178，弱边 54；其中**不分层**的「推论」85 条（layer:false））
+> 由 `tools/build.mjs` 自动生成于 2027-01-01T05:16:06.354Z
+> 15 星系 / 115 星团 / 3432 节点 / 14230 连线（强边 14176，弱边 54；其中**不分层**的「推论」85 条（layer:false））
 
 > ⛔ **这是全量 bulk 导出（约 8.0 MB），不要单次抓取** —— 抓取工具单次通常只返回
 > 约 1000 词元（中文约 3 KB；各工具上限不同，这里说的是常见量级），你会只看到开头一小段，
@@ -4971,7 +4971,7 @@ $$f_{*}([\alpha]) := [f \circ \alpha].$$
 
 因此 $\pi_{1}$ 是从「带基点拓扑空间」到「群」的**函子**。
 
-第 4 条要求同伦固定基点。若同伦让基点移动，两个诱导同态的目标群取在不同的基点处，相差一个换基点同构，见 `prop.pi1-free-homotopy`。
+第 4 条要求同伦固定基点。若同伦让基点移动，两个诱导同态的目标群分别取在同伦的起始和终止基点处（两者可以相同），后一同态等于前一同态再复合沿基点移动道路的换基点同构。若起止基点相同，这个同构就是由该闭道路类的逆元作共轭得到的内自同构（先拼接基点道路的反向道路，再拼接原闭道路，最后拼接基点道路），见 `prop.pi1-free-homotopy`。
 
 参考：A. Hatcher, Algebraic Topology, §1.1, pp. 34–35, 37
 
@@ -5264,7 +5264,7 @@ $[\alpha] \cdot [\beta] := [\alpha \ast \beta], \qquad e := [e_{x_{0}}], \qquad 
 
 设 $M$ 是 $n$ 维光滑流形，有限群 $\Gamma$ 光滑地作用在 $M$ 上，且作用**自由**（$g\ne e$ 时 $gx\ne x$）。则作用**真不连续**，即每个 $x$ 有开邻域 $U$ 使 $gU\cap U=\emptyset$ 对所有 $g\ne e$ 成立。此外，轨道空间 $M/\Gamma$ 有唯一的光滑结构使商映射 $\pi:M\to M/\Gamma$ 是局部微分同胚；特别地 $M/\Gamma$ 是 $n$ 维光滑流形。
 
-群有限时，自由性已推出真不连续性。对无限群，自由性不够。例如整数群以无理数角的旋转自由作用在圆周上，每条轨道都稠密，商空间不是 Hausdorff 空间。
+群有限时，自由性已推出真不连续性。对无限群，自由性不够。例如整数群以旋转角与周角之比为无理数的旋转自由作用在圆周上，每条轨道都稠密，商空间不是 Hausdorff 空间。
 
 参考：Lee, Introduction to Smooth Manifolds (2nd ed.), Ch. 21 · quotient manifolds；Hatcher, Algebraic Topology, Ch. 1 §1.3 · covering space actions
 
@@ -11449,7 +11449,7 @@ $$T = \overline{T} \circ \pi$$
 
 反过来，若 $T$ 能这样分解，则 $U \subseteq \ker T$。
 
-条件 $U\subseteq\ker T$ 允许 $T$ 在 $U$ 之外还有零点。记 $\iota:U\to V$ 为包含映射，这个条件等价于 $T\circ\iota=0$。因此 $\pi$ 是 $\iota$ 与零映射 $U\to V$ 的余等化子（见 `def.coequalizer`），也就是 $\iota$ 的余核（见 `def.cokernel`）。
+条件 $U\subseteq\ker T$ 允许 $T$ 在 $U$ 之外还有零点。记 $\iota:U\to V$ 为包含映射，这个条件等价于 $T\circ\iota=0$。因此 $\pi$ 是 $\iota$ 与零映射 $U\to V$ 的余等化子（见 `def.equalizer`），也就是 $\iota$ 的余核（见 `def.cokernel`）。
 
 参考：S. Axler, Linear Algebra Done Right, 4th ed., §3E Exercise 19, p. 104（分解存在的充要条件，唯一性由商映射的满射性推出）
 
@@ -20397,8 +20397,7 @@ $$F'(t)=\int_X\partial_t f(x,t)\,d\mu(x),$$
 
 其中偏导数在 $N$ 上统一补零。本命题中的参数导数指以下有限复数极限：对参数函数 $G:[a,b]\to\mathbb C$（取 $G=F$ 或 $G(t)=f(x,t)$），
 
-$$G'(t)=\lim_{\substack{h\to 0,\ h
-e0\\ t+h\in[a,b]}}\frac{G(t+h)-G(t)}{h}.$$
+$$G'(t)=\lim_{\substack{h\to 0,\ h\ne0\\ t+h\in[a,b]}}\frac{G(t+h)-G(t)}{h}.$$
 
 在内点这就是通常的导数；两个端点都只让 $t+h$ 从区间内趋近。
 
@@ -23288,25 +23287,32 @@ $$\{(x_1,x_2)\in X_1\times X_2:f_1(x_1)=f_2(x_2)\},\qquad (X_1\sqcup X_2)/{\sim}
 
 参考：Bernard Le Stum, An introduction to condensed mathematics (2025), Definition 1.3.7 and examples
 
-#### 等化子　`def.equalizer`
-*定义*　等化子
+#### 等化子 / 余等化子　`def.equalizer`
+*定义*　等化子 / 余等化子
 
-给定平行态射 $f,g:X\rightrightarrows Y$。它们的极限若存在，称为**等化子** $e:E\to X$。这意味着 $fe=ge$，且使 $fa=ga$ 的任意态射 $a:T\to X$ 都唯一地经 $e$ 分解。序列
+给定平行态射 $f,g:X\rightrightarrows Y$。
+
+## 等化子
+
+它们的极限若存在，称为**等化子** $e:E\to X$。这意味着 $fe=ge$；对任意满足 $fa=ga$ 的态射 $a:T\to X$，存在唯一态射 $h:T\to E$ 使 $eh=a$。序列
+
 $$E\xrightarrow e X\rightrightarrows Y$$
+
 称为**左正合**，可记 $E=\ker(f,g)$。
 
-这里的 $\ker(f,g)$ 针对一对平行态射，不要求范畴有零态射。单个态射的核取另一条箭头为零，见 `def.kernel`。消去性质见 `prop.equalizer-mono`。在集合范畴中，等化子是等值子集 $\{x\in X:f(x)=g(x)\}$ 的包含；拓扑空间中取子空间拓扑，阿贝尔群中取 $f-g$ 的核。对偶概念见 `def.coequalizer`。
+## 余等化子
 
-参考：Bernard Le Stum, An introduction to condensed mathematics (2025), Definition 1.3.8 and examples, p. 23
+它们的余极限若存在，称为**余等化子** $q:Y\to Q$。这意味着 $qf=qg$；对任意满足 $bf=bg$ 的态射 $b:Y\to T$，存在唯一态射 $h:Q\to T$ 使 $hq=b$。序列
 
-#### 余等化子　`def.coequalizer`
-*定义*　余等化子
-
-给定平行态射 $f,g:X\rightrightarrows Y$。它们的余极限若存在，称为**余等化子** $q:Y\to Q$。满足 $qf=qg$，且满足 $bf=bg$ 的任意态射 $b:Y\to T$ 都唯一地经 $q$ 分解。即存在唯一 $h:Q\to T$ 使 $hq=b$。序列
 $$X\rightrightarrows Y\xrightarrow q Q$$
+
 称为**右正合**，可记 $Q=\operatorname{coeq}(f,g)=\operatorname{coker}(f,g)$。
 
-这里的一对平行态射不要求范畴有零态射。单个态射的余核取另一条箭头为零，见 `def.cokernel`。消去性质见 `prop.equalizer-mono`。在集合范畴中，余等化子是按 $f(x)\sim g(x)$ 生成的等价关系取商得到的自然投影，见 `def.quotient-set` 与 `prop.set-effective-quotient`；拓扑空间中再取商拓扑，阿贝尔群中取 $f-g$ 的余核。对偶概念见 `def.equalizer`。
+这里的 $\ker(f,g)$ 和 $\operatorname{coker}(f,g)$ 针对平行态射对，并不要求范畴有零态射。单个态射的核与余核取另一条箭头为零，分别见 `def.kernel` 与 `def.cokernel`；等化子是单态射、余等化子是满态射的证明见 `prop.equalizer-mono`。
+
+- 在集合范畴中，等化子是等值子集 $\{x\in X:f(x)=g(x)\}$ 的包含，余等化子是按 $f(x)\sim g(x)$ 生成的等价关系取商得到的自然投影，见 `def.quotient-set` 与 `prop.set-effective-quotient`。
+- 在拓扑空间范畴中，等化子取子空间拓扑，余等化子取商拓扑。
+- 在阿贝尔群范畴中，分别取 $f-g$ 的核与余核。
 
 参考：Bernard Le Stum, An introduction to condensed mathematics (2025), Definition 1.3.8 and examples, p. 23
 
@@ -37061,7 +37067,7 @@ $S^{n} \subseteq \mathbb{R}^{n+1}$ 用两张球极投影卡（去北极、去南
 
 换用相容的卡不会改变光滑结构，见 `prop.maximal-atlas`。有公共点的两张卡即使未预先指定同一维数，其重叠部分也给出非空欧氏开集间的同胚，由 `prop.invariance-of-dimension` 知维数相同。空交没有这个结论。
 
-曲面上到像的正则参数化，其逆给出一张图卡，见 `def.regular-surface`。若只假设曲面为 $C^2$，通常只能保证换卡为 $C^2$，不能径称其光滑。
+正则参数化限制到每个参数点的足够小邻域后，是到其像的一支局部嵌入，其逆给出这一局部曲面支的坐标卡。若整个参数化是到曲面相对开子集的同胚，则可整体取逆；仅有正则性并不保证全局单射，见 `def.regular-surface`。若只假设曲面为 $C^2$，通常只能保证换卡为 $C^2$，不能径称其光滑。
 
 参考：L. W. Tu, An Introduction to Manifolds, 2nd ed. (Universitext), §5.3
 
@@ -46645,7 +46651,7 @@ $$x\in C\iff\forall A\in\mathcal A,\ x\in A.$$
 
 分解经过自然投影，商集中的一个点对应整类代表元。
 
-#### 定义引用：「余等化子」→ 商集与等价类　`dep.coequalizer-quotient-set`
+#### 定义引用：「等化子 / 余等化子」→ 商集与等价类　`dep.coequalizer-quotient-set`
 
 自然投影是集合范畴中等价关系两投影的余等化子，泛性质由独立命题验证。
 
@@ -49284,12 +49290,12 @@ $$u(\det_A M)=\sum_{\sigma\in S_n}\operatorname{sgn}(\sigma)\prod_i u(m_{i,\sigm
 
 集合值函子把底范畴的箭头变成映射，用它检验两个指定元素能否由该箭头连接。
 
-#### 等化子 + 单态射与满态射 ⟹ 等化子是单态射，余等化子是满态射　`imp.equalizer-mono`
+#### 等化子 / 余等化子 + 单态射与满态射 ⟹ 等化子是单态射，余等化子是满态射　`imp.equalizer-mono`
 *等化子是单态射，余等化子是满态射*
 
 设 $u,v:T\to E$ 满足 $eu=ev=a$。由 $fe=ge$ 得 $fa=ga$。于是 $u,v$ 都是 $a$ 经 $e$ 的分解，唯一性给出 $u=v$。同样，若 $u,v:Q\to T$ 满足 $uq=vq=b$，则 $bf=bg$，余等化子的唯一性给出 $u=v$。
 
-#### 定义引用：「等化子」→ 等化子是单态射，余等化子是满态射　`dep.equalizer-to-equalizer-mono`
+#### 定义引用：「等化子 / 余等化子」→ 等化子是单态射，余等化子是满态射　`dep.equalizer-to-equalizer-mono`
 
 经等化子分解的唯一性给出左消去，余等化子的唯一性给出右消去。
 
@@ -49465,7 +49471,7 @@ $$u(\det_A M)=\sum_{\sigma\in S_n}\operatorname{sgn}(\sigma)\prod_i u(m_{i,\sigm
 
 单纯对象是从单纯范畴（`def.simplex-category`）的反范畴 $\Delta^{\mathrm{op}}$ 到目标范畴的函子。因此 $\Delta$ 中的保序映射在单纯对象上诱导反向的态射。
 
-#### 定义引用：「等化子」→ 正则单态射　`dep.regmono-equalizer`
+#### 定义引用：「等化子 / 余等化子」→ 正则单态射　`dep.regmono-equalizer`
 
 正则单态射要求给定的箭头本身满足某对平行态射的等化子泛性质。
 
@@ -49843,7 +49849,7 @@ $F_1\cong F_2$ 指两个函子之间有自然同构。
 $$\operatorname{Hom}_{\mathbf{FinSet}}(F(\mathbb N),2)\cong\operatorname{Hom}_{\mathbf{Set}}(\mathbb N,2).$$
 左侧只有 $2^{|F(\mathbb N)|}$ 个元素，右侧却至少含有每个单点集 $\{n\}$ 的特征函数，且这些函数两两不同，矛盾。
 
-#### 定义引用：「等化子」→ 交换化不保等化子　`dep.abelianization-equalizer.equalizer`
+#### 定义引用：「等化子 / 余等化子」→ 交换化不保等化子　`dep.abelianization-equalizer.equalizer`
 
 两条平行同态在等化子上相等。
 
@@ -49851,7 +49857,7 @@ $$\operatorname{Hom}_{\mathbf{FinSet}}(F(\mathbb N),2)\cong\operatorname{Hom}_{\
 
 交换化是群到阿贝尔群的反射。
 
-#### 交换化 + 置换符号的乘法性与换位奇偶性 + 等化子 ⟹ 交换化不保等化子　`imp.abelianization-equalizer`
+#### 交换化 + 置换符号的乘法性与换位奇偶性 + 等化子 / 余等化子 ⟹ 交换化不保等化子　`imp.abelianization-equalizer`
 *先取偶置换群，再比较交换化后的两个同态*
 
 由 `prop.permutation-sign`，$\varepsilon$ 是满同态，核为 $A_3=\{e,(123),(132)\}$。同态 $h:H\to S_3$ 满足 $\varepsilon h=0$ 恰好当它的像包含在 $A_3$ 中，这时且仅这时 $h$ 唯一地经包含映射分解。于是得到所说的等化子。$A_3$ 由三循环生成，是三阶循环群，交换化后仍是它自身。
@@ -50155,7 +50161,7 @@ $$x\longmapsto\{A\subseteq I:x\in\overline A\}$$
 
 关系映射须满射到整个核对。
 
-#### 定义引用：「等化子」→ 自由表示的余等化子　`dep.equalizer-for-free-presentation-coequalizer`
+#### 定义引用：「等化子 / 余等化子」→ 自由表示的余等化子　`dep.equalizer-for-free-presentation-coequalizer`
 
 余等化子的泛性质要求等化两箭头的映射唯一地经商分解。
 
@@ -50175,7 +50181,7 @@ $$x\longmapsto\{A\subseteq I:x\in\overline A\}$$
 
 由 `prop.compact-hausdorff-closed-map`，像 $\widehat u(F)$ 在 $S$ 中闭，所以包含 $\overline{u(I)}$。反向，$\widehat u^{-1}(\overline{u(I)})$ 是含稠密子集 $I$ 的闭集，只能是整个 $F$。故两者相等，$\widehat u$ 是满射当且仅当 $u(I)$ 稠密。
 
-#### 自由表示 + 等化子 + 紧 Hausdorff 上商映射的四种说法 + 商拓扑的开集与映射判据 ⟹ 自由表示的余等化子　`imp.free-presentation-coequalizer`
+#### 自由表示 + 等化子 / 余等化子 + 紧 Hausdorff 上商映射的四种说法 + 商拓扑的开集与映射判据 ⟹ 自由表示的余等化子　`imp.free-presentation-coequalizer`
 *经由纤维上的常值性下降映射*
 
 设 $g:F\to T$ 是到紧 Hausdorff 空间的连续映射，且 $gd_0=gd_1$。若 $p(x)=p(y)$，则由关系映射满，存在 $z\in F'$ 使 $d_0(z)=x,d_1(z)=y$，故 $g(x)=g(y)$。由 $p$ 满，唯一存在函数 $h:S\to T$ 满足 $hp=g$。又由 `prop.chaus-quotient-equiv`，紧 Hausdorff 空间之间的连续满射 $p$ 是商映射，故由 `prop.quotient-continuity`，$h$ 连续。结合 $pd_0=pd_1$，这正是余等化子的泛性质。
@@ -50232,7 +50238,7 @@ Stonean 空间是极不连通的紧 Hausdorff 空间，由刚证的结论它完�
 
 **限制保持 Hausdorff 性。** 给定不同分量，选代表点 $x,y$。由 `prop.component-clopen`，$y$ 不在含 $x$ 的所有闭开集的交中，故有闭开集 $U$ 含 $x$ 而不含 $y$。每个分量连通，完全落在 $U$ 或其补集中，所以 $U$ 与 $S\setminus U$ 都饱和。由 `prop.quotient-continuity`，它们的像是商空间中互补的开集，分别含这两个分量。这证明商空间 Hausdorff，因而是 Stone 空间。
 
-**泛性质随之限制。** 设 $T$ 是 Stone 空间。$T$ 完全不连通，由 `prop.td-reflective`，每个连续映射 $S\to T$ 都唯一经 $q$ 分解为连续映射 $\pi_0(S)\to T$。上两步已证 $\pi_0(S)$ 是 Stone 空间，而 $\mathbf{CHaus}$ 与 Stone 空间范畴都保留全部连续映射，所以这一分解就在 Stone 空间范畴中进行。因此 $\pi_0$ 限制后给出含入函子的左伴随。
+**泛性质随之限制。** 设 $T$ 是 Stone 空间。$T$ 完全不连通，由 `prop.td-reflective`，每个连续映射 $S\to T$ 都唯一经 $q$ 分解为连续映射 $\pi_0(S)\to T$。上两步已证 $\pi_0(S)$ 是 Stone 空间，而 Stone 空间范畴是 $\mathbf{CHaus}$ 的满子范畴，所以分解中的态射 $\pi_0(S)\to T$ 是 Stone 空间范畴的态射；原映射 $S\to T$ 及商映射 $q$ 是 $\mathbf{CHaus}$ 中的态射。因此 $\pi_0$ 限制后给出含入函子的左伴随。
 
 #### 定义引用：「反射子范畴」→ 完全不连通空间是反射子范畴　`dep.reflective-subcategory-td-reflective`
 
@@ -50574,7 +50580,7 @@ $$E=A\times_S T=\{(a,t):g(a)=f(t)\}$$
 
 构造取余极限。
 
-#### 定义引用：「等化子」→ 层的下降条件　`dep.s59-equalizer-sheaf-descent`
+#### 定义引用：「等化子 / 余等化子」→ 层的下降条件　`dep.s59-equalizer-sheaf-descent`
 
 层条件由取相容截面族的等化子表达。
 
@@ -50698,7 +50704,7 @@ Hom 的目标必须是层。
 
 取核对的两个投影作为平行对。
 
-#### 定义引用：「余等化子」→ 集合的有效商与正则满射　`dep.set-effective-quotient.coequalizer`
+#### 定义引用：「等化子 / 余等化子」→ 集合的有效商与正则满射　`dep.set-effective-quotient.coequalizer`
 
 自然投影满足平行两投影的余等化子泛性质。
 
@@ -50706,7 +50712,7 @@ Hom 的目标必须是层。
 
 比较等价关系与取商后得到的核对。
 
-#### 商集的泛性质 + 商集与等价类 + 态射的核对 + 余等化子 + 有效等价关系 + 正则满态射 ⟹ 集合的有效商与正则满射　`imp.set-effective-quotient`
+#### 商集的泛性质 + 商集与等价类 + 态射的核对 + 等化子 / 余等化子 + 有效等价关系 + 正则满态射 ⟹ 集合的有效商与正则满射　`imp.set-effective-quotient`
 *用等价类刻画余等化子与核对*
 
 给定 $R$，记两投影为 $p_1,p_2:R\to X$。对函数 $g:X\to Z$，有 $gp_1=gp_2$ 当且仅当 $x\,R\,x'$ 总能推出 $g(x)=g(x')$。由 `prop.quotient-factorization`，这恰好是 $g$ 唯一地经 $q$ 分解的条件，所以 $q$ 是余等化子。
@@ -50726,7 +50732,7 @@ Hom 的目标必须是层。
 
 取 $u=1_X$ 可知每个 $F$ 是层。反过来，任何使这些预层成为层的拓扑，其覆盖筛的所有拉回均满足上述双射，故该拓扑的覆盖筛都在上述拓扑中。
 
-#### 层 + 预拓扑 + 筛 + Grothendieck 拓扑 + 纤维积 / 纤维余积 + 等化子 + 自然变换 ⟹ 层的下降条件　`imp.sheaf-descent`
+#### 层 + 预拓扑 + 筛 + Grothendieck 拓扑 + 纤维积 / 纤维余积 + 等化子 / 余等化子 + 自然变换 ⟹ 层的下降条件　`imp.sheaf-descent`
 *生成筛上的相容族就是等化子*
 
 **约定。** 预拓扑生成的拓扑：$X$ 上的筛 $R$ 是覆盖筛，当且仅当它包含某个覆盖族 $U=(f_i:X_i\to X)$ 生成的筛 $S_U$。这确是拓扑：恒等是覆盖族；拉回稳定由 $f^*R\supseteq f^*S_U\supseteq S_{f^*U}$ 给出；若筛 $S$ 包含覆盖族 $(f_i)$ 且沿 $S$ 中各箭头拉回 $R$ 都覆盖，则在每个 $f_i^*R$ 中取覆盖族 $(g_{ij})_j$。复合族 $(f_i g_{ij})_{i,j}$ 覆盖且包含于 $R$，故传递性成立。「层」指对这个拓扑的层。
@@ -50817,7 +50823,7 @@ $$\varinjlim_{I} \varprojlim_{K} D = a\bigl(\varinjlim^{\mathrm{P}}_{I} \varproj
 
 $\blacksquare$
 
-#### 层范畴的极限与余极限 + 层化 + Čech 函子的性质 + 米田引理 + 集合的有效商与正则满射 + 正则满态射 + 单态射与满态射 + 等化子 + 纤维积 / 纤维余积 + 像 / 余像 + 态射的核对 + 余等化子 ⟹ 层范畴的满态射是正则满态射　`imp.sheaf-epi-regular`
+#### 层范畴的极限与余极限 + 层化 + Čech 函子的性质 + 米田引理 + 集合的有效商与正则满射 + 正则满态射 + 单态射与满态射 + 等化子 / 余等化子 + 纤维积 / 纤维余积 + 像 / 余像 + 态射的核对 ⟹ 层范畴的满态射是正则满态射　`imp.sheaf-epi-regular`
 *平衡性与预层像的核对商*
 
 记 $a$ 为层化，$\iota$ 为层到预层的含入。由 `thm.sheafification`，$a$ 是 $\iota$ 的左伴随、保有限极限，且 $a\iota\cong\mathrm{id}$。 保有限极限也由层化是两次左正合 Čech 构造得到（见 `prop.cech-properties` 第 1 条）。
@@ -50830,7 +50836,7 @@ $\blacksquare$
 
 **满态射正则。** 设 $u : F \to G$ 是层的满态射，$F \to J \to G$ 是预层中的像分解。由 `prop.set-effective-quotient` 逐点计算，预层中 $F \to J$ 是其核对 $F \times_{J} F = F \times_{G} F$ 的余等化子。作用 $a$：$F \to aJ$ 是 $F \times_{G} F \rightrightarrows F$ 在层范畴的余等化子，$aJ \to G$ 单。因 $u$ 满，$aJ \to G$ 也满，由上一段它是同构。故 $u$ 是正则满态射。$\blacksquare$
 
-#### 层范畴的满态射是正则满态射 + 层范畴的余极限万有 + 万有正则满态射 + 正则满态射 + 余等化子 ⟹ 层范畴的满态射是万有正则满态射　`imp.sheaf-epi-universal-regular`
+#### 层范畴的满态射是正则满态射 + 层范畴的余极限万有 + 万有正则满态射 + 正则满态射 + 等化子 / 余等化子 ⟹ 层范畴的满态射是万有正则满态射　`imp.sheaf-epi-universal-regular`
 *万有余极限保持正则满态射*
 
 由 `prop.sheaf-epi-regular`，每个满态射是核对的余等化子。由 `prop.sheaf-colimits-universal`，余等化子沿任意态射拉回仍是余等化子，故仍为正则满态射。这正是 `def.universal-regular-epi` 的条件。$\blacksquare$
@@ -50844,7 +50850,7 @@ $\blacksquare$
 
 **4. 余积不交。** 预层余积中各含入单，且不同指标的纤维积是空预层。作用 $a$，它保单态射、纤维积与始对象。 它保有限极限，因而保持单态射（可用自身拉回的对角态射是否为同构来检验）。这正是 `def.disjoint-coproduct` 的两个条件。$\blacksquare$
 
-#### 层范畴的极限与余极限 + 层化 + Čech 函子的性质 + 米田引理 + 集合的有效商与正则满射 + 有效等价关系 + 纤维积 / 纤维余积 + 态射的核对 + 余等化子 ⟹ 层范畴的等价关系有效　`imp.sheaf-equivalence-effective`
+#### 层范畴的极限与余极限 + 层化 + Čech 函子的性质 + 米田引理 + 集合的有效商与正则满射 + 有效等价关系 + 纤维积 / 纤维余积 + 态射的核对 + 等化子 / 余等化子 ⟹ 层范畴的等价关系有效　`imp.sheaf-equivalence-effective`
 *逐点有效商与左正合层化*
 
 记 $a$ 为层化，$\iota$ 为层到预层的含入。由 `thm.sheafification`，$a$ 是 $\iota$ 的左伴随、保有限极限，且 $a\iota\cong\mathrm{id}$。 保有限极限也由层化是两次左正合 Čech 构造得到（见 `prop.cech-properties` 第 1 条）。
@@ -50855,7 +50861,7 @@ $\blacksquare$
 
 **等价关系有效。** 层的等价关系 $R \rightrightarrows F$ 逐点是集合的等价关系。记 $Q_{0}$ 为预层商，则 $F \times_{Q_{0}} F = R$。作用 $a$ 得 $F \times_{aQ_{0}} F = R$，而 $aQ_{0}$ 是 $R \rightrightarrows F$ 在层范畴的余等化子，故 $R$ 有效。$\blacksquare$
 
-#### 层范畴的等价关系有效 + 层范畴的满态射是万有正则满态射 + 万有有效等价关系 + 正则满态射 + 余等化子 ⟹ 层范畴的等价关系万有且有效　`imp.sheaf-equivalence-universal-effective`
+#### 层范畴的等价关系有效 + 层范畴的满态射是万有正则满态射 + 万有有效等价关系 + 正则满态射 + 等化子 / 余等化子 ⟹ 层范畴的等价关系万有且有效　`imp.sheaf-equivalence-universal-effective`
 *有效商的基变换稳定性*
 
 由 `prop.sheaf-equivalence-effective`，内部等价关系有效；其商映射为余等化子，因而是正则满态射，特别是满态射。由 `prop.sheaf-epi-universal-regular`，该商映射万有正则满，故原等价关系是 `def.universal-effective-equivalence`。$\blacksquare$
@@ -51136,14 +51142,14 @@ $$\coprod_{i,j}U_i\times_XU_j\rightrightarrows\coprod_iU_i\longrightarrow X.$$
 
 预层取值于集合范畴 $\mathbf{Set}$，小余极限经该预层变成的极限在这个范畴中计算。
 
-#### 正则满态射 + 纤维积 / 纤维余积 + 等化子 ⟹ 正则满态射的核对刻画　`imp.regular-epi-kernel-pair`
+#### 正则满态射 + 纤维积 / 纤维余积 + 等化子 / 余等化子 ⟹ 正则满态射的核对刻画　`imp.regular-epi-kernel-pair`
 *把给定的平行对经核对分解*
 
 按 `def.regular-epi`，取 $a,b:W\rightrightarrows X$ 使 $e$ 为其余等化子。记核对的两个投影为 $p_1,p_2$，由构造 $ep_1=ep_2$。因 $ea=eb$，由纤维积的泛性质存在 $c:W\to X\times_ZX$，使 $p_1c=a$、$p_2c=b$。
 
 设 $g:X\to T$ 满足 $gp_1=gp_2$。则 $ga=gp_1c=gp_2c=gb$，故存在唯一的 $h:Z\to T$ 使 $he=g$。这就是所求的泛性质。∎
 
-#### 纤维积 / 纤维余积 + 等化子 + 单态射与满态射 ⟹ 核对商的单态射引理　`imp.kernel-pair-quotient-mono`
+#### 纤维积 / 纤维余积 + 等化子 / 余等化子 + 单态射与满态射 ⟹ 核对商的单态射引理　`imp.kernel-pair-quotient-mono`
 *依次沿两支箭头拉回商映射*
 
 设 $a,b:Z\to Q$ 满足 $ma=mb$。沿 $a$ 拉回 $q$，得到满态射 $e_1:Z_1\to Z$ 和 $a_1:Z_1\to X$，使 $qa_1=ae_1$。再沿 $be_1:Z_1\to Q$ 拉回 $q$，得到满态射 $e_2:V\to Z_1$ 和 $b_0:V\to X$，使 $qb_0=be_1e_2$。令 $e=e_1e_2$、$a_0=a_1e_2$，则 $e$ 是满态射，并且
@@ -51242,7 +51248,7 @@ $$\operatorname{Hom}(a'g^*(iG),F)\cong\operatorname{Hom}(g^*(iG),i'F)\cong\opera
 
 核对是态射与自身的纤维积，连同两个投影。
 
-#### 定义引用：「等化子」→ 正则满态射的核对刻画　`dep.regular-epi-kernel-pair.equalizer`
+#### 定义引用：「等化子 / 余等化子」→ 正则满态射的核对刻画　`dep.regular-epi-kernel-pair.equalizer`
 
 结论说该态射是核对两个投影的余等化子。
 
@@ -51250,7 +51256,7 @@ $$\operatorname{Hom}(a'g^*(iG),F)\cong\operatorname{Hom}(g^*(iG),i'F)\cong\opera
 
 核对与商映射的拉回都由纤维积给出。
 
-#### 定义引用：「等化子」→ 核对商的单态射引理　`dep.kernel-pair-quotient-mono.equalizer`
+#### 定义引用：「等化子 / 余等化子」→ 核对商的单态射引理　`dep.kernel-pair-quotient-mono.equalizer`
 
 商映射取作核对两个投影的余等化子。
 
@@ -52155,7 +52161,7 @@ $$H^n(u),\ H^n(v),\ H^{n+1}(u),\ H^{n+1}(v).$$
 
 序列态射与每个相邻箭头交换，正是链映射条件，故含入全忠实。由复合的双线性，链映射逐项相加、取负后仍为链映射，复合仍双线性。逐项取零得到零对象。分块对角微分的平方逐块为零，投影与含入逐项均与微分交换；双积恒等式也逐项成立，故得到双积。
 
-#### 复形范畴 + 极限/余极限 + 核与余核 + 等化子 ⟹ 复形的逐项极限与余极限　`imp.complex-limits`
+#### 复形范畴 + 极限/余极限 + 核与余核 + 等化子 / 余等化子 ⟹ 复形的逐项极限与余极限　`imp.complex-limits`
 *用各度的极限投影检验链映射条件*
 
 对图 $D$ 记第 $n$ 度的极限投影为 $p_i^n:L^n\to D_i^n$。因图中箭头是链映射，$d_i^np_i^n$ 构成锥，唯一诱导 $d^n:L^n\to L^{n+1}$。将 $d^{n+1}d^n$ 与所有 $p_i^{n+2}$ 复合均得零，故它为零。投影由构造是链映射。任意锥 $X\to D_i$ 逐项给出唯一的 $u^n:X^n\to L^n$，而 $d^nu^n$ 与 $u^{n+1}d_X^n$ 复合每个投影都相同，故相等。这给出复形中的极限。反向使用余极限的结构箭头作预合成检验即得对偶结论。核为给定映射与零映射的等化子，余核为余等化子，故均为上述特例。
@@ -52930,11 +52936,11 @@ $P$ 是拓扑斯内的阿贝尔群对象。
 
 在第一变量取自由对象。
 
-#### 定义引用：「等化子」→ 内 Hom 的等化子构造与自由源公式　`dep.internal-hom-representation-equalizer`
+#### 定义引用：「等化子 / 余等化子」→ 内 Hom 的等化子构造与自由源公式　`dep.internal-hom-representation-equalizer`
 
 在指数对象中施加加法等式。
 
-#### Grothendieck 拓扑斯是笛卡尔闭范畴 + 等化子 + 内 Hom + 自由阿贝尔层的构造与投射性 + Giraud 定理 + 米田引理 ⟹ 内 Hom 的等化子构造与自由源公式　`imp.internal-hom-representation`
+#### Grothendieck 拓扑斯是笛卡尔闭范畴 + 等化子 / 余等化子 + 内 Hom + 自由阿贝尔层的构造与投射性 + Giraud 定理 + 米田引理 ⟹ 内 Hom 的等化子构造与自由源公式　`imp.internal-hom-representation`
 *把加法等式写成两箭头相等*
 
 由 `prop.topos-cartesian-closed`，两指数对象存在。把求值映射分别与 $M$ 的加法以及 $N$ 的加法复合，再作指数转置，得到题中两箭头。由 `def.equalizer`，从 $X$ 到等化子的箭头就是在第二变量上可加的映射 $X\times M\to N$。这里的变量表示从同一个测试对象出发的箭头，无须假设整体截面能区分态射。
@@ -52982,7 +52988,7 @@ $$(\mathbb Z\cdot X)\otimes M\cong M\otimes(\mathbb Z\cdot X)\cong j_{X!}j_X^{-1
 
 张量单位是终对象生成的自由阿贝尔群对象。
 
-#### 定义引用：「等化子」→ 内 Hom　`dep.equalizer-sheafhom`
+#### 定义引用：「等化子 / 余等化子」→ 内 Hom　`dep.equalizer-sheafhom`
 
 保持加法的条件由等化子给出。
 
@@ -53222,7 +53228,7 @@ Z^Y 是指数对象。
 
 对角线判据的逆向需紧生成。
 
-#### 定义引用：「等化子」→ 弱 Hausdorff 的对角线与等值集　`dep.cg28-equalizer-to-weak-hausdorff-k-closed`
+#### 定义引用：「等化子 / 余等化子」→ 弱 Hausdorff 的对角线与等值集　`dep.cg28-equalizer-to-weak-hausdorff-k-closed`
 
 第二项的等值集是两连续映射的等化子底集。
 
@@ -53321,13 +53327,13 @@ k-积使用普通积拓扑。
 对 $L=\varprojlim_{\mathbf{Top}}iD$，给任意紧生成 $T$，由伴随，连续映射 $T\to kL$ 等价于 $iT\to L$，后者等价于到各 $iD(j)$ 的相容族，亦即到 $D(j)$ 的相容族。故 $kL$ 是所求极限。特别地，二元积与沿同一靶的纤维积在 $\mathbf{Top}$ 中分别取积拓扑与拉回子空间拓扑，再作 $k$-化。
 对 $M=\varinjlim_{\mathbf{Top}}iD$，每个 $iD(j)$ 紧生成。设 $U\subseteq M$ 为 $k$-开，则沿各结构映射的原像仍 $k$-开，故在 $D(j)$ 中开。由拓扑余极限的终拓扑，$U$ 开，所以 $M$ 紧生成。于是满含入直接给出 $M$ 在 $k\mathbf{Top}$ 中的余极限泛性质。
 
-#### 紧生成空间的极限与余极限 + 紧生成空间的等价刻画 + 紧生成空间的指数伴随 + 伴随保极限与余极限 + 商拓扑 + 等化子 ⟹ 紧生成范畴的积保商　`imp.cg-product-quotient`
+#### 紧生成空间的极限与余极限 + 紧生成空间的等价刻画 + 紧生成空间的指数伴随 + 伴随保极限与余极限 + 商拓扑 + 等化子 / 余等化子 ⟹ 紧生成范畴的积保商　`imp.cg-product-quotient`
 *商是余等化子，乘固定对象保余极限*
 
 由 `prop.cg-equivalent-conditions` 的商刻画（或 `prop.cg-limits-colimits` 的余极限结论），$Q$ 紧生成。取核对 $R=k(X\times_Q X)$，以两个投影 $p_1,p_2:R\rightrightarrows X$ 为图。任何连续映射 $f:X\to T$ 若满足 $fp_1=fp_2$，恰在每条商纤维上常值；由商拓扑，存在唯一连续 $Q\to T$ 使其与 $q$ 复合为 $f$。故 $q$ 是紧生成范畴中的余等化子。
 由 `cor.cg-exponential-adjoint`，$-\boxtimes Z$ 是左伴随，故保余等化子（`thm.right-adjoint-preserves-limits`）。由 `prop.cg-limits-colimits`，所得到的余等化子在 $\mathbf{Top}$ 中就是按对应等价关系取商、再取商拓扑。故 $q\boxtimes\operatorname{id}_Z$ 为普通商映射。
 
-#### 第一可数空间 + 序列空间 + 第一可数空间的闭包判据 + 紧生成空间的例子 + 商拓扑 + 紧生成空间的极限与余极限 + 纤维积 / 纤维余积 + 等化子 ⟹ 紧生成空间中拉回不保商的反例　`imp.cg-colimits-not-universal`
+#### 第一可数空间 + 序列空间 + 第一可数空间的闭包判据 + 紧生成空间的例子 + 商拓扑 + 紧生成空间的极限与余极限 + 纤维积 / 纤维余积 + 等化子 / 余等化子 ⟹ 紧生成空间中拉回不保商的反例　`imp.cg-colimits-not-universal`
 *有限上集拓扑中直接计算商和拉回*
 
 有限拓扑空间每点只有有限多个开邻域，故本身第一可数；由 `prop.first-countable-closure` 和 `def.sequential-space` 都是序列空间，再由 `ex.cg-examples` 可知它们紧生成。因此这里对任一有限空间作 $k$-化不改变拓扑。
@@ -53839,7 +53845,7 @@ CGWH 是满子范畴。
 
 每个陪集有代表元，故自然投影为满射。
 
-#### 定义引用：「余等化子」→ 商群的泛性质　`dep.g10-prop-quotient-group-universal-equalizer`
+#### 定义引用：「等化子 / 余等化子」→ 商群的泛性质　`dep.g10-prop-quotient-group-universal-equalizer`
 
 群同态在子群上恒取单位元，正是它与含入和零态射的复合相等。
 
@@ -54329,7 +54335,7 @@ $$\sum_{i=1}^{s-1}c_i\bigl(\chi_i(x)-\chi_s(x)\bigr)\chi_i(y)=0.$$
 
 假设被商去的子群正规。
 
-#### 商群乘法与自然投影 + 群同态 + 群同态的核 + 商群 + 群同态保单位元、逆元和整数幂 + 余等化子 + 左右陪集的划分与对应 ⟹ 商群的泛性质　`imp.quotient-group-universal`
+#### 商群乘法与自然投影 + 群同态 + 群同态的核 + 商群 + 群同态保单位元、逆元和整数幂 + 等化子 / 余等化子 + 左右陪集的划分与对应 ⟹ 商群的泛性质　`imp.quotient-group-universal`
 *在每个陪集上取共同的像*
 
 若分解存在，则 $n\in N$ 时 $f(n)=\bar f(N)=e_H$，因为群同态保单位元。反之，由陪集相等判据，若 $N\subseteq\ker f$，则 $f(gn)=f(g)f(n)=f(g)$，故 $\bar f(gN)=f(g)$ 良定义。由 $\bar f(ghN)=f(g)f(h)$ 知它保持乘法，因而是同态。商群的单位元 $N$ 被送到 $e_H$。此式定义的映射给出所求分解，且因 $\pi$ 满射而唯一。含入与恒取单位元的同态都是群同态。$\pi$ 与二者复合都取值于商群单位元。$f$ 与二者的复合相等恰好说 $N\subseteq\ker f$，所证的唯一分解正是余等化子的泛性质。
@@ -55529,7 +55535,7 @@ $$(f_a f_s^{-1})(f_b f_t^{-1})=f_{ab}f_{st}^{-1}.$$
 
 投射性只对满态射给出提升，不能推出保余积。
 
-#### 积 / 余积 + 等化子 + 极限/余极限 ⟹ 极限的构造　`imp.limit-construction`
+#### 积 / 余积 + 等化子 / 余等化子 + 极限/余极限 ⟹ 极限的构造　`imp.limit-construction`
 *把锥的相容条件写成等化子*
 
 由积的泛性质，一族 $g_i:Y\to D(i)$ 唯一对应于 $g:Y\to P$。两张到 $Q$ 的映射相等当且仅当所有分量相等，故
@@ -55985,7 +55991,7 @@ Pro-对象按余滤过指标范畴取形式极限；没有余滤过范畴就无�
 
 任意小余积由所有有限子族的余积沿包含关系取滤过余极限构成。
 
-#### 定义引用：「等化子」→ 滤过 + 有限余极限 ⟹ 所有小余极限　`dep.equalizer-to-filtered-finite-colimits`
+#### 定义引用：「等化子 / 余等化子」→ 滤过 + 有限余极限 ⟹ 所有小余极限　`dep.equalizer-to-filtered-finite-colimits`
 
 按图的箭头与对象分别取余积，再用余等化子强制每条箭头对应的相容条件。
 
@@ -56006,7 +56012,7 @@ Pro-对象按余滤过指标范畴取形式极限；没有余滤过范畴就无�
 
 有限积包括空积。
 
-#### 定义引用：「等化子」→ 保有限积与等化子推出左正合　`dep.ppk-equalizer`
+#### 定义引用：「等化子 / 余等化子」→ 保有限积与等化子推出左正合　`dep.ppk-equalizer`
 
 假设要求保持每一对平行态射的等化子。
 
@@ -56105,7 +56111,7 @@ $$\operatorname{Hom}_{\mathbf{Grp}}(G,A)\cong\operatorname{Hom}_{\mathbf{Ab}}(G^
 
 **TR2。** 对三角 $S=(u,v,w)$，令 $R(S)=(v,w,-u[1])$，$R^{-1}(S)=(-w[-1],u,v)$。两者互逆，保持三角同构，并与 $Q$ 相容。由 $\mathbf K(\mathcal A)$ 中的 TR2，两者都保持那里的导出三角。因此 $S$ 同构于其中某个导出三角的像，当且仅当 $R(S)$ 如此。
 
-**TR3。** 经三角同构，可设两个三角是 $f:K\to L$ 与 $f':K'\to L'$ 的锥三角的像，并给定 $u:QK\to QK'$、$v:QL\to QL'$ 使 $vQ(f)=Q(f')u$。写 $u=Q(u_1)Q(s)^{-1}$，$v=Q(v_1)Q(t)^{-1}$，其中 $s:X\to K$ 与 $t:Y\to L$ 是拟同构。由 `prop.k-calculus-fractions` 对 $fs$ 与 $t$ 用 Ore 条件，取拟同构 $r:X_1\to X$ 与 $e:X_1\to Y$ 使 $fsr=te$。此时
+**TR3。** 经三角同构，可设两个三角是 $f:K\to L$ 与 $f':K'\to L'$ 的锥三角的像，并给定 $u:QK\to QK'$、$v:QL\to QL'$ 使 $vQ(f)=Q(f')u$。写 $u=Q(u_1)Q(s)^{-1}$，$v=Q(v_1)Q(t)^{-1}$，其中 $s:X\to K$ 与 $t:Y\to L$ 是拟同构。由 `prop.k-calculus-fractions` 对 $fs$ 与 $t$ 用 Ore 条件，取拟同构 $r:X_1\to X$ 与态射 $e:X_1\to Y$ 使 $fsr=te$。此时
 $$Q(v_1e)=vQ(t)Q(e)=vQ(f)Q(sr)=Q(f')uQ(sr)=Q(f'u_1r).$$
 由 `prop.calculus-of-fractions` 中分式相等的条件，再沿某个拟同构 $X_2\to X_1$ 预合成后，$v_1e=f'u_1r$ 在 $\mathbf K(\mathcal A)$ 中成立。用 $X_2$ 代替 $X_1$，并沿用记号 $e,r$。在 $\mathbf K(\mathcal A)$ 中对两个交换方块
 $$fsr=te,\qquad f'u_1r=v_1e$$
@@ -57909,13 +57915,15 @@ Stone 的完全不连通条件。
 #### 连通交换 Lie 群的坐标 + 特征标分离点 + 内射等价于可除 + 紧性的基本操作 + 拓扑群的平移是同胚 + 圆群的指数商表示 ⟹ 紧交换群的连续特征标分离点　`imp.compact-abelian-character-separation`
 *在离散商或紧 Lie 商中分离元素*
 
-用 Gleason–Yamabe 定理（Zamora，定理 2.18）取开子群 $H\subseteq K$，使 $H$ 的每个单位元邻域内都含紧正规子群 $N$，且 $H/N$ 是连通 Lie 群。开子群的补是开陪集的并，所以 $H$ 也闭，因而紧。
+用 Gleason–Yamabe 定理（Zamora，定理 2.18）取开子群 $H\subseteq K$，使 $H$ 的每个单位元邻域内都含紧正规子群 $N$，且 $H/N$ 是 Lie 群（未必连通）。开子群的补是开陪集的并，所以 $H$ 也闭，因而紧。
 
 若 $x\notin H$，则 $x+H$ 是离散群 $K/H$ 的非零元素。由 `prop.character-cogenerator`，有到 $\mathbb Q/\mathbb Z$ 的同态在该元素上非零。将其与 $t+\mathbb Z\mapsto e^{2\pi it}$ 复合，再沿商映射拉回，即得连续特征标。
 
-若 $0\ne x\in H$，取不含 $x$ 的单位元开邻域，在其中取上述 $N$。商 $H/N$ 是紧的连通交换 Lie 群，由 `lem.connected-abelian-lie-coordinates` 它是有限维环面。因为 $x+N$ 非零，至少有一个圆群坐标不等于 $1$。拉回这一坐标得到 $H$ 上的连续特征标。
+若 $0\ne x\in H$，取不含 $x$ 的单位元开邻域，在其中取上述 $N$。令 $L=H/N$，$y=x+N\ne0$。这是紧交换 Lie 群。其单位分量 $L^0$ 含有单位元的连通开坐标邻域，因平移而开；它也闭，故紧，且是连通交换 Lie 群。
 
-由 `prop.circle-group-quotient`，圆群作为阿贝尔群可除。由 `thm.pid-injective-divisible`，它是内射整数模，故该特征标延拓为 $K$ 上的群同态。延拓在开邻域 $H$ 上连续，故在单位元处连续，平移即得处处连续。
+若 $y\notin L^0$，则 $L/L^0$ 是离散阿贝尔群，$y+L^0$ 非零。再次由 `prop.character-cogenerator` 及 $\mathbb Q/\mathbb Z\to\mathbb T$ 的上述嵌入得到 $L$ 上分离 $y$ 的连续特征标。若 $0\ne y\in L^0$，由 `lem.connected-abelian-lie-coordinates`，$L^0$ 是有限维环面，故至少有一个圆群坐标在 $y$ 处不等于 $1$。由 `prop.circle-group-quotient`，圆群作为阿贝尔群可除；由 `thm.pid-injective-divisible`，它是内射整数模，故这个坐标特征标延拓为 $L$ 上的群同态。延拓限制到开邻域 $L^0$ 连续，故在单位元处连续，平移即得处处连续。
+
+在两种情形下都得到了 $L$ 上分离 $y$ 的连续特征标。沿商映射 $H\to L$ 拉回得到 $H$ 上分离 $x$ 的连续特征标。再用圆群的内射性把它延拓为 $K$ 上的群同态；因为 $H$ 开且延拓限制到 $H$ 连续，同理该延拓在整个 $K$ 上连续。
 
 #### 定义引用：「Pontryagin 对偶」→ 紧开拓扑与对偶群　`dep.pontryagin-dual-topology-pontryagin-dual`
 
@@ -58450,13 +58458,9 @@ AB5 要求取滤过余极限保持短正合列。
 
 按 `def.split-exact`，给定列已经同构于标准双积列。函子保持这组同构。由`prop.additive-iff-preserves-biproduct`，施以 $F$ 后仍为双积列，故分裂正合。逐次应用即可处理复形，因为只需各次分裂，截面无需与微分交换。
 
-#### 定义引用：「等化子」→ 核与余核　`def-link.kernel-eq`
+#### 定义引用：「等化子 / 余等化子」→ 核与余核　`def-link.kernel-eq`
 
-$\ker f$ 就是 $f$ 与零态射的等化子，用的是「等化子」这个概念。
-
-#### 定义引用：「余等化子」→ 核与余核　`def-link.cokernel-coeq`
-
-余核是给定态射与零态射的余等化子。
+$\ker f$ 就是 $f$ 与零态射的等化子；余核是同一平行对的余等化子。
 
 #### 定义引用：「零态射」→ 核与余核　`def-link.kernel-zero`
 
@@ -58534,7 +58538,7 @@ $\ker f$ 就是 $f$ 与零态射的等化子，用的是「等化子」这个概
 
 加性等价于保持双积，在加法范畴中。
 
-#### 定义引用：「等化子」→ 核（范畴论）　`dep.kernel-from-equalizer`
+#### 定义引用：「等化子 / 余等化子」→ 核（范畴论）　`dep.kernel-from-equalizer`
 
 取给定态射与同源同靶的零态射的等化子。
 
@@ -58542,7 +58546,7 @@ $\ker f$ 就是 $f$ 与零态射的等化子，用的是「等化子」这个概
 
 由零态射的吸收律，等化条件可写成 $ut=0$。
 
-#### 定义引用：「余等化子」→ 余核（范畴论）　`dep.cokernel-from-coequalizer`
+#### 定义引用：「等化子 / 余等化子」→ 余核（范畴论）　`dep.cokernel-from-coequalizer`
 
 取给定态射与同源同靶的零态射的余等化子。
 
@@ -60619,7 +60623,7 @@ $$\prod_{a\in A}\operatorname{Hom}_{\mathbf{CHaus}}(S_a,Z)\cong\prod_{a\in A}Z^{
 
 比较紧开拓扑与实连续对偶的范数拓扑。
 
-#### 极限/余极限 + 积 / 余积 + 等化子 + 极限的构造 + 任意族笛卡尔积存在 + 商集与等价类 + 商群 + 原像保持并、交与补 ⟹ Set、Top、Ab 的完备性　`imp.set-top-ab-cartesian`
+#### 极限/余极限 + 积 / 余积 + 等化子 / 余等化子 + 极限的构造 + 任意族笛卡尔积存在 + 商集与等价类 + 商群 + 原像保持并、交与补 ⟹ Set、Top、Ab 的完备性　`imp.set-top-ab-cartesian`
 *相容族、商集与有限支撑和*
 
 **集合。** 由 `thm.arbitrary-product`，任意小族集合 $(A_i)$ 的笛卡尔积仍是集合。一族映射 $h_i:Y\to A_i$ 唯一给出映射 $y\mapsto(h_i(y))_i$，所以它是范畴中的积。平行映射 $f,g$ 的等值子集 $\{x:f(x)=g(x)\}$ 是等化子，因为满足 $fh=gh$ 的映射 $h$ 恰是像落在其中的映射。由 `prop.limit-construction`，极限存在，而且正是由相容族组成的子集。对小图 $D$，在不交并 $\coprod_iD(i)$ 上取由 $(i,x)\sim(j,D(\alpha)x)$ 生成的等价关系，其中 $\alpha:i\to j$。从商集到 $Y$ 的映射唯一对应于在各对上取值相同的映射，即一个到 $Y$ 的余锥。
@@ -61132,7 +61136,7 @@ H(X,QL)&\cong\varinjlim_{w:X'\to X}\operatorname{Hom}(X',L)\\
 
 万有性指定了正反两个方向的唯一态射。
 
-#### 终对象 / 始对象 + 积 / 余积 + 等化子 + 态射范畴上的域与余域函子 ⟹ Cat 的终始对象与有限积　`imp.cat-final-initial-products`
+#### 终对象 / 始对象 + 积 / 余积 + 等化子 / 余等化子 + 态射范畴上的域与余域函子 ⟹ Cat 的终始对象与有限积　`imp.cat-final-initial-products`
 *逐对象、逐态射验证泛性质*
 
 空范畴到任一范畴只有空函子；到题设单对象范畴的函子在对象和态射上都没有选择。有限个小范畴的对象元组与态射元组按分量复合。给定到各分量的函子，把其值按分量排列就得到唯一的配对函子，故满足积的泛性质。
@@ -61143,7 +61147,7 @@ H(X,QL)&\cong\varinjlim_{w:X'\to X}\operatorname{Hom}(X',L)\\
 
 等化的是定义域和陪域两个投影。
 
-#### 定义引用：「等化子」→ Cat 的终始对象与有限积　`dep.cat-final-initial-products-equalizer`
+#### 定义引用：「等化子 / 余等化子」→ Cat 的终始对象与有限积　`dep.cat-final-initial-products-equalizer`
 
 严格比较两个函子在对象和态射上的值。
 
@@ -74369,7 +74373,7 @@ Hom_Z 取整数模同态。
 
 #### 定义引用：「Prüfer p-群」→ 可除群分类　`dep.q20-prufer-group-divisible-group-classification`
 
-直和中的每个 p-分量都是 Prüfer 群。
+直和分解中每个素数 $p$ 对应的块由若干个 Prüfer $p$ 群的副本构成，重数可以为零或无限。
 
 #### 定义引用：「有理数模整数群」→ Prüfer 群分解　`dep.q20-rational-mod-integer-group-prufer-decomposition`
 
@@ -75258,7 +75262,7 @@ Hom 的系数是群环。
 
 #### 定义引用：「群上同调」→ 平凡系数的二次群上同调　`dep.hg81.015`
 
-结论左端是整数系数的二次群上同调。
+结论左端是在整数群环 $\mathbb Z[G]$ 上计算的二次群上同调，系数为带平凡 $G$-作用的阿贝尔群 $A$。
 
 #### 定义引用：「群同调」→ 平凡系数的二次群上同调　`dep.hg81.016`
 
@@ -80050,7 +80054,7 @@ $$H^k_{\mathrm{sing}}(M;\mathbb R)\longrightarrow\operatorname{Hom}_{\mathbb Z}(
 
 #### 定义引用：「奇异同调群」→ 紧光滑流形的 Betti 数　`dep.drbetti-singular-homology`
 
-普通整奇异同调的闭链模边界是实值上链配对的对象。
+普通整奇异同调由闭链模边界得到。实值闭上链在边界上为零，因而可以与这些同调类配对。
 
 #### 定义引用：「CW 复形」→ 紧光滑流形的 Betti 数　`dep.drbetti-cw-complex`
 
@@ -100928,7 +100932,7 @@ $$f(av)=\sum_i f_i(av_i)=\sum_i a f_i(v_i)=a f(v).$$
 
 乘法双线性，且被除的子模为双边理想。
 
-#### 定义引用：「余等化子」→ 商代数　`dep.coequalizer-for-quotient-ralgebra`
+#### 定义引用：「等化子 / 余等化子」→ 商代数　`dep.coequalizer-for-quotient-ralgebra`
 
 投影使双边理想的包含映射与零映射复合后相等。
 
@@ -100948,7 +100952,7 @@ $$f(av)=\sum_i f_i(av_i)=\sum_i a f_i(v_i)=a f(v).$$
 
 分解的充要条件是理想含于底层模同态的核。
 
-#### 定义引用：「余等化子」→ 商代数的良定义与泛性质　`dep.equalizer-for-quotient-ralgebra-universal`
+#### 定义引用：「等化子 / 余等化子」→ 商代数的良定义与泛性质　`dep.equalizer-for-quotient-ralgebra-universal`
 
 把投影解释为理想包含和零映射的余等化子。
 
@@ -100956,7 +100960,7 @@ $$f(av)=\sum_i f_i(av_i)=\sum_i a f_i(v_i)=a f(v).$$
 
 从商代数诱导出的模同态还须保持乘法。
 
-#### 商代数 + 环上的代数 + 商模的运算与自然投影 + 商模的泛性质 + 余等化子 ⟹ 商代数的良定义与泛性质　`imp.quotient-ralgebra-universal`
+#### 商代数 + 环上的代数 + 商模的运算与自然投影 + 商模的泛性质 + 等化子 / 余等化子 ⟹ 商代数的良定义与泛性质　`imp.quotient-ralgebra-universal`
 *比较代表元的乘积，再验证诱导映射保持乘法*
 
 由商模的构造，投影是核为 $I$ 的满模同态。若 $i,j\in I$，则
@@ -102708,7 +102712,7 @@ $$X(F)\longrightarrow\prod_{i}X(F_{i})\rightrightarrows\prod_{i,j}X(F_{i}\times_
 
 因此 $\varinjlim : \mathbf{Set}^{I} \to \mathbf{Set}$ 保有限极限。$\blacksquare$
 
-#### 滤过范畴 + 极限/余极限 + 积 / 余积 + 等化子 + 极限的构造 ⟹ 滤过 + 有限余极限 ⟹ 所有小余极限　`imp.filtered-finite-colimits`
+#### 滤过范畴 + 极限/余极限 + 积 / 余积 + 等化子 / 余等化子 + 极限的构造 ⟹ 滤过 + 有限余极限 ⟹ 所有小余极限　`imp.filtered-finite-colimits`
 *先沿有限子集取余积，再取余等化子*
 
 设 $\mathcal{C}$ 有有限余极限（特别是有限余积与余等化子）与小滤过余极限。
@@ -103265,7 +103269,7 @@ $$I(X)=\{s\in G(X):R_s\in J(X)\}.$$
 
 **唯一性。** 设另有 $F \xrightarrow{e'} I' \xrightarrow{m'} G$，$e'$ 满、$m'$ 单。$e'$ 局部满，故 $m'$ 把 $I'$ 映入 $I$，得 $k : I' \to I$，它逐点单。又 $m k e' = m' e' = u = m e$，$m$ 单给出 $k e' = e$，而 $e$ 满，故 $k$ 满。由第 1 部分 $k$ 是同构；因 $m$ 单，满足 $m k = m'$ 的同构唯一。$\blacksquare$
 
-#### 层化 + 有效等价关系 + 等化子 + Čech 函子的性质 + 伴随保极限与余极限 + 滤过余极限正合 + 纤维积 / 纤维余积 ⟹ 层化与等价关系交换　`imp.sheafify-equivalence`
+#### 层化 + 有效等价关系 + 等化子 / 余等化子 + Čech 函子的性质 + 伴随保极限与余极限 + 滤过余极限正合 + 纤维积 / 纤维余积 ⟹ 层化与等价关系交换　`imp.sheafify-equivalence`
 *由层化的正合性与余极限保持*
 
 层化由两次 plus 构造得到。每次 plus 在对象 $U$ 的取值是 $\varinjlim_{R\in J(U)}\operatorname{Hom}(R,-)$，其中按反包含的覆盖筛构成滤过范畴。每个 Hom 保极限，而集合的滤过余极限与有限极限交换，所以 plus 保有限极限（`prop.cech-properties`）；层化亦然。再用 `thm.right-adjoint-preserves-limits` 的对偶结论，层化保余极限（值域是层范畴）。
@@ -103889,15 +103893,17 @@ $$\operatorname{Ext}^{i-1}(M,T^A)\longrightarrow\operatorname{Ext}^i(M,K)\longri
 #### 连通交换 Lie 群的坐标 + Tychonoff 定理 + 紧性的基本操作 + Hausdorff 拓扑阿贝尔群的核与余核 + 局部紧空间 + Zorn 引理 + 拓扑群的平移是同胚 ⟹ 局部紧阿贝尔群结构定理　`imp.lc-structure`
 *从连通 Lie 商取出向量因子，再构造相容截面*
 
-由 Gleason–Yamabe 定理（Zamora，定理 2.18），存在开子群 $G\subseteq M$，使它的每个单位元邻域内都含紧正规子群 $N$，且 $G/N$ 是连通 Lie 群。由 `lem.connected-abelian-lie-coordinates`，对每个这样的商群 $L$ 都有作为局部微分同胚的开满同态 $e_L:\mathbb R^{\dim L}\to L$。
+由 Gleason–Yamabe 定理（Zamora，定理 2.18），存在开子群 $H\subseteq M$，使其每个单位元邻域内都含紧正规子群 $N$，且 $H/N$ 是 Lie 群（不保证连通）。固定其中一个 $N_0$，取 $G$ 为 $H\to H/N_0$ 下单位连通分量 $(H/N_0)^0$ 的原像。Lie 群局部连通，故其单位连通分量是开子群，所以 $G$ 是 $M$ 的开子群，且 $G/N_0\cong(H/N_0)^0$ 是连通交换 Lie 群。
 
-**取出向量商。** 固定其中一个 $N_0$，把 $G/N_0$ 写成向量群 $V$ 与紧环面 $T$ 的直积。令 $q:G\to V$ 为投影复合。其核 $K$ 是紧子群 $T$ 的原像。用 $G$ 中紧邻域的内部在 $L$ 中的像覆盖 $T$，取有限子覆盖。相应有限个紧邻域之并与 $N_0$ 的和是紧集，且包含闭集 $K$，故 $K$ 紧。
+**取出向量商。** 由 `lem.connected-abelian-lie-coordinates`，把 $G/N_0$ 写成向量群 $V$ 与紧环面 $T$ 的直积。令 $q:G\to V$ 为商映射与投影的复合，是开满同态。其核 $K$ 是紧子群 $T$ 的原像。用 $G$ 中紧邻域的内部在 $G/N_0$ 中的像覆盖 $T$，取有限子覆盖。相应有限个紧邻域之并与 $N_0$ 的和是紧集，且包含闭集 $K$，故 $K$ 紧。
 
-**逆极限。** 每个商群中存在不含非平凡子群的单位邻域。取上述局部坐标中足够小的球，使两倍大的球仍在坐标域内。任一非零小向量反复加倍，首次离开小球时仍在坐标域内，故其像生成的子群不能包含在小球的像中。
+**逆极限。** 任一交换 Lie 群 $L$（即使不连通）有不含非平凡子群的单位邻域：其单位连通分量 $L^0$ 开，由 `lem.connected-abelian-lie-coordinates` 得开满同态 $e_L:\mathbb R^{\dim L^0}\to L^0$，它是局部微分同胚。取其局部坐标域中的足够小的球，使两倍大的球仍在单射坐标域内。任一非零小向量反复加倍，首次离开小球时仍在坐标域内，故其像生成的子群不能包含在小球的像中。
 
-考虑上述 $N\subseteq N_0$。它们可任意小，因为可把 $N$ 限制在 $G/N_0$ 中不含非平凡子群的坐标小邻域的原像内。同理可同时限制在任意两个已选子群中。故有自然的拓扑群同胚 $G\cong\varprojlim_N G/N$：Hausdorff 性给单射，相容陪集在同一紧 $N_0$ 陪集中有有限交性质，故有公共点；且任意单位邻域都含某个 $U+N$，其中 $U$ 为小开邻域，故逆映射连续。
+考虑 Gleason–Yamabe 定理给出的所有满足 $N\subseteq N_0$ 的紧正规子群。这样的 $N$ 可任意小：给定 $H$ 的单位邻域，同时将 $N$ 限制在 $H/N_0$ 中不含非平凡子群的单位邻域的原像内，则其在该商中的像是平凡子群。同理可同时限制在任意有限多个已选 $N$ 中，故这些子群按反包含构成有向系。对每个 $N$，$L_N=G/N$ 是 Lie 群 $H/N$ 的开子群，可能不连通。存在自然的拓扑群同构 $G\cong\varprojlim_N L_N$：Hausdorff 性和子群可任意小给单射；相容陪集在同一紧 $N_0$ 陪集中有有限交性质，故有公共点，得到满射。任意单位邻域都含某个 $U+N$，其中 $U$ 是小开邻域；$U+N$ 是商映射下开集的原像，所以逆映射连续。
 
-**相容截面。** 对这些商群之间的连续同态 $f:L\to L^{\prime}$，在原点附近取 $e_{L^{\prime}}^{-1}fe_L$。它在充分小的球内局部可加，因为加法两边的像相同且都在坐标单射域内。记此局部映射为 $a$，令 $A_f(x)=n a(x/n)$，其中 $n$ 充分大。改用两个可选整数的乘积，用局部可加性沿线段逐次相加，便知结果与选择无关。取共同的 $n$ 可知 $A_f$ 可加，在零附近连续，故由有理数稠密性得实线性。于是 $fe_L=e_{L^{\prime}}A_f$，且由局部唯一性这一构造保持复合。对每个 $N$，投影 $G/N\to V$ 是开满同态，取 $e_V$ 为恒等映射，相应线性映射的像含零的邻域。任意向量乘以充分小的正数就落在该邻域里，再利用像对数乘封闭，得到该线性映射是满射。求它的线性右逆 $s_N$，要求它们在各商映射对应的线性映射下相容。这是实数域上线性方程组，每个有限子系都有解：在共同细化上取右逆再向下投影。故全体有解：在未知量对应的自由向量空间中把每行系数向量映到右端常数，有限相容性保证在行张成空间上良定义，用 Zorn 引理延拓线性泛函到全空间（每次可任意指定一个新独立向量的值）。于是 $e_{G/N}\circ s_N$ 是相容的连续群截面，因为各群交换。取极限得 $s:V\to G$。所求同构为 $(v,k)\mapsto s(v)+k$，连续逆为 $x\mapsto(q(x),x-s(q(x)))$。
+**相容截面。** 对这些商群间的连续同态 $f:L\to L'$，$f$ 把 $L^0$ 映入 $(L')^0$。在原点附近取局部坐标映射 $e_{L'}^{-1}fe_L$。它在充分小的球内局部可加，因为加法两边的像相同且都在坐标单射域内。记此局部映射为 $a$，令 $A_f(x)=n a(x/n)$，其中 $n$ 充分大。改用两个可选整数的乘积，用局部可加性沿线段逐次相加，便知结果与选择无关。取共同的 $n$ 可知 $A_f$ 可加，在零附近连续，故由有理数稠密性得实线性。于是 $fe_L=e_{L'}A_f$（把 $e_{L'}$ 的值视为 $L'$ 的元素），且由局部唯一性这一构造保持复合。对每个 $N$，投影 $p_N:L_N\to V$ 是开满同态。$L_N^0$ 是开子群，故 $p_N(L_N^0)$ 是 $V$ 的开子群；由 $V$ 连通，$p_N(L_N^0)=V$。取 $e_V$ 为恒等映射，因 $e_{L_N}$ 满射到 $L_N^0$，相应的实线性映射 $A_{p_N}$ 满射。
+
+求各 $A_{p_N}$ 的线性右逆 $s_N$，要求它们在各商映射对应的线性映射下相容。这是实数域上线性方程组，每个有限子系都有解：在共同细化上取右逆再向下投影。故全体有解：在未知量对应的自由向量空间中把每行系数向量映到右端常数，有限相容性保证在行张成空间上良定义，用 Zorn 引理延拓线性泛函到全空间（每次可任意指定一个新独立向量的值）。于是 $e_{L_N}\circ s_N$ 是相容的连续群截面（其值在 $L_N^0\subseteq L_N$）。取极限得 $s:V\to G$，且 $qs=1_V$。所求同构为 $(v,k)\mapsto s(v)+k$，连续逆为 $x\mapsto(q(x),x-s(q(x)))$。
 
 开子群 $G$ 的补集是开陪集的并，故它也闭。商 $D=M/G$ 离散，包含给出子空间拓扑，商映射开，故由 `prop.abhaus-strict-exact` 得到严格短正合列。反之，严格单射把首项同胚到商映射的核，而离散群中零点开，故此核开。
 
@@ -104132,7 +104138,7 @@ $\eta$ 是从恒等函子到 $U\circ G$ 的自然变换。
 
 群范畴作为幺半群范畴的满子范畴，其含入函子有左伴随。
 
-#### 保单位域同态为单射 + 域的特征 + 积 / 余积 + 终对象 / 始对象 + 等化子 ⟹ 域范畴中的特征障碍与等化子　`imp.field-category-limits`
+#### 保单位域同态为单射 + 域的特征 + 积 / 余积 + 终对象 / 始对象 + 等化子 / 余等化子 ⟹ 域范畴中的特征障碍与等化子　`imp.field-category-limits`
 *域范畴中的特征障碍与等化子*
 
 若 $u:K\to L$ 是域同态，由其单射性及 $u(n1_K)=n1_L$，两域中使 $n1=0$ 的整数完全相同。故同态两端的特征相同。若两域特征不同，则没有公共源域或公共靶域，连积锥或余积余锥都不存在。对 $\mathbb Q$ 与 $\mathbb F_2$ 应用此论证，还排除了始对象与终对象。
@@ -104155,7 +104161,7 @@ $\eta$ 是从恒等函子到 $U\circ G$ 的自然变换。
 
 始对象和终对象都必须能与所有特征的域相连。
 
-#### 定义引用：「等化子」→ 域范畴中的特征障碍与等化子　`dep.equalizer-to-field-category-limits`
+#### 定义引用：「等化子 / 余等化子」→ 域范畴中的特征障碍与等化子　`dep.equalizer-to-field-category-limits`
 
 取两个同态逐点相等的子域及其含入。
 
@@ -104281,7 +104287,7 @@ $$\omega(x_{i,a_1},\ldots,x_{i,a_n})\sim x_{i,\omega_{D(i)}(a_1,\ldots,a_n)},\qq
 
 离散图给出余积。
 
-#### 定义引用：「等化子」→ 用生成元与关系构造余极限　`dep.present-pair`
+#### 定义引用：「等化子 / 余等化子」→ 用生成元与关系构造余极限　`dep.present-pair`
 
 平行对给出余等化子。
 
@@ -104550,7 +104556,7 @@ $$\frac{g(t)-g(x)}{t-x}=\left(\frac{f(v)-f(y)}{v-y}\right)^{-1}.$$
 
 #### 定义引用：「正切、余切、正割、余割」→ 三角函数在主值区间上的双射　`dep.tan-cot-sec-for-trig-principal-intervals`
 
-把正切写成正弦与余弦之商，可由分母趋于零时的符号判定端点极限。
+把正切写成正弦与余弦之商。趋近主值区间的左右端点时，余弦均从正侧趋于零，而正弦分别趋于 $-1$ 和 $1$，因而正切分别趋于 $-\infty$ 和 $+\infty$。
 
 #### 定义引用：「正弦与余弦」→ 三角函数在主值区间上的双射　`dep.trig-function-for-trig-principal-intervals`
 
@@ -105346,7 +105352,7 @@ Giraud 定理给出「是**拓扑斯**」的四个等价说法。
 
 命题说的是**复形**构成的那个范畴。
 
-#### 定义引用：「等化子」→ 复形的逐项极限与余极限　`def-dep.equalizer-complex-additive`
+#### 定义引用：「等化子 / 余等化子」→ 复形的逐项极限与余极限　`def-dep.equalizer-complex-additive`
 
 核与余核都是**逐项**取出来的。
 
@@ -105958,13 +105964,9 @@ $\Delta$ 的态射是**单调映射** $[n] \to [m]$，面映射与退化映射�
 
 纤维积是形状为 $X_1 \to X_0 \leftarrow X_2$ 的图的极限。
 
-#### 定义引用：「极限/余极限」→ 等化子　`def-dep.limit-equalizer`
+#### 定义引用：「极限/余极限」→ 等化子 / 余等化子　`def-dep.limit-equalizer`
 
-等化子是**平行对** $f, g : X \rightrightarrows Y$ 的极限。
-
-#### 定义引用：「极限/余极限」→ 余等化子　`def-dep.limit-coequalizer`
-
-余等化子是由一对平行态射组成的图的余极限。
+等化子与余等化子分别是**平行对** $f, g : X \rightrightarrows Y$ 的极限与余极限。
 
 #### 定义引用：「纤维积 / 纤维余积」→ 单态射的自拉回判据　`def-dep.fibered-mono`
 
@@ -106182,7 +106184,7 @@ Grothendieck 拓扑在范畴的对象与态射上规定覆盖筛。预拓扑生�
 
 正则满态射是**余等化子**，是满态射里更「规矩」的那一类。
 
-#### 定义引用：「等化子」→ 正则满态射　`def-dep.equalizer-regular-epi`
+#### 定义引用：「等化子 / 余等化子」→ 正则满态射　`def-dep.equalizer-regular-epi`
 
 「某个平行对的余等化子」用的是**余等化子**。
 
@@ -106190,7 +106192,7 @@ Grothendieck 拓扑在范畴的对象与态射上规定覆盖筛。预拓扑生�
 
 万有余极限要通过任意拉回来检验。
 
-#### 定义引用：「等化子」→ 有效等价关系　`def-dep.equalizer-effective`
+#### 定义引用：「等化子 / 余等化子」→ 有效等价关系　`def-dep.equalizer-effective`
 
 商 $\overline{X}$ 是平行对 $R\rightrightarrows X$ 的余等化子，不要求零对象或余核。
 
@@ -106382,7 +106384,7 @@ $\mathbf{K}(\mathcal{C})$ 本身是一个**范畴**（还是加法范畴）。
 
 判据中的**核与余核**决定每个态射的像与余像，二者之间的典范比较态射须为同构。
 
-#### 定义引用：「等化子」→ 阿贝尔范畴　`def-dep.equalizer-abelian`
+#### 定义引用：「等化子 / 余等化子」→ 阿贝尔范畴　`def-dep.equalizer-abelian`
 
 正则单态射是某对平行态射的**等化子**，正则满态射对偶地是余等化子。
 
@@ -106839,7 +106841,7 @@ $C_{\mathbb{Z}}(M,N)$ 是 $C(M,N)$ 带**紧开拓扑**的子空间。
 
 第 2 至 4 条都只提到**层**与**层化**。
 
-#### 层化 + Čech 函子的性质 + Grothendieck 拓扑 + 米田引理 + 层化是切片上的余极限 + 层化与像交换 + 层 + Čech 函子 + 覆盖筛构成滤子 + 预层范畴的极限与余极限 + 等化子 + 单态射与满态射 ⟹ 覆盖筛的四条等价　`def-dep.sieveequiv-sheafification`
+#### 层化 + Čech 函子的性质 + Grothendieck 拓扑 + 米田引理 + 层化是切片上的余极限 + 层化与像交换 + 层 + Čech 函子 + 覆盖筛构成滤子 + 预层范畴的极限与余极限 + 等化子 / 余等化子 + 单态射与满态射 ⟹ 覆盖筛的四条等价　`def-dep.sieveequiv-sheafification`
 *层化的泛性质把「是不是覆盖」翻译成层论条件*
 
 记号：$u : \widetilde{R} \to \underline{X}$ 是由 $R \hookrightarrow h_{X}$ 层化得到的态射；$\widehat{H}$ 是 Čech 构造，$\widehat{H}(P)(X) = \varinjlim_{S \in J(X)} \operatorname{Hom}(S, P)$（$S$ 取遍 $X$ 上的覆盖筛，$\operatorname{Hom}(S, P)$ 是 $P$ 在 $S$ 上的相容族），$T^{\sharp} = \widehat{H}(\widehat{H}(T))$，$\eta : P \to \widehat{H}(P)$ 是典范映射。用到的事实：$\widehat{H}(P)$ 总是分离的，且分离预层 $Q$ 的 $\eta_Q : Q \to \widehat{H}(Q)$ 是单射（`prop.cech-properties`）；$\widehat{H}(P)(X)$ 的元素是相容族 $(x_f)_{f \in S}$ 的类，两个族在同一个覆盖筛 $S$ 上给出同一元素当且仅当它们在某个更小的覆盖筛上相等，并且这个元素沿 $f_0 \in S$ 的限制是 $\eta(x_{f_0})$；覆盖筛对「包含它的筛」封闭，且满足传递性公理（`def.grothendieck-topology`）。
@@ -106872,7 +106874,7 @@ $$u(s|_f) = \eta\bigl( u^{+}(s_f) \bigr), \qquad u^{+} : \widehat{H}(R) \to \wid
 
 假设以对象为指标的**积** $P$ 和以态射为指标的积 $Q$ 都存在，$p,q$ 由它们的分量确定。
 
-#### 定义引用：「等化子」→ 极限的构造　`def-dep.limcon-equalizer`
+#### 定义引用：「等化子 / 余等化子」→ 极限的构造　`def-dep.limcon-equalizer`
 
 顶点 $L$ 是平行态射 $p,q:P\rightrightarrows Q$ 的**等化子**。
 
@@ -116209,7 +116211,7 @@ Gauss 方程把内蕴曲率与第二基本形式联系起来。Codazzi–Mainard
 - **范畴与图 ↔ 加法与阿贝尔范畴**　26 条节点级连线
 - **范畴里的代数结构 ↔ 加法与阿贝尔范畴**　5 条节点级连线
 - **范畴里的代数结构 ↔ 图与极限**　18 条节点级连线
-- **图与极限 ↔ 加法与阿贝尔范畴**　66 条节点级连线
+- **图与极限 ↔ 加法与阿贝尔范畴**　65 条节点级连线
 - **群作用与置换 ↔ 范畴与图**　3 条节点级连线
 - **代数结构 ↔ 范畴与图**　23 条节点级连线
 - **代数结构 ↔ 单满、子对象与像**　4 条节点级连线

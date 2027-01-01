@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.nonnegative-improper-lebesgue)　·　[Chinese page (authoritative)](./prop.nonnegative-improper-lebesgue.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $f:[0,\infty)\to[0,\infty)$ be continuous. The Lebesgue integral over a half-line equals the limit of truncated Riemann integrals, allowing positive infinity:
 $$\int_{[0,\infty)} f\,d x=\lim_{R\to\infty}\int_0^R f(x)\,dx.$$
 Thus the Lebesgue integral is finite if and only if the improper integral converges.

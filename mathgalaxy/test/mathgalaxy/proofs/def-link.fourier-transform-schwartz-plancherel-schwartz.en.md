@@ -1,7 +1,7 @@
-# def-link.fourier-transform-schwartz-plancherel-schwartz · definition · draft translation
+# def-link.fourier-transform-schwartz-plancherel-schwartz · definition · reviewed translation
 
 def.fourier-transform-schwartz used by thm.plancherel-schwartz
 
-The identity compares integrals of the squared modulus before and after the Fourier transform.
+The identity compares the integrals of the squared moduli before and after Fourier transformation.
 
 [Chinese original](./def-link.fourier-transform-schwartz-plancherel-schwartz.md)

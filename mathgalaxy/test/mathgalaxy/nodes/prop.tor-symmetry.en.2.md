@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.tor-symmetry)　·　[Chinese page (authoritative)](./prop.tor-symmetry.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 In computations one can resolve the variable that is easier to resolve, see `prop.tor-balanced`. When using a short exact sequence $0\to I\to R\to R/I\to0$ as a projective resolution, one must verify that $I$ is projective. Ignoring this condition can miss all higher Tor groups, see `ex.tor-dual-numbers`.
 
 ## Incoming relations and proofs

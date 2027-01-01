@@ -1,4 +1,4 @@
-# dep.r104-int-domain-for-domain-gcd · definition · draft translation
+# dep.r104-int-domain-for-domain-gcd · definition · reviewed translation
 
 def.int-domain used by def.domain-gcd
 

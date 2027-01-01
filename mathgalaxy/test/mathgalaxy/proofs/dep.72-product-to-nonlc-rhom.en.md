@@ -1,4 +1,4 @@
-# dep.72-product-to-nonlc-rhom · definition · draft translation
+# dep.72-product-to-nonlc-rhom · definition · reviewed translation
 
 def.product used by ex.nonlc-rhom
 

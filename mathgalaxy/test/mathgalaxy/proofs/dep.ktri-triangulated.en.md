@@ -1,4 +1,4 @@
-# dep.ktri-triangulated · definition · draft translation
+# dep.ktri-triangulated · definition · reviewed translation
 
 def.triangulated-category used by prop.homotopy-category-triangulated
 

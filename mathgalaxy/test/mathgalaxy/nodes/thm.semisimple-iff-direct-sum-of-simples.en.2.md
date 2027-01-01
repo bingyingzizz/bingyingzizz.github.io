@@ -7,6 +7,6 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [def-link.semisimple-module-semisimple-iff-direct-sum-of-simples](../proofs/def-link.semisimple-module-semisimple-iff-direct-sum-of-simples.en.md) · definition (draft)
+- [def-link.semisimple-module-semisimple-iff-direct-sum-of-simples](../proofs/def-link.semisimple-module-semisimple-iff-direct-sum-of-simples.en.md) · definition (reviewed)
 
 > continued in nodes/thm.semisimple-iff-direct-sum-of-simples.en.3.md

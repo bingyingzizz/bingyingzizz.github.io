@@ -1,4 +1,4 @@
-# dep.pontryagin-dual-compact-open-topology · definition · draft translation
+# dep.pontryagin-dual-compact-open-topology · definition · reviewed translation
 
 def.compact-open-topology used by def.pontryagin-dual
 

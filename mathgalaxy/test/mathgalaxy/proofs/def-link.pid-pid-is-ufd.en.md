@@ -1,4 +1,4 @@
-# def-link.pid-pid-is-ufd · definition · draft translation
+# def-link.pid-pid-is-ufd · definition · reviewed translation
 
 def.pid used by thm.pid-is-ufd
 

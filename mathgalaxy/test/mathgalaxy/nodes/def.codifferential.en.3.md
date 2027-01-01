@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.codifferential)　·　[Chinese page (authoritative)](./def.codifferential.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 This sign convention makes the codifferential the formal adjoint of the exterior derivative relative to the integrated inner product; for the precise conditions, see `prop.codifferential-adjoint`.
 
 ## Incoming relations and proofs

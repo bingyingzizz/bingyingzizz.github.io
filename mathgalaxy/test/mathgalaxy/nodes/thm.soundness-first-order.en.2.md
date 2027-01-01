@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.soundness-first-order)　·　[Chinese page (authoritative)](./thm.soundness-first-order.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 To show that $\varphi$ is not derivable from $\Gamma$, it suffices to find a structure and assignment satisfying every formula of $\Gamma$ but not $\varphi$. See `thm.completeness-first-order` for completeness in the reverse direction.
 
 ## Incoming relations and proofs

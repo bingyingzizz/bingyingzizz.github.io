@@ -1,4 +1,4 @@
-# dep.wellorder-to-cardinal · definition · draft translation
+# dep.wellorder-to-cardinal · definition · reviewed translation
 
 def.wellorder used by def.cardinal
 

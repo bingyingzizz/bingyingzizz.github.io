@@ -1,4 +1,4 @@
-# imp.lp-banach · implication · draft translation
+# imp.lp-banach · implication · reviewed translation
 
 **Summation.** Suppose $\sum_k\|f_k\|_p^s=B<\infty$, choose measurable representatives, and put $G_n=\sum_{k\le n}|f_k|$. Repeatedly applying the preceding triangle inequality gives $\|G_n\|_p^s\le B$. Take $G=\lim_n G_n$; by monotone convergence,
 

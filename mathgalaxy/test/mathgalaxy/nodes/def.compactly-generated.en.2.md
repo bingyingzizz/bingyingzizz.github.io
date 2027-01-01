@@ -10,6 +10,6 @@ For the criterion testing open and closed sets by compact Hausdorff spaces, see 
 
 ## Incoming relations and proofs
 
-- [dep.cg28-universe-to-compactly-generated](../proofs/dep.cg28-universe-to-compactly-generated.en.md) · definition (draft)
+- [dep.cg28-universe-to-compactly-generated](../proofs/dep.cg28-universe-to-compactly-generated.en.md) · definition (reviewed)
 
 > continued in nodes/def.compactly-generated.en.3.md

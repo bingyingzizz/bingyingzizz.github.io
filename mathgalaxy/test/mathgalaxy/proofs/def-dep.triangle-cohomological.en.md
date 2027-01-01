@@ -1,7 +1,7 @@
-# def-dep.triangle-cohomological · definition · draft translation
+# def-dep.triangle-cohomological · definition · reviewed translation
 
 def.distinguished-triangle used by def.cohomological-functor
 
-In the special case of the homotopy category of complexes, test triangles isomorphic to mapping cone triangles.
+For the special case of the homotopy category of complexes, check the triangles that are isomorphic to mapping cone triangles.
 
 [Chinese original](./def-dep.triangle-cohomological.md)

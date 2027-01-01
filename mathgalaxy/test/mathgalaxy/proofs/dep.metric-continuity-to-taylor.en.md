@@ -1,4 +1,4 @@
-# dep.metric-continuity-to-taylor · definition · draft translation
+# dep.metric-continuity-to-taylor · definition · reviewed translation
 
 def.metric-continuity used by thm.taylor
 

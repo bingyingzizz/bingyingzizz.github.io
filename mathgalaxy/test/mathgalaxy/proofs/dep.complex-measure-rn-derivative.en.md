@@ -1,4 +1,4 @@
-# dep.complex-measure-rn-derivative · definition · draft translation
+# dep.complex-measure-rn-derivative · definition · reviewed translation
 
 def.complex-measure used by def.rn-derivative
 

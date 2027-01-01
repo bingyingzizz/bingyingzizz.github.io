@@ -7,6 +7,6 @@ Replacing the representable presheaf by an arbitrary set presheaf can make the c
 
 ## Incoming relations and proofs
 
-- [dep.sheaf66-projective-abp](../proofs/dep.sheaf66-projective-abp.en.md) · definition (draft)
+- [dep.sheaf66-projective-abp](../proofs/dep.sheaf66-projective-abp.en.md) · definition (reviewed)
 
 > continued in nodes/prop.presheaf-free-projective.en.4.md

@@ -6,7 +6,7 @@ Singular homology of a topological space is homology of its singular chain compl
 
 ## Incoming relations and proofs
 
-- [dep.cohomology-image](../proofs/dep.cohomology-image.en.md) · definition (draft)
+- [dep.cohomology-image](../proofs/dep.cohomology-image.en.md) · definition (reviewed)
 
 - [dep.abelian-cohomology](../proofs/dep.abelian-cohomology.en.md) · definition (reviewed)
 

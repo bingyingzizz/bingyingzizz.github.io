@@ -7,8 +7,8 @@ The irreducible polynomials $p$ and $p^{\sigma}$ defining the two simple extensi
 
 ## Incoming relations and proofs
 
-- [dep.field-extension-for-isomorphism-extension](../proofs/dep.field-extension-for-isomorphism-extension.en.md) · definition (draft)
+- [dep.field-extension-for-isomorphism-extension](../proofs/dep.field-extension-for-isomorphism-extension.en.md) · definition (reviewed)
 
-- [dep.generated-field-for-isomorphism-extension](../proofs/dep.generated-field-for-isomorphism-extension.en.md) · definition (draft)
+- [dep.generated-field-for-isomorphism-extension](../proofs/dep.generated-field-for-isomorphism-extension.en.md) · definition (reviewed)
 
 > continued in nodes/lem.isomorphism-extension.en.4.md

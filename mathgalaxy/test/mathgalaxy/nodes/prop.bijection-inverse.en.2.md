@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.bijection-inverse)　·　[Chinese page (authoritative)](./prop.bijection-inverse.md)
 
-- [def-link.bijection-to-bijection-inverse](../proofs/def-link.bijection-to-bijection-inverse.en.md) · definition (draft)
+- [def-link.bijection-to-bijection-inverse](../proofs/def-link.bijection-to-bijection-inverse.en.md) · definition (reviewed)
 
 - [imp.bijection-inverse](../proofs/imp.bijection-inverse.en.md) · implication (draft)
 

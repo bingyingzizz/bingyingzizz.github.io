@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=cor.tensor-two-quotient-rings)　·　[Chinese page (authoritative)](./cor.tensor-two-quotient-rings.md)
 
-- [def-link.tensor-module-tensor-two-quotient-rings](../proofs/def-link.tensor-module-tensor-two-quotient-rings.en.md) · definition (draft)
+- [def-link.tensor-module-tensor-two-quotient-rings](../proofs/def-link.tensor-module-tensor-two-quotient-rings.en.md) · definition (reviewed)
 
 - [def-link.ideal-tensor-two-quotient-rings](../proofs/def-link.ideal-tensor-two-quotient-rings.en.md) · definition (draft)
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.paracompact)　·　[Chinese page (authoritative)](./def.paracompact.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 A finite subcover is a locally finite open refinement, so every compact space is paracompact. The converse fails: the real line is paracompact by `thm.metric-paracompact`, but the open cover $\{(-n,n):n\ge1\}$ has no finite subcover. For closed subspaces, see `prop.paracompact-closed-subspace`.
 
 ## Incoming relations and proofs

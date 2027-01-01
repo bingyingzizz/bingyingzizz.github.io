@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.fourier-inversion)　·　[Chinese page (authoritative)](./thm.fourier-inversion.md)
 
-- [def-link.fourier-transform-schwartz-fourier-inversion](../proofs/def-link.fourier-transform-schwartz-fourier-inversion.en.md) · definition (draft)
+- [def-link.fourier-transform-schwartz-fourier-inversion](../proofs/def-link.fourier-transform-schwartz-fourier-inversion.en.md) · definition (reviewed)
 
 - [imp.fourier-inversion](../proofs/imp.fourier-inversion.en.md) · implication (draft)
 

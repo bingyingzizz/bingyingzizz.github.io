@@ -1,4 +1,4 @@
-# dep.kappa-compactly-generated-in-projection-formula-cond · definition · draft translation
+# dep.kappa-compactly-generated-in-projection-formula-cond · definition · reviewed translation
 
 def.kappa-compactly-generated used by prop.projection-formula-cond
 

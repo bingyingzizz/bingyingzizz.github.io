@@ -7,6 +7,6 @@ Given $\mathcal E\subseteq\mathcal P(X)$, $\mathcal M(\mathcal E)$ is the smalle
 
 ## Incoming relations and proofs
 
-- [def-link.prop.generated-classes-minimal-sigma-algebra](../proofs/def-link.prop.generated-classes-minimal-sigma-algebra.en.md) · definition (draft)
+- [def-link.prop.generated-classes-minimal-sigma-algebra](../proofs/def-link.prop.generated-classes-minimal-sigma-algebra.en.md) · definition (reviewed)
 
 > continued in nodes/prop.generated-classes-minimal.en.3.md

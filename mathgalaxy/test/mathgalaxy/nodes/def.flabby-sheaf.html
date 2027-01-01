@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 X 是拓扑空间， F 是 X 上的阿贝尔群层。称 F 为松弛层（或软弛层、flabby sheaf），如果对任意开集 U⊆ X ，限制映射 Γ(X,F)→Γ(U,F) 是满射：即每个开集上的截面都能延拓为全空间上的截面。 · English: flabby sheaf">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.flabby-sheaf.html">
 <link rel="alternate" type="text/markdown" href="def.flabby-sheaf.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.flabby-sheaf.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="def.flabby-sheaf.en.html">
 <link rel="alternate" hreflang="zh-CN" href="def.flabby-sheaf.html">
 <link rel="alternate" hreflang="x-default" href="def.flabby-sheaf.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.flabby-sheaf.html#concept","name":"松弛层","alternateName":"flabby sheaf","description":"设 X 是拓扑空间， F 是 X 上的阿贝尔群层。称 F 为松弛层（或软弛层、flabby sheaf），如果对任意开集 U⊆ X ，限制映射 Γ(X,F)→Γ(U,F) 是满射：即每个开集上的截面都能延拓为全空间上的截面。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.flabby-sheaf.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.flabby-sheaf","keywords":"定义, 层论, 松弛层, flabby, 上同调"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"同调代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology"},{"@type":"ListItem","position":3,"name":"层上同调","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.sheafcoh.html"},{"@type":"ListItem","position":4,"name":"松弛层","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.flabby-sheaf.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#C89A2B">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.flabby-sheaf.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology">同调代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.sheafcoh.html">层上同调</a><span class="sep">›</span><span aria-current="page">松弛层</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.flabby-sheaf.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>松弛层</h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=def.flabby-sheaf">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="def.flabby-sheaf.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">松弛层（flabby sheaf）</p>
     <ul class="facts"><li>定义</li><li>依赖深度 layer 17</li><li>同调代数</li><li>拓扑学</li><li>层上同调</li></ul>
@@ -61,7 +69,7 @@
   <section class="sec"><h2>一般概念</h2><a href="def.abelian-sheaf.html">阿贝尔层</a></section><section class="sec"><h2>相关性质与结果</h2><a href="prop.injective-sheaf-flabby.html">内射层松弛</a></section>
 <section class="sec notes"><h2>说明</h2><p>松弛性要求从<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>延拓，<a class="pn-xlink" data-xlink="def.soft-sheaf" href="def.soft-sheaf.html" title="软层">软性</a>要求从<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>延拓。从内射性到松弛性见 <a class="pn-xlink" data-xlink="prop.injective-sheaf-flabby" href="prop.injective-sheaf-flabby.html" title="内射层松弛">内射层松弛</a>。反过来，单点空间上取<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a> <a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ"><span class="mx">$\mathbb Z$</span></a> 给出的层是松弛层，却不是<a class="pn-xlink" data-xlink="def.projective-object" href="def.projective-object.html" title="投射 / 内射对象">内射层</a>。</p><p>例如 <span class="mx">$U\mapsto\prod_{x\in U}\mathcal F_x$</span> 的限制映射只需舍去部分分量，因此是松弛层。Godement 消解的各项具有这种形式。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement reviewed · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$X$</span> be a <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">topological space</a> and <span class="mx">$\mathcal{F}$</span> an <a class="pn-xlink" data-xlink="def.abelian-sheaf" href="def.abelian-sheaf.en.html" title="abelian sheaf">abelian sheaf</a> on <span class="mx">$X$</span>. <span class="mx">$\mathcal{F}$</span> is called a <strong>flabby sheaf</strong> if for every open set <span class="mx">$U\subseteq X$</span> the restriction map <span class="mx">$\Gamma(X,\mathcal{F})\to\Gamma(U,\mathcal{F})$</span> is surjective: every section over an open set extends to the whole space.</p><h3>Notes <span class="abs-state">draft</span></h3><p>Flabbiness requires extension from <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">open subsets</a>, while <a class="pn-xlink" data-xlink="def.soft-sheaf" href="def.soft-sheaf.en.html" title="soft sheaf">softness</a> requires extension from <a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.en.html" title="closed set and closure">closed subsets</a>. For <a class="pn-xlink" data-xlink="def.projective-object" href="def.projective-object.en.html" title="Projective and Injective">injectivity</a> implying flabbiness see <a class="pn-xlink" data-xlink="prop.injective-sheaf-flabby" href="prop.injective-sheaf-flabby.en.html" title="Injective sheaves are flabby">Injective sheaves are flabby</a>. The converse fails: the sheaf on a one-point space corresponding to the <a class="pn-xlink" data-xlink="def.group" href="def.group.en.html" title="group">group</a> <a class="pn-xlink" data-xlink="def.int" href="def.int.en.html" title="integers"><span class="mx">$\mathbb Z$</span></a> is flabby but not <a class="pn-xlink" data-xlink="def.projective-object" href="def.projective-object.en.html" title="Projective and Injective">injective</a>.</p><p>For example, restrictions for <span class="mx">$U\mapsto\prod_{x\in U}\mathcal F_x$</span> merely discard some components, so it is flabby. All terms of the Godement resolution have this form.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$X$</span> be a <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">topological space</a> and <span class="mx">$\mathcal{F}$</span> an <a class="pn-xlink" data-xlink="def.abelian-sheaf" href="def.abelian-sheaf.en.html" title="abelian sheaf">abelian sheaf</a> on <span class="mx">$X$</span>. <span class="mx">$\mathcal{F}$</span> is called a <strong>flabby sheaf</strong> if for every open set <span class="mx">$U\subseteq X$</span> the restriction map <span class="mx">$\Gamma(X,\mathcal{F})\to\Gamma(U,\mathcal{F})$</span> is surjective: every section over an open set extends to the whole space.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>Flabbiness requires extension from <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">open subsets</a>, while <a class="pn-xlink" data-xlink="def.soft-sheaf" href="def.soft-sheaf.en.html" title="soft sheaf">softness</a> requires extension from <a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.en.html" title="closed set and closure">closed subsets</a>. For <a class="pn-xlink" data-xlink="def.projective-object" href="def.projective-object.en.html" title="Projective and Injective">injectivity</a> implying flabbiness see <a class="pn-xlink" data-xlink="prop.injective-sheaf-flabby" href="prop.injective-sheaf-flabby.en.html" title="Injective sheaves are flabby">Injective sheaves are flabby</a>. The converse fails: the sheaf on a one-point space corresponding to the <a class="pn-xlink" data-xlink="def.group" href="def.group.en.html" title="group">group</a> <a class="pn-xlink" data-xlink="def.int" href="def.int.en.html" title="integers"><span class="mx">$\mathbb Z$</span></a> is flabby but not <a class="pn-xlink" data-xlink="def.projective-object" href="def.projective-object.en.html" title="Projective and Injective">injective</a>.</p><p>For example, restrictions for <span class="mx">$U\mapsto\prod_{x\in U}\mathcal F_x$</span> merely discard some components, so it is flabby. All terms of the Godement resolution have this form.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">5</span></h3>
 <ul class="edges"><li class="edge" data-kind="implication" id="e-imp.injective-sheaf-flabby">
@@ -146,14 +154,14 @@ H^i(X,Q^{q+1})\cong H^{i+1}(X,Q^q)\quad(i\ge1).$$</div><p>由 <a class="pn-xlink
       <a href="../browse/hom.sheafcoh.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="def.flabby-sheaf.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="def.flabby-sheaf.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>def.flabby-sheaf</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

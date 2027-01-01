@@ -1,4 +1,4 @@
-# dep.complex-to-differentiable-implies-continuous · definition · draft translation
+# dep.complex-to-differentiable-implies-continuous · definition · reviewed translation
 
 def.complex used by prop.differentiable-implies-continuous
 

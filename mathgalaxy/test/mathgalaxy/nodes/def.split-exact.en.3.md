@@ -9,6 +9,6 @@ The isomorphism must commute with both arrows. The isomorphisms at the two ends 
 
 - [dep.abelian-category-to-split-exact](../proofs/dep.abelian-category-to-split-exact.en.md) · definition (draft)
 
-- [dep.exact-sequence-to-split-exact](../proofs/dep.exact-sequence-to-split-exact.en.md) · definition (draft)
+- [dep.exact-sequence-to-split-exact](../proofs/dep.exact-sequence-to-split-exact.en.md) · definition (reviewed)
 
 > continued in nodes/def.split-exact.en.4.md

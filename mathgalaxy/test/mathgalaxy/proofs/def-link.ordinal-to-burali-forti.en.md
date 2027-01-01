@@ -1,4 +1,4 @@
-# def-link.ordinal-to-burali-forti · definition · draft translation
+# def-link.ordinal-to-burali-forti · definition · reviewed translation
 
 def.ordinal used by thm.burali-forti
 

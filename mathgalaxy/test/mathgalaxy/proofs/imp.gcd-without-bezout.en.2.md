@@ -1,4 +1,4 @@
-# imp.gcd-without-bezout · implication · draft translation
+# imp.gcd-without-bezout · implication · reviewed translation
 
 The ideal $(2)+(X)=(2,X)$ consists precisely of polynomials whose constant term is even. Indeed, $2f+Xg$ has constant term $2f(0)$. Conversely, if $h(0)=2m$, then $h-2m$ has zero constant term, so $h=2m+Xg$, with $g\in\mathbb Z[X]$.
 

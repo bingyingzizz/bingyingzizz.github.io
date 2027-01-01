@@ -1,4 +1,4 @@
-# dep.order-iso-to-wellorder-comparison · definition · draft translation
+# dep.order-iso-to-wellorder-comparison · definition · reviewed translation
 
 def.order-iso used by thm.wellorder-comparison
 

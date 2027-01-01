@@ -1,4 +1,4 @@
-# dep.r104-equivalence-relation-for-associates-principal-ideals · definition · draft translation
+# dep.r104-equivalence-relation-for-associates-principal-ideals · definition · reviewed translation
 
 def.equivalence-relation used by prop.associates-principal-ideals
 

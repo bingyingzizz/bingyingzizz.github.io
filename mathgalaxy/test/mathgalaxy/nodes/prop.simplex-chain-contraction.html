@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 V 是非空有限全序集， K 是由 V 的全部非空子集组成的单纯复形。在单纯链复形后接上把每个顶点送到 1 的增广 ε:C0(K)→mathbb Z ，所得增广链复形可缩。因此 ε 诱导同构 H0(K)≅mathbb Z ，且 Hp(K)=0 对 p≥1 成立。 · English: Contractibility of the augmented chain complex of a simplex">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.simplex-chain-contraction.html">
 <link rel="alternate" type="text/markdown" href="prop.simplex-chain-contraction.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.simplex-chain-contraction.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="prop.simplex-chain-contraction.en.html">
 <link rel="alternate" hreflang="zh-CN" href="prop.simplex-chain-contraction.html">
 <link rel="alternate" hreflang="x-default" href="prop.simplex-chain-contraction.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.simplex-chain-contraction.html#concept","name":"单形的增广链复形可缩","alternateName":"Contractibility of the augmented chain complex of a simplex","description":"设 V 是非空有限全序集， K 是由 V 的全部非空子集组成的单纯复形。在单纯链复形后接上把每个顶点送到 1 的增广 ε:C0(K)→mathbb Z ，所得增广链复形可缩。因此 ε 诱导同构 H0(K)≅mathbb Z ，且 Hp(K)=0 对 p≥1 成立。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.simplex-chain-contraction.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"单纯同调, 增广, 锥"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"拓扑学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology"},{"@type":"ListItem","position":3,"name":"同调群","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.homology.html"},{"@type":"ListItem","position":4,"name":"单形的增广链复形可缩","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.simplex-chain-contraction.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#D9649F">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.simplex-chain-contraction.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology">拓扑学</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.homology.html">同调群</a><span class="sep">›</span><span aria-current="page">单形的增广链复形可缩</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.simplex-chain-contraction.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>单形的增广链复形可缩<span class="en" lang="en">Contractibility of the augmented chain complex of a simplex</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=prop.simplex-chain-contraction">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="prop.simplex-chain-contraction.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">向一个顶点作锥，收缩整个单形的增广单纯链复形</p>
     <ul class="facts"><li>命题</li><li>依赖深度 layer 25</li><li>拓扑学</li><li>同调群</li></ul>
@@ -61,7 +69,7 @@
   <section class="sec"><h2>所属主题</h2><a href="def.simplicial-homology.html">单纯同调群</a></section>
 <section class="sec notes"><h2>说明</h2><p>这里 <span class="mx">$K$</span> 含有以 <span class="mx">$V$</span> 为顶点集的最高维单形。若 <span class="mx">$V$</span> 至少有两个顶点，去掉这个单形后只剩它的边界，结论不再成立，对应的计算见 <a class="pn-xlink" data-xlink="thm.sphere-homology" href="thm.sphere-homology.html" title="球面的同调">球面的同调</a>。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$V$</span> be a nonempty finite totally ordered set and <span class="mx">$K$</span> the simplicial complex of all nonempty subsets of <span class="mx">$V$</span>. Augment its simplicial chain complex by sending each vertex to <span class="mx">$1$</span> via augmentation <span class="mx">$\varepsilon:C_0(K)\to\mathbb Z$</span>. The augmented chain complex is contractible. Thus <span class="mx">$\varepsilon$</span> induces an isomorphism <a class="pn-xlink" data-xlink="def.simplicial-homology" href="def.simplicial-homology.en.html" title="simplicial homology groups"><span class="mx">$H_0(K)\cong\mathbb Z$</span></a>, and <a class="pn-xlink" data-xlink="def.simplicial-homology" href="def.simplicial-homology.en.html" title="simplicial homology groups"><span class="mx">$H_p(K)=0$</span></a> for <span class="mx">$p\ge1$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>Here <span class="mx">$K$</span> contains the top-dimensional <a class="pn-xlink" data-xlink="def.simplicial-complex" href="def.simplicial-complex.en.html" title="simplicial complex">simplex</a> with vertex set <span class="mx">$V$</span>. If <span class="mx">$V$</span> has at least two vertices and this simplex is removed, only its boundary remains and the conclusion fails; see <a class="pn-xlink" data-xlink="thm.sphere-homology" href="thm.sphere-homology.en.html" title="homology of spheres">homology of spheres</a> for that computation.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$V$</span> be a nonempty finite totally ordered set and <span class="mx">$K$</span> the <a class="pn-xlink" data-xlink="def.simplicial-complex" href="def.simplicial-complex.en.html" title="simplicial complex">simplicial complex</a> of all nonempty <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subsets</a> of <span class="mx">$V$</span>. Augment its <a class="pn-xlink" data-xlink="def.chain-group" href="def.chain-group.en.html" title="chain group">simplicial chain</a> complex by sending each vertex to <span class="mx">$1$</span> via augmentation <span class="mx">$\varepsilon:C_0(K)\to\mathbb Z$</span>. The <a class="pn-xlink" data-xlink="def.augmented-complex" href="def.augmented-complex.en.html" title="Augmented complex">augmented chain complex</a> is <a class="pn-xlink" data-xlink="def.contractible-complex" href="def.contractible-complex.en.html" title="Contractible complex">contractible</a>. Thus <span class="mx">$\varepsilon$</span> induces an isomorphism <a class="pn-xlink" data-xlink="def.simplicial-homology" href="def.simplicial-homology.en.html" title="simplicial homology groups"><span class="mx">$H_0(K)\cong\mathbb Z$</span></a>, and <a class="pn-xlink" data-xlink="def.simplicial-homology" href="def.simplicial-homology.en.html" title="simplicial homology groups"><span class="mx">$H_p(K)=0$</span></a> for <span class="mx">$p\ge1$</span>.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>Here <span class="mx">$K$</span> contains the top-dimensional <a class="pn-xlink" data-xlink="def.simplicial-complex" href="def.simplicial-complex.en.html" title="simplicial complex">simplex</a> with vertex set <span class="mx">$V$</span>. If <span class="mx">$V$</span> has at least two vertices and this simplex is removed, only its boundary remains and the conclusion fails; see <a class="pn-xlink" data-xlink="thm.sphere-homology" href="thm.sphere-homology.en.html" title="homology of spheres">homology of spheres</a> for that computation.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
 <ul class="edges"><li class="edge" data-kind="implication" id="e-imp.simplicial-singular-comparison">
@@ -131,14 +139,14 @@
       <a href="../browse/topology.homology.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="prop.simplex-chain-contraction.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="prop.simplex-chain-contraction.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>prop.simplex-chain-contraction</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

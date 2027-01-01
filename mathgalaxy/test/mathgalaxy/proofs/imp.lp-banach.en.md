@@ -1,4 +1,4 @@
-# imp.lp-banach · implication · draft translation
+# imp.lp-banach · implication · reviewed translation
 
 thm.minkowski + prop.lp-p-triangle + prop.measurable-closure + thm.mct + thm.dct + prop.finite-integral-consequences ⇒ thm.lp-banach
 

@@ -2,6 +2,6 @@
 
 prop.orthogonal-splitting + thm.projection-formula + def.orthogonal-projection + def.column-space + def.inner-product + def.conjugate-transpose + thm.linear-system-solutions + def.rank ⇒ prop.least-squares-general
 
-The unique nearest point by projection and the solution set of a system of linear equations
+Find the unique nearest point by orthogonal projection, then determine the solution set of the linear system.
 
 > continued in proofs/imp.least-squares-general.en.2.md

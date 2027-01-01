@@ -1,4 +1,4 @@
-# dep.subset-compact-equiv-uses-closed-set · definition · draft translation
+# dep.subset-compact-equiv-uses-closed-set · definition · reviewed translation
 
 def.closed-set used by prop.subset-compact-equiv
 

@@ -1,5 +1,5 @@
-# imp.ext-one-extensions · implication · draft translation
+# imp.ext-one-extensions · implication · reviewed translation
 
-Given $u:M\to C$, set $E_u=I\times_C M$. This is the kernel of $(q,-u):I\oplus M\to C$. The projection $p:E_u\to M$ has kernel $(i,0)$, and $p$ is epic. Indeed, suppose $ap=0$. Then $(0,a)$ annihilates the kernel above. Since $(q,-u)$ is epic, by `def.abelian-category` it is the cokernel of its own kernel, so $(0,a)$ factors through it as $b(q,-u)$. By $bq=0$, we obtain $b=0$, hence $a=0$. If we choose $u+qt$ instead, the block transformation $(x,m)\mapsto(x+tm,m)$ gives an isomorphism fixing both end terms.
+Conversely, given an extension $N\xrightarrow j E\xrightarrow p M$, extend $i$ to $v:E\to I$. Since $qvj=0$, there is a unique $u$ with $up=qv$. Any other choice of the extending map differs from $v$ by a map that factors through $p$, so the class of $u$ does not change. Isomorphisms that are the identity on both ends also preserve this class. The map $(v,p):E\to E_u$ induces the identity on both ends, so by `thm.five-lemma` it is an isomorphism. For $E_u$, taking the first projection as the extending map gives back $u$. In particular, $u=0$ gives $N\oplus M$, so the zero class corresponds exactly to the split extensions.
 
-> continued in proofs/imp.ext-one-extensions.en.4.md
+[Chinese original](./imp.ext-one-extensions.md)

@@ -1,4 +1,4 @@
-# dep.diff-regular-euclidean-compact · definition · draft translation
+# dep.diff-regular-euclidean-compact · definition · reviewed translation
 
 def.compact used by prop.regular-borel-euclidean
 

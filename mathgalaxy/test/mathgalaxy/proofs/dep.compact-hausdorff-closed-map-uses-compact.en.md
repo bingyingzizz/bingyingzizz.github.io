@@ -1,4 +1,4 @@
-# dep.compact-hausdorff-closed-map-uses-compact · definition · draft translation
+# dep.compact-hausdorff-closed-map-uses-compact · definition · reviewed translation
 
 def.compact used by prop.compact-hausdorff-closed-map
 

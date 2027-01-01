@@ -7,3 +7,5 @@
 - ⇒ [`prop.pontryagin-torsion-stone`](../nodes/prop.pontryagin-torsion-stone.md) 挠群与 Stone 空间的对偶
 - ⇒ [`prop.chaus-two-term-resolution`](../nodes/prop.chaus-two-term-resolution.md) 紧阿贝尔群的两项消解
 - ⇒ [`prop.rhom-compact-circle`](../nodes/prop.rhom-compact-circle.md) 紧群到圆群及整数群的内部导出 Hom
+
+> 续见 [nodes/thm.pontryagin-van-kampen.13.md](./thm.pontryagin-van-kampen.13.md)

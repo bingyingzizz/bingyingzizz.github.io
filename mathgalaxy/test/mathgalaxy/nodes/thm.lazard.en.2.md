@@ -7,7 +7,7 @@ The transition maps need not be injective, so the conclusion need not describe a
 
 ## Incoming relations and proofs
 
-- [imp.lazard](../proofs/imp.lazard.en.md) · implication (draft)
+- [imp.lazard](../proofs/imp.lazard.en.md) · implication (reviewed)
 
 - [dep.lazard-free-module](../proofs/dep.lazard-free-module.en.md) · definition (draft)
 

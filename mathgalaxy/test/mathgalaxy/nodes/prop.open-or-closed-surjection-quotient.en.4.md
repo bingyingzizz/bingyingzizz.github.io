@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.open-or-closed-surjection-quotient)　·　[Chinese page (authoritative)](./prop.open-or-closed-surjection-quotient.md)
 
-- [dep.open-closed-quotient-surjective](../proofs/dep.open-closed-quotient-surjective.en.md) · definition (draft)
+- [dep.open-closed-quotient-surjective](../proofs/dep.open-closed-quotient-surjective.en.md) · definition (reviewed)
 
 - [imp.open-or-closed-surjection-quotient](../proofs/imp.open-or-closed-surjection-quotient.en.md) · implication (draft)
 

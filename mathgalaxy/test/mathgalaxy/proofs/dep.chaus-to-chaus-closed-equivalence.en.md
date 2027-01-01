@@ -1,4 +1,4 @@
-# dep.chaus-to-chaus-closed-equivalence · definition · draft translation
+# dep.chaus-to-chaus-closed-equivalence · definition · reviewed translation
 
 def.chaus used by prop.chaus-closed-equivalence
 

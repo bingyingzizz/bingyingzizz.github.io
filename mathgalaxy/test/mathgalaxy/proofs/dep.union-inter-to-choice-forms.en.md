@@ -1,4 +1,4 @@
-# dep.union-inter-to-choice-forms · definition · draft translation
+# dep.union-inter-to-choice-forms · definition · reviewed translation
 
 def.union-inter used by prop.choice-forms
 

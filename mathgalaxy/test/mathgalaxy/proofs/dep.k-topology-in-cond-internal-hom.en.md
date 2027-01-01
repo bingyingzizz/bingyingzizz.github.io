@@ -1,4 +1,4 @@
-# dep.k-topology-in-cond-internal-hom · definition · draft translation
+# dep.k-topology-in-cond-internal-hom · definition · reviewed translation
 
 def.k-topology used by prop.cond-internal-hom
 

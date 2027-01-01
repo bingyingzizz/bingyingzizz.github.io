@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.m77-exterior-power-module-exterior-algebra-components](../proofs/dep.m77-exterior-power-module-exterior-algebra-components.en.md) · definition (draft)
 
-- [imp.exterior-algebra-components](../proofs/imp.exterior-algebra-components.en.md) · implication (draft)
+- [imp.exterior-algebra-components](../proofs/imp.exterior-algebra-components.en.md) · implication (reviewed)
 
 
 Cite: `prop.exterior-algebra-components` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

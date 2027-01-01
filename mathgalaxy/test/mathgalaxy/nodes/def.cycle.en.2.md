@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.cycle)　·　[Chinese page (authoritative)](./def.cycle.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 For the subcomplexes formed by cycles and boundaries and their corresponding short exact sequences, see `prop.cycle-boundary-sequences`. In a simplicial chain complex, the boundary of a cycle is zero.
 
 ## Incoming relations and proofs

@@ -1,7 +1,7 @@
-# dep.q22q23-conjugate-local · definition · draft translation
+# dep.q22q23-conjugate-local · definition · reviewed translation
 
 def.harmonic-conjugate used by prop.harmonic-conjugate-local
 
-Distinguish between local and global harmonic conjugates.
+Distinguish local harmonic conjugates from global ones.
 
 [Chinese original](./dep.q22q23-conjugate-local.md)

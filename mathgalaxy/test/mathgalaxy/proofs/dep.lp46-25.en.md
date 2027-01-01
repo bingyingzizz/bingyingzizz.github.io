@@ -1,4 +1,4 @@
-# dep.lp46-25 · definition · draft translation
+# dep.lp46-25 · definition · reviewed translation
 
 def.norm used by thm.minkowski
 

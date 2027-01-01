@@ -1,4 +1,4 @@
-# dep.rat-to-integer-rational-countable · definition · draft translation
+# dep.rat-to-integer-rational-countable · definition · reviewed translation
 
 def.rat used by cor.integer-rational-countable
 

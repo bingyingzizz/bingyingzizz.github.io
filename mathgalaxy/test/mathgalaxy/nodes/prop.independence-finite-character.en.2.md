@@ -8,6 +8,6 @@ English entry · root `../`
 
 - [dep.finchar-to-independence-finite-character](../proofs/dep.finchar-to-independence-finite-character.en.md) · definition (draft)
 
-- [dep.vector-space-for-independence-finite-character](../proofs/dep.vector-space-for-independence-finite-character.en.md) · definition (draft)
+- [dep.vector-space-for-independence-finite-character](../proofs/dep.vector-space-for-independence-finite-character.en.md) · definition (reviewed)
 
 > continued in nodes/prop.independence-finite-character.en.3.md

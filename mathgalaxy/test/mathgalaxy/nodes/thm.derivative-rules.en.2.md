@@ -8,7 +8,7 @@ For a composition, let $J$ also be a nondegenerate real interval. Suppose $f:I\t
 
 $$(g \circ f)'(x_0) = g'(f(x_0))\,f'(x_0).$$
 
-## Notes · **draft**
+## Notes · **reviewed**
 In the chain rule, when $f(x)=f(x_0)$, splitting the difference quotient of the composition directly into two difference quotients gives a zero denominator. The proof avoids this by extending the outer difference quotient to the base point.
 
 > continued in nodes/thm.derivative-rules.en.3.md

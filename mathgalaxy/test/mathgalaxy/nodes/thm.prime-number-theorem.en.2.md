@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.prime-number-theorem)　·　[Chinese page (authoritative)](./thm.prime-number-theorem.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The logarithmic derivative formula first encodes the weights of prime powers in a complex function. The zero-free line theorem and Newman's Tauberian theorem then give the asymptotic formula. For the passage between the three counting functions, see `lem.psi-theta-asymptotic` and `lem.theta-pi-equivalence`.
 
 ## Incoming relations and proofs

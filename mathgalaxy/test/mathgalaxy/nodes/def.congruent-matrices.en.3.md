@@ -2,8 +2,6 @@
 English entry · root `../`
 [in graph](../#n=def.congruent-matrices)　·　[Chinese page (authoritative)](./def.congruent-matrices.md)
 
-- [dep.ml14-conjugate-transpose-to-congruent-matrices](../proofs/dep.ml14-conjugate-transpose-to-congruent-matrices.en.md) · definition (draft)
-
 - [dep.ml14-transpose-to-congruent-matrices](../proofs/dep.ml14-transpose-to-congruent-matrices.en.md) · definition (draft)
 
 - [dep.cong-bf](../proofs/dep.cong-bf.en.md) · definition (reviewed)

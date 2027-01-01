@@ -1,4 +1,4 @@
-# dep.gleason-uses-chaus · definition · draft translation
+# dep.gleason-uses-chaus · definition · reviewed translation
 
 def.chaus used by thm.gleason
 

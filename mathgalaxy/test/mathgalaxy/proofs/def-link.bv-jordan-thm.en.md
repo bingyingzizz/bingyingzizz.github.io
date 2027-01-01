@@ -1,4 +1,4 @@
-# def-link.bv-jordan-thm · definition · draft translation
+# def-link.bv-jordan-thm · definition · reviewed translation
 
 def.bounded-variation used by thm.bv-jordan
 

@@ -1,4 +1,4 @@
-# dep.cond70-def-continuous-map-to-prop-continuous-functions-normed · definition · draft translation
+# dep.cond70-def-continuous-map-to-prop-continuous-functions-normed · definition · reviewed translation
 
 def.continuous-map used by prop.continuous-functions-normed
 

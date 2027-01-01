@@ -7,7 +7,7 @@ Let $\mu_0$ be the semifinite part of a measure $\mu$. Then $\mu_0$ is a semifin
 
 ## Incoming relations and proofs
 
-- [imp.semifinite-part](../proofs/imp.semifinite-part.en.md) · implication (draft)
+- [imp.semifinite-part](../proofs/imp.semifinite-part.en.md) · implication (reviewed)
 
 - [dep.semifinite-part-prop-part](../proofs/dep.semifinite-part-prop-part.en.md) · definition (draft)
 

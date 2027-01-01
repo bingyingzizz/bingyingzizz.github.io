@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 R 是含幺环。左 R -模 I 叫内射的（injective），如果对每个单射 A →tail B 与每个 R -线性映射 A → I ，都存在（一般不唯一） R -线性映射 B → I 使下图交换： beginarrayccc A &amp; ⊆ &amp; B [2pt] scriptstyle fdow… · English: Injective Module">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.injective-module.html">
 <link rel="alternate" type="text/markdown" href="def.injective-module.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.injective-module.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="def.injective-module.en.html">
 <link rel="alternate" hreflang="zh-CN" href="def.injective-module.html">
 <link rel="alternate" hreflang="x-default" href="def.injective-module.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.injective-module.html#concept","name":"内射模","alternateName":"Injective Module","description":"设 R 是含幺环。左 R -模 I 叫内射的（injective），如果对每个单射 A →tail B 与每个 R -线性映射 A → I ，都存在（一般不唯一） R -线性映射 B → I 使下图交换： beginarrayccc A & ⊆ & B [2pt] scriptstyle fdow…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.injective-module.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.injective-module","keywords":"定义, 同调代数, 模, 内射对象, 延拓"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"同调代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology"},{"@type":"ListItem","position":3,"name":"内射模与可除群","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.injective.html"},{"@type":"ListItem","position":4,"name":"内射模","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.injective-module.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#C89A2B">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.injective-module.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology">同调代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.injective.html">内射模与可除群</a><span class="sep">›</span><span aria-current="page">内射模</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.injective-module.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>内射模<span class="en" lang="en">Injective Module</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=def.injective-module">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="def.injective-module.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">内射模与延拓性质</p>
     <ul class="facts"><li>定义</li><li>依赖深度 layer 10</li><li>同调代数</li><li>内射模与可除群</li></ul>
@@ -61,7 +69,7 @@
   <section class="sec"><h2>一般概念</h2><a href="def.projective-object.html">投射 / 内射对象</a></section><section class="sec"><h2>相关性质与结果</h2><a href="prop.injective-divisible.html">内射模可除</a> · <a href="prop.injective-splitting.html">内射的单射可裂</a> · <a href="thm.pid-injective-divisible.html">内射等价于可除</a> · <a href="thm.mod-enough-injectives.html">足够多内射对象</a></section>
 <section class="sec notes"><h2>说明</h2><p>右模的定义相同，也就是<a class="pn-xlink" data-xlink="def.opposite-ring" href="def.opposite-ring.html" title="反环">反环</a>上<a class="pn-xlink" data-xlink="def.module" href="def.module.html" title="模">左模</a>的内射性。内射性只要求延拓存在，允许多种延拓。<a class="pn-xlink" data-xlink="thm.baer-criterion" href="thm.baer-criterion.html" title="内射的理想判据">内射的理想判据</a> 把左模的检验限制到左理想的含入。<a class="pn-xlink" data-xlink="prop.injective-splitting" href="prop.injective-splitting.html" title="内射的单射可裂">内射的单射可裂</a> 则从另一个方向刻画内射性，要求每个以该模为源的单射有收缩。<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>模的具体判据见 <a class="pn-xlink" data-xlink="thm.pid-injective-divisible" href="thm.pid-injective-divisible.html" title="内射等价于可除">内射等价于可除</a>。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement reviewed · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$R$</span> be a ring with identity. A left <span class="mx">$R$</span>-module <span class="mx">$I$</span> is <strong>injective</strong> if for every injection <span class="mx">$A \rightarrowtail B$</span> and every <span class="mx">$R$</span>-linear map <span class="mx">$A \to I$</span>, there exists (in general <strong>not unique</strong>) an <span class="mx">$R$</span>-linear map <span class="mx">$B \to I$</span> making the diagram commute:</p><div class="mx mx-d">$$\begin{array}{ccc} A &amp; \subseteq &amp; B \\[2pt] {\scriptstyle f}\downarrow &amp; &amp; \downarrow{\scriptstyle \exists\, \widetilde{f}} \\[2pt] I &amp; = &amp; I \end{array}$$</div><p>Equivalent formulation (dual to projective objects): the <a class="pn-xlink" data-xlink="def.functor" href="def.functor.en.html" title="functor">functor</a> <a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.en.html" title="module hom"><span class="mx">$\operatorname{Hom}_{R}(-, I)$</span></a> sends injections to <strong>surjections</strong>, that is, it is exact.</p><h3>Notes <span class="abs-state">draft</span></h3><p>The definition for right modules is identical: injectivity as a left <a class="pn-xlink" data-xlink="def.module" href="def.module.en.html" title="module">module</a> over the <a class="pn-xlink" data-xlink="def.opposite-ring" href="def.opposite-ring.en.html" title="Opposite ring">opposite ring</a>. Injectivity requires existence, not uniqueness, of extensions. <a class="pn-xlink" data-xlink="thm.baer-criterion" href="thm.baer-criterion.en.html" title="Baer's Criterion">Baer's Criterion</a> restricts the test for a left module to inclusions of left ideals. <a class="pn-xlink" data-xlink="prop.injective-splitting" href="prop.injective-splitting.en.html" title="Injective Splitting">Injective Splitting</a> gives another characterization, requiring that each monomorphism out of the module admit a retraction. For the criterion for integer modules, see <a class="pn-xlink" data-xlink="thm.pid-injective-divisible" href="thm.pid-injective-divisible.en.html" title="Injective iff Divisible">Injective iff Divisible</a>.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$R$</span> be a ring with identity. A left <span class="mx">$R$</span>-module <span class="mx">$I$</span> is <strong>injective</strong> if for every injection <span class="mx">$A \rightarrowtail B$</span> and every <span class="mx">$R$</span>-linear map <span class="mx">$A \to I$</span>, there exists (in general <strong>not unique</strong>) an <span class="mx">$R$</span>-linear map <span class="mx">$B \to I$</span> making the diagram commute:</p><div class="mx mx-d">$$\begin{array}{ccc} A &amp; \subseteq &amp; B \\[2pt] {\scriptstyle f}\downarrow &amp; &amp; \downarrow{\scriptstyle \exists\, \widetilde{f}} \\[2pt] I &amp; = &amp; I \end{array}$$</div><p>Equivalent formulation (dual to projective objects): the <a class="pn-xlink" data-xlink="def.functor" href="def.functor.en.html" title="functor">functor</a> <a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.en.html" title="module hom"><span class="mx">$\operatorname{Hom}_{R}(-, I)$</span></a> sends injections to <strong>surjections</strong>, that is, it is exact.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>The definition for right modules is identical: injectivity as a left <a class="pn-xlink" data-xlink="def.module" href="def.module.en.html" title="module">module</a> over the <a class="pn-xlink" data-xlink="def.opposite-ring" href="def.opposite-ring.en.html" title="Opposite ring">opposite ring</a>. Injectivity requires existence, not uniqueness, of extensions. <a class="pn-xlink" data-xlink="thm.baer-criterion" href="thm.baer-criterion.en.html" title="Baer's Criterion">Baer's Criterion</a> restricts the test for a left module to inclusions of left ideals. <a class="pn-xlink" data-xlink="prop.injective-splitting" href="prop.injective-splitting.en.html" title="Injective Splitting">Injective Splitting</a> gives another characterization, requiring that each monomorphism out of the module admit a retraction. For the criterion for <a class="pn-xlink" data-xlink="def.int" href="def.int.en.html" title="integers">integer</a> modules, see <a class="pn-xlink" data-xlink="thm.pid-injective-divisible" href="thm.pid-injective-divisible.en.html" title="Injective iff Divisible">Injective iff Divisible</a>.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">7</span></h3>
 <ul class="edges"><li class="edge" data-kind="implication" id="e-imp.injective-divisible">
@@ -237,14 +245,14 @@
       <a href="../browse/hom.injective.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="def.injective-module.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="def.injective-module.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>def.injective-module</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

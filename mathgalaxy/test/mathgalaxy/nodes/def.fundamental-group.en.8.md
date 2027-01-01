@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.fundamental-group)　·　[Chinese page (authoritative)](./def.fundamental-group.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 **What is an element?** An element is an entire class of closed paths, not a single closed path. Writing $[\alpha] = [\beta]$ means $\alpha \simeq_{p} \beta$. Thus '$\pi_{1}(X, x_{0}) = 1$' means that **every closed path can be contracted to a point while keeping its endpoints fixed**.
 
 > continued in nodes/def.fundamental-group.en.9.md

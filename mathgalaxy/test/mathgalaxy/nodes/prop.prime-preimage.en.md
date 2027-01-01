@@ -11,6 +11,6 @@ Let $\varphi:R\to S$ be a unital homomorphism between commutative unital rings. 
 
 ## Incoming relations and proofs
 
-- [dep.r104-ring-hom-for-prime-preimage](../proofs/dep.r104-ring-hom-for-prime-preimage.en.md) · definition (draft)
+- [dep.r104-ring-hom-for-prime-preimage](../proofs/dep.r104-ring-hom-for-prime-preimage.en.md) · definition (reviewed)
 
 > continued in nodes/prop.prime-preimage.en.2.md

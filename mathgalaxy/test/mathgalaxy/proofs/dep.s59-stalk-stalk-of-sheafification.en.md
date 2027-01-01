@@ -1,4 +1,4 @@
-# dep.s59-stalk-stalk-of-sheafification · definition · draft translation
+# dep.s59-stalk-stalk-of-sheafification · definition · reviewed translation
 
 def.stalk used by prop.stalk-of-sheafification
 

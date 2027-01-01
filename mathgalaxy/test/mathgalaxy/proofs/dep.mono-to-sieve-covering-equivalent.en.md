@@ -1,4 +1,4 @@
-# dep.mono-to-sieve-covering-equivalent · definition · draft translation
+# dep.mono-to-sieve-covering-equivalent · definition · reviewed translation
 
 def.mono used by prop.sieve-covering-equivalent
 

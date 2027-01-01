@@ -1,4 +1,4 @@
-# imp.semifinite-part · implication · draft translation
+# imp.semifinite-part · implication · reviewed translation
 
 def.semifinite-part + def.semifinite-measure + def.measure + prop.measure-basic + def.bound ⇒ prop.semifinite-part
 

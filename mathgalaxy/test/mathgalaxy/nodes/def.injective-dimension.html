@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 R 为含幺环， M 为左模。对非负整数 n ，说 idR M ≤ n ，如果 M 有一条长度 n 的内射消解，即存在正合列 0 → M → I^0 → I^1 → ⋯ → I^n → 0 而每项 I^k 都内射。 M 的内射维数 idR M 是使此式成立的最小 n （不存在则记 ∞ ）。 · English: Injective Dimension">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.injective-dimension.html">
 <link rel="alternate" type="text/markdown" href="def.injective-dimension.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.injective-dimension.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="def.injective-dimension.en.html">
 <link rel="alternate" hreflang="zh-CN" href="def.injective-dimension.html">
 <link rel="alternate" hreflang="x-default" href="def.injective-dimension.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.injective-dimension.html#concept","name":"内射维数","alternateName":"Injective Dimension","description":"设 R 为含幺环， M 为左模。对非负整数 n ，说 idR M ≤ n ，如果 M 有一条长度 n 的内射消解，即存在正合列 0 → M → I^0 → I^1 → ⋯ → I^n → 0 而每项 I^k 都内射。 M 的内射维数 idR M 是使此式成立的最小 n （不存在则记 ∞ ）。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.injective-dimension.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.injective-dimension","keywords":"定义, 内射维数, 消解, 维数, 对偶"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"同调代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology"},{"@type":"ListItem","position":3,"name":"消解与维数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.resolution.html"},{"@type":"ListItem","position":4,"name":"内射维数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.injective-dimension.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#C89A2B">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.injective-dimension.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology">同调代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.resolution.html">消解与维数</a><span class="sep">›</span><span aria-current="page">内射维数</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.injective-dimension.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>内射维数<span class="en" lang="en">Injective Dimension</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=def.injective-dimension">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="def.injective-dimension.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">内射维数：最短内射消解的长度</p>
     <ul class="facts"><li>定义</li><li>依赖深度 layer 22</li><li>同调代数</li><li>消解与维数</li></ul>
@@ -61,7 +69,7 @@
   <section class="sec"><h2>相关性质与结果</h2><a href="prop.id-vanishing.html">内射维数与消失</a></section>
 <section class="sec notes"><h2>说明</h2><p><span class="mx">$n=0$</span> 时要求 <span class="mx">$M$</span> 本身<a class="pn-xlink" data-xlink="def.injective-module" href="def.injective-module.html" title="内射模">内射</a>。与<a class="pn-xlink" data-xlink="def.projective-dimension" href="def.projective-dimension.html" title="投射维数">投射维数</a>相比，箭头方向相反，计算<a class="pn-xlink" data-xlink="def.ext" href="def.ext.html" title="扩展群 Ext">扩展群</a>时限制的是第二个变量，见 <a class="pn-xlink" data-xlink="prop.id-vanishing" href="prop.id-vanishing.html" title="内射维数与消失">内射维数与消失</a> 和 <a class="pn-xlink" data-xlink="thm.ext-balanced" href="thm.ext-balanced.html" title="扩展群的双边算法">扩展群的双边算法</a>。</p><p>例如 <a class="pn-xlink" data-xlink="def.rat" href="def.rat.html" title="有理数 ℚ"><span class="mx">$\mathbb Q$</span></a> 作为<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>模的内射维数为零，而 <a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ"><span class="mx">$\mathbb Z$</span></a> 的内射维数为一。对应的<a class="pn-xlink" data-xlink="def.resolution" href="def.resolution.html" title="消解">内射消解</a>用到 <a class="pn-xlink" data-xlink="ex.divisible-groups" href="ex.divisible-groups.html" title="可除群的例子">可除群的例子</a> 中的 <span class="mx">$\mathbb Q$</span> 与 <a class="pn-xlink" data-xlink="ex.divisible-groups" href="ex.divisible-groups.html" title="可除群的例子"><span class="mx">$\mathbb Q/\mathbb Z$</span></a>。<a class="pn-xlink" data-xlink="def.noetherian-ring" href="def.noetherian-ring.html" title="Noether 环">左诺特</a>环上，<a class="pn-xlink" data-xlink="def.module" href="def.module.html" title="模">左模</a>的内射维数也可用其特征对偶在<a class="pn-xlink" data-xlink="def.opposite-ring" href="def.opposite-ring.html" title="反环">反环</a>上的平坦维数计算，见 <a class="pn-xlink" data-xlink="prop.character-dual-dimensions" href="prop.character-dual-dimensions.html" title="特征对偶与维数">特征对偶与维数</a>。<a class="pn-xlink" data-xlink="def.module" href="def.module.html" title="模">右模</a>作为反环上的左模计算内射维数。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$R$</span> be a unital ring and <span class="mx">$M$</span> a <a class="pn-xlink" data-xlink="def.module" href="def.module.en.html" title="module">left module</a>. For a <a class="pn-xlink" data-xlink="def.int" href="def.int.en.html" title="integers">nonnegative integer</a> <span class="mx">$n$</span>, we say <span class="mx">$\operatorname{id}_{R} M \le n$</span> if <span class="mx">$M$</span> has an <strong><a class="pn-xlink" data-xlink="def.resolution" href="def.resolution.en.html" title="resolution">injective resolution</a> of length <span class="mx">$n$</span></strong>, that is, an <a class="pn-xlink" data-xlink="def.exact-sequence" href="def.exact-sequence.en.html" title="exact sequence">exact sequence</a> exists:</p><div class="mx mx-d">$$0 \to M \to I^{0} \to I^{1} \to \cdots \to I^{n} \to 0$$</div><p>with each <span class="mx">$I^{k}$</span> injective. The <strong>injective dimension</strong> of <span class="mx">$M$</span>, denoted <span class="mx">$\operatorname{id}_{R} M$</span>, is the least <span class="mx">$n$</span> for which this holds (or <span class="mx">$\infty$</span> if none exists).</p><h3>Notes <span class="abs-state">draft</span></h3><p>For <span class="mx">$n=0$</span>, <span class="mx">$M$</span> itself must be injective. Compared with <a class="pn-xlink" data-xlink="def.projective-dimension" href="def.projective-dimension.en.html" title="Projective Dimension">projective dimension</a>, the arrows are reversed, and the second variable is constrained when computing Ext; see <a class="pn-xlink" data-xlink="prop.id-vanishing" href="prop.id-vanishing.en.html" title="Ext vanishing criterion for injective dimension">Ext vanishing criterion for injective dimension</a> and <a class="pn-xlink" data-xlink="thm.ext-balanced" href="thm.ext-balanced.en.html" title="Ext Is Balanced">Ext Is Balanced</a>.</p><p>For example, <a class="pn-xlink" data-xlink="def.rat" href="def.rat.en.html" title="rationals"><span class="mx">$\mathbb Q$</span></a> has injective dimension zero as a module over the integers, whereas <a class="pn-xlink" data-xlink="def.int" href="def.int.en.html" title="integers"><span class="mx">$\mathbb Z$</span></a> has injective dimension one. The corresponding <a class="pn-xlink" data-xlink="def.resolution" href="def.resolution.en.html" title="resolution">injective resolution</a> uses <a class="pn-xlink" data-xlink="ex.divisible-groups" href="ex.divisible-groups.en.html" title="Divisible Groups">Divisible Groups</a>, specifically <span class="mx">$\mathbb Q$</span> and <a class="pn-xlink" data-xlink="ex.divisible-groups" href="ex.divisible-groups.en.html" title="Divisible Groups"><span class="mx">$\mathbb Q/\mathbb Z$</span></a>. Over a left <a class="pn-xlink" data-xlink="def.noetherian-ring" href="def.noetherian-ring.en.html" title="Noetherian ring">Noetherian ring</a>, the injective dimension of a <a class="pn-xlink" data-xlink="def.module" href="def.module.en.html" title="module">left module</a> can also be computed as the flat dimension of its character dual over the <a class="pn-xlink" data-xlink="def.opposite-ring" href="def.opposite-ring.en.html" title="Opposite ring">opposite ring</a>; see <a class="pn-xlink" data-xlink="prop.character-dual-dimensions" href="prop.character-dual-dimensions.en.html" title="Character duality and homological dimensions">Character duality and homological dimensions</a>. For right modules, compute injective dimension as <a class="pn-xlink" data-xlink="def.module" href="def.module.en.html" title="module">left modules</a> over the opposite ring.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">stale</span></h2><p class="abs-note">Outdated or unverified translations omitted: notes (statement reviewed · notes stale) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$R$</span> be a unital ring and <span class="mx">$M$</span> a <a class="pn-xlink" data-xlink="def.module" href="def.module.en.html" title="module">left module</a>. For a <a class="pn-xlink" data-xlink="def.int" href="def.int.en.html" title="integers">nonnegative integer</a> <span class="mx">$n$</span>, we say <span class="mx">$\operatorname{id}_{R} M \le n$</span> if <span class="mx">$M$</span> has an <strong><a class="pn-xlink" data-xlink="def.resolution" href="def.resolution.en.html" title="resolution">injective resolution</a> of length <span class="mx">$n$</span></strong>, that is, an <a class="pn-xlink" data-xlink="def.exact-sequence" href="def.exact-sequence.en.html" title="exact sequence">exact sequence</a> exists:</p><div class="mx mx-d">$$0 \to M \to I^{0} \to I^{1} \to \cdots \to I^{n} \to 0$$</div><p>with each <span class="mx">$I^{k}$</span> <a class="pn-xlink" data-xlink="def.injective-module" href="def.injective-module.en.html" title="Injective Module">injective</a>. The <strong>injective dimension</strong> of <span class="mx">$M$</span>, denoted <span class="mx">$\operatorname{id}_{R} M$</span>, is the least <span class="mx">$n$</span> for which this holds (or <span class="mx">$\infty$</span> if none exists).</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
 <ul class="edges"><li class="edge" data-kind="implication" id="e-imp.id-vanishing">
@@ -129,14 +137,14 @@
       <a href="../browse/hom.resolution.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="def.injective-dimension.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="def.injective-dimension.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>def.injective-dimension</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

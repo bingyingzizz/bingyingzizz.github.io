@@ -1,4 +1,4 @@
-# dep.r104-prime-element-for-ufd-prime-criterion · definition · draft translation
+# dep.r104-prime-element-for-ufd-prime-criterion · definition · reviewed translation
 
 def.prime-element used by prop.ufd-prime-criterion
 

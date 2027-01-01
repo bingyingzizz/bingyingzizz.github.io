@@ -1,4 +1,4 @@
-# def-link.polynomial-ring-over-ring-polynomial-content · definition · draft translation
+# def-link.polynomial-ring-over-ring-polynomial-content · definition · reviewed translation
 
 def.polynomial-ring-over-ring used by def.polynomial-content
 

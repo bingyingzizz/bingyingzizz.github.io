@@ -1,4 +1,4 @@
-# dep.ae-integrable · definition · draft translation
+# dep.ae-integrable · definition · reviewed translation
 
 def.ae used by def.integrable
 

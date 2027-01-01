@@ -2,8 +2,8 @@
 English entry · root `../`
 [in graph](../#n=prop.function-limit-filter-equivalence)　·　[Chinese page (authoritative)](./prop.function-limit-filter-equivalence.md)
 
-## Notes · **draft**
-These filters all require their base sets to be nonempty. At an isolated point, or when the one-sided accumulation or unboundedness assumption fails, an empty set cannot generate a proper filter.
+## Notes · **reviewed**
+All these filters require nonempty base sets. At an isolated point, or when the assumption of one-sided accumulation or unboundedness fails, the empty set cannot generate a proper filter.
 
 ## Incoming relations and proofs
 

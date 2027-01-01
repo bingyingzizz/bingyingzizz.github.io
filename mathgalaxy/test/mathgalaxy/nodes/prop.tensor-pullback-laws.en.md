@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.tensor-pullback-laws)　·　[Chinese page (authoritative)](./prop.tensor-pullback-laws.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 39 · proposition · cluster Vector Fields and Lie Structures (`diffgeom.vector`) · Differential Geometry
 names: `Laws of tensor pullback` (short) · `Smoothness, composition, and tensor product laws for pullbacks of tensor fields` (full)

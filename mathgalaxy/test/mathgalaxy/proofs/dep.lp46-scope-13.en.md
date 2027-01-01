@@ -1,4 +1,4 @@
-# dep.lp46-scope-13 · definition · draft translation
+# dep.lp46-scope-13 · definition · reviewed translation
 
 def.ae used by thm.holder
 

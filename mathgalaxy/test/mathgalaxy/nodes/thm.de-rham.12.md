@@ -1,9 +1,9 @@
 # de Rham 定理　`thm.de-rham`　·　续页（第 12 页）
 [在星图里打开](../#n=thm.de-rham)　·　第 1 页 [nodes/thm.de-rham.md](./thm.de-rham.md)　·　上一页 [nodes/thm.de-rham.11.md](./thm.de-rham.11.md)
 
-## 它能推出什么 / 谁在用它（续）
-- ⇒ [`thm.compact-de-rham-betti`](../nodes/thm.compact-de-rham-betti.md) 紧光滑流形的 Betti 数
-- ⇒ [`thm.de-rham-h0`](../nodes/thm.de-rham-h0.md) 零次上同调
-- ⇒ [`thm.chern-curvature-comparison`](../nodes/thm.chern-curvature-comparison.md) 陈类的曲率代表
-- ⇒ [`prop.chern-class-line-bundle`](../nodes/prop.chern-class-line-bundle.md) 线丛的陈类计算
-- ⇒ [`prop.euler-pfaffian`](../nodes/prop.euler-pfaffian.md) Euler 类的 Pfaffian 公式
+## 为什么成立（入边，证明在 proofs/）（续）
+- [`def.singular-homology`](../nodes/def.singular-homology.md) 奇异同调群：用到了定义 奇异同调群　[proofs/dep.singular-homology-de-rham.md](../proofs/dep.singular-homology-de-rham.md)
+- [`def.de-rham-complex`](../nodes/def.de-rham-complex.md) de Rham 上同调：用到了定义 de Rham 上同调　[proofs/dep.mf2-derham-derhamthm.md](../proofs/dep.mf2-derham-derhamthm.md)
+- [`def.cohomology`](../nodes/def.cohomology.md) 同调：用到了定义 同调　[proofs/dep.mf2-cohomology-derhamthm.md](../proofs/dep.mf2-cohomology-derhamthm.md)
+
+> 续见 [nodes/thm.de-rham.13.md](./thm.de-rham.13.md)

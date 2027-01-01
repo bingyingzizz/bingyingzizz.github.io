@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.quasi-compact)　·　[Chinese page (authoritative)](./def.quasi-compact.md)
 
-- [dep.quasi-compact.canonical-topology](../proofs/dep.quasi-compact.canonical-topology.en.md) · definition (draft)
+- [dep.quasi-compact.canonical-topology](../proofs/dep.quasi-compact.canonical-topology.en.md) · definition (reviewed)
 
 - [dep.gap-quasi-compact-topos](../proofs/dep.gap-quasi-compact-topos.en.md) · definition (reviewed)
 

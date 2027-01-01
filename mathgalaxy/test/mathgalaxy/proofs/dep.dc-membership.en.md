@@ -1,4 +1,4 @@
-# dep.dc-membership · definition · draft translation
+# dep.dc-membership · definition · reviewed translation
 
 def.dependent-choice used by prop.no-descent-foundation
 

@@ -1,4 +1,4 @@
-# dep.scalar-extension-coproduct-tensor-module · definition · draft translation
+# dep.scalar-extension-coproduct-tensor-module · definition · reviewed translation
 
 def.tensor-module used by prop.scalar-extension-coproduct
 

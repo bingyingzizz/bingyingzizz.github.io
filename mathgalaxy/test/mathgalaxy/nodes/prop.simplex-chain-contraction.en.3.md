@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.simplex-chain-contraction)　·　[Chinese page (authoritative)](./prop.simplex-chain-contraction.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Here $K$ contains the top-dimensional simplex with vertex set $V$. If $V$ has at least two vertices and this simplex is removed, only its boundary remains and the conclusion fails; see `thm.sphere-homology` for that computation.
 
 ## Incoming relations and proofs

@@ -1,4 +1,4 @@
-# dep.cgwh-reflective-uses-reflective-subcategory · definition · draft translation
+# dep.cgwh-reflective-uses-reflective-subcategory · definition · reviewed translation
 
 def.reflective-subcategory used by thm.cgwh-reflective
 

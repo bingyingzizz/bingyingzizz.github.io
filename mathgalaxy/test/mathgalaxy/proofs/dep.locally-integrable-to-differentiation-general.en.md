@@ -1,4 +1,4 @@
-# dep.locally-integrable-to-differentiation-general · definition · draft translation
+# dep.locally-integrable-to-differentiation-general · definition · reviewed translation
 
 def.locally-integrable used by thm.differentiation-general
 

@@ -2,9 +2,17 @@
 English entry · root `../`
 [in graph](../#n=def.boundary)　·　[Chinese page (authoritative)](./def.boundary.md)
 
-## Statement · **reviewed**
-Let $K$ be a complex in an abelian category. The coboundary object of a cochain complex and the boundary object of a chain complex are respectively
-$$B^n(K)=\operatorname{im}(d^{n-1}:K^{n-1}\to K^n),\qquad B_n(K)=\operatorname{im}(d_{n+1}:K_{n+1}\to K_n).$$
-In a module category, coboundaries are elements of the form $d^{n-1}y$. Since $d^nd^{n-1}=0$ we have $B^n(K)\subseteq Z^n(K)$.
+## Notes · **reviewed**
+The boundaries of simplicial chains are images under the boundary operator from chains one degree higher. The boundary of a manifold, by contrast, is a geometric subspace; the meanings are distinct. In `def.de-rham-complex`, coboundaries are exact forms. Fix $n\ge1$; every closed $n$-form is exact if and only if $H^n_{\mathrm{dR}}=0$.
 
-> continued in nodes/def.boundary.en.3.md
+## Incoming relations and proofs
+
+- [dep.abelian-category-boundary](../proofs/dep.abelian-category-boundary.en.md) · definition (reviewed)
+
+- [dep.bnd-cocomplex](../proofs/dep.bnd-cocomplex.en.md) · definition (reviewed)
+
+- [dep.bnd-image](../proofs/dep.bnd-image.en.md) · definition (reviewed)
+
+
+Cite: `def.boundary` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+

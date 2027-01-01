@@ -2,8 +2,7 @@
 根 `../`　·　第 1 页 `index/cat.limit.md`
 
 - def.fibered-product　纤维积 / 纤维余积　layer 13
-- def.equalizer　等化子　layer 13
-- def.coequalizer　余等化子　layer 13
+- def.equalizer　等化子 / 余等化子　layer 13
 - thm.lim-functor　极限的函子性　layer 13
 - def.ind-object　Ind-对象　layer 13
 - def.cofiltered-category　余滤过范畴　layer 13

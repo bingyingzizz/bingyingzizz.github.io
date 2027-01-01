@@ -1,4 +1,4 @@
-# imp.monotone-differentiation-measure · implication · draft translation
+# imp.monotone-differentiation-measure · implication · reviewed translation
 
 prop.monotone-jumps + thm.ls-exists + thm.lebesgue-radon-nikodym + prop.regular-borel-euclidean + thm.rn-pointwise ⇒ thm.monotone-differentiable
 

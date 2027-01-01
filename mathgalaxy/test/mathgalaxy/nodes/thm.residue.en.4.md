@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=thm.residue)　·　[Chinese page (authoritative)](./thm.residue.md)
 
 $$\oint_{\partial\Omega} f(z)\,\mathrm{d}z = 2\pi i \sum_{k=1}^{n} \operatorname{Res}(f, z_k).$$
-Only interior singularities contribute; those within holes do not. Reversing all orientations reverses the integral's sign. If the function is holomorphic on the extended complex plane except at finitely many isolated singularities, the residue at infinity may also be used. With appropriate contours, convergence and boundary estimates, residues evaluate real integrals such as $\int_0^{2\pi} Q(\sin\theta, \cos\theta)\,\mathrm{d}\theta$, $\int_{-\infty}^{\infty} f(x)\,\mathrm{d}x$, $\int_{-\infty}^{\infty} e^{iax}f(x)\,\mathrm{d}x$ and 
+
+**Orientation and scope.** When proceeding along the positively oriented boundary, the domain must stay on the left. The outer boundary is traversed counterclockwise and the boundaries of holes clockwise. Reversing every orientation reverses the sign of the integral. Sum the residues only at singularities inside the domain, not at points within the holes. Holomorphicity in a neighborhood of the boundary is required. For a function holomorphic on the extended complex plane except at finitely many isolated singularities, one may alternatively use the residue at infinity.
 
 > continued in nodes/thm.residue.en.5.md

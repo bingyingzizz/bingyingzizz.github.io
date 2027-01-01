@@ -4,9 +4,9 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.condensation-in-weak-hausdorff-qseparated](../proofs/dep.condensation-in-weak-hausdorff-qseparated.en.md) · definition (draft)
+- [dep.condensation-in-weak-hausdorff-qseparated](../proofs/dep.condensation-in-weak-hausdorff-qseparated.en.md) · definition (reviewed)
 
-- [imp.weak-hausdorff-qseparated](../proofs/imp.weak-hausdorff-qseparated.en.md) · implication (draft)
+- [imp.weak-hausdorff-qseparated](../proofs/imp.weak-hausdorff-qseparated.en.md) · implication (reviewed)
 
 - [def-dep.whqs-wh](../proofs/def-dep.whqs-wh.en.md) · definition (reviewed)
 

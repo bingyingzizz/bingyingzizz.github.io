@@ -1,4 +1,4 @@
-# imp.exact-to-triangle · implication · draft translation
+# imp.exact-to-triangle · implication · reviewed translation
 
 def.mapping-cone + def.distinguished-triangle + def.derived-category + def.quasi-iso + prop.homotopy-equivalence-cone + prop.contractible-complex-acyclic + thm.long-exact ⇒ prop.exact-to-triangle
 

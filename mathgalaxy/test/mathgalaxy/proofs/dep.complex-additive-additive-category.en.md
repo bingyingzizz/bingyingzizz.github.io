@@ -1,4 +1,4 @@
-# dep.complex-additive-additive-category · definition · draft translation
+# dep.complex-additive-additive-category · definition · reviewed translation
 
 def.additive-category used by prop.complex-additive
 

@@ -1,4 +1,4 @@
-# dep.zh45-02 · definition · draft translation
+# dep.zh45-02 · definition · reviewed translation
 
 def.bounded-variation used by prop.bv-extension
 

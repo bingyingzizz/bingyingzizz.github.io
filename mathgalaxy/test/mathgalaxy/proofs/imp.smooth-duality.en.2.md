@@ -1,5 +1,5 @@
-# imp.smooth-duality · implication · draft translation
+# imp.smooth-duality · implication · stale translation
 
-Following Scholze, Lecture XI, Theorem 11.6, compute on standard smooth affine opens. By `prop.solid-shriek-laws`, the exceptional pullback of an open immersion is restriction, and exceptional pullback respects composition. A standard smooth presentation uses $n$ variables and $n-d$ equations, with the relevant Jacobian minor invertible after localization. Put the coefficients of the equations, localization element and finitely many identities proving invertibility of the minor into a finitely generated subalgebra of the base ring over the integers. This gives a standard smooth model over a Noetherian base. The model is flat, so changing to the original base ring produces no higher Tor and the projection and base change formulas apply.
+**先证可逆。** 环境是 $\mathbb A^n_R$ 的开集。用方程替换相应的坐标，其余坐标不变，由 Jacobian 判据得到局部平展态射。于是方程是坐标正则序列的平坦拉回，给出余维 $n-d$ 的正则闭浸入。仿射直线投影的例外拉回将基环送到多项式环移位一（`lem.shriek-affine-line`）。逐次投影并限制到开集，得到环境的结构层移位 $[n]$。再用 `prop.regular-immersion-dualizing`，知 $D=f^!R$ 是线丛移位 $[d]$，故可逆。
 
 > continued in proofs/imp.smooth-duality.en.3.md

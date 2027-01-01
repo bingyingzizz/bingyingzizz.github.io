@@ -1,4 +1,4 @@
-# dep.72-condensed-module-to-pre-analytic-ring · definition · draft translation
+# dep.72-condensed-module-to-pre-analytic-ring · definition · reviewed translation
 
 def.condensed-module used by def.pre-analytic-ring
 

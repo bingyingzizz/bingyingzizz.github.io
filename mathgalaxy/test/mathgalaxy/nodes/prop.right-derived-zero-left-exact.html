@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 F:mathcal A→mathcal B 是阿贝尔范畴间的加法函子， mathcal A 有足够多内射对象。则对每个对象 M 及 n&lt;0 ，有 R^nF(M)=0 ，且 R^0F 为左正合函子。 · English: The zeroth right derived functor of an additive functor is left exact">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.right-derived-zero-left-exact.html">
 <link rel="alternate" type="text/markdown" href="prop.right-derived-zero-left-exact.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.right-derived-zero-left-exact.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="prop.right-derived-zero-left-exact.en.html">
 <link rel="alternate" hreflang="zh-CN" href="prop.right-derived-zero-left-exact.html">
 <link rel="alternate" hreflang="x-default" href="prop.right-derived-zero-left-exact.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.right-derived-zero-left-exact.html#concept","name":"零次右导出的左正合性","alternateName":"The zeroth right derived functor of an additive functor is left exact","description":"设 F:mathcal A→mathcal B 是阿贝尔范畴间的加法函子， mathcal A 有足够多内射对象。则对每个对象 M 及 n<0 ，有 R^nF(M)=0 ，且 R^0F 为左正合函子。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.right-derived-zero-left-exact.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"右导出函子, 左正合, 内射消解"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"同调代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology"},{"@type":"ListItem","position":3,"name":"复形与导出三角","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.complex.html"},{"@type":"ListItem","position":4,"name":"零次右导出的左正合性","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.right-derived-zero-left-exact.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#C89A2B">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.right-derived-zero-left-exact.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology">同调代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.complex.html">复形与导出三角</a><span class="sep">›</span><span aria-current="page">零次右导出的左正合性</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.right-derived-zero-left-exact.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>零次右导出的左正合性<span class="en" lang="en">The zeroth right derived functor of an additive functor is left exact</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=prop.right-derived-zero-left-exact">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="prop.right-derived-zero-left-exact.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">加法函子的零次右导出函子总是左正合</p>
     <ul class="facts"><li>命题</li><li>依赖深度 layer 31</li><li>同调代数</li><li>复形与导出三角</li></ul>
@@ -61,7 +69,7 @@
   <section class="sec"><h2>所属主题</h2><a href="def.right-derived-functor.html">左/右导出函子</a></section>
 <section class="sec notes"><h2>说明</h2><p>负次消失只针对放在零次的对象。若 <span class="mx">$F$</span> 是恒等<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>，<span class="mx">$M$</span> 是非零内射对象，则 <span class="mx">$M[1]$</span> 在负一次有唯一的非零项，故 <span class="mx">$R^{-1}F(M[1])\cong M$</span>。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$F:\mathcal A\to\mathcal B$</span> be an <a class="pn-xlink" data-xlink="def.additive-functor" href="def.additive-functor.en.html" title="additive functor">additive functor</a> between <a class="pn-xlink" data-xlink="def.abelian-category" href="def.abelian-category.en.html" title="abelian category">abelian categories</a>, and suppose <span class="mx">$\mathcal A$</span> has <a class="pn-xlink" data-xlink="def.enough-injectives" href="def.enough-injectives.en.html" title="Enough injectives">enough injectives</a>. Then for every object <span class="mx">$M$</span> and <span class="mx">$n&lt;0$</span>, we have <span class="mx">$R^nF(M)=0$</span>, and <a class="pn-xlink" data-xlink="def.right-derived-functor" href="def.right-derived-functor.en.html" title="Left/right derived functors"><span class="mx">$R^0F$</span></a> is a <a class="pn-xlink" data-xlink="def.exact-functor" href="def.exact-functor.en.html" title="exact functor">left exact</a> <a class="pn-xlink" data-xlink="def.functor" href="def.functor.en.html" title="functor">functor</a>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>The vanishing in negative degrees concerns only objects placed in degree zero. If <span class="mx">$F$</span> is the identity <a class="pn-xlink" data-xlink="def.functor" href="def.functor.en.html" title="functor">functor</a> and <span class="mx">$M$</span> is a nonzero injective object, then <span class="mx">$M[1]$</span> has its unique nonzero term in degree minus one, so <span class="mx">$R^{-1}F(M[1])\cong M$</span>.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$F:\mathcal A\to\mathcal B$</span> be an <a class="pn-xlink" data-xlink="def.additive-functor" href="def.additive-functor.en.html" title="additive functor">additive functor</a> between <a class="pn-xlink" data-xlink="def.abelian-category" href="def.abelian-category.en.html" title="abelian category">abelian categories</a>, and suppose <span class="mx">$\mathcal A$</span> has <a class="pn-xlink" data-xlink="def.enough-injectives" href="def.enough-injectives.en.html" title="Enough injectives">enough injectives</a>. Then for every object <span class="mx">$M$</span> and <span class="mx">$n&lt;0$</span>, we have <span class="mx">$R^nF(M)=0$</span>, and <a class="pn-xlink" data-xlink="def.right-derived-functor" href="def.right-derived-functor.en.html" title="Left/right derived functors"><span class="mx">$R^0F$</span></a> is a <a class="pn-xlink" data-xlink="def.exact-functor" href="def.exact-functor.en.html" title="exact functor">left exact</a> <a class="pn-xlink" data-xlink="def.functor" href="def.functor.en.html" title="functor">functor</a>.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>The vanishing in negative degrees concerns only objects placed in degree zero. If <span class="mx">$F$</span> is the identity <a class="pn-xlink" data-xlink="def.functor" href="def.functor.en.html" title="functor">functor</a> and <span class="mx">$M$</span> is a nonzero injective object, then <span class="mx">$M[1]$</span> has its unique nonzero term in degree minus one, so <span class="mx">$R^{-1}F(M[1])\cong M$</span>.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">3</span></h3>
 <ul class="edges"><li class="edge" data-kind="implication" id="e-imp.grothendieck-two-filtrations">
@@ -141,14 +149,14 @@ k_N R^0F(f)\eta_M&amp;=F(u^0)k_M\eta_M\\
       <a href="../browse/hom.complex.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="prop.right-derived-zero-left-exact.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="prop.right-derived-zero-left-exact.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>prop.right-derived-zero-left-exact</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

@@ -7,8 +7,8 @@ Let $f:X\to Y$. For any family of subsets of $X$, say $(A_i)_{i\in I}$, we have 
 
 ## Incoming relations and proofs
 
-- [def-link.preimage-to-image-operations](../proofs/def-link.preimage-to-image-operations.en.md) · definition (draft)
+- [def-link.preimage-to-image-operations](../proofs/def-link.preimage-to-image-operations.en.md) · definition (reviewed)
 
-- [def-link.bijection-to-image-operations](../proofs/def-link.bijection-to-image-operations.en.md) · definition (draft)
+- [def-link.bijection-to-image-operations](../proofs/def-link.bijection-to-image-operations.en.md) · definition (reviewed)
 
 > continued in nodes/prop.image-operations.en.3.md

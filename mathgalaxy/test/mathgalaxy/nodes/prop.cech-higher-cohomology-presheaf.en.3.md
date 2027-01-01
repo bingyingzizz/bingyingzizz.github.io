@@ -2,6 +2,8 @@
 English entry · root `../`
 [in graph](../#n=prop.cech-higher-cohomology-presheaf)　·　[Chinese page (authoritative)](./prop.cech-higher-cohomology-presheaf.md)
 
+- [imp-link.higherpresheaf0-cechhigher](../proofs/imp-link.higherpresheaf0-cechhigher.en.md) · implication (reviewed)
+
 - [def-link.ab-sheaf65-cech-higher-cohomology-presheaf](../proofs/def-link.ab-sheaf65-cech-higher-cohomology-presheaf.en.md) · definition (draft)
 
 

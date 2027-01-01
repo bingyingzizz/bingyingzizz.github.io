@@ -1,4 +1,4 @@
-# dep.vector-space-for-independence-finite-character · definition · draft translation
+# dep.vector-space-for-independence-finite-character · definition · reviewed translation
 
 def.vector-space used by prop.independence-finite-character
 

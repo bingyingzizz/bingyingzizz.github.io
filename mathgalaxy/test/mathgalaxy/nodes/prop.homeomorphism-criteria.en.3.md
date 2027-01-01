@@ -8,6 +8,6 @@ English entry · root `../`
 
 - [dep.homeomorphism-criteria-uses-closed-map](../proofs/dep.homeomorphism-criteria-uses-closed-map.en.md) · definition (draft)
 
-- [dep.homeomorphism-criteria-uses-continuous-map](../proofs/dep.homeomorphism-criteria-uses-continuous-map.en.md) · definition (draft)
+- [dep.homeomorphism-criteria-uses-continuous-map](../proofs/dep.homeomorphism-criteria-uses-continuous-map.en.md) · definition (reviewed)
 
 > continued in nodes/prop.homeomorphism-criteria.en.4.md

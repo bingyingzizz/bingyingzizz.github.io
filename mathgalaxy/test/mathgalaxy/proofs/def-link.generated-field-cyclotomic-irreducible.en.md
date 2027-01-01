@@ -1,4 +1,4 @@
-# def-link.generated-field-cyclotomic-irreducible · definition · draft translation
+# def-link.generated-field-cyclotomic-irreducible · definition · reviewed translation
 
 def.generated-field used by thm.cyclotomic-irreducible
 

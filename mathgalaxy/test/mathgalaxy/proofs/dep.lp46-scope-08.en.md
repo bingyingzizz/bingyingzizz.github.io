@@ -1,4 +1,4 @@
-# dep.lp46-scope-08 · definition · draft translation
+# dep.lp46-scope-08 · definition · reviewed translation
 
 def.measure used by thm.riesz-representation-lp
 

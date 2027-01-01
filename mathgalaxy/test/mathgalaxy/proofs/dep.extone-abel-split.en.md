@@ -1,4 +1,4 @@
-# dep.extone-abel-split · definition · draft translation
+# dep.extone-abel-split · definition · reviewed translation
 
 def.split-exact used by prop.ext-one-extensions
 

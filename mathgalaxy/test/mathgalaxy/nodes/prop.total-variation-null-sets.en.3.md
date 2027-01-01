@@ -9,8 +9,8 @@ When two points have masses $1$ and $-1$ respectively, the value on the whole sp
 
 - [imp.total-variation-null-sets](../proofs/imp.total-variation-null-sets.en.md) · implication (draft)
 
-- [dep.tv-null-sets](../proofs/dep.tv-null-sets.en.md) · definition (draft)
+- [dep.tv-null-sets](../proofs/dep.tv-null-sets.en.md) · definition (reviewed)
 
-- [dep.positive-negative-null-tv-null-sets](../proofs/dep.positive-negative-null-tv-null-sets.en.md) · definition (draft)
+- [dep.positive-negative-null-tv-null-sets](../proofs/dep.positive-negative-null-tv-null-sets.en.md) · definition (reviewed)
 
 > continued in nodes/prop.total-variation-null-sets.en.4.md

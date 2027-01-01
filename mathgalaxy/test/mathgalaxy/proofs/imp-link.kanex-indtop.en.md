@@ -1,4 +1,4 @@
-# imp-link.kanex-indtop · implication · draft translation
+# imp-link.kanex-indtop · implication · reviewed translation
 
 prop.kan-extension-exists + prop.kan-extension-adjoint + prop.set-top-ab-complete + thm.presheaf-limits-colimits ⇒ thm.induced-topos-morphism
 

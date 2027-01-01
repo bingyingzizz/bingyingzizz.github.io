@@ -2,7 +2,7 @@
 
 def.limsup-filter + lem.schwartz-integrable-bounded + prop.convolution-well-defined + prop.gaussian-schwartz + thm.gaussian-kernels-good + thm.mvt + prop.integral-abs-ineq ⇒ cor.approximate-identity-schwartz
 
-Estimate real and imaginary parts separately, then split the convolution estimate according to distance
+Estimate the real and imaginary parts separately, splitting the convolution according to distance
 
 Let $M=\sup|f|$, $L=\sup|f'|$ (finite by `lem.schwartz-integrable-bounded`).
 

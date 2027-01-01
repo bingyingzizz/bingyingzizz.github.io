@@ -10,7 +10,7 @@ A singular two-simplex, for example, is a continuous map from a closed triangle 
 
 - [e49.definition](../proofs/e49.definition.en.md) · definition (reviewed)
 
-- [e93.analogy](../proofs/e93.analogy.en.md) · analogy (draft)
+- [e93.analogy](../proofs/e93.analogy.en.md) · analogy (reviewed)
 
 - [dep.cyc-singular](../proofs/dep.cyc-singular.en.md) · definition (reviewed)
 

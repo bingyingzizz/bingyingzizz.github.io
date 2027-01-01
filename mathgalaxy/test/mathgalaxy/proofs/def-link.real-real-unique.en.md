@@ -1,4 +1,4 @@
-# def-link.real-real-unique · definition · draft translation
+# def-link.real-real-unique · definition · reviewed translation
 
 def.real used by thm.real-unique
 

@@ -1,4 +1,4 @@
-# dep.locpaths-subcat · definition · draft translation
+# dep.locpaths-subcat · definition · reviewed translation
 
 def.subcategory used by prop.localization-paths
 

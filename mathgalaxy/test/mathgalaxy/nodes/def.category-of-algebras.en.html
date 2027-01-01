@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-lang="en" data-lang-lock>
+<html lang="en" data-lang="en" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -22,6 +22,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.category-of-algebras.en.html#concept","name":"Category of algebras","alternateName":"R-代数范畴","description":"Fix a commutative unital ring R . The category of unital associative R -algebras AlgR^uni has unital associative R -algebras as objects, including the zer…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.category-of-algebras.en.html","inLanguage":"en","license":"https://creativecommons.org/licenses/by/4.0/","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"范畴论, 代数, R-代数"}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -29,6 +30,13 @@
 </head>
 <body class="node-page" style="--rc:#B03A5B">
 
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="Site"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">Map</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">Atlas</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">People</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">Research</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">Guide</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="Search concepts"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">Search concepts</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><a class="ls-item" href="def.category-of-algebras.html" hreflang="zh-CN" lang="zh-CN" data-lang-go="zh">中文</a><span class="ls-sep" aria-hidden="true">/</span><span class="ls-item" aria-current="true" lang="en">EN</span></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="Breadcrumb">
   <span class="crumb-path">
   <a href="../en/">MathGalaxy</a><span class="sep">›</span>
@@ -37,10 +45,9 @@
   <a href="../browse/cat.basic.html">Categories and Diagrams</a><span class="sep">›</span>
   <span aria-current="page">Category of algebras</span>
   </span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><a class="ls-item" href="def.category-of-algebras.html" hreflang="zh-CN" lang="zh-CN" data-lang-go="zh">中文</a><span class="ls-sep" aria-hidden="true">/</span><span class="ls-item" aria-current="true" lang="en">EN</span></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>Category of algebras<span class="en" lang="zh-CN">R-代数范畴</span></h1>
@@ -60,7 +67,7 @@
   </header>
 
   
-  <section class="sec statement"><h2>Statement</h2><p>Fix a <a class="pn-xlink" data-xlink="def.ring" href="def.ring.en.html" title="ring">commutative unital ring</a> <span class="mx">$R$</span>. The <strong>category of <a class="pn-xlink" data-xlink="def.algebra-over-ring" href="def.algebra-over-ring.en.html" title="Algebra over ring">unital associative</a> <span class="mx">$R$</span>-algebras</strong> <span class="mx">$\mathrm{Alg}_R^{\mathrm{uni}}$</span> has unital associative <span class="mx">$R$</span>-algebras as objects, including the zero algebra. A morphism <span class="mx">$f:A\to B$</span> is a <a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.en.html" title="linear map">linear map</a> over <span class="mx">$R$</span> preserving multiplication and identity, i.e. both a <a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.en.html" title="module hom">module homomorphism</a> over <span class="mx">$R$</span> and unital <a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.en.html" title="ring hom">ring homomorphism</a>. Multiplication need not commute; the commutative objects and all morphisms between them form a <a class="pn-xlink" data-xlink="def.subcategory" href="def.subcategory.en.html" title="subcategory">full subcategory</a>.</p></section>
+  <section class="sec statement"><h2>Statement</h2><p>Fix a <a class="pn-xlink" data-xlink="def.ring" href="def.ring.en.html" title="ring">commutative unital ring</a> <span class="mx">$R$</span>. The <strong>category of <a class="pn-xlink" data-xlink="def.algebra-over-ring" href="def.algebra-over-ring.en.html" title="Algebra over ring">unital associative</a> <span class="mx">$R$</span>-algebras</strong> <span class="mx">$\mathrm{Alg}_R^{\mathrm{uni}}$</span> has unital associative <span class="mx">$R$</span>-algebras as objects, including the zero algebra. A morphism <span class="mx">$f:A\to B$</span> is an <span class="mx">$R$</span>-linear map preserving multiplication and the identity, i.e. both an <span class="mx">$R$</span>-module homomorphism and a unital <a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.en.html" title="ring hom">ring homomorphism</a>. Multiplication need not be commutative; the commutative objects and all morphisms between them form a <a class="pn-xlink" data-xlink="def.subcategory" href="def.subcategory.en.html" title="subcategory">full subcategory</a>.</p></section>
   
   <section class="sec notes"><h2>Notes</h2><p>By <span class="mx">$R$</span>-linearity and preservation of the identity, every morphism <span class="mx">$f:R\to A$</span> satisfies <span class="mx">$f(r)=rf(1)=r1_A$</span>. This formula indeed gives a morphism, since bilinearity of multiplication ensures <span class="mx">$(r1_A)(s1_A)=(rs)1_A$</span>. Hence <span class="mx">$R$</span> is <a class="pn-xlink" data-xlink="def.final-initial" href="def.final-initial.en.html" title="Terminal and Initial">initial</a>. The zero algebra is <a class="pn-xlink" data-xlink="def.final-initial" href="def.final-initial.en.html" title="Terminal and Initial">terminal</a> because the unique map to it preserves all operations.</p><p>General <a class="pn-xlink" data-xlink="def.product" href="def.product.en.html" title="product and coproduct">coproducts</a> can be constructed from generators and relations. When the target algebra is noncommutative, the images of the two morphisms need not commute elementwise. Hence there may be no single morphism from the <a class="pn-xlink" data-xlink="def.tensor-module" href="def.tensor-module.en.html" title="Tensor Product">tensor product</a> whose composites with the two canonical maps are the given morphisms. In the commutative-algebra <a class="pn-xlink" data-xlink="def.subcategory" href="def.subcategory.en.html" title="subcategory">full subcategory</a>, a unital <a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.en.html" title="ring hom">ring homomorphism</a> is a <a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.en.html" title="linear map">linear map</a> over <span class="mx">$R$</span> exactly when it preserves structure maps <span class="mx">$r\mapsto r1_A$</span>, since <span class="mx">$ra=(r1_A)a$</span>. Thus the <a class="pn-xlink" data-xlink="def.product" href="def.product.en.html" title="product and coproduct">coproduct</a> of two commutative algebras is the pushout of the two structure maps in the category of commutative rings (allowing zero) with unital homomorphisms, i.e. their tensor product over <span class="mx">$R$</span>, see <a class="pn-xlink" data-xlink="prop.ring-tensor-coproduct" href="prop.ring-tensor-coproduct.en.html" title="Rings and Tensor">Rings and Tensor</a>.</p></section>
 
@@ -74,7 +81,7 @@
     <p>
       <a href="../#n=def.category-of-algebras">Open in the map</a>　·　
       <a href="def.category-of-algebras.html" hreflang="zh-CN">Full entry in Chinese</a>　·　
-      <a href="../all.html">All 3433 concepts</a>　·　
+      <a href="../all.html">All 3432 concepts</a>　·　
       <a href="../en/">English overview</a>
     </p>
   </section>
@@ -82,7 +89,7 @@
 </main>
 
 <footer class="np-foot">
-  <p>MathGalaxy · content v1.0.0 · snapshot <code>098d51f265</code> · English text is a draft translation; the Chinese text is authoritative</p>
+  <p>MathGalaxy · content v1.0.0 · snapshot <code>a684132efc</code> · English text is a draft translation; the Chinese text is authoritative</p>
   <p>Content <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, engine MIT ·
      <a href="../LICENSE.txt">license</a> · generated from the same graph as the Chinese page</p>
 </footer>

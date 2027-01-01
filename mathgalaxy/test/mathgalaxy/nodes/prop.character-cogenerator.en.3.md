@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [imp.character-cogenerator](../proofs/imp.character-cogenerator.en.md) · implication (draft)
 
-- [dep.q20-character-module-character-cogenerator](../proofs/dep.q20-character-module-character-cogenerator.en.md) · definition (draft)
+- [dep.q20-character-module-character-cogenerator](../proofs/dep.q20-character-module-character-cogenerator.en.md) · definition (reviewed)
 
 
 Cite: `prop.character-cogenerator` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

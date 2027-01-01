@@ -2,6 +2,6 @@
 
 def.homeomorphism used by prop.rp2-mobius-complement
 
-The punctured-by-a-disk space is homeomorphic to the Möbius band, preserving the boundary correspondence.
+The space obtained by removing the interior of a disk is homeomorphic to the Möbius band, with the boundary correspondence preserved.
 
 [Chinese original](./dep.rp2-mobius-complement-concept-1.md)

@@ -1,4 +1,4 @@
-# dep.coproduct-chaus-uses-top · definition · draft translation
+# dep.coproduct-chaus-uses-top · definition · reviewed translation
 
 def.category-of-topological-spaces used by prop.coproduct-chaus
 

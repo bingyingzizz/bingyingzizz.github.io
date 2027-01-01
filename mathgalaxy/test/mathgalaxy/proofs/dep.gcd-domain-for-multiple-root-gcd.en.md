@@ -1,4 +1,4 @@
-# dep.gcd-domain-for-multiple-root-gcd · definition · draft translation
+# dep.gcd-domain-for-multiple-root-gcd · definition · reviewed translation
 
 def.domain-gcd used by thm.multiple-root-gcd
 

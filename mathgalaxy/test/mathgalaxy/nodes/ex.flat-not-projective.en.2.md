@@ -4,7 +4,7 @@ English entry · root `../`
 
 Two related facts are that $\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Q}, \mathbb{Z}) = 0$ and that any two elements of $\mathbb{Q}$ are linearly dependent over $\mathbb{Z}$. In particular $\mathbb{Q}$ is not free over $\mathbb{Z}$.
 
-## Notes · **draft**
+## Notes · **reviewed**
 This example distinguishes flat dimension zero from projective dimension zero. By `cor.pid-fg-torsionfree-free`, a finitely generated torsion-free integer module is free; $\mathbb Q$ does not satisfy the finite-generation hypothesis.
 
 ## Incoming relations and proofs

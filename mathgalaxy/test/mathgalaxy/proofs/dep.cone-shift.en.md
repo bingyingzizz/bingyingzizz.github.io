@@ -1,4 +1,4 @@
-# dep.cone-shift · definition · draft translation
+# dep.cone-shift · definition · reviewed translation
 
 def.complex-shift used by def.mapping-cone
 

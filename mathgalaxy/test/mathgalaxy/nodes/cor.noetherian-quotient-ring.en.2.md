@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.quotient-ring-for-noetherian-quotient-ring](../proofs/dep.quotient-ring-for-noetherian-quotient-ring.en.md) · definition (draft)
 
-- [def-link.noetherian-ring-noetherian-quotient-ring](../proofs/def-link.noetherian-ring-noetherian-quotient-ring.en.md) · definition (draft)
+- [def-link.noetherian-ring-noetherian-quotient-ring](../proofs/def-link.noetherian-ring-noetherian-quotient-ring.en.md) · definition (reviewed)
 
 - [def-link.ideal-noetherian-quotient-ring](../proofs/def-link.ideal-noetherian-quotient-ring.en.md) · definition (draft)
 

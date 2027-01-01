@@ -2,12 +2,12 @@
 English entry · root `../`
 [in graph](../#n=prop.t0-criteria)　·　[Chinese page (authoritative)](./prop.t0-criteria.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 5 · proposition · cluster Separation Axioms (`topology.separation`) · Topology
 names: `Closure criterion for T₀ spaces` (short) · `Characterizing $T_0$ by closures of singletons` (full)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $X$ be a topological space and $x,y\in X$. The points $x$ and $y$ have the same families of open neighborhoods if and only if $\overline{\{x\}}=\overline{\{y\}}$.
 
 Consequently, $X$ satisfies $T_0$ if and only if distinct points have distinct singleton closures.

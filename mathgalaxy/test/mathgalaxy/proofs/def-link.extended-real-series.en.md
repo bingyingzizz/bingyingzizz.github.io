@@ -1,4 +1,4 @@
-# def-link.extended-real-series · definition · draft translation
+# def-link.extended-real-series · definition · reviewed translation
 
 def.extended-real used by def.series
 

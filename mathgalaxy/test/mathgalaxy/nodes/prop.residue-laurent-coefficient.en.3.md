@@ -2,6 +2,8 @@
 English entry · root `../`
 [in graph](../#n=prop.residue-laurent-coefficient)　·　[Chinese page (authoritative)](./prop.residue-laurent-coefficient.md)
 
+- [imp.residue-laurent-coefficient](../proofs/imp.residue-laurent-coefficient.en.md) · implication (draft)
+
 - [dep.laurent-series-to-residue](../proofs/dep.laurent-series-to-residue.en.md) · definition (draft)
 
 

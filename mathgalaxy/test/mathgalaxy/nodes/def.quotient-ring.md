@@ -3,7 +3,7 @@
 layer 16 · 定义 · 环、理想与局部化 · 抽象代数
 [在星图里打开](../#n=def.quotient-ring)　·　[节点索引](../index.md)
 
-一般概念 · [余等化子](./def.coequalizer.md)
+一般概念 · [等化子 / 余等化子](./def.equalizer.md)
 特例 · [剩余类环](./def.zmodn.md)
 相关性质与结果 · [商环的运算与自然投影](./prop.quotient-ring-construction.md) · [商环的泛性质](./prop.quotient-ring-universal.md)
 

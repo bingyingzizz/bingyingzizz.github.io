@@ -7,9 +7,9 @@ Smallness is essential. The category of sets has all small products, yet has man
 
 ## Incoming relations and proofs
 
-- [dep.small-complete-preorder-category](../proofs/dep.small-complete-preorder-category.en.md) · definition (draft)
+- [dep.small-complete-preorder-category](../proofs/dep.small-complete-preorder-category.en.md) · definition (reviewed)
 
-- [dep.small-complete-preorder-product](../proofs/dep.small-complete-preorder-product.en.md) · definition (draft)
+- [dep.small-complete-preorder-product](../proofs/dep.small-complete-preorder-product.en.md) · definition (reviewed)
 
 - [dep.small-complete-preorder-preorder](../proofs/dep.small-complete-preorder-preorder.en.md) · definition (draft)
 

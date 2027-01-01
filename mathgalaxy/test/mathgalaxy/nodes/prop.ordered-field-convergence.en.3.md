@@ -7,6 +7,6 @@ Here the quantifier ranges over all positive elements of the field, not just pos
 
 ## Incoming relations and proofs
 
-- [dep.abs-field-convergence](../proofs/dep.abs-field-convergence.en.md) · definition (draft)
+- [dep.abs-field-convergence](../proofs/dep.abs-field-convergence.en.md) · definition (reviewed)
 
 > continued in nodes/prop.ordered-field-convergence.en.4.md

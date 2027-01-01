@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.real-uncountable)　·　[Chinese page (authoritative)](./thm.real-uncountable.md)
 
-- [def-link.power-set-real-uncountable](../proofs/def-link.power-set-real-uncountable.en.md) · definition (draft)
+- [def-link.power-set-real-uncountable](../proofs/def-link.power-set-real-uncountable.en.md) · definition (reviewed)
 
 - [dep.countable-uncountable](../proofs/dep.countable-uncountable.en.md) · definition (reviewed)
 

@@ -7,7 +7,7 @@ Giving a universal element $s\in F(X)$ simultaneously specifies every component 
 
 ## Incoming relations and proofs
 
-- [dep.natural-transformation-to-represented-criterion](../proofs/dep.natural-transformation-to-represented-criterion.en.md) · definition (draft)
+- [dep.natural-transformation-to-represented-criterion](../proofs/dep.natural-transformation-to-represented-criterion.en.md) · definition (reviewed)
 
 - [imp.yoneda-criterion](../proofs/imp.yoneda-criterion.en.md) · implication (draft)
 

@@ -1,4 +1,4 @@
-# dep.preabcrit-limit · definition · draft translation
+# dep.preabcrit-limit · definition · reviewed translation
 
 def.limit used by prop.pre-abelian-finite-limits
 

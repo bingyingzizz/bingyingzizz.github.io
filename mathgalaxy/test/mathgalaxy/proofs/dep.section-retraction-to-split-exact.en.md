@@ -1,4 +1,4 @@
-# dep.section-retraction-to-split-exact · definition · draft translation
+# dep.section-retraction-to-split-exact · definition · reviewed translation
 
 def.section-retraction used by prop.split-exact-biproduct
 

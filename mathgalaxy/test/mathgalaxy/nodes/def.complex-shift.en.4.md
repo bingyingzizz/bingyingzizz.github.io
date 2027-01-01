@@ -8,7 +8,7 @@ The sign of the differential agrees with the upper-left block in `def.mapping-co
 
 - [dep.shift-complexcat](../proofs/dep.shift-complexcat.en.md) · definition (draft)
 
-- [dep.shift-functor](../proofs/dep.shift-functor.en.md) · definition (draft)
+- [dep.shift-functor](../proofs/dep.shift-functor.en.md) · definition (reviewed)
 
 - [dep.shift-homotopy](../proofs/dep.shift-homotopy.en.md) · definition (draft)
 

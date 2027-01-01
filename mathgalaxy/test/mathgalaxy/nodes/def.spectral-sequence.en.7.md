@@ -4,7 +4,7 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.spectral-abelian](../proofs/dep.spectral-abelian.en.md) · definition (draft)
+- [dep.spectral-abelian](../proofs/dep.spectral-abelian.en.md) · definition (reviewed)
 
 - [def-dep.complex-spectral-sequence](../proofs/def-dep.complex-spectral-sequence.en.md) · definition (draft)
 

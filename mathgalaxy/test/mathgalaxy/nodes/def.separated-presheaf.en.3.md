@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=def.separated-presheaf)　·　[Chinese page (authoritative)](./def.separated-presheaf.md)
 
-- [dep.s59-grothendieck-topology-separated-presheaf](../proofs/dep.s59-grothendieck-topology-separated-presheaf.en.md) · definition (draft)
+- [dep.s59-grothendieck-topology-separated-presheaf](../proofs/dep.s59-grothendieck-topology-separated-presheaf.en.md) · definition (reviewed)
 
-- [dep.s59-presheaf-separated-presheaf](../proofs/dep.s59-presheaf-separated-presheaf.en.md) · definition (draft)
+- [dep.s59-presheaf-separated-presheaf](../proofs/dep.s59-presheaf-separated-presheaf.en.md) · definition (reviewed)
 
 - [dep.s59-sieve-separated-presheaf](../proofs/dep.s59-sieve-separated-presheaf.en.md) · definition (draft)
 

@@ -1,4 +1,4 @@
-# dep.continuity-subbasis-uses-topology-base · definition · draft translation
+# dep.continuity-subbasis-uses-topology-base · definition · reviewed translation
 
 def.topology-base used by prop.continuity-subbasis
 

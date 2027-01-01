@@ -1,4 +1,4 @@
-# dep.omega-to-dedekind-infinite · definition · draft translation
+# dep.omega-to-dedekind-infinite · definition · reviewed translation
 
 def.omega used by prop.dedekind-infinite
 

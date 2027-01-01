@@ -1,4 +1,4 @@
-# def-link.fa-rn-measure-space · definition · draft translation
+# def-link.fa-rn-measure-space · definition · reviewed translation
 
 def.sigma-finite-measure used by def.rn-derivative
 

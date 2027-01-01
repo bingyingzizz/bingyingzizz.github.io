@@ -2,11 +2,9 @@
 English entry · root `../`
 [in graph](../#n=def.circle-group)　·　[Chinese page (authoritative)](./def.circle-group.md)
 
-Write $\mathbb T^r$ for the direct product of $r$ circle groups with the product topology, called the torus of dimension $r$ (where $r$ is a nonnegative integer and dimension zero gives the trivial group).
-
-## Notes · **reviewed**
-In multiplicative notation the identity element is $1$, whereas the quotient group of the real numbers modulo the integers is written additively; they are related by `prop.circle-group-quotient`. The circle group here is distinct from the unit circle considered merely as a set or geometric figure.
-
-## Incoming relations and proofs
+## Statement · **reviewed**
+The **circle group** is the unit circle in the complex plane, with complex multiplication and the subspace topology:
+$$\mathbb T:=\{z\in\mathbb C:|z|=1\}.$$
+Write $\mathbb T^r$ for the direct product of $r$ copies of the circle group with the product topology; it is called the $r$-dimensional torus ($r$ is a nonnegative integer; in dimension zero it is the trivial group).
 
 > continued in nodes/def.circle-group.en.3.md

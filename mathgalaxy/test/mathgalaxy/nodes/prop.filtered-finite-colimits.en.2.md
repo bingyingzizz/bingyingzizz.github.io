@@ -7,6 +7,6 @@ Assuming only finite coproducts and small filtered colimits gives all small copr
 
 ## Incoming relations and proofs
 
-- [dep.product-to-filtered-finite-colimits](../proofs/dep.product-to-filtered-finite-colimits.en.md) · definition (draft)
+- [dep.product-to-filtered-finite-colimits](../proofs/dep.product-to-filtered-finite-colimits.en.md) · definition (reviewed)
 
 > continued in nodes/prop.filtered-finite-colimits.en.3.md

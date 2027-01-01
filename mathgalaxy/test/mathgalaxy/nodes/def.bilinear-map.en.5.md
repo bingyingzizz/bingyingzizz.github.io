@@ -4,7 +4,7 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.q06.bilinear-map-module-hom](../proofs/dep.q06.bilinear-map-module-hom.en.md) · definition (draft)
+- [dep.q06.bilinear-map-module-hom](../proofs/dep.q06.bilinear-map-module-hom.en.md) · definition (reviewed)
 
 
 Cite: `def.bilinear-map` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

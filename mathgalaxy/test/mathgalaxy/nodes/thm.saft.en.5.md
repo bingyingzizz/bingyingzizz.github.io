@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.preserves-limit-to-saft](../proofs/dep.preserves-limit-to-saft.en.md) · definition (draft)
 
-- [dep.final-initial-to-saft](../proofs/dep.final-initial-to-saft.en.md) · definition (draft)
+- [dep.final-initial-to-saft](../proofs/dep.final-initial-to-saft.en.md) · definition (reviewed)
 
 - [imp.saft](../proofs/imp.saft.en.md) · implication (draft)
 

@@ -1,4 +1,4 @@
-# dep.21-res-scalar-restriction · definition · draft translation
+# dep.21-res-scalar-restriction · definition · reviewed translation
 
 def.scalar-restriction used by def.induction-restriction-representation
 

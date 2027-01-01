@@ -1,4 +1,4 @@
-# dep.derivative-to-constant-iff-zero-derivative · definition · draft translation
+# dep.derivative-to-constant-iff-zero-derivative · definition · reviewed translation
 
 def.derivative used by cor.constant-iff-zero-derivative
 

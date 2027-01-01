@@ -6,12 +6,10 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.number-function-dini-derivative](../proofs/dep.number-function-dini-derivative.en.md) · definition (draft)
+- [dep.number-function-dini-derivative](../proofs/dep.number-function-dini-derivative.en.md) · definition (reviewed)
 
-- [def-link.dini-derivative-d](../proofs/def-link.dini-derivative-d.en.md) · definition (draft)
+- [def-link.dini-derivative-d](../proofs/def-link.dini-derivative-d.en.md) · definition (reviewed)
 
 - [def-link.dini-limsup](../proofs/def-link.dini-limsup.en.md) · definition (draft)
-
-- [def-link.extended-real-dini-derivative](../proofs/def-link.extended-real-dini-derivative.en.md) · definition (reviewed)
 
 > continued in nodes/def.dini-derivative.en.7.md

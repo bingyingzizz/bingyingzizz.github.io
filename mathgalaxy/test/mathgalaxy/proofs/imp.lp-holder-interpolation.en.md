@@ -1,4 +1,4 @@
-# imp.lp-holder-interpolation · implication · draft translation
+# imp.lp-holder-interpolation · implication · reviewed translation
 
 thm.holder + prop.essential-bound + prop.nonnegative-integral-order ⇒ prop.lp-inter-lr-in-lq
 

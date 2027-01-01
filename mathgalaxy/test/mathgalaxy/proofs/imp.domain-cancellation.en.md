@@ -1,4 +1,4 @@
-# imp.domain-cancellation · implication · draft translation
+# imp.domain-cancellation · implication · reviewed translation
 
 def.int-domain ⇒ prop.domain-cancellation
 

@@ -4,11 +4,11 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.zh80-reshomotopy-k](../proofs/dep.zh80-reshomotopy-k.en.md) · definition (draft)
+- [dep.zh80-reshomotopy-k](../proofs/dep.zh80-reshomotopy-k.en.md) · definition (reviewed)
 
-- [dep.zh80-reshomotopy-ext](../proofs/dep.zh80-reshomotopy-ext.en.md) · definition (draft)
+- [dep.zh80-reshomotopy-ext](../proofs/dep.zh80-reshomotopy-ext.en.md) · definition (reviewed)
 
-- [dep.reshom-res](../proofs/dep.reshom-res.en.md) · definition (draft)
+- [dep.reshom-res](../proofs/dep.reshom-res.en.md) · definition (reviewed)
 
 - [def-link.homotopy-res](../proofs/def-link.homotopy-res.en.md) · definition (reviewed)
 

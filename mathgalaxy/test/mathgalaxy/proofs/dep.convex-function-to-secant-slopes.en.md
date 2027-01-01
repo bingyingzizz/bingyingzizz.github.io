@@ -1,4 +1,4 @@
-# dep.convex-function-to-secant-slopes · definition · draft translation
+# dep.convex-function-to-secant-slopes · definition · reviewed translation
 
 def.convex-function used by prop.convex-secant-slopes
 

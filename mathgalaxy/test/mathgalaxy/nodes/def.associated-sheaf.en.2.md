@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.associated-sheaf)　·　[Chinese page (authoritative)](./def.associated-sheaf.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 For the representability of evaluation of sections see `prop.associated-sheaf-sections`. If the site is subcanonical, the representable presheaf is already a sheaf, so $X^{\sharp}\cong h_X$.
 
 ## Incoming relations and proofs

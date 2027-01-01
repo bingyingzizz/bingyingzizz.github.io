@@ -11,7 +11,7 @@ Let $a,b,R>0$. Define $u(0)=0$ and $u(x)=x^a\sin(x^{-b})$ ($0<x\le R$). Then $u\
 
 ## Incoming relations and proofs
 
-- [dep.zh45-01](../proofs/dep.zh45-01.en.md) · definition (draft)
+- [dep.zh45-01](../proofs/dep.zh45-01.en.md) · definition (reviewed)
 
 - [imp.bv-oscillation](../proofs/imp.bv-oscillation.en.md) · implication (draft)
 

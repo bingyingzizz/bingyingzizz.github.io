@@ -1,4 +1,4 @@
-# dep.base-field-embedding-for-finite-galois-embedding-count · definition · draft translation
+# dep.base-field-embedding-for-finite-galois-embedding-count · definition · reviewed translation
 
 def.base-field-embedding used by cor.finite-galois-embedding-count
 

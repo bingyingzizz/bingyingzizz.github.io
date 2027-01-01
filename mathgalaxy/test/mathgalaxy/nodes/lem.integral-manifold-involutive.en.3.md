@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=lem.integral-manifold-involutive)　·　[Chinese page (authoritative)](./lem.integral-manifold-involutive.md)
 
-- [imp.integral-manifold-involutive](../proofs/imp.integral-manifold-involutive.en.md) · implication (draft)
+- [imp.integral-manifold-involutive](../proofs/imp.integral-manifold-involutive.en.md) · implication (reviewed)
 
 - [dep.integral-involutive-integral](../proofs/dep.integral-involutive-integral.en.md) · definition (draft)
 

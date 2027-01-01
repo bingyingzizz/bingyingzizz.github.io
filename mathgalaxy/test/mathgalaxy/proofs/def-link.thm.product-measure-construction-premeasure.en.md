@@ -1,4 +1,4 @@
-# def-link.thm.product-measure-construction-premeasure · definition · draft translation
+# def-link.thm.product-measure-construction-premeasure · definition · reviewed translation
 
 def.premeasure used by thm.product-measure-construction
 

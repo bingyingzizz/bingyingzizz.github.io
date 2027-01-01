@@ -1,4 +1,4 @@
-# dep.hg81.032 · definition · draft translation
+# dep.hg81.032 · definition · reviewed translation
 
 def.ring used by prop.group-average-acyclic
 

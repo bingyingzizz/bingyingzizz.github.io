@@ -1,4 +1,4 @@
-# dep.complex-measure-mutually-singular · definition · draft translation
+# dep.complex-measure-mutually-singular · definition · reviewed translation
 
 def.complex-measure used by def.mutually-singular
 

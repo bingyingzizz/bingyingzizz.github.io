@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 U⊆mathbb R^n 是开集， F:U→mathbb R^n 光滑。每个 a0∈ U 都有开邻域 V⊆ U ，并存在 ε0 和光滑映射 z:(-ε,ε)× V→ U, ∂t z(t,a)=F(z(t,a)), z(0,a)=a. 时间区间对 V 内的初值通用，光滑性是对时间和初值联合而言。若两条在开区间上… · English: Local solutions of smooth autonomous systems and smooth dependence on initial data">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.smooth-autonomous-ode.html">
 <link rel="alternate" type="text/markdown" href="thm.smooth-autonomous-ode.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.smooth-autonomous-ode.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="thm.smooth-autonomous-ode.en.html">
 <link rel="alternate" hreflang="zh-CN" href="thm.smooth-autonomous-ode.html">
 <link rel="alternate" hreflang="x-default" href="thm.smooth-autonomous-ode.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.smooth-autonomous-ode.html#concept","name":"光滑自治方程的初值问题","alternateName":"Local solutions of smooth autonomous systems and smooth dependence on initial data","description":"设 U⊆mathbb R^n 是开集， F:U→mathbb R^n 光滑。每个 a0∈ U 都有开邻域 V⊆ U ，并存在 ε0 和光滑映射 z:(-ε,ε)× V→ U, ∂t z(t,a)=F(z(t,a)), z(0,a)=a. 时间区间对 V 内的初值通用，光滑性是对时间和初值联合而言。若两条在开区间上…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.smooth-autonomous-ode.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"常微分方程, 初值问题, 光滑依赖, 自治方程"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"数学分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis"},{"@type":"ListItem","position":3,"name":"多元微分","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.multivariable.html"},{"@type":"ListItem","position":4,"name":"光滑自治方程的初值问题","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.smooth-autonomous-ode.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#3AA8D8">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.smooth-autonomous-ode.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis">数学分析</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.multivariable.html">多元微分</a><span class="sep">›</span><span aria-current="page">光滑自治方程的初值问题</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.smooth-autonomous-ode.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>光滑自治方程的初值问题<span class="en" lang="en">Local solutions of smooth autonomous systems and smooth dependence on initial data</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=thm.smooth-autonomous-ode">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="thm.smooth-autonomous-ode.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">光滑自治方程的局部解与初值的光滑依赖</p>
     <ul class="facts"><li>定理</li><li>依赖深度 layer 27</li><li>数学分析</li><li>多元微分</li></ul>
@@ -61,7 +69,7 @@
   
 <section class="sec notes"><h2>说明</h2><p>用图卡得到 <a class="pn-xlink" data-xlink="thm.flow-local" href="thm.flow-local.html" title="局部流">局部流</a>。将位置和速度合成初值可得 <a class="pn-xlink" data-xlink="prop.geodesic-existence" href="prop.geodesic-existence.html" title="测地线的局部存在唯一性">测地线的局部存在唯一性</a>。这里的时间<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">区间</a>只保证局部存在。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$U\subseteq\mathbb R^n$</span> be open and let <span class="mx">$F:U\to\mathbb R^n$</span> be smooth. Each <span class="mx">$a_0\in U$</span> has an <a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.en.html" title="Neighborhoods and neighborhood bases">open neighborhood</a> <span class="mx">$V\subseteq U$</span>, and there exist <span class="mx">$\varepsilon&gt;0$</span> and a <a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.en.html" title="Smooth Map">smooth map</a></p><div class="mx mx-d">$$z:(-\varepsilon,\varepsilon)\times V\to U,\qquad \partial_t z(t,a)=F(z(t,a)),\quad z(0,a)=a.$$</div><p>The time interval works uniformly for initial values in <span class="mx">$V$</span>, and smoothness is joint in time and initial value. If two solutions defined on <a class="pn-xlink" data-xlink="def.interval" href="def.interval.en.html" title="interval">open intervals</a> agree at some common time, they agree on their common interval.</p><h3>Notes <span class="abs-state">draft</span></h3><p>Using charts gives <a class="pn-xlink" data-xlink="thm.flow-local" href="thm.flow-local.en.html" title="existence of a local flow">existence of a local flow</a>. Combining position and velocity into the initial value gives <a class="pn-xlink" data-xlink="prop.geodesic-existence" href="prop.geodesic-existence.en.html" title="Geodesic Existence">Geodesic Existence</a>. The time interval here guarantees only local existence.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$U\subseteq\mathbb R^n$</span> be an <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">open set</a> and <span class="mx">$F:U\to\mathbb R^n$</span> smooth. For every <span class="mx">$a_0\in U$</span>, there is an <a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.en.html" title="Neighborhoods and neighborhood bases">open neighborhood</a> <span class="mx">$V\subseteq U$</span>, together with <span class="mx">$\varepsilon&gt;0$</span> and a <a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.en.html" title="Smooth Map">smooth map</a></p><div class="mx mx-d">$$z:(-\varepsilon,\varepsilon)\times V\to U,\qquad \partial_t z(t,a)=F(z(t,a)),\quad z(0,a)=a.$$</div><p>The same <a class="pn-xlink" data-xlink="def.interval" href="def.interval.en.html" title="interval">time interval</a> applies to all initial values in <span class="mx">$V$</span>, and the smoothness is joint in time and initial data. If two solutions on <a class="pn-xlink" data-xlink="def.interval" href="def.interval.en.html" title="interval">open intervals</a> agree at a common time, they coincide throughout the common interval.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>Using manifold charts yields <a class="pn-xlink" data-xlink="thm.flow-local" href="thm.flow-local.en.html" title="existence of a local flow">existence of a local flow</a>. Combining position and velocity into the initial datum yields <a class="pn-xlink" data-xlink="prop.geodesic-existence" href="prop.geodesic-existence.en.html" title="Geodesic Existence">Geodesic Existence</a>. The <a class="pn-xlink" data-xlink="def.interval" href="def.interval.en.html" title="interval">time interval</a> in this theorem guarantees local existence only.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
 <ul class="edges"><li class="edge" data-kind="implication" id="e-imp.geodesic-existence">
@@ -125,14 +133,14 @@
       <a href="../browse/analysis.multivariable.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="thm.smooth-autonomous-ode.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="thm.smooth-autonomous-ode.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>thm.smooth-autonomous-ode</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

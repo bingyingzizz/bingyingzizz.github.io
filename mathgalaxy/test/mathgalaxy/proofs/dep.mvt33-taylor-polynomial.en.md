@@ -1,4 +1,4 @@
-# dep.mvt33-taylor-polynomial · definition · draft translation
+# dep.mvt33-taylor-polynomial · definition · reviewed translation
 
 def.polynomial used by def.taylor-series-remainder
 

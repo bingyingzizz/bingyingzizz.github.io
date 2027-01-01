@@ -7,7 +7,7 @@ Reflection of epimorphisms can be checked using faithfulness of the Yoneda embed
 
 ## Incoming relations and proofs
 
-- [dep.precanonical-mono-epi.associated-sheaf](../proofs/dep.precanonical-mono-epi.associated-sheaf.en.md) · definition (draft)
+- [dep.precanonical-mono-epi.associated-sheaf](../proofs/dep.precanonical-mono-epi.associated-sheaf.en.md) · definition (reviewed)
 
 - [dep.precanonical-mono-epi.mono](../proofs/dep.precanonical-mono-epi.mono.en.md) · definition (draft)
 

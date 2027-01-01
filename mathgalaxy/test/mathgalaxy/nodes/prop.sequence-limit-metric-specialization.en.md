@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.sequence-limit-metric-specialization)　·　[Chinese page (authoritative)](./prop.sequence-limit-metric-specialization.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 21 · proposition · cluster Real Numbers and Limits (`analysis.real`) · Mathematical Analysis
 names: `Sequence limits as special cases of metric convergence` (short) · `Finite limits of real sequences and tail-filter convergence` (full)

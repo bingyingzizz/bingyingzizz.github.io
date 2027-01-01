@@ -2,6 +2,6 @@
 
 def.residue used by prop.residue-laurent-coefficient
 
-For the residue at infinity, use the negative of the integral around a large counterclockwise circle.
+For the residue at infinity, take the negative of the contour integral around a sufficiently large counterclockwise circle, divided by $2\pi i$.
 
 [Chinese original](./dep.residue-laurent.md)

@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.metrizable-homeomorphism)　·　[Chinese page (authoritative)](./prop.metrizable-homeomorphism.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 21 · proposition · cluster Metrizability (`topology.metrizable`) · Topology
 
-## Statement · **draft**
+## Statement · **reviewed**
 A topological space $X$ is metrizable if and only if it is homeomorphic to some metric space.
 
 ## Incoming relations and proofs

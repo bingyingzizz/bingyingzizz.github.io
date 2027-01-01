@@ -1,4 +1,4 @@
-# dep.measure-total-variation-borel-measure-nbv · definition · draft translation
+# dep.measure-total-variation-borel-measure-nbv · definition · reviewed translation
 
 def.measure-total-variation used by thm.borel-measure-nbv
 

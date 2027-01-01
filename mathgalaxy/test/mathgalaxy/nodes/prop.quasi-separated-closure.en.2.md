@@ -6,8 +6,8 @@ English entry · root `../`
 
 - [dep.quasi-separated-closure.quasi-separated](../proofs/dep.quasi-separated-closure.quasi-separated.en.md) · definition (reviewed)
 
-- [dep.quasi-separated-closure.topos](../proofs/dep.quasi-separated-closure.topos.en.md) · definition (draft)
+- [dep.quasi-separated-closure.topos](../proofs/dep.quasi-separated-closure.topos.en.md) · definition (reviewed)
 
-- [dep.quasi-separated-closure.subobject](../proofs/dep.quasi-separated-closure.subobject.en.md) · definition (draft)
+- [dep.quasi-separated-closure.subobject](../proofs/dep.quasi-separated-closure.subobject.en.md) · definition (reviewed)
 
 > continued in nodes/prop.quasi-separated-closure.en.3.md

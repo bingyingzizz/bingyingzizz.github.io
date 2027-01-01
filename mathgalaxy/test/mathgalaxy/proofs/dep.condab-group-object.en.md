@@ -1,4 +1,4 @@
-# dep.condab-group-object · definition · draft translation
+# dep.condab-group-object · definition · reviewed translation
 
 def.abelian-group-object used by def.condensed-abelian-group
 

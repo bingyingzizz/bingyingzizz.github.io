@@ -7,10 +7,10 @@ Uniform convergence is unnecessary, and the integral may be positive infinity. E
 
 ## Incoming relations and proofs
 
-- [dep.integral41-05](../proofs/dep.integral41-05.en.md) · definition (draft)
+- [dep.integral41-05](../proofs/dep.integral41-05.en.md) · definition (reviewed)
 
-- [imp.mct](../proofs/imp.mct.en.md) · implication (draft)
+- [imp.mct](../proofs/imp.mct.en.md) · implication (reviewed)
 
-- [def-link.mct-nonneg](../proofs/def-link.mct-nonneg.en.md) · definition (draft)
+- [def-link.mct-nonneg](../proofs/def-link.mct-nonneg.en.md) · definition (reviewed)
 
 > continued in nodes/thm.mct.en.3.md

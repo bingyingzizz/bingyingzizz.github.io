@@ -1,4 +1,4 @@
-# dep.integrable-fubini-complete · definition · draft translation
+# dep.integrable-fubini-complete · definition · reviewed translation
 
 def.integrable used by thm.fubini-complete
 

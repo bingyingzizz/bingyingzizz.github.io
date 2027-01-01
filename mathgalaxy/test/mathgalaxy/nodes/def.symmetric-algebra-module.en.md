@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.symmetric-algebra-module)　·　[Chinese page (authoritative)](./def.symmetric-algebra-module.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement draft · notes reviewed · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 18 · definition · cluster Multilinear Algebra and Tensors (`algebra.multilinear`) · Abstract Algebra
 

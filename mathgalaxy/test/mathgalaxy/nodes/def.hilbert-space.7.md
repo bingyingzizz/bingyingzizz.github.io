@@ -2,12 +2,13 @@
 [在星图里打开](../#n=def.hilbert-space)　·　第 1 页 [nodes/def.hilbert-space.md](./def.hilbert-space.md)　·　上一页 [nodes/def.hilbert-space.6.md](./def.hilbert-space.6.md)
 
 ## 它能推出什么 / 谁在用它（续）
-- ⇒ [`thm.lax-milgram`](../nodes/thm.lax-milgram.md) Lax–Milgram 定理
-- 被 [`thm.lax-milgram`](../nodes/thm.lax-milgram.md) Lax–Milgram 定理 用
-- 被 [`thm.hilbert-uniformly-convex`](../nodes/thm.hilbert-uniformly-convex.md) Hilbert 空间一致凸 用
-- 被 [`thm.adjoint-hilbert`](../nodes/thm.adjoint-hilbert.md) Hilbert 空间上伴随的存在与范数 用
-- 被 [`thm.separable-hilbert-is-l2`](../nodes/thm.separable-hilbert-is-l2.md) Hilbert 空间的正交基坐标 用
-- 被 [`thm.projection-convex`](../nodes/thm.projection-convex.md) 凸闭集的最近点 用
-- 被 [`prop.banach-as-condensed`](../nodes/prop.banach-as-condensed.md) Banach 空间都是凝聚态阿贝尔群 用
+- 被 [`prop.orthogonal-family-summation`](../nodes/prop.orthogonal-family-summation.md) 正交族的可求和判据 用
+- 被 [`prop.ell2-hilbert`](../nodes/prop.ell2-hilbert.md) 平方可和族的可数支撑与完备性 用
+- ⇒ [`prop.ell2-hilbert`](../nodes/prop.ell2-hilbert.md) 平方可和族的可数支撑与完备性
+- 被 [`thm.orthonormal-basis-exists`](../nodes/thm.orthonormal-basis-exists.md) 正交基存在 用
+- 被 [`def.unitary-operator`](../nodes/def.unitary-operator.md) 酉算子 用
+- 被 [`def.partial-isometry`](../nodes/def.partial-isometry.md) 部分等距 用
+- 被 [`thm.riesz-hilbert`](../nodes/thm.riesz-hilbert.md) Riesz 表示定理（Hilbert 空间） 用
+- 被 [`thm.projection-subspace`](../nodes/thm.projection-subspace.md) 闭子空间的正交投影 用
 
 > 续见 [nodes/def.hilbert-space.8.md](./def.hilbert-space.8.md)

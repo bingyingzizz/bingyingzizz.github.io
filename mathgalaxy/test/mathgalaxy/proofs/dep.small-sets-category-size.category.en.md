@@ -1,4 +1,4 @@
-# dep.small-sets-category-size.category · definition · draft translation
+# dep.small-sets-category-size.category · definition · reviewed translation
 
 def.category used by prop.small-sets-category-size
 

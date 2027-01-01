@@ -1,4 +1,4 @@
-# imp.plancherel-schwartz · implication · draft translation
+# imp.plancherel-schwartz · implication · reviewed translation
 
 prop.schwartz-pointwise-algebra + cor.fourier-transform-automorphism-schwartz + prop.fourier-multiplication-formula + def.integral-complex ⇒ thm.plancherel-schwartz
 

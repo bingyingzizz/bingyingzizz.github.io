@@ -2,8 +2,8 @@
 English entry · root `../`
 [in graph](../#n=def.k-injective-complex)　·　[Chinese page (authoritative)](./def.k-injective-complex.md)
 
-## Notes · **draft**
-This is not the same as termwise injectivity: in the example `ex.unbounded-injective-acyclic`, the identity of the unbounded, termwise injective, acyclic complex $I$ is not null-homotopic. Taking the complex itself as the test object shows that it is not K-injective. A K-injective replacement is a quasi-isomorphism from the given complex to a K-injective complex; existence is a separate question.
+## Notes · **reviewed**
+K-injectivity differs from termwise injectivity: the identity map of the unbounded termwise injective acyclic complex $I$ in `ex.unbounded-injective-acyclic` is not null-homotopic. Using this complex itself as the test object shows it fails to be K-injective. A K-injective replacement of a given complex is a quasi-isomorphism from it to a K-injective complex. The existence of such replacements has to be proved separately.
 
 ## Incoming relations and proofs
 

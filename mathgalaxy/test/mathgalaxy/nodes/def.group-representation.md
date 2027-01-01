@@ -13,12 +13,11 @@ layer 11 · 定义 · 群与代数表示 · 抽象代数
 ## 它能推出什么 / 谁在用它
 - …另有出边，续页见 [第 5 页](./def.group-representation.5.md)
 
-## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative
+## English abstract · reviewed by /root/english_remaining_exact (2026-12-29) · Chinese is authoritative
 > English abstract 续见 [第 2 页](./def.group-representation.2.md)
 
 refs: P. Etingof et al., Introduction to representation theory, arXiv:0901.0827v5, Chapter 3, p. 33
 
-## 说明
-平凡表示让每个群元素都作用为恒等映射。群代数与群表示的关系见 `prop.group-algebra-representation`。正则表示见 `ex.regular-representation`。
+> 说明见 `notes/def.group-representation.md`
 
 引用：`def.group-representation`（内容 v1.0.0）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

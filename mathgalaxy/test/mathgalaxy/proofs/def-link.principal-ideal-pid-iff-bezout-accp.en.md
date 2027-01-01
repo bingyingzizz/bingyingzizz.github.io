@@ -1,4 +1,4 @@
-# def-link.principal-ideal-pid-iff-bezout-accp · definition · draft translation
+# def-link.principal-ideal-pid-iff-bezout-accp · definition · reviewed translation
 
 def.principal-ideal used by prop.pid-iff-bezout-accp
 

@@ -6,7 +6,7 @@ In a compact Hausdorff space, closed neighborhoods are also compact neighborhood
 
 ## Incoming relations and proofs
 
-- [imp.normal-locally-closed](../proofs/imp.normal-locally-closed.en.md) · implication (draft)
+- [imp.normal-locally-closed](../proofs/imp.normal-locally-closed.en.md) · implication (reviewed)
 
 - [def-link.normclosed-normal](../proofs/def-link.normclosed-normal.en.md) · definition (draft)
 

@@ -1,4 +1,4 @@
-# dep.completely-regular-space-for-chaus-reflective · definition · draft translation
+# dep.completely-regular-space-for-chaus-reflective · definition · reviewed translation
 
 def.completely-regular-space used by prop.chaus-reflective
 

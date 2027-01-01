@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.semisimple-representation)　·　[Chinese page (authoritative)](./def.semisimple-representation.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement reviewed · notes draft · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 14 · definition · cluster Group and Algebra Representations (`algebra.representation`) · Abstract Algebra
 names: `Semisimple rep` (short) · `Semisimple Representation` (full)

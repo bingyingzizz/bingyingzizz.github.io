@@ -1,4 +1,4 @@
-# dep.complex-measure-tv-null-sets · definition · draft translation
+# dep.complex-measure-tv-null-sets · definition · reviewed translation
 
 def.complex-measure used by prop.total-variation-null-sets
 

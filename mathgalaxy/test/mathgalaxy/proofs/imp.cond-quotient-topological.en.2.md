@@ -1,6 +1,5 @@
-# imp.cond-quotient-topological · implication · draft translation
+# imp.cond-quotient-topological · implication · reviewed translation
 
-In the notation of `def.topo-ab-group`, write $q:M\to M/N$. For an open set $U$, $q^{-1}q(U)=\bigcup_{n\in N}(U+n)$ is open; by `def.quotient-topology`, $q$ is an open surjection. $q\times q$ is also open and surjective, so addition and negation descend continuously from $M$. If $q(x)\ne q(y)$, then $x-y\notin N$. Since $N$ is closed and subtraction continuous, choose open neighborhoods $U,V$ of $x,y$ with $(U-V)\cap N=\emptyset$, giving disjoint open neighborhoods $q(U),q(V)$. Thus the quotient is Hausdorff, in particular weak Hausdorff. The image of a compact neighborhood is compact by continuity and is a neighborhood of the image point by openness, hence the quotient remains locally compact.
-By 
+In the notation of `def.topo-ab-group`, write $q:M\to M/N$. For an open set $U$, the set $q^{-1}q(U)=\bigcup_{n\in N}(U+n)$ is open. The quotient topology `def.quotient-topology` then says that $q$ is an open surjection. Since $q\times q$ is also open and surjective, addition and taking negatives descend from $M$ to continuous operations. If $q(x)\ne q(y)$, then $x-y\notin N$. Closedness of $N$ and continuity of subtraction permit open neighborhoods of $x,y$, say $U,V$, such that $(U-V)\cap N=\emptyset$. Thus $q(U),q(V)$ are disjoint open neighborhoods. The quotient is therefore Hausdorff, in particular weak Hausdorff. The image of any compact neighborhood is compact by continuity and remains a neighb
 
 > continued in proofs/imp.cond-quotient-topological.en.3.md

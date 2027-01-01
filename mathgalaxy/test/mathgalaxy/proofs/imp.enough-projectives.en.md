@@ -1,4 +1,4 @@
-# imp.enough-projectives · implication · draft translation
+# imp.enough-projectives · implication · reviewed translation
 
 def.enough-projectives + def.projective-object + def.module-category + prop.free-module-standard-universal ⇒ thm.mod-enough-projectives
 

@@ -1,4 +1,4 @@
-# dep.integral41-31 · definition · draft translation
+# dep.integral41-31 · definition · reviewed translation
 
 def.lplus used by prop.nonnegative-integral-linearity
 

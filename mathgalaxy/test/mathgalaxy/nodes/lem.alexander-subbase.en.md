@@ -2,12 +2,12 @@
 English entry · root `../`
 [in graph](../#n=lem.alexander-subbase)　·　[Chinese page (authoritative)](./lem.alexander-subbase.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 9 · lemma · cluster Convergence and Compactness (`topology.convergence`) · Topology
 names: `Alexander subbase lemma` (short) · `Testing compactness by covers from a subbasis` (full)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $\mathcal S$ be a subbasis of the space $X$. Then $X$ is compact if and only if every cover consisting of members of $\mathcal S$ has a finite subcover.
 
 ## Incoming relations and proofs

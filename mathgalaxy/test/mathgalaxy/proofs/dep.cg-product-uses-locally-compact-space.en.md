@@ -1,4 +1,4 @@
-# dep.cg-product-uses-locally-compact-space · definition · draft translation
+# dep.cg-product-uses-locally-compact-space · definition · reviewed translation
 
 def.locally-compact-space used by cor.cg-product
 

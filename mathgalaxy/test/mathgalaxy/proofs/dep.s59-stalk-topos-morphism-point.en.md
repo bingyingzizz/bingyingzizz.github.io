@@ -1,4 +1,4 @@
-# dep.s59-stalk-topos-morphism-point · definition · draft translation
+# dep.s59-stalk-topos-morphism-point · definition · reviewed translation
 
 def.stalk used by prop.topos-morphism-point
 

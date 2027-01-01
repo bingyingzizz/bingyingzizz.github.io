@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=ex.chaus-banach-rhom)　·　[Chinese page (authoritative)](./ex.chaus-banach-rhom.md)
 
-- [dep.72-condensed-abelian-group-to-chaus-banach-rhom](../proofs/dep.72-condensed-abelian-group-to-chaus-banach-rhom.en.md) · definition (draft)
+- [dep.72-condensed-abelian-group-to-chaus-banach-rhom](../proofs/dep.72-condensed-abelian-group-to-chaus-banach-rhom.en.md) · definition (reviewed)
 
 - [dep.chaus-banach-rhom-uses-internal-hom](../proofs/dep.chaus-banach-rhom-uses-internal-hom.en.md) · definition (draft)
 

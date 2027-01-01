@@ -1,4 +1,4 @@
-# dep.cg28-topology-to-k-topology · definition · draft translation
+# dep.cg28-topology-to-k-topology · definition · reviewed translation
 
 def.topology used by def.k-topology
 

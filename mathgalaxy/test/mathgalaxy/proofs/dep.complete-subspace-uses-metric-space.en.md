@@ -1,4 +1,4 @@
-# dep.complete-subspace-uses-metric-space · definition · draft translation
+# dep.complete-subspace-uses-metric-space · definition · reviewed translation
 
 def.metric-space used by prop.complete-subspace
 

@@ -1,4 +1,4 @@
-# dep.cg28-limit-to-ktx-colimit · definition · draft translation
+# dep.cg28-limit-to-ktx-colimit · definition · reviewed translation
 
 def.limit used by prop.ktx-colimit
 

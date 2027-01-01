@@ -2,7 +2,7 @@
 
 def.bound + thm.real-ordered-field ⇒ prop.real-sup-approximation
 
-Verify that no smaller real number is an upper bound
+Checking that no smaller real number is an upper bound
 
 If $u$ is the least upper bound, $u-\varepsilon<u$ is not an upper bound, so some $s\in S$ does not satisfy $s\le u-\varepsilon$. By totality of the order, $u-\varepsilon<s$.
 

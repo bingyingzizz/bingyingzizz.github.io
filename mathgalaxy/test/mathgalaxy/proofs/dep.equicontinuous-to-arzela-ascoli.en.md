@@ -1,4 +1,4 @@
-# dep.equicontinuous-to-arzela-ascoli · definition · draft translation
+# dep.equicontinuous-to-arzela-ascoli · definition · reviewed translation
 
 def.uniformly-equicontinuous used by thm.arzela-ascoli
 

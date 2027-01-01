@@ -1,8 +1,6 @@
 # 别名 → 节点 · 范畴论
 根 `../../`　·　索引 `../../alias.md`　·　问法在 `../category.md`
 
-- 像 | 余像 | image | coimage | strict | Definition 1.3.11 | Def 1.3.11 → def.image
-
 - 元素范畴 | category of elements | el(F) | 泛元素 | universal element → def.elements-category
 
 - 预层 | presheaf | 限制映射 | 可表示预层 | Definition 3.1.1 | Def 3.1.1 → def.presheaf
@@ -16,5 +14,9 @@
 - 表示的两个定义等价 | representable iff hom | Proposition 1.2.7 | Prop 1.2.7 → thm.represented-criterion
 
 - 米田嵌入 | Yoneda embedding | h_X | Proposition 3.1.3 | Prop 3.1.3 | Exercise 1.24 → prop.yoneda-embedding
+
+- 切片范畴 | slice category | C_T | C/T | 𝒞/T | F ↓ T | 预层的切片 | Definition 3.1.5 | Def 3.1.5 → def.slice-category
+
+- 切片方块是笛卡尔的 → prop.slice-cartesian
 
 > 续见 alias/aka/category.5.md

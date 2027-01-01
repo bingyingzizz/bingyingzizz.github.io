@@ -1,4 +1,4 @@
-# dep.extremally-disconnected-uses-closure · definition · draft translation
+# dep.extremally-disconnected-uses-closure · definition · reviewed translation
 
 def.closed-set used by def.extremally-disconnected
 

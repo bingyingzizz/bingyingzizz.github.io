@@ -1,4 +1,4 @@
-# imp.differentiate-under-integral · implication · draft translation
+# imp.differentiate-under-integral · implication · reviewed translation
 
 The same bound holds when the difference quotient is zero. By dominated convergence, the partial derivative section at $t_0$ is integrable and
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.schwartz-closed-derivative-x)　·　[Chinese page (authoritative)](./prop.schwartz-closed-derivative-x.md)
 
-- [def-link.schwartz-space-schwartz-closed-derivative-x](../proofs/def-link.schwartz-space-schwartz-closed-derivative-x.en.md) · definition (draft)
+- [def-link.schwartz-space-schwartz-closed-derivative-x](../proofs/def-link.schwartz-space-schwartz-closed-derivative-x.en.md) · definition (reviewed)
 
 - [imp.schwartz-closed-derivative-x](../proofs/imp.schwartz-closed-derivative-x.en.md) · implication (reviewed)
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.universal-coefficients-cohomology)　·　[Chinese page (authoritative)](./thm.universal-coefficients-cohomology.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 30 · theorem · cluster Complexes and Distinguished Triangles (`hom.complex`) · Homological Algebra
 names: `Universal coefficient theorem for cohomology` (short) · `Universal coefficient short exact sequence for the cohomology of free chain complexes` (full)

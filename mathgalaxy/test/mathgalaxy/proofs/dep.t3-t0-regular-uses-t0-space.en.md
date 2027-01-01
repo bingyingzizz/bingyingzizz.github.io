@@ -1,7 +1,7 @@
-# dep.t3-t0-regular-uses-t0-space · definition · draft translation
+# dep.t3-t0-regular-uses-t0-space · definition · reviewed translation
 
 def.t0-space used by prop.t3-t0-regular
 
-The first condition, the Kolmogorov condition, requires only that for any two distinct points there be an open set containing exactly one of them.
+The first, Kolmogorov separation condition asks only for an open set containing exactly one of the two points.
 
 [Chinese original](./dep.t3-t0-regular-uses-t0-space.md)

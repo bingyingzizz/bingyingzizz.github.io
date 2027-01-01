@@ -1,4 +1,4 @@
-# dep.complex-measure-integral-signed-measure · definition · draft translation
+# dep.complex-measure-integral-signed-measure · definition · reviewed translation
 
 def.complex-measure used by def.integral-signed-measure
 

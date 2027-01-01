@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.fine-flabby-soft)　·　[Chinese page (authoritative)](./prop.fine-flabby-soft.md)
 
-- [imp.fine-flabby-soft](../proofs/imp.fine-flabby-soft.en.md) · implication (draft)
+- [imp.fine-flabby-soft](../proofs/imp.fine-flabby-soft.en.md) · implication (reviewed)
 
 - [def-link.fine-flabby-soft-soft](../proofs/def-link.fine-flabby-soft-soft.en.md) · definition (draft)
 

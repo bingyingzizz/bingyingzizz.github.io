@@ -1,4 +1,4 @@
-# dep.lp46-21 · definition · draft translation
+# dep.lp46-21 · definition · reviewed translation
 
 def.measurable-function used by prop.essential-bound
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.locally-finite-type-scheme-morphism)　·　[Chinese page (authoritative)](./def.locally-finite-type-scheme-morphism.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 19 · definition · cluster Adic Spaces (`analytic.adic`) · Analytic Spaces / Abstract Algebra
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.derived-series)　·　[Chinese page (authoritative)](./def.derived-series.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Each step forms commutators only within the current subgroup. In contrast, the lower central series always uses the entire group $G$ as one variable. The derived series need not reach the trivial group in finitely many steps. For its behavior under subgroups, homomorphisms and normality see Derived Series and Group Homomorphisms; for termination see the derived-series criterion for solvability.
 
 ## Incoming relations and proofs

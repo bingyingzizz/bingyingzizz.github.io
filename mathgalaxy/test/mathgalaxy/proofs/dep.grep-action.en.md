@@ -1,4 +1,4 @@
-# dep.grep-action · definition · draft translation
+# dep.grep-action · definition · reviewed translation
 
 def.group-ring used by prop.group-algebra-representation
 

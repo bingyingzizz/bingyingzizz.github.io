@@ -1,4 +1,4 @@
-# dep.zh80-comparison-module-map · definition · draft translation
+# dep.zh80-comparison-module-map · definition · reviewed translation
 
 def.module-hom used by thm.comparison-theorem
 

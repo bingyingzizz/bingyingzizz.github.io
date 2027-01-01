@@ -15,7 +15,7 @@ layer 25 · 定义 · 调和函数 · 复变函数
 ## 它能推出什么 / 谁在用它
 - …另有出边，续页见 [第 6 页](./def.harmonic.6.md)
 
-## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative
+## English abstract · reviewed by Diamond independent /root/en_h_author (2026-12-30) · Chinese is authoritative
 > English abstract 续见 [第 3 页](./def.harmonic.3.md)
 
 refs: Ahlfors, Complex Analysis, 3rd ed. (1979), Ch. 4 §6.1, pp. 162–164（调和函数的定义）；王晓光《复变函数》，高等教育出版社，2025，§26.1（据出版社目录核对章节主题）

@@ -7,10 +7,10 @@ Compactness and continuity ensure that extrema are attained. If a nonconstant fu
 
 ## Incoming relations and proofs
 
-- [dep.interval-to-rolle](../proofs/dep.interval-to-rolle.en.md) · definition (draft)
+- [dep.interval-to-rolle](../proofs/dep.interval-to-rolle.en.md) · definition (reviewed)
 
-- [dep.derivative-to-rolle](../proofs/dep.derivative-to-rolle.en.md) · definition (draft)
+- [dep.derivative-to-rolle](../proofs/dep.derivative-to-rolle.en.md) · definition (reviewed)
 
-- [dep.metric-continuity-to-rolle](../proofs/dep.metric-continuity-to-rolle.en.md) · definition (draft)
+- [dep.metric-continuity-to-rolle](../proofs/dep.metric-continuity-to-rolle.en.md) · definition (reviewed)
 
 > continued in nodes/thm.rolle.en.3.md

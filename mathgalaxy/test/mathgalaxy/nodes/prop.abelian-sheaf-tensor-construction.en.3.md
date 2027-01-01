@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.abelian-sheaf-tensor-construction)　·　[Chinese page (authoritative)](./prop.abelian-sheaf-tensor-construction.md)
 
-- [dep.sheaf-tens-module](../proofs/dep.sheaf-tens-module.en.md) · definition (draft)
+- [dep.sheaf-tens-module](../proofs/dep.sheaf-tens-module.en.md) · definition (reviewed)
 
-- [dep.sheaf-tens-sheaf](../proofs/dep.sheaf-tens-sheaf.en.md) · definition (draft)
+- [dep.sheaf-tens-sheaf](../proofs/dep.sheaf-tens-sheaf.en.md) · definition (reviewed)
 
 - [imp.abelian-sheaf-tensor-construction](../proofs/imp.abelian-sheaf-tensor-construction.en.md) · implication (draft)
 

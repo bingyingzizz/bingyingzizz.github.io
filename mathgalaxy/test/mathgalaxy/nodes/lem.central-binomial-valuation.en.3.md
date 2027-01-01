@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=lem.central-binomial-valuation)　·　[Chinese page (authoritative)](./lem.central-binomial-valuation.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The third assertion requires $p\ge3$. Indeed, take $n=p=2$: then $2n/3<p\le n$, yet $\binom42=6$ is divisible by $2$. The first assertion gives the lower bound in `thm.chebyshev-estimate`; all three are used in `thm.bertrand`.
 
 ## Incoming relations and proofs

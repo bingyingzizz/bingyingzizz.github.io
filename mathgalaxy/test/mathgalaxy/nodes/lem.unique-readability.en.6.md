@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [imp.unique-readability](../proofs/imp.unique-readability.en.md) · implication (draft)
 
-- [def-link.first-order-language-to-unique-readability](../proofs/def-link.first-order-language-to-unique-readability.en.md) · definition (draft)
+- [def-link.first-order-language-to-unique-readability](../proofs/def-link.first-order-language-to-unique-readability.en.md) · definition (reviewed)
 
 - [def-link.formula-to-unique-readability](../proofs/def-link.formula-to-unique-readability.en.md) · definition (draft)
 

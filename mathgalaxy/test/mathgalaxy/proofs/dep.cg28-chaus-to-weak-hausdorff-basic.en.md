@@ -1,4 +1,4 @@
-# dep.cg28-chaus-to-weak-hausdorff-basic · definition · draft translation
+# dep.cg28-chaus-to-weak-hausdorff-basic · definition · reviewed translation
 
 def.chaus used by prop.weak-hausdorff-basic
 

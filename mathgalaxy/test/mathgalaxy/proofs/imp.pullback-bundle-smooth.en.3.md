@@ -1,5 +1,5 @@
-# imp.pullback-bundle-smooth · implication · draft translation
+# imp.pullback-bundle-smooth · implication · reviewed translation
 
-thness of the corresponding coordinate trivialization: compared with any smooth trivialization, the columns of the change-of-basis matrix are the smooth components of the frame, and the matrix is invertible everywhere. By `lem.matrix-inverse-regularity`, its inverse is also smooth. Uniqueness can therefore also be stated in terms of smoothness of the induced frames.
+isely when the corresponding coordinate trivializations are smooth: relative to any smooth trivialization, the columns of the transition matrix consist of the smooth components of the frame, and this matrix is invertible at every point. By `lem.matrix-inverse-regularity`, its inverse is smooth as well. Hence uniqueness can equivalently be formulated in terms of smoothness of the induced frames.
 
 > continued in proofs/imp.pullback-bundle-smooth.en.4.md

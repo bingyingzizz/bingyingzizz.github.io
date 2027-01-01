@@ -1,4 +1,4 @@
-# dep.cg28-continuous-map-to-weak-hausdorff-k-closed · definition · draft translation
+# dep.cg28-continuous-map-to-weak-hausdorff-k-closed · definition · reviewed translation
 
 def.continuous-map used by prop.weak-hausdorff-k-closed
 

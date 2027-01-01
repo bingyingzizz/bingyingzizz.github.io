@@ -1,4 +1,4 @@
-# dep.extens-adj-res · definition · draft translation
+# dep.extens-adj-res · definition · reviewed translation
 
 def.scalar-restriction used by prop.scalar-extension-adjunction
 

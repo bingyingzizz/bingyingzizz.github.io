@@ -1,4 +1,4 @@
-# def-link.bound-real-unique · definition · draft translation
+# def-link.bound-real-unique · definition · reviewed translation
 
 def.bound used by thm.real-unique
 

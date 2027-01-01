@@ -6,8 +6,8 @@ When $X\in\mathfrak A$, $\mathfrak A$ is an algebra of sets, as happens for meas
 
 ## Incoming relations and proofs
 
-- [def-link.prop.fundamental-class-ring-set-ring](../proofs/def-link.prop.fundamental-class-ring-set-ring.en.md) · definition (draft)
+- [def-link.prop.fundamental-class-ring-set-ring](../proofs/def-link.prop.fundamental-class-ring-set-ring.en.md) · definition (reviewed)
 
-- [imp.fundamental-class-ring](../proofs/imp.fundamental-class-ring.en.md) · implication (draft)
+- [imp.fundamental-class-ring](../proofs/imp.fundamental-class-ring.en.md) · implication (reviewed)
 
 > continued in nodes/prop.fundamental-class-ring.en.5.md

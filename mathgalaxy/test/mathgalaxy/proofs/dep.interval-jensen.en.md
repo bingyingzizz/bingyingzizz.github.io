@@ -1,4 +1,4 @@
-# dep.interval-jensen · definition · draft translation
+# dep.interval-jensen · definition · reviewed translation
 
 def.interval used by thm.finite-jensen
 

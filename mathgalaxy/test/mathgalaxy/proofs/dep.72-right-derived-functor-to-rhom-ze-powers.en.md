@@ -1,4 +1,4 @@
-# dep.72-right-derived-functor-to-rhom-ze-powers · definition · draft translation
+# dep.72-right-derived-functor-to-rhom-ze-powers · definition · reviewed translation
 
 def.right-derived-functor used by prop.rhom-ze-powers
 

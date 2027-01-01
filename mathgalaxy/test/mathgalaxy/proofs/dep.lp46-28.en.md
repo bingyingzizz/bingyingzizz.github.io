@@ -1,4 +1,4 @@
-# dep.lp46-28 · definition · draft translation
+# dep.lp46-28 · definition · reviewed translation
 
 def.closed-set used by prop.dense-simple-compact-support
 

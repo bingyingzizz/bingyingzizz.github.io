@@ -7,7 +7,7 @@ Let $(X,\mathcal M,\mu)$ be a measure space and $0<p<1$. For $f,g\in L^p$, we ha
 $$\|f+g\|_p^p\le\|f\|_p^p+\|g\|_p^p.$$
 Thus the integral quantity $\|\cdot\|_p$ on $L^p$ is a quasi-norm satisfying the $p$-power triangle inequality.
 
-## Notes · **draft**
+## Notes · **reviewed**
 This differs from Minkowski's inequality for $p\ge1$; in general the powers cannot be removed. For a counterexample with counting measure on two points see `def.lp-norm`. For completeness see `thm.lp-banach`.
 
 ## Incoming relations and proofs

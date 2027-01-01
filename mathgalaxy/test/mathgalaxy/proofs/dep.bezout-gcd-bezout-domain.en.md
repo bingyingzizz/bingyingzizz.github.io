@@ -1,4 +1,4 @@
-# dep.bezout-gcd-bezout-domain · definition · draft translation
+# dep.bezout-gcd-bezout-domain · definition · reviewed translation
 
 def.bezout-domain used by prop.bezout-gcd
 

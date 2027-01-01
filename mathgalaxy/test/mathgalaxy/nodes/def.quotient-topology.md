@@ -3,7 +3,7 @@
 layer 5 · 定义 · 拓扑空间的基本语汇 · 拓扑学
 [在星图里打开](../#n=def.quotient-topology)　·　[节点索引](../index.md)
 
-一般概念 · [等化子](./def.equalizer.md)
+一般概念 · [等化子 / 余等化子](./def.equalizer.md)
 相关性质与结果 · [商拓扑的开集与映射判据](./prop.quotient-continuity.md) · [开或闭的连续满射是商映射](./prop.open-or-closed-surjection-quotient.md)
 
 

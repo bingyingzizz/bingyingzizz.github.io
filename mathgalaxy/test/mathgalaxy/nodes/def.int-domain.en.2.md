@@ -2,6 +2,8 @@
 English entry · root `../`
 [in graph](../#n=def.int-domain)　·　[Chinese page (authoritative)](./def.int-domain.md)
 
+## Incoming relations and proofs
+
 - [e127.definition](../proofs/e127.definition.en.md) · definition (reviewed)
 
 

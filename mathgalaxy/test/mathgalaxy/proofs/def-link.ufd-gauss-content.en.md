@@ -1,4 +1,4 @@
-# def-link.ufd-gauss-content · definition · draft translation
+# def-link.ufd-gauss-content · definition · reviewed translation
 
 def.ufd used by lem.gauss-content
 

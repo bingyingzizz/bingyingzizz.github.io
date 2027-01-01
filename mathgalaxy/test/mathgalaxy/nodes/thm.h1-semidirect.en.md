@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.h1-semidirect)　·　[Chinese page (authoritative)](./thm.h1-semidirect.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 32 · theorem · cluster Group Cohomology (`hom.group`) · Homological Algebra / Abstract Algebra
 names: `H1 and Split Extensions` (short) · `First Cohomology and Split Extensions` (full)

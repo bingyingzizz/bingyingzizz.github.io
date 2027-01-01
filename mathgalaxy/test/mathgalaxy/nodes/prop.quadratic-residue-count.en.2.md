@@ -5,7 +5,7 @@ English entry · root `../`
 ## Statement · **draft**
 Let $p$ be an odd prime. Among the $p-1$ nonzero residue classes modulo $p$, there are $(p-1)/2$ quadratic residues and the same number of quadratic nonresidues. Each nonzero quadratic residue has exactly two square roots, which are negatives of each other.
 
-## Notes · **draft**
+## Notes · **reviewed**
 Only the nonzero classes are counted; zero has only the square root zero. Modulo two, there is only one nonzero class, so it cannot be paired into two distinct negatives.
 
 ## Incoming relations and proofs

@@ -1,4 +1,4 @@
-# def-link.module-hom-module-category-center · definition · draft translation
+# def-link.module-hom-module-category-center · definition · reviewed translation
 
 def.module-hom used by prop.module-category-center
 

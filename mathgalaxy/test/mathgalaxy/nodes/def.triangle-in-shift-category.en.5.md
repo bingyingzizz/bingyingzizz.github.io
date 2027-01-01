@@ -8,7 +8,7 @@ Taking $\mathcal D$ to be the homotopy category of complexes in an additive cate
 
 - [dep.gentriangle-additive](../proofs/dep.gentriangle-additive.en.md) · definition (draft)
 
-- [dep.gentriangle-functor](../proofs/dep.gentriangle-functor.en.md) · definition (draft)
+- [dep.gentriangle-functor](../proofs/dep.gentriangle-functor.en.md) · definition (reviewed)
 
 
 Cite: `def.triangle-in-shift-category` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

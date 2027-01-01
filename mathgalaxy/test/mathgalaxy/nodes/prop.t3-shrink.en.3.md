@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.t3-shrink-uses-t1-space](../proofs/dep.t3-shrink-uses-t1-space.en.md) · definition (draft)
 
-- [dep.t3-shrink-uses-t3-space](../proofs/dep.t3-shrink-uses-t3-space.en.md) · definition (draft)
+- [dep.t3-shrink-uses-t3-space](../proofs/dep.t3-shrink-uses-t3-space.en.md) · definition (reviewed)
 
 - [imp.t3-shrink](../proofs/imp.t3-shrink.en.md) · implication (draft)
 

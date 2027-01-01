@@ -1,4 +1,4 @@
-# dep.solvable-by-radicals-for-radical-common-tower · definition · draft translation
+# dep.solvable-by-radicals-for-radical-common-tower · definition · reviewed translation
 
 def.solvable-by-radicals used by lem.radical-common-tower
 

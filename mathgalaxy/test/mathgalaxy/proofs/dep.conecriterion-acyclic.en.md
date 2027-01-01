@@ -1,4 +1,4 @@
-# dep.conecriterion-acyclic · definition · draft translation
+# dep.conecriterion-acyclic · definition · reviewed translation
 
 def.acyclic-complex used by prop.quasi-iso-cone-acyclic
 

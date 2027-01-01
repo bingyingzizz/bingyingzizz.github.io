@@ -11,6 +11,4 @@ If $I$ is the empty category, there are no compatibility conditions or component
 
 ## Incoming relations and proofs
 
-- [dep.diagram-cone-direct](../proofs/dep.diagram-cone-direct.en.md) · definition (draft)
-
 > continued in nodes/def.cone.en.3.md

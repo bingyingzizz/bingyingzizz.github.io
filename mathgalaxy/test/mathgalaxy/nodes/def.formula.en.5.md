@@ -6,7 +6,7 @@ With the writing rules above, every formula has a unique decomposition and hence
 
 ## Incoming relations and proofs
 
-- [dep.lang-formula](../proofs/dep.lang-formula.en.md) · definition (draft)
+- [dep.lang-formula](../proofs/dep.lang-formula.en.md) · definition (reviewed)
 
 
 Cite: `def.formula` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

@@ -1,4 +1,4 @@
-# dep.empty-ax-inf · definition · draft translation
+# dep.empty-ax-inf · definition · reviewed translation
 
 def.empty used by ax.inf
 

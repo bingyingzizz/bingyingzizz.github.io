@@ -1,7 +1,7 @@
-# dep.q25-imm-manifold · definition · draft translation
+# dep.q25-imm-manifold · definition · reviewed translation
 
 def.smooth-manifold used by def.immersed-submanifold
 
-Both the ambient manifold and the subset itself must carry smooth manifold structures.
+The ambient manifold and the subset must each be endowed with a smooth manifold structure.
 
 [Chinese original](./dep.q25-imm-manifold.md)

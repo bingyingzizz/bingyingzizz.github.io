@@ -9,7 +9,7 @@ The existence of a maximal chain makes precise the intuition of adding elements 
 
 ## Incoming relations and proofs
 
-- [dep.bound-to-hausdorff](../proofs/dep.bound-to-hausdorff.en.md) · definition (draft)
+- [dep.bound-to-hausdorff](../proofs/dep.bound-to-hausdorff.en.md) · definition (reviewed)
 
 - [eq.zorn-hausdorff](../proofs/eq.zorn-hausdorff.en.md) · equivalence (draft)
 

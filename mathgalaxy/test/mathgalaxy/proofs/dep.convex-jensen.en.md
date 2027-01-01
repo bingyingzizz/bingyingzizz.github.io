@@ -1,4 +1,4 @@
-# dep.convex-jensen · definition · draft translation
+# dep.convex-jensen · definition · reviewed translation
 
 def.convex-function used by thm.finite-jensen
 

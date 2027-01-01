@@ -1,4 +1,4 @@
-# dep.rework30-factorial-stirling-with-remainder · definition · draft translation
+# dep.rework30-factorial-stirling-with-remainder · definition · reviewed translation
 
 def.factorial used by thm.stirling-with-remainder
 

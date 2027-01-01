@@ -1,4 +1,4 @@
-# dep.mono-to-counit-epi-iff-faithful · definition · draft translation
+# dep.mono-to-counit-epi-iff-faithful · definition · reviewed translation
 
 def.mono used by prop.counit-epi-iff-faithful
 

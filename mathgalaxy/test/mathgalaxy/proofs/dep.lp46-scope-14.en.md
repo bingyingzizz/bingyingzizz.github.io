@@ -1,4 +1,4 @@
-# dep.lp46-scope-14 · definition · draft translation
+# dep.lp46-scope-14 · definition · reviewed translation
 
 def.measure used by prop.lp-inclusion-finite
 

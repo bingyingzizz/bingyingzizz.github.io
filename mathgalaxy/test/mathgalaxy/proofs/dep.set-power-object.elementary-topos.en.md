@@ -1,4 +1,4 @@
-# dep.set-power-object.elementary-topos · definition · draft translation
+# dep.set-power-object.elementary-topos · definition · reviewed translation
 
 def.elementary-topos used by prop.set-power-object
 

@@ -1,4 +1,4 @@
-# dep.limit-to-ind-object · definition · draft translation
+# dep.limit-to-ind-object · definition · reviewed translation
 
 def.limit used by def.ind-object
 

@@ -1,4 +1,4 @@
-# dep.totally-bounded-subsequence-uses-totally-bounded · definition · draft translation
+# dep.totally-bounded-subsequence-uses-totally-bounded · definition · reviewed translation
 
 def.totally-bounded used by prop.totally-bounded-subsequence
 

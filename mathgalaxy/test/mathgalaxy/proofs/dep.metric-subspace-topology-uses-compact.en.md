@@ -1,4 +1,4 @@
-# dep.metric-subspace-topology-uses-compact · definition · draft translation
+# dep.metric-subspace-topology-uses-compact · definition · reviewed translation
 
 def.compact used by prop.metric-subspace-topology
 

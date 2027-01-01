@@ -1,4 +1,4 @@
-# def-link.radical-extension-radical-tower-solvability · definition · draft translation
+# def-link.radical-extension-radical-tower-solvability · definition · reviewed translation
 
 def.radical-tower used by thm.radical-tower-solvability
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.hyperbolic-plane)　·　[Chinese page (authoritative)](./def.hyperbolic-plane.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Both basis vectors are isotropic vectors, but the determinant of the matrix is $-1$, so the form is nondegenerate. Over the reals, $\beta(xu+yw,xu+yw)=2xy$; the zero set consists of the two coordinate axes and the nonzero level sets are hyperbolas.
 
 ## Incoming relations and proofs

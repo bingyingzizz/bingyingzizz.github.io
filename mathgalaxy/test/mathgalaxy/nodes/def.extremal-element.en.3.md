@@ -2,8 +2,8 @@
 English entry · root `../`
 [in graph](../#n=def.extremal-element)　·　[Chinese page (authoritative)](./def.extremal-element.md)
 
-## Notes · **draft**
-For example, order $P=\{\{1\},\{2\}\}$ by $\subseteq$. Both elements are maximal and minimal, but there is neither a greatest nor a least element. Maximality must not be confused with being greatest; see `prop.bound-laws` for the relations between these notions and the totally ordered case. Existence of greatest and least elements can be characterized using `def.sup-inf`. If every chain (including the empty chain) has an upper bound, `lem.zorn` guarantees a maximal element.
+## Notes · **reviewed**
+For example, if $P=\{\{1\},\{2\}\}$ is ordered by $\subseteq$, both elements are maximal and minimal, but there is no greatest or least element. Maximal and greatest should not be confused; for how they are related, and for the totally ordered case, see `prop.bound-laws`. The existence of greatest and least elements can be characterized with the help of `def.sup-inf`. If every chain (including the empty chain) has an upper bound, `lem.zorn` guarantees that a maximal element exists.
 
 ## Incoming relations and proofs
 

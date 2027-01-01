@@ -1,4 +1,4 @@
-# dep.higher-derivative-to-taylor-series-bounded-derivatives · definition · draft translation
+# dep.higher-derivative-to-taylor-series-bounded-derivatives · definition · reviewed translation
 
 def.higher-derivative used by thm.taylor-series-bounded-derivatives
 

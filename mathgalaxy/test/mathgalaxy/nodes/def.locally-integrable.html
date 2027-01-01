@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 n≥1 ， m 为 mathbb R^n 上的 Lebesgue 测度。Lebesgue 可测函数 f : ℝ^n → ℂ 是局部可积的，当且仅当 对每个有界 Lebesgue 可测集 K ⊆ ℝ^n 都有 ∫K |f(x)| dx &lt; ∞ 局部可积函数全体记作 L^1loc （或 L^1loc(ℝ^n) ）。 · English: locally integrable">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.locally-integrable.html">
 <link rel="alternate" type="text/markdown" href="def.locally-integrable.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.locally-integrable.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="def.locally-integrable.en.html">
 <link rel="alternate" hreflang="zh-CN" href="def.locally-integrable.html">
 <link rel="alternate" hreflang="x-default" href="def.locally-integrable.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.locally-integrable.html#concept","name":"局部可积","alternateName":"locally integrable","description":"设 n≥1 ， m 为 mathbb R^n 上的 Lebesgue 测度。Lebesgue 可测函数 f : ℝ^n → ℂ 是局部可积的，当且仅当 对每个有界 Lebesgue 可测集 K ⊆ ℝ^n 都有 ∫K |f(x)| dx < ∞ 局部可积函数全体记作 L^1loc （或 L^1loc(ℝ^n) ）。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.locally-integrable.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.locally-integrable","keywords":"定义, 局部可积"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"实变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure"},{"@type":"ListItem","position":3,"name":"微分定理","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.differentiation.html"},{"@type":"ListItem","position":4,"name":"局部可积","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.locally-integrable.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#1C86B0">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.locally-integrable.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure">实变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.differentiation.html">微分定理</a><span class="sep">›</span><span aria-current="page">局部可积</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.locally-integrable.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>局部可积<span class="en" lang="en">locally integrable</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=def.locally-integrable">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="def.locally-integrable.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">局部可积函数 <span class="mx">$L^{1}_{\text{loc}}$</span></p>
     <ul class="facts"><li>定义</li><li>依赖深度 layer 27</li><li>实变函数</li><li>数学分析</li><li>微分定理</li></ul>
@@ -68,7 +76,7 @@
   <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.lebesgue-set.html">Lebesgue 集</a> <span class="plus">+</span> <a href="def.shrinks-nicely.html">可缩族</a> <span class="plus">+</span> <a href="prop.measure-basic.html">测度的基本性质</a> <span class="plus">+</span> <a href="prop.lebesgue-euclidean-boxes.html">Lebesgue 测度的方盒刻画与构造</a> <span class="plus">+</span> <a href="thm.geometric-series.html">几何级数</a> <span class="arrow">⟹</span> <a href="ex.shrinking-without-volume-bound.html">相对体积退化时微分可失效</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.shrinking-without-volume-bound.html" title="证明页（独立网页）">证明页 ↗</a></div>
   <div class="edge-title">稀疏区间的球平均与取样平均比较</div>
 <div data-conclusion="ex.shrinking-without-volume-bound"><strong>结论</strong><div lang="zh-CN"><p>在实轴上令 <span class="mx">$r_k=2^{-k}$</span>、<span class="mx">$I_k=(r_k/2,r_k/2+r_k^2/8)$</span>（<span class="mx">$k\ge1$</span>），并令 <span class="mx">$f=\mathbf1_{\bigcup_k I_k}$</span>。取中心 <span class="mx">$x=0$</span>。当 <span class="mx">$r_{k+1}&lt;r\le r_k$</span> 时取 <span class="mx">$E_r=I_{k+1}$</span>；对 <span class="mx">$r&gt;r_1$</span> 取 <span class="mx">$E_r=B(0,r)$</span>。则 <span class="mx">$f$</span> <a class="pn-xlink" data-xlink="def.locally-integrable" href="def.locally-integrable.html" title="局部可积">局部可积</a>，<span class="mx">$0$</span> 是它的 <a class="pn-xlink" data-xlink="def.lebesgue-set" href="def.lebesgue-set.html" title="Lebesgue 集">Lebesgue 点</a>，而且 <span class="mx">$E_r\subseteq B(0,r)$</span>、<span class="mx">$m(E_r)&gt;0$</span>，但</p><div class="mx mx-d" data-mg-linked-tex="\lim_{r\downarrow0}\frac{\href{def.lebesgue-measure-euclidean.html}{m(E_r)}}{m(B(0,r))}=0,\qquad\lim_{r\downarrow0}\frac{1}{m(E_r)}\href{def.integral-over-set.html}{\int_{E_r}f\,dm}=1\ne f(0)." data-mg-part-links="[{&quot;href&quot;:&quot;def.lebesgue-measure-euclidean.html&quot;,&quot;target&quot;:&quot;def.lebesgue-measure-euclidean&quot;},{&quot;href&quot;:&quot;def.integral-over-set.html&quot;,&quot;target&quot;:&quot;def.integral-over-set&quot;}]">$$\lim_{r\downarrow0}\frac{m(E_r)}{m(B(0,r))}=0,\qquad\lim_{r\downarrow0}\frac{1}{m(E_r)}\int_{E_r}f\,dm=1\ne f(0).$$</div></div></div>
-  <div class="proof"><p>各 <span class="mx">$I_k$</span> 是开区间，<span class="mx">$I_k\subset B(0,r_k)$</span> 且长度为 <span class="mx">$r_k^2/8$</span>，故 <span class="mx">$f$</span> 为 <a class="pn-xlink" data-xlink="def.measurable-function" href="def.measurable-function.html" title="可测函数">Borel 可测</a>的有界函数，<a class="pn-xlink" data-xlink="def.locally-integrable" href="def.locally-integrable.html" title="局部可积">局部可积</a>，且 <span class="mx">$f(0)=0$</span>。取 <span class="mx">$r_{k+1}&lt;r\le r_k$</span>，指标 <span class="mx">$j&lt;k$</span> 时 <span class="mx">$I_j$</span> 的左端点为 <span class="mx">$r_j/2\ge r_k$</span>，所以球 <span class="mx">$(-r,r)$</span> 与这些区间不交。由测度<a class="pn-xlink" data-xlink="prop.measure-basic" href="prop.measure-basic.html" title="测度的基本性质">次可加性</a>及<a class="pn-xlink" data-xlink="thm.geometric-series" href="thm.geometric-series.html" title="几何级数">几何级数</a>，</p><div class="mx mx-d" data-mg-linked-tex="\frac{1}{2r}\href{def.integral-over-set.html}{\int_{-r}^r |f(y)-f(0)|\,dy}\le\frac{1}{2r}\href{thm.geometric-series.html}{\sum_{j\ge k}\frac{r_j^2}{8}}=\frac{r_k^2}{12r}&lt;\frac{r_k}{6}\longrightarrow0." data-mg-part-links="[{&quot;href&quot;:&quot;def.integral-over-set.html&quot;,&quot;target&quot;:&quot;def.integral-over-set&quot;},{&quot;href&quot;:&quot;thm.geometric-series.html&quot;,&quot;target&quot;:&quot;thm.geometric-series&quot;}]">$$\frac{1}{2r}\int_{-r}^r |f(y)-f(0)|\,dy\le\frac{1}{2r}\sum_{j\ge k}\frac{r_j^2}{8}=\frac{r_k^2}{12r}&lt;\frac{r_k}{6}\longrightarrow0.$$</div><p>这说明 <span class="mx">$0$</span> 是 <a class="pn-xlink" data-xlink="def.lebesgue-set" href="def.lebesgue-set.html" title="Lebesgue 集">Lebesgue 点</a>。另一方面，<span class="mx">$E_r=I_{k+1}\subset B(0,r_{k+1})\subset B(0,r)$</span>，其长度为 <span class="mx">$r_{k+1}^2/8$</span>，故 <span class="mx">$0&lt;m(E_r)/m(B(0,r))=r_{k+1}^2/(16r)&lt;r_{k+1}/16$</span>，比率趋于零，违反<a class="pn-xlink" data-xlink="def.shrinks-nicely" href="def.shrinks-nicely.html" title="可缩族">统一正下界</a>。又 <span class="mx">$f$</span> 在每个这样的 <span class="mx">$E_r$</span> 上恒为 <span class="mx">$1$</span>，所以 <span class="mx">$E_r$</span> 上的平均始终为 <span class="mx">$1$</span>，而 <span class="mx">$f(0)=0$</span>。</p></div>
+  <div class="proof"><p>各 <span class="mx">$I_k$</span> 是开区间，<span class="mx">$I_k\subset B(0,r_k)$</span> 且长度为 <span class="mx">$r_k^2/8$</span>，故 <span class="mx">$f$</span> 为 <a class="pn-xlink" data-xlink="def.measurable-function" href="def.measurable-function.html" title="可测函数">Borel 可测</a>的有界函数，<a class="pn-xlink" data-xlink="def.locally-integrable" href="def.locally-integrable.html" title="局部可积">局部可积</a>，且 <span class="mx">$f(0)=0$</span>。取 <span class="mx">$r_{k+1}&lt;r\le r_k$</span>，指标 <span class="mx">$j&lt;k$</span> 时 <span class="mx">$I_j$</span> 的左端点为 <span class="mx">$r_j/2\ge r_k$</span>，所以球 <span class="mx">$(-r,r)$</span> 与这些区间不交。由测度<a class="pn-xlink" data-xlink="prop.measure-basic" href="prop.measure-basic.html" title="测度的基本性质">次可加性</a>及<a class="pn-xlink" data-xlink="thm.geometric-series" href="thm.geometric-series.html" title="几何级数">几何级数</a>，</p><div class="mx mx-d" data-mg-linked-tex="\frac{1}{2r}\href{def.integral-over-set.html}{\int_{-r}^r |f(y)-f(0)|\,dy}\le\frac{1}{2r}\href{thm.geometric-series.html}{\sum_{j\ge k}\frac{r_j^2}{8}}=\frac{r_k^2}{12r}&lt;\frac{r_k}{6}\longrightarrow0." data-mg-part-links="[{&quot;href&quot;:&quot;def.integral-over-set.html&quot;,&quot;target&quot;:&quot;def.integral-over-set&quot;},{&quot;href&quot;:&quot;thm.geometric-series.html&quot;,&quot;target&quot;:&quot;thm.geometric-series&quot;}]">$$\frac{1}{2r}\int_{-r}^r |f(y)-f(0)|\,dy\le\frac{1}{2r}\sum_{j\ge k}\frac{r_j^2}{8}=\frac{r_k^2}{12r}&lt;\frac{r_k}{6}\longrightarrow0.$$</div><p>这说明 <span class="mx">$0$</span> 是 <a class="pn-xlink" data-xlink="def.lebesgue-set" href="def.lebesgue-set.html" title="Lebesgue 集">Lebesgue 点</a>。另一方面，<span class="mx">$E_r=I_{k+1}\subset B(0,r_{k+1})\subset B(0,r)$</span>，其长度为 <span class="mx">$r_{k+1}^2/8$</span>，故 <span class="mx">$0&lt;m(E_r)/m(B(0,r))=r_{k+1}^2/(16r)&lt;r_{k+1}/16$</span>，比率趋于零，违反<a class="pn-xlink" data-xlink="def.shrinks-nicely" href="def.shrinks-nicely.html" title="可缩族">统一正下界</a>。又 <span class="mx">$f$</span> 在每个这样的 <span class="mx">$E_r$</span> 上恒为 <span class="mx">$1$</span>，所以 <span class="mx">$E_r$</span> 上的平均始终为 <span class="mx">$1$</span>，而 <span class="mx">$f(0)=0$</span>。</p></div><figure data-mg-figure="F-114" data-v5-figure="imp.shrinking-without-volume-bound" style="margin:1em auto;max-width:440px;overflow-wrap:anywhere"><img loading="lazy" decoding="async" width="400" height="236" style="display:block;background:#f8fbfd;border-radius:10px;width:100%;height:auto" src="../../assets/mg-original-imp-shrinking-without-volume-bound.svg" alt="实轴上的球 B(0,½) 内有数段短区间；下部放大 Eᵣ=I₂，端点为 1/8、17/128，长度 1/128。"><figcaption style="margin-top:.55em;line-height:1.6;font-size:.94em"><span lang="zh-CN">取 r = ½，下排放大被选的 I₂。每个小尺度上都只取函数恒为 1 的细段。它在球中所占比例趋于 0，选段平均仍是 1，而球平均趋于 0。</span><small style="display:block;margin-top:.5em">MathGalaxy · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></small></figcaption></figure>
   
 </li>
 <li class="edge" data-kind="implication" id="e-imp.regular-density">
@@ -230,14 +238,14 @@
       <a href="../browse/analysis.differentiation.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="def.locally-integrable.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="def.locally-integrable.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>def.locally-integrable</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

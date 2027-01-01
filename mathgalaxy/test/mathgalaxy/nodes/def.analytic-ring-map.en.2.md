@@ -2,8 +2,9 @@
 English entry · root `../`
 [in graph](../#n=def.analytic-ring-map)　·　[Chinese page (authoritative)](./def.analytic-ring-map.md)
 
-## Notes · **draft**
-Completeness ensures that the composite $A[S]\to B[S]\to\mathcal B[S]$ factors uniquely through $\iota_S$, giving a natural right $A$-module map $\mathcal A[S]\to\mathcal B[S]$, with the target regarded by restriction of scalars. Naturality follows from uniqueness. A morphism of the underlying rings alone does not automatically satisfy this analytic compatibility condition.
+## Notes · **reviewed**
+
+Completeness makes the composite $A[S]\to B[S]\to\mathcal B[S]$ factor uniquely through $\iota_S$, giving a natural map of right $A$-modules $\mathcal A[S]\to\mathcal B[S]$, where the target is viewed by restriction of scalars; naturality follows from uniqueness. A map of the underlying rings alone does not automatically satisfy this analytic compatibility condition.
 
 ## Incoming relations and proofs
 

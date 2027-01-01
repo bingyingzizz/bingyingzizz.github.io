@@ -1,4 +1,4 @@
-# dep.measure-space-product-measure-sections · definition · draft translation
+# dep.measure-space-product-measure-sections · definition · reviewed translation
 
 def.sigma-finite-measure used by thm.product-measure-sections
 

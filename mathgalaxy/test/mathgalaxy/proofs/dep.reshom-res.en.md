@@ -1,4 +1,4 @@
-# dep.reshom-res · definition · draft translation
+# dep.reshom-res · definition · reviewed translation
 
 def.resolution used by prop.resolution-homotopy
 

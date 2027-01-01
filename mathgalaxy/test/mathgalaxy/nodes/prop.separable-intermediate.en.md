@@ -11,6 +11,6 @@ Let $F\subseteq L\subseteq E$ with $E/F$ a separable algebraic extension. Then $
 
 ## Incoming relations and proofs
 
-- [def-link.separable-extension-separable-intermediate](../proofs/def-link.separable-extension-separable-intermediate.en.md) · definition (draft)
+- [def-link.separable-extension-separable-intermediate](../proofs/def-link.separable-extension-separable-intermediate.en.md) · definition (reviewed)
 
 > continued in nodes/prop.separable-intermediate.en.2.md

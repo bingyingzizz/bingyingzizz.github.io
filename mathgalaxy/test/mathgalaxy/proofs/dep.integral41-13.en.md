@@ -1,4 +1,4 @@
-# dep.integral41-13 · definition · draft translation
+# dep.integral41-13 · definition · reviewed translation
 
 def.measure used by def.integral-over-set
 

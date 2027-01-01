@@ -12,6 +12,6 @@ English entry · root `../`
 
 - [dep.universal-colimit-to-chaus-pretopos](../proofs/dep.universal-colimit-to-chaus-pretopos.en.md) · definition (draft)
 
-- [imp.chaus-pretopos](../proofs/imp.chaus-pretopos.en.md) · implication (draft)
+- [imp.chaus-pretopos](../proofs/imp.chaus-pretopos.en.md) · implication (reviewed)
 
 > continued in nodes/def.chaus-pretopos.en.4.md

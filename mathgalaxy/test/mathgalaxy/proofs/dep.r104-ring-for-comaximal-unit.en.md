@@ -1,4 +1,4 @@
-# dep.r104-ring-for-comaximal-unit · definition · draft translation
+# dep.r104-ring-for-comaximal-unit · definition · reviewed translation
 
 def.ring used by prop.comaximal-unit
 

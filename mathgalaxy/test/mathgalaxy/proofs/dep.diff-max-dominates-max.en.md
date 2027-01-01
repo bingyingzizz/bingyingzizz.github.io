@@ -1,4 +1,4 @@
-# dep.diff-max-dominates-max · definition · draft translation
+# dep.diff-max-dominates-max · definition · reviewed translation
 
 def.maximal-function used by cor.maximal-dominates
 

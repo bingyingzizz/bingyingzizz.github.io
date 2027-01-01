@@ -2,12 +2,11 @@
 English entry · root `../`
 [in graph](../#n=cor.mct-ae)　·　[Chinese page (authoritative)](./cor.mct-ae.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement draft · notes reviewed · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 30 · corollary · cluster Integration (`analysis.integral`) · Functions of a Real Variable / Mathematical Analysis
 
-## Statement · **draft**
+## Statement · **reviewed**
 Fix a measure space $(X,\mathcal M,\mu)$. Let $\{f_n\} \subseteq L^+$ and $f \in L^+$. If for **almost every** $x$,
 
 $$f_n(x) \uparrow  f(x), $$

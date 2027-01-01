@@ -1,4 +1,4 @@
-# dep.omega-to-initial-ordinal · definition · draft translation
+# dep.omega-to-initial-ordinal · definition · reviewed translation
 
 def.omega used by prop.initial-ordinal
 

@@ -1,4 +1,4 @@
-# dep.precanonical-preserves.effective-equivalence · definition · draft translation
+# dep.precanonical-preserves.effective-equivalence · definition · reviewed translation
 
 def.effective-equivalence used by prop.precanonical-preserves
 

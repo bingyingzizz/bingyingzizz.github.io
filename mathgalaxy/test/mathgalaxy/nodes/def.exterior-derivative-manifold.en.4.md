@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.exterior-derivative-manifold)　·　[Chinese page (authoritative)](./def.exterior-derivative-manifold.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The coordinate formula uses the convention in `def.exterior-derivative`. For compatibility under changes of charts, operation laws, and uniqueness, see `prop.exterior-derivative-manifold`.
 
 ## Incoming relations and proofs

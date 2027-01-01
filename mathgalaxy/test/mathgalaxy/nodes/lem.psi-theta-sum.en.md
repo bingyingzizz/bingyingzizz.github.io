@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=lem.psi-theta-sum)　·　[Chinese page (authoritative)](./lem.psi-theta-sum.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement reviewed · notes draft · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 27 · lemma · cluster Arithmetic Functions and Distribution of Primes (`number.functions`) · Number Theory
 names: `psi-theta relation` (short) · `Chebyshev psi–theta relation` (full)

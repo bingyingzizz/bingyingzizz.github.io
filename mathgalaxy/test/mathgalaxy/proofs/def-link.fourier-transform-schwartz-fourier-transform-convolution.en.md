@@ -1,7 +1,7 @@
-# def-link.fourier-transform-schwartz-fourier-transform-convolution · definition · draft translation
+# def-link.fourier-transform-schwartz-fourier-transform-convolution · definition · reviewed translation
 
 def.fourier-transform-schwartz used by thm.fourier-transform-convolution
 
-Use the same negative-sign exponential kernel for the convolution and both factors; both sides are evaluated at the same frequency.
+Use the same negative-exponential kernel for the convolution and each factor; both sides of the identity are evaluated at the same frequency.
 
 [Chinese original](./def-link.fourier-transform-schwartz-fourier-transform-convolution.md)

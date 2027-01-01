@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [def-link.inthomslice-internal](../proofs/def-link.inthomslice-internal.en.md) · definition (reviewed)
 
-- [imp.internal-hom-slice-value](../proofs/imp.internal-hom-slice-value.en.md) · implication (draft)
+- [imp.internal-hom-slice-value](../proofs/imp.internal-hom-slice-value.en.md) · implication (reviewed)
 
 
 Cite: `prop.internal-hom-slice-value` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

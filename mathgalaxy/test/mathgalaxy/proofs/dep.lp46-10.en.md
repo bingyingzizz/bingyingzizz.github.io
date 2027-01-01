@@ -1,4 +1,4 @@
-# dep.lp46-10 · definition · draft translation
+# dep.lp46-10 · definition · reviewed translation
 
 def.power-set used by def.ell-p-space
 

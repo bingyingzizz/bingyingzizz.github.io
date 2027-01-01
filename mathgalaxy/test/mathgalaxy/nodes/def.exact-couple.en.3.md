@@ -2,6 +2,8 @@
 English entry · root `../`
 [in graph](../#n=def.exact-couple)　·　[Chinese page (authoritative)](./def.exact-couple.md)
 
+$$i^{\prime} := i|_{D^{\prime}}, \qquad j^{\prime}\bigl(i(x)\bigr) := \bigl[\,j(x)\,\bigr], \qquad k^{\prime}\bigl([e]\bigr) := k(e),$$
+
 Square brackets denote the class in $H(E,d)$.
 
 ## Notes · **draft**
@@ -11,8 +13,4 @@ For the well-definedness and exactness of the derived couple, see `prop.derived-
 
 ## Incoming relations and proofs
 
-- [def-link.exact-couple-abelian](../proofs/def-link.exact-couple-abelian.en.md) · definition (reviewed)
-
-
-Cite: `def.exact-couple` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/def.exact-couple.en.4.md

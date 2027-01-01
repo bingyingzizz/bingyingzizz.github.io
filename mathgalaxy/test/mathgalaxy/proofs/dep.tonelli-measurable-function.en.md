@@ -1,4 +1,4 @@
-# dep.tonelli-measurable-function · definition · draft translation
+# dep.tonelli-measurable-function · definition · reviewed translation
 
 def.measurable-function used by thm.tonelli
 

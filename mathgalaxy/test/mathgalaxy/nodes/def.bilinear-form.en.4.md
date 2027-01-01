@@ -8,7 +8,7 @@ Bilinearity is distinct from linearity on the product space. Over the reals, $(x
 
 - [dep.ml-linear-bilinear](../proofs/dep.ml-linear-bilinear.en.md) · definition (reviewed)
 
-- [dep.multilinearform-bilinear](../proofs/dep.multilinearform-bilinear.en.md) · definition (draft)
+- [dep.multilinearform-bilinear](../proofs/dep.multilinearform-bilinear.en.md) · definition (reviewed)
 
 
 Cite: `def.bilinear-form` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

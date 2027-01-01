@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [imp.ultrafilter-compactness](../proofs/imp.ultrafilter-compactness.en.md) · implication (draft)
 
-- [dep.u1228-object-ultrafilter-compactness](../proofs/dep.u1228-object-ultrafilter-compactness.en.md) · definition (draft)
+- [dep.u1228-object-ultrafilter-compactness](../proofs/dep.u1228-object-ultrafilter-compactness.en.md) · definition (reviewed)
 
 
 Cite: `prop.ultrafilter-compactness` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

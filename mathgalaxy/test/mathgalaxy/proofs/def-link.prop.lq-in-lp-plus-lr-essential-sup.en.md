@@ -1,4 +1,4 @@
-# def-link.prop.lq-in-lp-plus-lr-essential-sup · definition · draft translation
+# def-link.prop.lq-in-lp-plus-lr-essential-sup · definition · reviewed translation
 
 def.essential-sup used by prop.lq-in-lp-plus-lr
 

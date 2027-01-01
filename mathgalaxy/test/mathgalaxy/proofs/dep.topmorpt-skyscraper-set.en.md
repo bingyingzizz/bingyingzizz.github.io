@@ -1,4 +1,4 @@
-# dep.topmorpt-skyscraper-set · definition · draft translation
+# dep.topmorpt-skyscraper-set · definition · reviewed translation
 
 def.skyscraper-sheaf-set used by prop.topos-morphism-point
 

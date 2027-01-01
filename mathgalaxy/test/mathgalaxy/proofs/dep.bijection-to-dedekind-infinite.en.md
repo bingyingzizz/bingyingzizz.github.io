@@ -1,4 +1,4 @@
-# dep.bijection-to-dedekind-infinite · definition · draft translation
+# dep.bijection-to-dedekind-infinite · definition · reviewed translation
 
 def.bijection used by prop.dedekind-infinite
 

@@ -1,4 +1,4 @@
-# dep.ls-atom-lebesgue-stieltjes · definition · draft translation
+# dep.ls-atom-lebesgue-stieltjes · definition · reviewed translation
 
 def.lebesgue-stieltjes used by prop.ls-atom
 

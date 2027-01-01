@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.stalk-separated)　·　[Chinese page (authoritative)](./prop.stalk-separated.md)
 
-- [dep.s59-stalk-stalk-separated](../proofs/dep.s59-stalk-stalk-separated.en.md) · definition (draft)
+- [dep.s59-stalk-stalk-separated](../proofs/dep.s59-stalk-stalk-separated.en.md) · definition (reviewed)
 
-- [dep.s59-separated-presheaf-stalk-separated](../proofs/dep.s59-separated-presheaf-stalk-separated.en.md) · definition (draft)
+- [dep.s59-separated-presheaf-stalk-separated](../proofs/dep.s59-separated-presheaf-stalk-separated.en.md) · definition (reviewed)
 
 - [def-link.stalk-sheaf](../proofs/def-link.stalk-sheaf.en.md) · definition (draft)
 

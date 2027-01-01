@@ -1,4 +1,4 @@
-# dep.set-power-object.subobject-power · definition · draft translation
+# dep.set-power-object.subobject-power · definition · reviewed translation
 
 def.subobject-power used by prop.set-power-object
 

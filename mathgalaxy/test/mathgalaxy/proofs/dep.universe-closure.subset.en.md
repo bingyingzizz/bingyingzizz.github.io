@@ -1,4 +1,4 @@
-# dep.universe-closure.subset · definition · draft translation
+# dep.universe-closure.subset · definition · reviewed translation
 
 def.subset used by prop.universe-closure
 

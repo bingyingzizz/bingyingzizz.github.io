@@ -1,4 +1,4 @@
-# dep.irreducible-element-for-irreducible-not-prime · definition · draft translation
+# dep.irreducible-element-for-irreducible-not-prime · definition · reviewed translation
 
 def.irreducible-element used by ex.irreducible-not-prime
 

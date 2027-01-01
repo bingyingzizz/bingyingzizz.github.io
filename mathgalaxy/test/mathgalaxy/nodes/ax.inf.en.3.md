@@ -6,11 +6,11 @@ The empty set is required as the starting point. For example, the set of positiv
 
 ## Incoming relations and proofs
 
-- [dep.union-inter-ax-inf](../proofs/dep.union-inter-ax-inf.en.md) · definition (draft)
+- [dep.union-inter-ax-inf](../proofs/dep.union-inter-ax-inf.en.md) · definition (reviewed)
 
-- [dep.empty-ax-inf](../proofs/dep.empty-ax-inf.en.md) · definition (draft)
+- [dep.empty-ax-inf](../proofs/dep.empty-ax-inf.en.md) · definition (reviewed)
 
-- [dep.omega-ax-inf](../proofs/dep.omega-ax-inf.en.md) · definition (draft)
+- [dep.omega-ax-inf](../proofs/dep.omega-ax-inf.en.md) · definition (reviewed)
 
 
 Cite: `ax.inf` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

@@ -6,7 +6,7 @@ $$\sigma_{0} \subset \sigma_{1} \subset \cdots \subset \sigma_{p}$$
 
 is a strict chain in $K$.
 
-## Notes · **draft**
+## Notes · **reviewed**
 Original vertices remain vertices in the subdivision. For realizations of subdivided finite complexes and mesh estimates see `lem.subdivision-mesh`.
 
 ## Incoming relations and proofs

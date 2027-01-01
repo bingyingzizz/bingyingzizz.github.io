@@ -4,9 +4,9 @@ English entry · root `../`
 
 - [dep.diff-regular-euclidean-borel](../proofs/dep.diff-regular-euclidean-borel.en.md) · definition (draft)
 
-- [dep.diff-regular-euclidean-compact](../proofs/dep.diff-regular-euclidean-compact.en.md) · definition (draft)
+- [dep.diff-regular-euclidean-compact](../proofs/dep.diff-regular-euclidean-compact.en.md) · definition (reviewed)
 
-- [dep.diff-regular-euclidean-regular](../proofs/dep.diff-regular-euclidean-regular.en.md) · definition (draft)
+- [dep.diff-regular-euclidean-regular](../proofs/dep.diff-regular-euclidean-regular.en.md) · definition (reviewed)
 
 - [imp.regular-borel-euclidean](../proofs/imp.regular-borel-euclidean.en.md) · implication (draft)
 

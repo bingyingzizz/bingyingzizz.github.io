@@ -1,4 +1,4 @@
-# def-link.fa-radon-hausdorff · definition · draft translation
+# def-link.fa-radon-hausdorff · definition · reviewed translation
 
 def.hausdorff used by def.radon-measure
 

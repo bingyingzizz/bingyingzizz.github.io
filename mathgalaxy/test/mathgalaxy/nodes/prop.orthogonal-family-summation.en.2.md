@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.orthogonal-family-summation)　·　[Chinese page (authoritative)](./prop.orthogonal-family-summation.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $H$ be a real or complex Hilbert space and $(v_i)_{i\in I}$ a pairwise orthogonal family of vectors, allowing zero vectors. Order the finite subsets $\mathcal F(I)$ of $I$ by inclusion and write
 
 $$S=\sup_{J\in\mathcal F(I)}\sum_{i\in J}\|v_i\|^2\in[0,\infty].$$

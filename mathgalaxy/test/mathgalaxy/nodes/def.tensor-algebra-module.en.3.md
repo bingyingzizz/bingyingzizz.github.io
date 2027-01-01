@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.tensor-algebra-module)　·　[Chinese page (authoritative)](./def.tensor-algebra-module.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 For the free property see `prop.tensor-algebra-universal`. The quotient obtained by setting the squares of all degree-one elements equal to zero is `def.exterior-algebra-module`.
 
 ## Incoming relations and proofs

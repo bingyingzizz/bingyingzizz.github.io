@@ -1,4 +1,4 @@
-# dep.grep-gmodule · definition · draft translation
+# dep.grep-gmodule · definition · reviewed translation
 
 def.g-module used by def.group-representation
 

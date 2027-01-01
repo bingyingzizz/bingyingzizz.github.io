@@ -9,7 +9,7 @@ The basis vectors are arranged in two groups. If they are instead arranged in pa
 
 - [dep.sb-sympl](../proofs/dep.sb-sympl.en.md) · definition (reviewed)
 
-- [dep.sb-vs](../proofs/dep.sb-vs.en.md) · definition (draft)
+- [dep.sb-vs](../proofs/dep.sb-vs.en.md) · definition (reviewed)
 
 - [dep.sb-hyper](../proofs/dep.sb-hyper.en.md) · analogy (reviewed)
 

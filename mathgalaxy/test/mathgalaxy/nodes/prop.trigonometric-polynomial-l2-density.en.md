@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.trigonometric-polynomial-l2-density)　·　[Chinese page (authoritative)](./prop.trigonometric-polynomial-l2-density.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 39 · proposition · cluster The Riemann Integral (`analysis.riemann`) · Mathematical Analysis
 names: `Mean square trigonometric approximation on the circle` (short) · `Mean square approximation of Riemann integrable functions on the circle by trigonometric polynomials` (full)

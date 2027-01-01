@@ -1,4 +1,4 @@
-# imp.fundamental-class-ring · implication · draft translation
+# imp.fundamental-class-ring · implication · reviewed translation
 
 def.fundamental-class + def.set-ring ⇒ prop.fundamental-class-ring
 

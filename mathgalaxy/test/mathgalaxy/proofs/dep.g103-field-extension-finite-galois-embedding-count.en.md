@@ -1,4 +1,4 @@
-# dep.g103-field-extension-finite-galois-embedding-count · definition · draft translation
+# dep.g103-field-extension-finite-galois-embedding-count · definition · reviewed translation
 
 def.field-extension used by cor.finite-galois-embedding-count
 

@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.tensor-functor-properties)　·　[Chinese page (authoritative)](./prop.tensor-functor-properties.md)
 
-Tensor products need not preserve kernels. For instance, multiplication on $\mathbb Z$ by $2$ is injective; after tensoring with $\mathbb Z/2\mathbb Z$, the map identified by the unit isomorphism is zero. Tensor products also need not preserve infinite products. For example, every sequence in the image of $(\prod_{n\ge1}\mathbb Z)\otimes_{\mathbb Z}\mathbb Q\to\prod_{n\ge1}\mathbb Q$ has a common denominator, since every tensor is a finite sum of pure tensors. The sequence $(1/n)_{n\ge1}$ does not satisfy this condition.
-
-## Incoming relations and proofs
+## Notes · **reviewed**
+With the left module $N$ fixed, the right adjoint takes an abelian group $A$ to the right module $\operatorname{Hom}_{\mathbb Z}(N,A)$, with action $(hr)(n)=h(rn)$; see `thm.balanced-hom-tensor-adjunction`. Associativity over a commutative ring permits omission of parentheses in iterated tensor products.
 
 > continued in nodes/prop.tensor-functor-properties.en.7.md

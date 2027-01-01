@@ -7,7 +7,7 @@ This includes degree-zero cohomology. The complex need not be bounded.
 
 ## Incoming relations and proofs
 
-- [imp.flat-tensor-acyclic](../proofs/imp.flat-tensor-acyclic.en.md) · implication (draft)
+- [imp.flat-tensor-acyclic](../proofs/imp.flat-tensor-acyclic.en.md) · implication (reviewed)
 
 - [def-link.flattensor-flat](../proofs/def-link.flattensor-flat.en.md) · definition (reviewed)
 

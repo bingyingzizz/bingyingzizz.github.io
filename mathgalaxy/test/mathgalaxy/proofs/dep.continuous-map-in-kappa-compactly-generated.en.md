@@ -1,4 +1,4 @@
-# dep.continuous-map-in-kappa-compactly-generated · definition · draft translation
+# dep.continuous-map-in-kappa-compactly-generated · definition · reviewed translation
 
 def.continuous-map used by def.kappa-compactly-generated
 

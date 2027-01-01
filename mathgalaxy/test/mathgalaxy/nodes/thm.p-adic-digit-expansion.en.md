@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.p-adic-digit-expansion)　·　[Chinese page (authoritative)](./thm.p-adic-digit-expansion.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 35 · theorem · cluster Divisibility and Congruences (`number.basic`) · Number Theory
 

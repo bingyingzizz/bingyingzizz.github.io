@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [imp.banach-discrete-dual-tensor](../proofs/imp.banach-discrete-dual-tensor.en.md) · implication (draft)
 
-- [imp.discrete-cond-dual-tensor](../proofs/imp.discrete-cond-dual-tensor.en.md) · implication (draft)
+- [imp.discrete-cond-dual-tensor](../proofs/imp.discrete-cond-dual-tensor.en.md) · implication (reviewed)
 
 - [def-dep.rdt-ext](../proofs/def-dep.rdt-ext.en.md) · definition (draft)
 

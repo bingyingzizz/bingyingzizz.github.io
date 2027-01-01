@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [def-link.zs-cond](../proofs/def-link.zs-cond.en.md) · definition (reviewed)
 
-- [imp.section-formula-free](../proofs/imp.section-formula-free.en.md) · implication (draft)
+- [imp.section-formula-free](../proofs/imp.section-formula-free.en.md) · implication (reviewed)
 
 
 Cite: `prop.rhom-zs-sections` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

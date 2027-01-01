@@ -1,4 +1,4 @@
-# def-link.complex-gaussian-integers-euclidean · definition · draft translation
+# def-link.complex-gaussian-integers-euclidean · definition · reviewed translation
 
 def.complex used by prop.gaussian-integers-euclidean
 

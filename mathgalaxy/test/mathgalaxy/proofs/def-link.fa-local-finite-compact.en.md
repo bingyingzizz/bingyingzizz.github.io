@@ -1,4 +1,4 @@
-# def-link.fa-local-finite-compact · definition · draft translation
+# def-link.fa-local-finite-compact · definition · reviewed translation
 
 def.compact used by prop.borel-local-finite
 

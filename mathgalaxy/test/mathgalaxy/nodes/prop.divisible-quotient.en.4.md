@@ -12,7 +12,7 @@ English entry · root `../`
 
 - [dep.divquot-module](../proofs/dep.divquot-module.en.md) · definition (draft)
 
-- [imp.divisible-quotient](../proofs/imp.divisible-quotient.en.md) · implication (draft)
+- [imp.divisible-quotient](../proofs/imp.divisible-quotient.en.md) · implication (reviewed)
 
 
 Cite: `prop.divisible-quotient` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

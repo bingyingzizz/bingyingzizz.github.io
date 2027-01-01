@@ -4,7 +4,7 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.banach-space-lp-reflexive](../proofs/dep.banach-space-lp-reflexive.en.md) · definition (draft)
+- [dep.banach-space-lp-reflexive](../proofs/dep.banach-space-lp-reflexive.en.md) · definition (reviewed)
 
 - [def-link.lp-reflexive](../proofs/def-link.lp-reflexive.en.md) · definition (reviewed)
 

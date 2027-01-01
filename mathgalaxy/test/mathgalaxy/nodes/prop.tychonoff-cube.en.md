@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.tychonoff-cube)　·　[Chinese page (authoritative)](./prop.tychonoff-cube.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 9 · proposition · cluster Separation Axioms (`topology.separation`) · Topology
 
-## Statement · **draft**
+## Statement · **reviewed**
 A space $X$ is completely regular if and only if it is homeomorphic to a subspace of some product $[0,1]^I$.
 
 ## Incoming relations and proofs

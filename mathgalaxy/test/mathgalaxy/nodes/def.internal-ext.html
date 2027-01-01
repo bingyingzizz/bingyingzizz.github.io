@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 mathcal T 为 Grothendieck 拓扑斯， mathcal A=Ab(mathcal T) 为阿贝尔层范畴。对阿贝尔层 L,M 和整数 n≥ 0 ，取内射消解 M→ I^bullet 。内部 Ext 是内 Hom 关于第二变量的第 n 个右导出函子在 M 处的值 underlineExt^nm… · English: Internal Ext">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.internal-ext.html">
 <link rel="alternate" type="text/markdown" href="def.internal-ext.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.internal-ext.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="def.internal-ext.en.html">
 <link rel="alternate" hreflang="zh-CN" href="def.internal-ext.html">
 <link rel="alternate" hreflang="x-default" href="def.internal-ext.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.internal-ext.html#concept","name":"内部 Ext","alternateName":"Internal Ext","description":"设 mathcal T 为 Grothendieck 拓扑斯， mathcal A=Ab(mathcal T) 为阿贝尔层范畴。对阿贝尔层 L,M 和整数 n≥ 0 ，取内射消解 M→ I^bullet 。内部 Ext 是内 Hom 关于第二变量的第 n 个右导出函子在 M 处的值 underlineExt^nm…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.internal-ext.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.internal-ext","keywords":"同调代数, 内部 Ext"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"同调代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology"},{"@type":"ListItem","position":3,"name":"阿贝尔层","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.sheaf.html"},{"@type":"ListItem","position":4,"name":"内部 Ext","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.internal-ext.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#C89A2B">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.internal-ext.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology">同调代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.sheaf.html">阿贝尔层</a><span class="sep">›</span><span aria-current="page">内部 Ext</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.internal-ext.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>内部 Ext<span class="en" lang="en">Internal Ext</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=def.internal-ext">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="def.internal-ext.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     
     <ul class="facts"><li>定义</li><li>依赖深度 layer 25</li><li>同调代数</li><li>阿贝尔层</li></ul>
@@ -61,7 +69,7 @@
   
 <section class="sec notes"><h2>说明</h2><p>这里得到的是层。它也是<a class="pn-xlink" data-xlink="def.derived-internal-hom" href="def.derived-internal-hom.html" title="内部导出 Hom">内部导出 Hom</a> 的第 <span class="mx">$n$</span> 个<a class="pn-xlink" data-xlink="def.cohomology" href="def.cohomology.html" title="同调">上同调层</a>（将两层置于零次，用下有界<a class="pn-xlink" data-xlink="def.resolution" href="def.resolution.html" title="消解">内射消解</a>计算）。<a class="pn-xlink" data-xlink="def.ext" href="def.ext.html" title="扩展群 Ext">普通扩展群</a>则是<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>。对<a class="pn-xlink" data-xlink="def.condensed-abelian-group" href="def.condensed-abelian-group.html" title="凝聚态阿贝尔群">凝聚态阿贝尔群</a>，<a class="pn-xlink" data-xlink="def.stonean-space" href="def.stonean-space.html" title="Stonean 空间">Stonean 空间</a>上的截面公式见 <a class="pn-xlink" data-xlink="lem.ext-stonean-section" href="lem.ext-stonean-section.html" title="Stonean 上 Ext 的截面公式">Stonean 上 Ext 的截面公式</a>，不能直接对两变量逐项取截面再求普通扩展群。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$\mathcal T$</span> be a Grothendieck topos and <span class="mx">$\mathcal A=\mathrm{Ab}(\mathcal T)$</span> the category of <a class="pn-xlink" data-xlink="def.abelian-sheaf" href="def.abelian-sheaf.en.html" title="abelian sheaf">sheaves of abelian groups</a>. For sheaves of abelian groups <span class="mx">$L,M$</span> and an <a class="pn-xlink" data-xlink="def.int" href="def.int.en.html" title="integers">integer</a> <span class="mx">$n\ge 0$</span>, choose an injective resolution <span class="mx">$M\to I^\bullet$</span>. <strong>Internal Ext</strong> is the <span class="mx">$n$</span>-th right derived functor of internal Hom in the second variable, evaluated at <span class="mx">$M$</span>:</p><div class="mx mx-d" data-mg-linked-tex="\underline{\operatorname{Ext}}^n_{\mathbb Z}(L,M)=\href{def.cohomology.en.html}{H^n}\!\left(\href{def.internal-hom.en.html}{\underline{\operatorname{Hom}}}_{\mathbb Z}(L,I^\bullet)\right)\in\mathcal A." data-mg-part-links="[{&quot;href&quot;:&quot;def.cohomology.en.html&quot;,&quot;target&quot;:&quot;def.cohomology&quot;},{&quot;href&quot;:&quot;def.internal-hom.en.html&quot;,&quot;target&quot;:&quot;def.internal-hom&quot;}]">$$\underline{\operatorname{Ext}}^n_{\mathbb Z}(L,M)=H^n\!\left(\underline{\operatorname{Hom}}_{\mathbb Z}(L,I^\bullet)\right)\in\mathcal A.$$</div><h3>Notes <span class="abs-state">draft</span></h3><p>The result here is a sheaf. It is also the <span class="mx">$n$</span>-th <a class="pn-xlink" data-xlink="def.cohomology" href="def.cohomology.en.html" title="Homology and cohomology">cohomology sheaf</a> of <a class="pn-xlink" data-xlink="def.derived-internal-hom" href="def.derived-internal-hom.en.html" title="Internal derived Hom">internal derived Hom</a> (place both sheaves in degree zero and calculate using a bounded-below injective resolution). Ordinary extension groups, on the other hand, are abelian groups. For <a class="pn-xlink" data-xlink="def.condensed-abelian-group" href="def.condensed-abelian-group.en.html" title="condensed abelian group">condensed abelian groups</a>, see <a class="pn-xlink" data-xlink="lem.ext-stonean-section" href="lem.ext-stonean-section.en.html" title="Ext Sections">Ext Sections</a> for the formula for sections over <a class="pn-xlink" data-xlink="def.stonean-space" href="def.stonean-space.en.html" title="Stonean space">Stonean spaces</a>; one cannot simply take sections termwise in both variables and then compute an ordinary extension group.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$\mathcal T$</span> be a <a class="pn-xlink" data-xlink="def.topos" href="def.topos.en.html" title="topos">Grothendieck topos</a> and write <span class="mx">$\mathcal A=\mathrm{Ab}(\mathcal T)$</span> for its category of <a class="pn-xlink" data-xlink="def.abelian-sheaf" href="def.abelian-sheaf.en.html" title="abelian sheaf">sheaves of abelian groups</a>. Given abelian sheaves <span class="mx">$L,M$</span> and an <a class="pn-xlink" data-xlink="def.int" href="def.int.en.html" title="integers">integer</a> <span class="mx">$n\ge 0$</span>, <a class="pn-xlink" data-xlink="def.resolution" href="def.resolution.en.html" title="resolution">choose an injective resolution</a> <span class="mx">$M\to I^\bullet$</span>. The <strong>internal Ext</strong> is obtained by evaluating the <span class="mx">$n$</span>-th <a class="pn-xlink" data-xlink="def.right-derived-functor" href="def.right-derived-functor.en.html" title="Left/right derived functors">right derived functor</a> of <a class="pn-xlink" data-xlink="def.internal-hom" href="def.internal-hom.en.html" title="internal hom">internal Hom</a> in the second variable at <span class="mx">$M$</span>:</p><div class="mx mx-d" data-mg-linked-tex="\underline{\operatorname{Ext}}^n_{\mathbb Z}(L,M)=\href{def.cohomology.en.html}{H^n}\!\left(\href{def.internal-hom.en.html}{\underline{\operatorname{Hom}}}_{\mathbb Z}(L,I^\bullet)\right)\in\mathcal A." data-mg-part-links="[{&quot;href&quot;:&quot;def.cohomology.en.html&quot;,&quot;target&quot;:&quot;def.cohomology&quot;},{&quot;href&quot;:&quot;def.internal-hom.en.html&quot;,&quot;target&quot;:&quot;def.internal-hom&quot;}]">$$\underline{\operatorname{Ext}}^n_{\mathbb Z}(L,M)=H^n\!\left(\underline{\operatorname{Hom}}_{\mathbb Z}(L,I^\bullet)\right)\in\mathcal A.$$</div><h3>Notes <span class="abs-state">reviewed</span></h3><p>The result is a sheaf. More precisely, it is the <span class="mx">$n$</span>-th <a class="pn-xlink" data-xlink="def.cohomology" href="def.cohomology.en.html" title="Homology and cohomology">cohomology sheaf</a> of <a class="pn-xlink" data-xlink="def.derived-internal-hom" href="def.derived-internal-hom.en.html" title="Internal derived Hom">internal derived Hom</a> (place the two sheaves in degree zero and use a <a class="pn-xlink" data-xlink="def.resolution" href="def.resolution.en.html" title="resolution">bounded-below injective resolution</a> for the computation). <a class="pn-xlink" data-xlink="def.ext" href="def.ext.en.html" title="extension group">Ordinary extension groups</a>, in contrast, <a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.en.html" title="abelian group">are abelian groups</a>. For <a class="pn-xlink" data-xlink="def.condensed-abelian-group" href="def.condensed-abelian-group.en.html" title="condensed abelian group">condensed abelian groups</a>, the formula for sections on <a class="pn-xlink" data-xlink="def.stonean-space" href="def.stonean-space.en.html" title="Stonean space">Stonean spaces</a> is given in <a class="pn-xlink" data-xlink="lem.ext-stonean-section" href="lem.ext-stonean-section.en.html" title="Ext Sections">Ext Sections</a>; it is not valid simply to take sections term by term in both variables and then compute ordinary extension groups.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">定义引用 <span class="n">3</span></h3>
 <ul class="edges"><li class="edge" data-kind="definition" id="e-dep.q1516.internal-ext.lem.ext-stonean-section">
@@ -133,14 +141,14 @@
       <a href="../browse/hom.sheaf.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="def.internal-ext.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="def.internal-ext.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>def.internal-ext</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

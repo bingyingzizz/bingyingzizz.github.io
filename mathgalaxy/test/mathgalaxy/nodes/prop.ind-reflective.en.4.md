@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.ind-reflective)　·　[Chinese page (authoritative)](./prop.ind-reflective.md)
 
-- [imp.ind-reflective](../proofs/imp.ind-reflective.en.md) · implication (draft)
+- [imp.ind-reflective](../proofs/imp.ind-reflective.en.md) · implication (reviewed)
 
 - [def-dep.indrefl-colim](../proofs/def-dep.indrefl-colim.en.md) · definition (draft)
 

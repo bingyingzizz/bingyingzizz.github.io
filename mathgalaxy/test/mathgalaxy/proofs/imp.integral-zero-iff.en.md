@@ -4,7 +4,7 @@ prop.nonnegative-integral-order + def.integral-simple + prop.measurable-level-se
 
 Taking a countable union of level sets
 
-If $f=0$ almost everywhere, invariance of nonnegative integration on null sets gives $\int f=0$. Conversely suppose $\int f=0$. For every $n\ge1$ choose the measurable set $A_n=\{f>1/n\}$. By $\frac1n\chi_{A_n}\le f$, the simple integral and monotonicity of the nonnegative integral,
+Let $f$ be nonnegative and measurable. If $f=0$ almost everywhere, invariance of nonnegative integration on null sets gives $\int f=0$. Conversely suppose $\int f=0$. For every $n\ge1$ choose the measurable set $A_n=\{f>1/n\}$. By $\frac1n\chi_{A_n}\le f$, the simple integral and monotonicity of the nonnegative integral,
 
 $$\frac1n\mu(A_n)\le\int f\,d\mu=0,$$
 

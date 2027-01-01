@@ -1,4 +1,4 @@
-# def-link.thm.linf-properties-uniform-convergence · definition · draft translation
+# def-link.thm.linf-properties-uniform-convergence · definition · reviewed translation
 
 def.uniform-convergence used by thm.linf-properties
 

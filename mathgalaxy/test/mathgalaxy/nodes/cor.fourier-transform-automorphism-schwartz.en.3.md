@@ -7,6 +7,6 @@ The notation $\mathcal F^*$ denotes the **inverse transform**, whose exponential
 
 ## Incoming relations and proofs
 
-- [def-link.schwartz-space-fourier-transform-automorphism-schwartz](../proofs/def-link.schwartz-space-fourier-transform-automorphism-schwartz.en.md) · definition (draft)
+- [def-link.schwartz-space-fourier-transform-automorphism-schwartz](../proofs/def-link.schwartz-space-fourier-transform-automorphism-schwartz.en.md) · definition (reviewed)
 
 > continued in nodes/cor.fourier-transform-automorphism-schwartz.en.4.md

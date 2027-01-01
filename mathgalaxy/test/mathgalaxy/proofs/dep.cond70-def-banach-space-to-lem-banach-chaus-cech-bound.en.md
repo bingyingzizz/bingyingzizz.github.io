@@ -1,4 +1,4 @@
-# dep.cond70-def-banach-space-to-lem-banach-chaus-cech-bound · definition · draft translation
+# dep.cond70-def-banach-space-to-lem-banach-chaus-cech-bound · definition · reviewed translation
 
 def.banach-space used by lem.banach-chaus-cech-bound
 

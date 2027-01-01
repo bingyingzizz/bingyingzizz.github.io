@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.reduced-row-echelon-form)　·　[Chinese page (authoritative)](./def.reduced-row-echelon-form.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 10 · definition · cluster Matrices and Determinants (`algebra.matrix`) · Abstract Algebra
 names: `Reduced row echelon form` (short) · `Reduced row echelon form (RREF)` (full)

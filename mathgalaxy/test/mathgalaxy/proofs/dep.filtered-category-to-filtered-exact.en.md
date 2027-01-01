@@ -1,4 +1,4 @@
-# dep.filtered-category-to-filtered-exact · definition · draft translation
+# dep.filtered-category-to-filtered-exact · definition · reviewed translation
 
 def.filtered-category used by prop.filtered-exact
 

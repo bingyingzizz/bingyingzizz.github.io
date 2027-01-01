@@ -11,6 +11,6 @@ Rotate coordinates so that the vertices have distinct heights and take a horizon
 
 - [dep.connected-jordan-polygon](../proofs/dep.connected-jordan-polygon.en.md) · definition (draft)
 
-- [dep.polygon-area](../proofs/dep.polygon-area.en.md) · definition (draft)
+- [dep.polygon-area](../proofs/dep.polygon-area.en.md) · definition (reviewed)
 
 > continued in nodes/thm.jordan-polygon.en.3.md

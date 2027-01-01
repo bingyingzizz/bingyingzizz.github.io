@@ -1,4 +1,4 @@
-# imp.differentiate-under-integral · implication · draft translation
+# imp.differentiate-under-integral · implication · reviewed translation
 
 thm.dct + thm.mvt + prop.L1-vector-space + def.integral-complex + prop.measurable-closure + thm.heine-function-limit + prop.nonnegative-integral-order + prop.measure-basic + prop.differentiable-implies-continuous ⇒ thm.differentiate-under-integral
 

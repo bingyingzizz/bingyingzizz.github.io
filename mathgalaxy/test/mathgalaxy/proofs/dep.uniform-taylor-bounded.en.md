@@ -1,4 +1,4 @@
-# dep.uniform-taylor-bounded · definition · draft translation
+# dep.uniform-taylor-bounded · definition · reviewed translation
 
 def.uniform-convergence used by thm.taylor-series-bounded-derivatives
 

@@ -1,5 +1,5 @@
-# imp.resolution-homotopy-from-hom-k-d · implication (derived) · draft translation
+# imp.resolution-homotopy-from-hom-k-d · implication (derived) · reviewed translation
 
-oups vanish. By `def.quasi-iso`, both maps are quasi-isomorphisms.
+y other degree is zero. Thus both maps are quasi-isomorphisms by `def.quasi-iso`.
 
 > continued in proofs/imp.resolution-homotopy-from-hom-k-d.en.4.md

@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.preserves-limit-to-section-functor-limits](../proofs/dep.preserves-limit-to-section-functor-limits.en.md) · definition (draft)
 
-- [dep.associated-sheaf-to-section-functor-limits](../proofs/dep.associated-sheaf-to-section-functor-limits.en.md) · definition (draft)
+- [dep.associated-sheaf-to-section-functor-limits](../proofs/dep.associated-sheaf-to-section-functor-limits.en.md) · definition (reviewed)
 
 - [dep.abelian-sheaf-to-section-functor-limits](../proofs/dep.abelian-sheaf-to-section-functor-limits.en.md) · definition (draft)
 

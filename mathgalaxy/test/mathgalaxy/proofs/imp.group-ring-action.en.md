@@ -2,7 +2,7 @@
 
 def.group-ring + def.g-module ⇒ prop.group-ring-action
 
-Restrict to group elements, then extend linearly using the coefficients
+Restrict to group elements, then extend linearly in the coefficients
 
 Given an action $\rho$, define
 $$\left(\sum_g a_g g\right)m=\sum_g a_g\rho(g)m.$$

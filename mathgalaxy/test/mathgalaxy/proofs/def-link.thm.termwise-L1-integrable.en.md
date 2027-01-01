@@ -1,4 +1,4 @@
-# def-link.thm.termwise-L1-integrable · definition · draft translation
+# def-link.thm.termwise-L1-integrable · definition · reviewed translation
 
 def.integrable used by thm.termwise-L1
 

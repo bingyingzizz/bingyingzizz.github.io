@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.picard-great)　·　[Chinese page (authoritative)](./thm.picard-great.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement reviewed · notes draft · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 49 · theorem · cluster Analytic Continuation and Entire Functions (`analysis.entire`) · Complex Analysis
 

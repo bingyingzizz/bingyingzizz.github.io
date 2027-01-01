@@ -1,4 +1,4 @@
-# dep.cg28-int-to-cg-examples · definition · draft translation
+# dep.cg28-int-to-cg-examples · definition · reviewed translation
 
 def.int used by ex.cg-examples
 

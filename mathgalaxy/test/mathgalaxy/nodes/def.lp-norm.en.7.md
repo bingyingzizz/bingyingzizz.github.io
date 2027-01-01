@@ -6,9 +6,9 @@ When $0<p<1$, take counting measure on two points and let $f,g$ be the indicator
 
 ## Incoming relations and proofs
 
-- [dep.lp46-22](../proofs/dep.lp46-22.en.md) · definition (draft)
+- [dep.lp46-22](../proofs/dep.lp46-22.en.md) · definition (reviewed)
 
-- [dep.quotient-set-lp-norm](../proofs/dep.quotient-set-lp-norm.en.md) · definition (draft)
+- [dep.quotient-set-lp-norm](../proofs/dep.quotient-set-lp-norm.en.md) · definition (reviewed)
 
 - [def-link.ae-lp-quantity](../proofs/def-link.ae-lp-quantity.en.md) · definition (reviewed)
 

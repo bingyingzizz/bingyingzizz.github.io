@@ -3,12 +3,12 @@ English entry · root `../`
 [in graph](../#n=prop.infinite-countable-subset)　·　[Chinese page (authoritative)](./prop.infinite-countable-subset.md)
 
 ## Notes · **draft**
-Countable choice is only used to deduce existence of a countable subset from infinitude. The reverse implication holds in ZF; see `prop.dedekind-infinite`.
+Countable choice is used only to deduce the existence of a countably infinite subset from infinitude. The reverse implication holds in ZF; see `prop.dedekind-infinite`.
 
 ## Incoming relations and proofs
 
-- [dep.countable-choice-to-infinite-countable-subset](../proofs/dep.countable-choice-to-infinite-countable-subset.en.md) · definition (draft)
+- [dep.countable-choice-to-infinite-countable-subset](../proofs/dep.countable-choice-to-infinite-countable-subset.en.md) · definition (reviewed)
 
-- [dep.finite-set-to-infinite-countable-subset](../proofs/dep.finite-set-to-infinite-countable-subset.en.md) · definition (draft)
+- [dep.finite-set-to-infinite-countable-subset](../proofs/dep.finite-set-to-infinite-countable-subset.en.md) · definition (reviewed)
 
 > continued in nodes/prop.infinite-countable-subset.en.3.md

@@ -1,4 +1,4 @@
-# dep.def-chaus-uses-subcategory · definition · draft translation
+# dep.def-chaus-uses-subcategory · definition · reviewed translation
 
 def.subcategory used by def.chaus
 

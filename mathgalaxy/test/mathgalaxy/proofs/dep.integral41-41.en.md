@@ -1,4 +1,4 @@
-# dep.integral41-41 · definition · draft translation
+# dep.integral41-41 · definition · reviewed translation
 
 def.lplus used by prop.integral-zero-iff
 

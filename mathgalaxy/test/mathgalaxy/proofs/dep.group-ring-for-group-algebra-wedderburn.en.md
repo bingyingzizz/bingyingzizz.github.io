@@ -1,4 +1,4 @@
-# dep.group-ring-for-group-algebra-wedderburn · definition · draft translation
+# dep.group-ring-for-group-algebra-wedderburn · definition · reviewed translation
 
 def.group-ring used by cor.group-algebra-wedderburn
 

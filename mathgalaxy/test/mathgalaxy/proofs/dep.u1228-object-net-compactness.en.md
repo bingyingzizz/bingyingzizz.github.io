@@ -1,7 +1,7 @@
-# dep.u1228-object-net-compactness · definition · draft translation
+# dep.u1228-object-net-compactness · definition · reviewed translation
 
 def.net used by prop.net-compactness
 
-The subnets in the compactness criterion are obtained by order-preserving cofinal maps, using the explicit definitions of nets and subnets.
+In the compactness criterion, subnets arise via order-preserving cofinal maps, so the precise definitions of nets and subnets are needed.
 
 [Chinese original](./dep.u1228-object-net-compactness.md)

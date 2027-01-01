@@ -15,7 +15,7 @@ layer 28 · 定义 · 曲面论 · 微分几何
 ## 它能推出什么 / 谁在用它
 - …另有出边，续页见 [第 7 页](./def.first-fundamental-form.7.md)
 
-## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative
+## English abstract · reviewed by Diamond internal /root/en_f_second (2026-12-30) · Chinese is authoritative
 > English abstract 续见 [第 3 页](./def.first-fundamental-form.3.md)
 
 refs: M. P. do Carmo, Differential Geometry of Curves and Surfaces (Prentice-Hall, 1976), §2-5, Definition 1 and equation (1), p. 92；L. W. Tu, Differential Geometry: Connections, Curvature, and Characteristic Classes (GTM 275), §5.4

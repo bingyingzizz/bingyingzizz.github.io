@@ -9,6 +9,6 @@ A positive set requires every measurable subset to have nonnegative measure. Sim
 
 ## Incoming relations and proofs
 
-- [dep.complex-measure-positive-negative-null](../proofs/dep.complex-measure-positive-negative-null.en.md) · definition (draft)
+- [dep.complex-measure-positive-negative-null](../proofs/dep.complex-measure-positive-negative-null.en.md) · definition (reviewed)
 
 > continued in nodes/def.positive-negative-null.en.3.md

@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.connected-sum-eulerchar-nonorientable](../proofs/dep.connected-sum-eulerchar-nonorientable.en.md) · definition (reviewed)
 
-- [dep.eulerchar-eulercharnonor](../proofs/dep.eulerchar-eulercharnonor.en.md) · implication (draft)
+- [dep.eulerchar-eulercharnonor](../proofs/dep.eulerchar-eulercharnonor.en.md) · implication (reviewed)
 
 - [def-link.toporient-nonor](../proofs/def-link.toporient-nonor.en.md) · definition (draft)
 

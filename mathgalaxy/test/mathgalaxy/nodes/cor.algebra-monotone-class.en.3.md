@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=cor.algebra-monotone-class)　·　[Chinese page (authoritative)](./cor.algebra-monotone-class.md)
 
-- [imp.algebra-monotone-class](../proofs/imp.algebra-monotone-class.en.md) · implication (draft)
+- [imp.algebra-monotone-class](../proofs/imp.algebra-monotone-class.en.md) · implication (reviewed)
 
-- [def-link.cor.algebra-monotone-class-set-ring](../proofs/def-link.cor.algebra-monotone-class-set-ring.en.md) · definition (draft)
+- [def-link.cor.algebra-monotone-class-set-ring](../proofs/def-link.cor.algebra-monotone-class-set-ring.en.md) · definition (reviewed)
 
 - [def-link.cor.algebra-monotone-class-generated-sigma](../proofs/def-link.cor.algebra-monotone-class-generated-sigma.en.md) · definition (draft)
 

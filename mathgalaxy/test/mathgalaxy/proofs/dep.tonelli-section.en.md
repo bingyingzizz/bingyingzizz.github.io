@@ -1,4 +1,4 @@
-# dep.tonelli-section · definition · draft translation
+# dep.tonelli-section · definition · reviewed translation
 
 def.section used by thm.tonelli
 

@@ -17,7 +17,7 @@ layer 7 · 公理 · 选择原理 · 序理论+集合论
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [第 6 页](./ax.choice.6.md)
 
-## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative
+## English abstract · reviewed by Diamond internal independent reviewer en_f_first (2026-12-30) · Chinese is authoritative
 > English abstract 续见 [第 3 页](./ax.choice.3.md)
 
 refs: A. Marks, Set Theory (2026-01-31), §2, p. 12, Choice（选择函数形式）

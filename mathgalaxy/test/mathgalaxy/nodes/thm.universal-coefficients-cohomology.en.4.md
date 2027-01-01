@@ -2,8 +2,8 @@
 English entry · root `../`
 [in graph](../#n=thm.universal-coefficients-cohomology)　·　[Chinese page (authoritative)](./thm.universal-coefficients-cohomology.md)
 
-## Notes · **draft**
-This is the cohomological version, not to be confused with the tensor product and Tor short exact sequence of `thm.universal-coefficients`. Taking the ring of integers and the standard free group chain complex gives second group cohomology with trivial coefficients as a special case; see `prop.h2-trivial-coefficients`.
+## Notes · **reviewed**
+This is the cohomological version, distinct from the short exact sequence involving tensor products and Tor in `thm.universal-coefficients`. With the ring of integers and the standard free chain complex of the group, second group cohomology with trivial coefficients is precisely a special case; see `prop.h2-trivial-coefficients`.
 
 ## Incoming relations and proofs
 

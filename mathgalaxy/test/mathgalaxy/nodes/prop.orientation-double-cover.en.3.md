@@ -2,6 +2,6 @@
 English entry · root `../`
 [in graph](../#n=prop.orientation-double-cover)　·　[Chinese page (authoritative)](./prop.orientation-double-cover.md)
 
-d.
+cted.
 
 > continued in nodes/prop.orientation-double-cover.en.4.md

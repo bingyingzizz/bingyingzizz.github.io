@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.nonnegative-integral-linearity)　·　[Chinese page (authoritative)](./prop.nonnegative-integral-linearity.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 30 · proposition · cluster Integration (`analysis.integral`) · Functions of a Real Variable / Mathematical Analysis
 names: `Additivity and homogeneity of nonnegative integrals` (short) · `Additivity and nonnegative homogeneity of the integral of nonnegative measurable functions` (full)

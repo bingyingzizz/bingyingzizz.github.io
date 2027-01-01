@@ -2,11 +2,16 @@
 English entry · root `../`
 [in graph](../#n=thm.montel)　·　[Chinese page (authoritative)](./thm.montel.md)
 
-## Notes · **reviewed**
-Local uniform boundedness requires a single bound for the whole family in a neighborhood of each point. The functions $f_n(z)=nz$ all vanish at $z=0$ but are unbounded as a family at every nonzero point. This example therefore cannot distinguish pointwise boundedness from local uniform boundedness.
+- [dep.holomorphic-to-montel](../proofs/dep.holomorphic-to-montel.en.md) · definition (draft)
 
-Normality is useful in extremal problems. Choose a sequence of functions approaching the supremum, then extract a subsequence converging uniformly on compact subsets. To achieve the extremum one must also show that the limit still meets the constraints.
+- [dep.compact-to-montel](../proofs/dep.compact-to-montel.en.md) · definition (draft)
 
-## Incoming relations and proofs
+- [dep.uniform-convergence-to-montel](../proofs/dep.uniform-convergence-to-montel.en.md) · definition (draft)
 
-> continued in nodes/thm.montel.en.4.md
+- [e13.implication](../proofs/e13.implication.en.md) · implication (reviewed)
+
+- [dep.normal-family-to-montel](../proofs/dep.normal-family-to-montel.en.md) · definition (draft)
+
+
+Cite: `thm.montel` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+

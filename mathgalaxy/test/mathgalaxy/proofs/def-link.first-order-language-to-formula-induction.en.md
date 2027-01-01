@@ -1,4 +1,4 @@
-# def-link.first-order-language-to-formula-induction · definition · draft translation
+# def-link.first-order-language-to-formula-induction · definition · reviewed translation
 
 def.first-order-language used by prop.formula-induction
 

@@ -6,6 +6,6 @@ Here $\underline S(T)=\operatorname{Cont}(T,S)$, and $U$ forgets the module stru
 
 ## Incoming relations and proofs
 
-- [dep.72-condensed-ring-to-pre-analytic-ring](../proofs/dep.72-condensed-ring-to-pre-analytic-ring.en.md) · definition (draft)
+- [dep.72-condensed-ring-to-pre-analytic-ring](../proofs/dep.72-condensed-ring-to-pre-analytic-ring.en.md) · definition (reviewed)
 
 > continued in nodes/def.pre-analytic-ring.en.6.md

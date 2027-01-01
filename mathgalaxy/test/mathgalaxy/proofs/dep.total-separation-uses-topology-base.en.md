@@ -1,4 +1,4 @@
-# dep.total-separation-uses-topology-base · definition · draft translation
+# dep.total-separation-uses-topology-base · definition · reviewed translation
 
 def.topology-base used by prop.total-separation
 

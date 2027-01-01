@@ -1,4 +1,4 @@
-# dep.cond70-def-chaus-to-prop-continuous-functions-normed · definition · draft translation
+# dep.cond70-def-chaus-to-prop-continuous-functions-normed · definition · reviewed translation
 
 def.chaus used by prop.continuous-functions-normed
 

@@ -1,4 +1,4 @@
-# dep.power-set-binary-functions-subset · definition · draft translation
+# dep.power-set-binary-functions-subset · definition · reviewed translation
 
 def.subset used by prop.power-set-binary-functions
 

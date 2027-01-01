@@ -8,10 +8,8 @@ English entry · root `../`
 
 - [dep.bd71-stone-fiber](../proofs/dep.bd71-stone-fiber.en.md) · definition (draft)
 
-- [dep.bd71-stone-surjective](../proofs/dep.bd71-stone-surjective.en.md) · definition (draft)
+- [dep.bd71-stone-surjective](../proofs/dep.bd71-stone-surjective.en.md) · definition (reviewed)
 
-- [dep.stone-cech-1-bounded-uses-k-bounded-exact](../proofs/dep.stone-cech-1-bounded-uses-k-bounded-exact.en.md) · definition (draft)
-
-- [dep.stone-cech-1-bounded-uses-cech-complex](../proofs/dep.stone-cech-1-bounded-uses-cech-complex.en.md) · definition (draft)
+- [dep.stone-cech-1-bounded-uses-k-bounded-exact](../proofs/dep.stone-cech-1-bounded-uses-k-bounded-exact.en.md) · definition (reviewed)
 
 > continued in nodes/lem.stone-cech-1-bounded.en.5.md

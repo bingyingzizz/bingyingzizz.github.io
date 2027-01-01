@@ -6,7 +6,7 @@ English entry · root `../`
 2. $V$ is a sum of irreducible subrepresentations.
 3. Every subrepresentation $W\subseteq V$ has a complementary subrepresentation $W'$ such that $V=W\oplus W'$.
 
-## Notes · **draft**
+## Notes · **reviewed**
 When choosing a direct sum from a sum of irreducible subrepresentations, one may first fix any subrepresentation and then supplement it with the remaining summands. The complement must be invariant under the action.
 
 ## Incoming relations and proofs

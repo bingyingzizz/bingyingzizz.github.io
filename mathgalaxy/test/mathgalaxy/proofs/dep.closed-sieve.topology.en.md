@@ -1,4 +1,4 @@
-# dep.closed-sieve.topology · definition · draft translation
+# dep.closed-sieve.topology · definition · reviewed translation
 
 def.grothendieck-topology used by def.closed-sieve
 

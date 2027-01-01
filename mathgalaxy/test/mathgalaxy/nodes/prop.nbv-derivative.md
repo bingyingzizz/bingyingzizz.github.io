@@ -13,7 +13,7 @@ layer 40 · 命题 · 有界变差与绝对连续 · 实变函数+数学分析
 ## 它能推出什么 / 谁在用它
 - …另有出边，续页见 [第 9 页](./prop.nbv-derivative.9.md)
 
-## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative
+## English abstract · reviewed by Diamond internal independent reviewer /root/en_f_first (2026-12-30) · Chinese is authoritative
 > English abstract 续见 [第 3 页](./prop.nbv-derivative.3.md)
 
 refs: Folland, Real Analysis, 2nd ed., Proposition 3.30, p. 105

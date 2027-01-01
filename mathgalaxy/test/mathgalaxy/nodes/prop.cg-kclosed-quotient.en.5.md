@@ -4,9 +4,9 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.cg28-compactly-generated-to-cg-kclosed-quotient](../proofs/dep.cg28-compactly-generated-to-cg-kclosed-quotient.en.md) · definition (draft)
+- [dep.cg28-compactly-generated-to-cg-kclosed-quotient](../proofs/dep.cg28-compactly-generated-to-cg-kclosed-quotient.en.md) · definition (reviewed)
 
-- [dep.cg28-equivalence-relation-to-cg-kclosed-quotient](../proofs/dep.cg28-equivalence-relation-to-cg-kclosed-quotient.en.md) · definition (draft)
+- [dep.cg28-equivalence-relation-to-cg-kclosed-quotient](../proofs/dep.cg28-equivalence-relation-to-cg-kclosed-quotient.en.md) · definition (reviewed)
 
 - [dep.cg28-product-topology-to-cg-kclosed-quotient](../proofs/dep.cg28-product-topology-to-cg-kclosed-quotient.en.md) · definition (draft)
 

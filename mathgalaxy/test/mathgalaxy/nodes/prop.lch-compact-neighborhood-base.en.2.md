@@ -7,10 +7,10 @@ If $X$ is locally compact and Hausdorff, then for every $x\in X$ and every neigh
 
 ## Incoming relations and proofs
 
-- [dep.lch-base-local](../proofs/dep.lch-base-local.en.md) · definition (draft)
+- [dep.lch-base-local](../proofs/dep.lch-base-local.en.md) · definition (reviewed)
 
 - [dep.lch-base-uses-closed-set](../proofs/dep.lch-base-uses-closed-set.en.md) · definition (draft)
 
-- [dep.lch-base-hausdorff](../proofs/dep.lch-base-hausdorff.en.md) · definition (draft)
+- [dep.lch-base-hausdorff](../proofs/dep.lch-base-hausdorff.en.md) · definition (reviewed)
 
 > continued in nodes/prop.lch-compact-neighborhood-base.en.3.md

@@ -2,10 +2,6 @@
 English entry · root `../`
 [in graph](../#n=def.form-on-manifold)　·　[Chinese page (authoritative)](./def.form-on-manifold.md)
 
-Note that $\binom nk$ is the **fiber dimension** of the exterior power bundle (`prop.exterior-basis-vs`), not the real dimension of the space of global sections $\Omega^k(M)$. The space of smooth functions on a nonempty positive-dimensional manifold is generally infinite-dimensional; in dimension three the fiber dimensions in the four degrees are $1,3,3,1$, explaining the numbers of coordinate components in classical vector analysis.
-
-## Incoming relations and proofs
-
-- [dep.matrix17-matrix-minor-form-on-manifold](../proofs/dep.matrix17-matrix-minor-form-on-manifold.en.md) · definition (draft)
+The space $\Omega^k(M)$ is a module over $C^\infty(M)$. Wedge product is bilinear over smooth functions, and interior multiplication by a fixed vector field is a module homomorphism. Pullback also pulls back the coefficient functions. The exterior derivative is only $\mathbb R$-linear, $\mathrm d(f\omega)=\mathrm df\wedge\omega+f\,\mathrm d\omega$; see `prop.exterior-derivative-manifold` for compatibility between charts.
 
 > continued in nodes/def.form-on-manifold.en.10.md

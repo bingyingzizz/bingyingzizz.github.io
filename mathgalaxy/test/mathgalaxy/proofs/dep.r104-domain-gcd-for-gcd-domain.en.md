@@ -1,4 +1,4 @@
-# dep.r104-domain-gcd-for-gcd-domain · definition · draft translation
+# dep.r104-domain-gcd-for-gcd-domain · definition · reviewed translation
 
 def.domain-gcd used by def.gcd-domain
 

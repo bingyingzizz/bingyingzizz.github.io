@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.quotient-product-uses-hausdorff](../proofs/dep.quotient-product-uses-hausdorff.en.md) · definition (draft)
 
-- [dep.quotient-product-uses-locally-compact-space](../proofs/dep.quotient-product-uses-locally-compact-space.en.md) · definition (draft)
+- [dep.quotient-product-uses-locally-compact-space](../proofs/dep.quotient-product-uses-locally-compact-space.en.md) · definition (reviewed)
 
 - [imp.quotient-product](../proofs/imp.quotient-product.en.md) · implication (reviewed)
 

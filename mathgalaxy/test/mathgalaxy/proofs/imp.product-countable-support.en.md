@@ -1,4 +1,4 @@
-# imp.product-countable-support · implication · draft translation
+# imp.product-countable-support · implication · reviewed translation
 
 def.product-sigma + prop.generated-classes-minimal + def.product-topology + def.borel + prop.countable-union + def.countable-choice ⇒ prop.product-countable-support
 

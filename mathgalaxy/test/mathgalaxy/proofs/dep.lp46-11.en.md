@@ -1,4 +1,4 @@
-# dep.lp46-11 · definition · draft translation
+# dep.lp46-11 · definition · reviewed translation
 
 def.bound used by def.ell-p-space
 

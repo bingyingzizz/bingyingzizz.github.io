@@ -1,4 +1,4 @@
-# def-link.noetherian-module-noetherian-module-short-exact · definition · draft translation
+# def-link.noetherian-module-noetherian-module-short-exact · definition · reviewed translation
 
 def.noetherian-module used by prop.noetherian-module-short-exact
 

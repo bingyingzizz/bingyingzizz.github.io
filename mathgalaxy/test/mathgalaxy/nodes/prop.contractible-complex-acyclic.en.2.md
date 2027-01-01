@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.contractible-complex-acyclic)　·　[Chinese page (authoritative)](./prop.contractible-complex-acyclic.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The converse holds under suitable additional hypotheses. Every bounded below, termwise injective acyclic complex is contractible; see `prop.injective-complex-homotopy`. Boundedness below cannot be omitted; see `ex.unbounded-injective-acyclic`.
 
 ## Incoming relations and proofs

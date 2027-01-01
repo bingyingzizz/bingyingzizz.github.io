@@ -7,9 +7,9 @@ The mapping cone gives a degreewise split short exact sequence $0 \to L \to M(f)
 
 ## Incoming relations and proofs
 
-- [dep.cone-shift](../proofs/dep.cone-shift.en.md) · definition (draft)
+- [dep.cone-shift](../proofs/dep.cone-shift.en.md) · definition (reviewed)
 
-- [dep.cone-chainmap](../proofs/dep.cone-chainmap.en.md) · definition (draft)
+- [dep.cone-chainmap](../proofs/dep.cone-chainmap.en.md) · definition (reviewed)
 
 - [def-dep.complex-mapping-cone](../proofs/def-dep.complex-mapping-cone.en.md) · definition (reviewed)
 

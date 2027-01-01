@@ -1,4 +1,4 @@
-# dep.diff-thin-counterexample-lebesgue-set · definition · draft translation
+# dep.diff-thin-counterexample-lebesgue-set · definition · reviewed translation
 
 def.lebesgue-set used by ex.shrinking-without-volume-bound
 

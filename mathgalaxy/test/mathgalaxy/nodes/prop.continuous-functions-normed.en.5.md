@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.continuous-functions-normed)　·　[Chinese page (authoritative)](./prop.continuous-functions-normed.md)
 
-- [dep.cond70-def-continuous-map-to-prop-continuous-functions-normed](../proofs/dep.cond70-def-continuous-map-to-prop-continuous-functions-normed.en.md) · definition (draft)
+- [dep.cond70-def-continuous-map-to-prop-continuous-functions-normed](../proofs/dep.cond70-def-continuous-map-to-prop-continuous-functions-normed.en.md) · definition (reviewed)
 
 - [dep.stone-cfn-approximation](../proofs/dep.stone-cfn-approximation.en.md) · definition (reviewed)
 

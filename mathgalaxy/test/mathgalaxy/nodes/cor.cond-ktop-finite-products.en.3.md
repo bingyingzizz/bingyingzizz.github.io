@@ -7,6 +7,6 @@ The ordinary product need not be compactly generated, so the functor preserves p
 
 ## Incoming relations and proofs
 
-- [dep.k-topology-in-cond-ktop-finite-products](../proofs/dep.k-topology-in-cond-ktop-finite-products.en.md) · definition (draft)
+- [dep.k-topology-in-cond-ktop-finite-products](../proofs/dep.k-topology-in-cond-ktop-finite-products.en.md) · definition (reviewed)
 
 > continued in nodes/cor.cond-ktop-finite-products.en.4.md

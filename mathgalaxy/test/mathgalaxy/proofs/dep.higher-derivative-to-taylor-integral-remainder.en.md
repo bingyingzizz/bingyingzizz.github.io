@@ -1,4 +1,4 @@
-# dep.higher-derivative-to-taylor-integral-remainder · definition · draft translation
+# dep.higher-derivative-to-taylor-integral-remainder · definition · reviewed translation
 
 def.higher-derivative used by thm.taylor-integral-remainder
 

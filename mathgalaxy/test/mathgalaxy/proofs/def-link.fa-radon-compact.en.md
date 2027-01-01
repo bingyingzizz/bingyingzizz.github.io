@@ -1,4 +1,4 @@
-# def-link.fa-radon-compact · definition · draft translation
+# def-link.fa-radon-compact · definition · reviewed translation
 
 def.compact used by def.radon-measure
 

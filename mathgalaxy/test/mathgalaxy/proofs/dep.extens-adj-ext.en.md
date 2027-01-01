@@ -1,4 +1,4 @@
-# dep.extens-adj-ext · definition · draft translation
+# dep.extens-adj-ext · definition · reviewed translation
 
 def.scalar-extension used by prop.scalar-extension-adjunction
 

@@ -1,7 +1,7 @@
-# dep.baernoeth-noetherian · definition · draft translation
+# dep.baernoeth-noetherian · definition · stale translation
 
 def.noetherian-module used by cor.baer-noetherian
 
-A left Noetherian ring satisfies the ascending chain condition as a left module over itself.
+[Chinese original] 左诺特环指环作为自身上的左模满足升链条件。
 
 [Chinese original](./dep.baernoeth-noetherian.md)

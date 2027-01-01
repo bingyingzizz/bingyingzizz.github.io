@@ -7,7 +7,7 @@ Closure under subtraction alone is insufficient. For example, $\mathbb Z$ is clo
 
 ## Incoming relations and proofs
 
-- [dep.vector-space-for-subspace-criterion](../proofs/dep.vector-space-for-subspace-criterion.en.md) · definition (draft)
+- [dep.vector-space-for-subspace-criterion](../proofs/dep.vector-space-for-subspace-criterion.en.md) · definition (reviewed)
 
 - [dep.subspace-criterion](../proofs/dep.subspace-criterion.en.md) · definition (draft)
 

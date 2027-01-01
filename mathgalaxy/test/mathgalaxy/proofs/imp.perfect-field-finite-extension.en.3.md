@@ -1,5 +1,5 @@
-# imp.perfect-field-finite-extension · implication · draft translation
+# imp.perfect-field-finite-extension · implication · reviewed translation
 
- is also a perfect field.
+$E$ is also a perfect field.
 
 > continued in proofs/imp.perfect-field-finite-extension.en.4.md

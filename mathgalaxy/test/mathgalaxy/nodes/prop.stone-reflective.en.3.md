@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.stone-reflective)　·　[Chinese page (authoritative)](./prop.stone-reflective.md)
 
-- [dep.stone-reflective-uses-chaus](../proofs/dep.stone-reflective-uses-chaus.en.md) · definition (draft)
+- [dep.stone-reflective-uses-chaus](../proofs/dep.stone-reflective-uses-chaus.en.md) · definition (reviewed)
 
 - [imp.stone-reflective](../proofs/imp.stone-reflective.en.md) · implication (draft)
 

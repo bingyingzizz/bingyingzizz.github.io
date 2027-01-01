@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.von-mangoldt)　·　[Chinese page (authoritative)](./def.von-mangoldt.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 25 · definition · cluster Arithmetic Functions and Distribution of Primes (`number.functions`) · Number Theory
 
-## Statement · **draft**
+## Statement · **reviewed**
 For a positive integer $n$, if $n=p^k$ with $p$ prime and $k\ge1$, set $\Lambda(n)=\log p$. In all other cases put $\Lambda(n)=0$; in particular, $\Lambda(1)=0$.
 
 ## Incoming relations and proofs

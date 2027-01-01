@@ -1,5 +1,5 @@
 # imp.solid-derived · implication · draft translation
 
-Take derived Hom from both resolutions into $C$. The comparison is an isomorphism termwise, hence also on the whole complex: a resolution is the homotopy colimit of its finite portions built up from low chain degrees, which derived Hom in its first variable converts to a homotopy limit. Thus $\operatorname{RHom}(\mathbb Z[S]^{\blacksquare},C)\to\operatorname{RHom}(\mathbb Z[S],C)$ is an isomorphism, exactly the condition of `def.solid-complex`. The converse merely restricts to extremally disconnected spaces.
+Take derived Hom from these two resolutions into $C$. The comparison is an isomorphism term by term, hence also for the whole complex: a resolution is the homotopy colimit of its finite stages, obtained by adding terms one by one starting from low chain degrees, and derived Hom in the first variable turns it into a homotopy limit. Thus $\operatorname{RHom}(\mathbb Z[S]^{\blacksquare},C)\to\operatorname{RHom}(\mathbb Z[S],C)$ is an isomorphism, which is exactly the condition in `def.solid-complex`. For the converse it suffices to restrict to extremally disconnected spaces.
 
 [Chinese original](./imp.solid-derived.md)

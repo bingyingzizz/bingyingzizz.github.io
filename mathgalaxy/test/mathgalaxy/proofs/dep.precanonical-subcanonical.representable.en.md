@@ -1,4 +1,4 @@
-# dep.precanonical-subcanonical.representable · definition · draft translation
+# dep.precanonical-subcanonical.representable · definition · reviewed translation
 
 def.representable used by prop.precanonical-subcanonical
 

@@ -2,17 +2,9 @@
 English entry · root `../`
 [in graph](../#n=def.stiefel-whitney-class)　·　[Chinese page (authoritative)](./def.stiefel-whitney-class.md)
 
-## Notes · **draft**
-For the sign cocycle in general rank and reduction of structure group see `prop.orientable-iff-w1`. For Chern classes of the complexification and their relation to mod-two squares see `prop.real-complexification-classes`.
-
-## Incoming relations and proofs
-
-- [dep.q29-sw-rp1](../proofs/dep.q29-sw-rp1.en.md) · definition (draft)
-
-- [dep-sw-cc](../proofs/dep-sw-cc.en.md) · definition (reviewed)
-
-- [dep-sw-vector](../proofs/dep-sw-vector.en.md) · definition (reviewed)
-
-- [def-link.sw-cohclass](../proofs/def-link.sw-cohclass.en.md) · definition (draft)
+1. $w_{0} = 1$; when $i > k$, $w_{i} = 0$;
+2. **Naturality:** $w_{i}(f^{*}E) = f^{*}w_{i}(E)$;
+3. **Whitney product formula** ($E'$ is a real vector bundle over the same base and $\oplus$ denotes fiberwise direct sum): $w(E \oplus E') = w(E) \smile w(E')$, where $w = 1 + w_{1} + \cdots$;
+4. For the canonical real line bundle on $\mathbb RP^1$, its $w_1$ is the nonzero element of $H^1(\mathbb RP^1;\mathbb Z/2)$.
 
 > continued in nodes/def.stiefel-whitney-class.en.4.md

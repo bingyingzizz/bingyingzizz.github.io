@@ -1,4 +1,4 @@
-# imp.compact-fip · implication · draft translation
+# imp.compact-fip · implication · reviewed translation
 
 def.compact + def.closed-set ⇒ prop.compact-fip
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.ext-injective-vanishes)　·　[Chinese page (authoritative)](./prop.ext-injective-vanishes.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $I$ be an injective object in an abelian category, and let $M$ be any object. Then $\operatorname{Ext}^0(M,I)\cong\operatorname{Hom}(M,I)$, and for $n\ne0$ we have $\operatorname{Ext}^n(M,I)=0$. The category itself need not have enough injectives.
 
 ## Incoming relations and proofs

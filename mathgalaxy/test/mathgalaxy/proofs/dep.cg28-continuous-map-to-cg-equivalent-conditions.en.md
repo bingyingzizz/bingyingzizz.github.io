@@ -1,4 +1,4 @@
-# dep.cg28-continuous-map-to-cg-equivalent-conditions · definition · draft translation
+# dep.cg28-continuous-map-to-cg-equivalent-conditions · definition · reviewed translation
 
 def.continuous-map used by prop.cg-equivalent-conditions
 

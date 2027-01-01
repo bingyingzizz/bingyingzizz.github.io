@@ -1,4 +1,4 @@
-# imp.lp-banach · implication · draft translation
+# imp.lp-banach · implication · reviewed translation
 
 **Return to Cauchy sequences.** For a $d$-Cauchy sequence $(u_n)$, take strictly increasing indices $n_j$ so that whenever $m,n\ge n_j$ we have $d(u_m,u_n)<2^{-j}$. The series
 

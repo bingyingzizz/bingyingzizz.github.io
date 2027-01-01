@@ -1,4 +1,4 @@
-# dep.profinite-uses-subspace-topology · definition · draft translation
+# dep.profinite-uses-subspace-topology · definition · reviewed translation
 
 def.subspace-topology used by def.profinite
 

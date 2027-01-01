@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.riemannian-volume-form)　·　[Chinese page (authoritative)](./prop.riemannian-volume-form.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 An arbitrary nowhere-vanishing volume form is not determined by a metric. The uniqueness here concerns the Riemannian volume form of unit norm for a specified orientation.
 
 ## Incoming relations and proofs

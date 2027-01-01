@@ -2,6 +2,6 @@
 
 def.weak-star-topology used by lem.weak-star-tail-tests
 
-For each convex tail hull take its closure in the topology of pointwise convergence.
+For each tail, take the closure of its convex hull in the weak-star topology of pointwise convergence on the predual.
 
 [Chinese original](./dep.weak-star-topology-for-weak-star-tail-tests.md)

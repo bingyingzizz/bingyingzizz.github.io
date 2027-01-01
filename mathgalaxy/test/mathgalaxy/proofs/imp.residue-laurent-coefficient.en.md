@@ -4,6 +4,6 @@ thm.laurent + def.residue ⇒ prop.residue-laurent-coefficient
 
 Set the index to minus one in the Laurent coefficient formula
 
-On the punctured disk put $n=-1$ in the Laurent coefficient formula. The denominator of the integral kernel becomes one, so the normalized integral equals $c_{-1}$, independently of radius. In the outer annulus $R<|z|<\infty$ likewise take $n=-1$, so the normalized integral equals the Laurent coefficient $b_{-1}$ of the outer annulus. The sign convention for the residue at infinity gives $-b_{-1}$.
+For the punctured disk, evaluate the Laurent coefficient formula at $n=-1$. The denominator in the integrand of that formula is one, so the normalized integral gives $c_{-1}$ for any admissible radius. For the exterior annulus $R<|z|<\infty$, evaluating at $n=-1$ gives its Laurent coefficient $b_{-1}$ as the normalized integral. The convention for the residue at infinity contributes a minus sign, giving $-b_{-1}$.
 
 [Chinese original](./imp.residue-laurent-coefficient.md)

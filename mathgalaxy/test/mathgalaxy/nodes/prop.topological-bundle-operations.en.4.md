@@ -4,11 +4,11 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [imp.topological-bundle-operations](../proofs/imp.topological-bundle-operations.en.md) · implication (draft)
+- [imp.topological-bundle-operations](../proofs/imp.topological-bundle-operations.en.md) · implication (reviewed)
 
-- [dep.q26-r2-op-construction](../proofs/dep.q26-r2-op-construction.en.md) · definition (draft)
+- [dep.q26-r2-op-construction](../proofs/dep.q26-r2-op-construction.en.md) · definition (reviewed)
 
-- [dep.q26-r2-op-transition](../proofs/dep.q26-r2-op-transition.en.md) · definition (draft)
+- [dep.q26-r2-op-transition](../proofs/dep.q26-r2-op-transition.en.md) · definition (reviewed)
 
 
 Cite: `prop.topological-bundle-operations` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

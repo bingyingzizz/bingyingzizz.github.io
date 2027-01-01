@@ -1,4 +1,4 @@
-# dep.elementary-topos.power-object · definition · draft translation
+# dep.elementary-topos.power-object · definition · reviewed translation
 
 def.power-object used by def.elementary-topos
 

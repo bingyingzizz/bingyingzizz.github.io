@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.permutation-matrix)　·　[Chinese page (authoritative)](./def.permutation-matrix.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 12 · definition · cluster Matrices and Determinants (`algebra.matrix`) · Abstract Algebra
 names: `Permutation matrix` (short) · `Permutation matrices of standard bases and row and column permutation conventions` (full)

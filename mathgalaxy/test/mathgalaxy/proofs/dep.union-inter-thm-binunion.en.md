@@ -1,4 +1,4 @@
-# dep.union-inter-thm-binunion · definition · draft translation
+# dep.union-inter-thm-binunion · definition · reviewed translation
 
 def.union-inter used by thm.binunion
 

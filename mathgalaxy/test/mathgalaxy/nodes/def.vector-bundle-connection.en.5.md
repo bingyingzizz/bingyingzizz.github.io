@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.vector-bundle-connection)　·　[Chinese page (authoritative)](./def.vector-bundle-connection.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 For the ordinary exterior derivative, see `def.exterior-derivative-manifold`; for complex-valued forms it acts separately on real and imaginary parts. Existence and locality of connections, and the local curvature formula and frame-transformation law, are proved in `thm.chern-weil`.
 
 ## Incoming relations and proofs

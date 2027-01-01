@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.field-rules)　·　[Chinese page (authoritative)](./prop.field-rules.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 18 · proposition · cluster Arithmetic and Inequalities on the Reals (`analysis.real-calc`) · Mathematical Analysis / Abstract Algebra
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $A$ be a ring and $a, b \in A$. Then
 
 **(i)** $0 \cdot a = a \cdot 0 = 0$;

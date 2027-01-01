@@ -1,4 +1,4 @@
-# dep.hg81.043 · definition · draft translation
+# dep.hg81.043 · definition · reviewed translation
 
 def.ring used by def.group-cohomology
 

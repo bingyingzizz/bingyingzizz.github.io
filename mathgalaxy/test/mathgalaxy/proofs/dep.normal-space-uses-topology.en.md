@@ -1,4 +1,4 @@
-# dep.normal-space-uses-topology · definition · draft translation
+# dep.normal-space-uses-topology · definition · reviewed translation
 
 def.topology used by def.normal-space
 

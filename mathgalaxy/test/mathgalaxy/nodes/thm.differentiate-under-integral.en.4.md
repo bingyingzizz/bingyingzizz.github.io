@@ -4,8 +4,7 @@ English entry · root `../`
 
 The partial derivative is defined to be zero throughout $N$. In this proposition, a parameter derivative means the limit in the finite complex numbers below: for a parameter function $G:[a,b]\to\mathbb C$ (taking $G=F$ or $G(t)=f(x,t)$),
 
-$$G'(t)=\lim_{\substack{h\to 0,\ h
-e0\\ t+h\in[a,b]}}\frac{G(t+h)-G(t)}{h}.$$
+$$G'(t)=\lim_{\substack{h\to 0,\ h\ne0\\ t+h\in[a,b]}}\frac{G(t+h)-G(t)}{h}.$$
 
 At an interior point this is the ordinary derivative; at either endpoint $t+h$ approaches only from within the interval.
 

@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=thm.jordan-holder)　·　[Chinese page (authoritative)](./thm.jordan-holder.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 23 · theorem · cluster Composition Series and Solvable Groups (`algebra.solvable`) · Abstract Algebra
 
-## Abstract · **draft**
+## Abstract · **reviewed**
 Suppose a group $G$ has two finite composition series
 
 $$

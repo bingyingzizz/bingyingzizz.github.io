@@ -4,11 +4,11 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.cg28-chaus-to-compact-open-topology](../proofs/dep.cg28-chaus-to-compact-open-topology.en.md) · definition (draft)
+- [dep.cg28-chaus-to-compact-open-topology](../proofs/dep.cg28-chaus-to-compact-open-topology.en.md) · definition (reviewed)
 
-- [dep.cg28-topology-base-to-compact-open-topology](../proofs/dep.cg28-topology-base-to-compact-open-topology.en.md) · definition (draft)
+- [dep.cg28-topology-base-to-compact-open-topology](../proofs/dep.cg28-topology-base-to-compact-open-topology.en.md) · definition (reviewed)
 
-- [dep.cat-top-def-compact-open-topology](../proofs/dep.cat-top-def-compact-open-topology.en.md) · definition (draft)
+- [dep.cat-top-def-compact-open-topology](../proofs/dep.cat-top-def-compact-open-topology.en.md) · definition (reviewed)
 
 - [def-dep.compactopen-topology](../proofs/def-dep.compactopen-topology.en.md) · definition (reviewed)
 

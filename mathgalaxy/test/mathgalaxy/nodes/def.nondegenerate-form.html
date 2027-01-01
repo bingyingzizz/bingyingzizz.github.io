@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 β:V× V→ K 是双线性型。若 β(x,y)=0 对所有 y 成立蕴含 x=0 ，且 β(x,y)=0 对所有 x 成立蕴含 y=0 ，称 β 非退化。子空间 U 非退化，指限制到 U× U 的型非退化。 · English: Nondegeneracy of bilinear forms">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.nondegenerate-form.html">
 <link rel="alternate" type="text/markdown" href="def.nondegenerate-form.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.nondegenerate-form.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="def.nondegenerate-form.en.html">
 <link rel="alternate" hreflang="zh-CN" href="def.nondegenerate-form.html">
 <link rel="alternate" hreflang="x-default" href="def.nondegenerate-form.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.nondegenerate-form.html#concept","name":"双线性型的非退化性","alternateName":"Nondegeneracy of bilinear forms","description":"设 β:V× V→ K 是双线性型。若 β(x,y)=0 对所有 y 成立蕴含 x=0 ，且 β(x,y)=0 对所有 x 成立蕴含 y=0 ，称 β 非退化。子空间 U 非退化，指限制到 U× U 的型非退化。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.nondegenerate-form.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.nondegenerate-form","keywords":"双线性型的非退化性, 双线性型"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"多重线性与张量","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.multilinear.html"},{"@type":"ListItem","position":4,"name":"双线性型的非退化性","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.nondegenerate-form.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#E08A3C">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.nondegenerate-form.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.multilinear.html">多重线性与张量</a><span class="sep">›</span><span aria-current="page">双线性型的非退化性</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.nondegenerate-form.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>双线性型的非退化性<span class="en" lang="en">Nondegeneracy of bilinear forms</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=def.nondegenerate-form">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="def.nondegenerate-form.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     
     <ul class="facts"><li>定义</li><li>依赖深度 layer 11</li><li>抽象代数</li><li>多重线性与张量</li></ul>
@@ -61,7 +69,7 @@
   <section class="sec"><h2>相关性质与结果</h2><a href="prop.form-splitting.html">非退化子空间的正交分解</a></section>
 <section class="sec notes"><h2>说明</h2><p>对称型只须检查一侧。非退化与正定的区别可在 <span class="mx">$\beta(x,y)=x_1y_1-x_2y_2$</span> 上看到：向量 <span class="mx">$(1,1)$</span> 与自身正交，却不与 <span class="mx">$(1,0)$</span> 正交。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$\beta:V\times V\to K$</span> be a <a class="pn-xlink" data-xlink="def.bilinear-form" href="def.bilinear-form.en.html" title="bilinear form">bilinear form</a>. If <span class="mx">$\beta(x,y)=0$</span> for every <span class="mx">$y$</span> implies <span class="mx">$x=0$</span>, and <span class="mx">$\beta(x,y)=0$</span> for every <span class="mx">$x$</span> implies <span class="mx">$y=0$</span>, then <span class="mx">$\beta$</span> is called <strong>nondegenerate</strong>. A <a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.en.html" title="subspace">subspace</a> <span class="mx">$U$</span> is nondegenerate if the restriction of the form to <span class="mx">$U\times U$</span> is nondegenerate.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>For a symmetric form only one side needs to be checked. The distinction between nondegeneracy and positive definiteness is seen in <span class="mx">$\beta(x,y)=x_1y_1-x_2y_2$</span>: the vector <span class="mx">$(1,1)$</span> is orthogonal to itself but not to <span class="mx">$(1,0)$</span>.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$\beta:V\times V\to K$</span> be a <a class="pn-xlink" data-xlink="def.bilinear-form" href="def.bilinear-form.en.html" title="bilinear form">bilinear form</a>. If <span class="mx">$\beta(x,y)=0$</span> for every <span class="mx">$y$</span> implies <span class="mx">$x=0$</span>, and <span class="mx">$\beta(x,y)=0$</span> for every <span class="mx">$x$</span> implies <span class="mx">$y=0$</span>, then <span class="mx">$\beta$</span> is called <strong>nondegenerate</strong>. A <a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.en.html" title="subspace">subspace</a> <span class="mx">$U$</span> is nondegenerate if the restriction of the form to <span class="mx">$U\times U$</span> is nondegenerate.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>For a symmetric form only one side needs to be checked. The distinction between nondegeneracy and positive definiteness is seen in <span class="mx">$\beta(x,y)=x_1y_1-x_2y_2$</span>: the vector <span class="mx">$(1,1)$</span> is orthogonal to itself but not to <span class="mx">$(1,0)$</span>.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
 <ul class="edges"><li class="edge" data-kind="implication" id="e-imp.form-splitting">
@@ -147,14 +155,14 @@
       <a href="../browse/algebra.multilinear.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="def.nondegenerate-form.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="def.nondegenerate-form.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>def.nondegenerate-form</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

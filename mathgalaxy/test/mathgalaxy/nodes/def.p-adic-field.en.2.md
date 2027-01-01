@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.p-adic-field)　·　[Chinese page (authoritative)](./def.p-adic-field.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The metric comes from `prop.p-adic-nonarch`. For existence of the completion and uniqueness up to isometric isomorphism, see `thm.metric-completion`. For extension of field operations and the absolute value to the completion, see `thm.p-adic-completion`; for the nonzero value group, see `lem.p-adic-value-group`.
 
 ## Incoming relations and proofs

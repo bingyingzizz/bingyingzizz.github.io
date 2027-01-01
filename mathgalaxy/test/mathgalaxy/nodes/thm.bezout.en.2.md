@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.bezout)　·　[Chinese page (authoritative)](./thm.bezout.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Taking $d=1$ gives the coprimality criterion: two integers are coprime if and only if $1$ is an integral linear combination of them. For the solution set of a linear congruence, see `prop.linear-congruence`.
 
 ## Incoming relations and proofs

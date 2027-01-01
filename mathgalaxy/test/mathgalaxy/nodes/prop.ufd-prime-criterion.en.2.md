@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.r104-ring-unit-for-ufd-prime-criterion](../proofs/dep.r104-ring-unit-for-ufd-prime-criterion.en.md) · definition (draft)
 
-- [dep.r104-prime-element-for-ufd-prime-criterion](../proofs/dep.r104-prime-element-for-ufd-prime-criterion.en.md) · definition (draft)
+- [dep.r104-prime-element-for-ufd-prime-criterion](../proofs/dep.r104-prime-element-for-ufd-prime-criterion.en.md) · definition (reviewed)
 
 - [imp.ufd-prime-criterion](../proofs/imp.ufd-prime-criterion.en.md) · implication (draft)
 

@@ -1,4 +1,4 @@
-# def-link.prop.borel-half-open-interval · definition · draft translation
+# def-link.prop.borel-half-open-interval · definition · reviewed translation
 
 def.interval used by prop.borel-half-open
 

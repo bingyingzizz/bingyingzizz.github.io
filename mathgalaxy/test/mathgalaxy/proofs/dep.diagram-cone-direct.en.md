@@ -1,4 +1,4 @@
-# dep.diagram-cone-direct · definition · draft translation
+# dep.diagram-cone-direct · definition · reviewed translation
 
 def.commutative-diagram used by def.cone
 

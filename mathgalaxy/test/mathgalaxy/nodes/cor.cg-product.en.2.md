@@ -9,7 +9,7 @@ The ordinary product topology is used here. If the two factors are assumed only 
 
 - [dep.cg28-product-topology-to-cg-product](../proofs/dep.cg28-product-topology-to-cg-product.en.md) · definition (draft)
 
-- [dep.cg-product-uses-locally-compact-space](../proofs/dep.cg-product-uses-locally-compact-space.en.md) · definition (draft)
+- [dep.cg-product-uses-locally-compact-space](../proofs/dep.cg-product-uses-locally-compact-space.en.md) · definition (reviewed)
 
 - [imp.cg-product](../proofs/imp.cg-product.en.md) · implication (draft)
 

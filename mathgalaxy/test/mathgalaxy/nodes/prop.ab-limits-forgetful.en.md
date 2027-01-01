@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=prop.ab-limits-forgetful)　·　[Chinese page (authoritative)](./prop.ab-limits-forgetful.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement draft · notes reviewed · name derived
 
 layer 17 · proposition · cluster Additive and Abelian Categories (`hom.ab`) · Homological Algebra / Category Theory
 names: `Limits of Ab(C)` (short) · `Limits in Categories of Abelian Group Objects` (full)

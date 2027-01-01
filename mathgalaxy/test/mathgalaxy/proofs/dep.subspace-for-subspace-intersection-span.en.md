@@ -1,4 +1,4 @@
-# dep.subspace-for-subspace-intersection-span · definition · draft translation
+# dep.subspace-for-subspace-intersection-span · definition · reviewed translation
 
 def.subspace used by prop.subspace-intersection-span
 

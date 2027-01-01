@@ -2,6 +2,6 @@
 English entry · root `../`
 [in graph](../#n=def.group-extension-general)　·　[Chinese page (authoritative)](./def.group-extension-general.md)
 
-$\pi s=\operatorname{id}_G$.
+ $\pi s=\operatorname{id}_G$.
 
 > continued in nodes/def.group-extension-general.en.4.md

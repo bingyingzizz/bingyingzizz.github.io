@@ -1,5 +1,5 @@
 # imp.fp-abelian-set-hom-equivalence · implication · draft translation
 
-For any small filtered diagram $D$, the underlying map of the group-valued Hom comparison is the set-valued Hom comparison, since $U$ preserves this filtered colimit and both comparisons compose stage morphisms with cocone maps. A homomorphism of abelian groups is an isomorphism precisely when its underlying map is bijective, since the inverse automatically preserves addition. Thus the two comparison conditions are equivalent.
+For any small filtered diagram $D$, the group-valued Hom comparison map, after taking underlying sets, is exactly the comparison map for set-valued Hom, because $U$ preserves this filtered colimit and both comparisons are composites of stage morphisms with cocone arrows. A homomorphism of abelian groups is an isomorphism if and only if its underlying map is a bijection (the inverse map automatically preserves addition). Hence the comparison conditions of the two definitions are equivalent to each other.
 
 [Chinese original](./imp.fp-abelian-set-hom-equivalence.md)

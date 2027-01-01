@@ -1,4 +1,4 @@
-# dep.locally-compact-space-uses-interior · definition · draft translation
+# dep.locally-compact-space-uses-interior · definition · reviewed translation
 
 def.interior used by def.locally-compact-space
 

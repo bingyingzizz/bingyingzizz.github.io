@@ -1,4 +1,4 @@
-# dep.integral41-16 · definition · draft translation
+# dep.integral41-16 · definition · reviewed translation
 
 def.measure used by prop.integral-abs-ineq
 

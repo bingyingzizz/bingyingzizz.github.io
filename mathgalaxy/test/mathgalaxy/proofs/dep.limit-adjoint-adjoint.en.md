@@ -1,4 +1,4 @@
-# dep.limit-adjoint-adjoint · definition · draft translation
+# dep.limit-adjoint-adjoint · definition · reviewed translation
 
 def.adjoint used by prop.limit-adjoint
 

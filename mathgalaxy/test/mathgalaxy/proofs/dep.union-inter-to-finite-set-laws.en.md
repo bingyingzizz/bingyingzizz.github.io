@@ -1,4 +1,4 @@
-# dep.union-inter-to-finite-set-laws · definition · draft translation
+# dep.union-inter-to-finite-set-laws · definition · reviewed translation
 
 def.union-inter used by prop.finite-set-laws
 

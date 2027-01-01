@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.adic-structure-sheaf)　·　[Chinese page (authoritative)](./thm.adic-structure-sheaf.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Both rings of sections over the empty open set are zero rings. The integral structure sheaf can be recovered from the structure sheaf and the pointwise valuations. This is the local form of `prop.huber-subring-recovery`.
 
 ## Incoming relations and proofs

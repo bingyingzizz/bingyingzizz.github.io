@@ -8,7 +8,7 @@ English entry · root `../`
 layer 14 · definition · cluster Solid Abelian Groups (`cond.solid`) · Condensed Mathematics
 
 ## Statement · **draft**
-Let $S$ be a profinite set, and $C(S,\mathbb Z)$ the abelian group of continuous functions from $S$ to the discrete group $\mathbb Z$. For an abelian group $A$, a group homomorphism
+Let $S$ be a projective profinite set, and $C(S,\mathbb Z)$ the abelian group of continuous functions from $S$ to the discrete group $\mathbb Z$. For an abelian group $A$, a group homomorphism
 
 $$\mu:C(S,\mathbb Z)\longrightarrow A$$
 

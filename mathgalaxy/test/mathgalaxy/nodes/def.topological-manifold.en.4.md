@@ -2,6 +2,14 @@
 English entry · root `../`
 [in graph](../#n=def.topological-manifold)　·　[Chinese page (authoritative)](./def.topological-manifold.md)
 
-The dimension of a nonempty manifold is topologically determined: two charts of different dimensions at one point would induce a homeomorphism between nonempty Euclidean open sets of different dimensions on their overlap, contradicting `prop.invariance-of-dimension`. The empty space has no point for comparison and satisfies the definition in every nonnegative dimension.
+This definition concerns only manifolds without boundary; for the positive-dimensional version allowing boundary, see `def.topological-manifold-with-boundary`. A smooth manifold additionally specifies a smooth structure. A topological homeomorphism need not be smooth for given structures.
+
+## Incoming relations and proofs
+
+- [dep.topology-topmanifold](../proofs/dep.topology-topmanifold.en.md) · definition (reviewed)
+
+- [dep.homeomorphism-topmanifold](../proofs/dep.homeomorphism-topmanifold.en.md) · definition (reviewed)
+
+- [dep.hausdorff-topmanifold](../proofs/dep.hausdorff-topmanifold.en.md) · definition (reviewed)
 
 > continued in nodes/def.topological-manifold.en.5.md

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 X 是拓扑空间， 0→ A→ B→ C→0 是 X 上阿贝尔层的短正合列，其中 A 松弛。 对每个开集 U⊆ X ， B(U)→ C(U) 是满射。 若 B 也松弛，则 C 松弛。 对每个开集 U⊆ X 和 n≥1 ，有 H^n(U,A)=0 。 · English: Acyclicity of flabby sheaves">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.flabby-sheaf-acyclic.html">
 <link rel="alternate" type="text/markdown" href="prop.flabby-sheaf-acyclic.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.flabby-sheaf-acyclic.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="prop.flabby-sheaf-acyclic.en.html">
 <link rel="alternate" hreflang="zh-CN" href="prop.flabby-sheaf-acyclic.html">
 <link rel="alternate" hreflang="x-default" href="prop.flabby-sheaf-acyclic.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.flabby-sheaf-acyclic.html#concept","name":"松弛层无环","alternateName":"Acyclicity of flabby sheaves","description":"设 X 是拓扑空间， 0→ A→ B→ C→0 是 X 上阿贝尔层的短正合列，其中 A 松弛。 对每个开集 U⊆ X ， B(U)→ C(U) 是满射。 若 B 也松弛，则 C 松弛。 对每个开集 U⊆ X 和 n≥1 ，有 H^n(U,A)=0 。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.flabby-sheaf-acyclic.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"层论, 松弛层, 无环, 层上同调"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"同调代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology"},{"@type":"ListItem","position":3,"name":"层上同调","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.sheafcoh.html"},{"@type":"ListItem","position":4,"name":"松弛层无环","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.flabby-sheaf-acyclic.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#C89A2B">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.flabby-sheaf-acyclic.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology">同调代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.sheafcoh.html">层上同调</a><span class="sep">›</span><span aria-current="page">松弛层无环</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.flabby-sheaf-acyclic.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>松弛层无环<span class="en" lang="en">Acyclicity of flabby sheaves</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=prop.flabby-sheaf-acyclic">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="prop.flabby-sheaf-acyclic.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">松弛层的截面提升与正次上同调消失</p>
     <ul class="facts"><li>命题</li><li>依赖深度 layer 32</li><li>同调代数</li><li>拓扑学</li><li>层上同调</li></ul>
@@ -61,7 +69,7 @@
   
 <section class="sec notes"><h2>说明</h2><p>空间不须<a class="pn-xlink" data-xlink="def.paracompact" href="def.paracompact.html" title="仿紧空间">仿紧</a>或 <a class="pn-xlink" data-xlink="def.hausdorff" href="def.hausdorff.html" title="Hausdorff 空间">Hausdorff</a>。<a class="pn-xlink" data-xlink="def.soft-sheaf" href="def.soft-sheaf.html" title="软层">软层</a>的相应结论在仿紧 Hausdorff 空间的<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>上成立，见 <a class="pn-xlink" data-xlink="thm.soft-sheaf-acyclic" href="thm.soft-sheaf-acyclic.html" title="软层无环（Godement）">软层无环（Godement）</a>。</p><p>无环层不必<a class="pn-xlink" data-xlink="def.flabby-sheaf" href="def.flabby-sheaf.html" title="松弛层">松弛</a>。实线上的光滑函数层是<a class="pn-xlink" data-xlink="def.fine-sheaf" href="def.fine-sheaf.html" title="细层">细层</a>，由 <a class="pn-xlink" data-xlink="prop.fine-flabby-soft" href="prop.fine-flabby-soft.html" title="松弛层与细层的软性">松弛层与细层的软性</a> 与 <a class="pn-xlink" data-xlink="thm.soft-sheaf-acyclic" href="thm.soft-sheaf-acyclic.html" title="软层无环（Godement）">软层无环（Godement）</a>，任一开<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>仍是仿紧 Hausdorff <a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>，光滑函数层限制到其上仍为细层，故在每个<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>上的正次<a class="pn-xlink" data-xlink="def.sheaf-cohomology" href="def.sheaf-cohomology.html" title="层上同调">层上同调</a>均为零；但是 <span class="mx">$1/x$</span> 不能从正半轴延拓到整条实线。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$X$</span> be a <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">topological space</a> and <a class="pn-xlink" data-xlink="def.exact-sequence" href="def.exact-sequence.en.html" title="exact sequence"><span class="mx">$0\to A\to B\to C\to0$</span></a> a <a class="pn-xlink" data-xlink="def.exact-sequence" href="def.exact-sequence.en.html" title="exact sequence">short exact sequence</a> of abelian sheaves on <span class="mx">$X$</span> with <span class="mx">$A$</span> flabby.</p><ol><li value="1">For every open <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subset</a> <span class="mx">$U\subseteq X$</span>, the map <span class="mx">$B(U)\to C(U)$</span> is surjective.</li><li value="2">If <span class="mx">$B$</span> is also flabby, then <span class="mx">$C$</span> is flabby.</li><li value="3">For every open subset <span class="mx">$U\subseteq X$</span> and <span class="mx">$n\ge1$</span> we have <a class="pn-xlink" data-xlink="def.sheaf-cohomology" href="def.sheaf-cohomology.en.html" title="sheaf cohomology"><span class="mx">$H^n(U,A)=0$</span></a>.</li></ol><h3>Notes <span class="abs-state">draft</span></h3><p>The space need not be paracompact or <a class="pn-xlink" data-xlink="def.hausdorff" href="def.hausdorff.en.html" title="Hausdorff">Hausdorff</a>. The corresponding result for soft sheaves holds on closed subsets of paracompact Hausdorff spaces; see <a class="pn-xlink" data-xlink="thm.soft-sheaf-acyclic" href="thm.soft-sheaf-acyclic.en.html" title="soft acyclicity">soft acyclicity</a>.</p><p>An acyclic sheaf need not be flabby. The sheaf of smooth functions on the real line is fine. By <a class="pn-xlink" data-xlink="prop.fine-flabby-soft" href="prop.fine-flabby-soft.en.html" title="Softness of Flabby and Fine Sheaves">Softness of Flabby and Fine Sheaves</a> and <a class="pn-xlink" data-xlink="thm.soft-sheaf-acyclic" href="thm.soft-sheaf-acyclic.en.html" title="soft acyclicity">soft acyclicity</a>, every <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subset</a> of the real line that is open is again a paracompact Hausdorff smooth manifold, on which the restriction of the sheaf of smooth functions is fine and hence has vanishing positive-degree <a class="pn-xlink" data-xlink="def.sheaf-cohomology" href="def.sheaf-cohomology.en.html" title="sheaf cohomology">sheaf cohomology</a>. However, <span class="mx">$1/x$</span> does not extend from the positive half-line to the whole real line.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement reviewed · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$X$</span> be a <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">topological space</a> and <a class="pn-xlink" data-xlink="def.exact-sequence" href="def.exact-sequence.en.html" title="exact sequence"><span class="mx">$0\to A\to B\to C\to0$</span></a> a <a class="pn-xlink" data-xlink="def.exact-sequence" href="def.exact-sequence.en.html" title="exact sequence">short exact sequence</a> of <a class="pn-xlink" data-xlink="def.abelian-sheaf" href="def.abelian-sheaf.en.html" title="abelian sheaf">abelian sheaves</a> on <span class="mx">$X$</span> with <span class="mx">$A$</span> flabby.</p><ol><li value="1">For every open <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subset</a> <span class="mx">$U\subseteq X$</span>, the map <span class="mx">$B(U)\to C(U)$</span> is surjective.</li><li value="2">If <span class="mx">$B$</span> is <a class="pn-xlink" data-xlink="def.flabby-sheaf" href="def.flabby-sheaf.en.html" title="flabby sheaf">also flabby</a>, then <span class="mx">$C$</span> is flabby.</li><li value="3">For every open subset <span class="mx">$U\subseteq X$</span> and <span class="mx">$n\ge1$</span> we have <a class="pn-xlink" data-xlink="def.sheaf-cohomology" href="def.sheaf-cohomology.en.html" title="sheaf cohomology"><span class="mx">$H^n(U,A)=0$</span></a>.</li></ol><h3>Notes <span class="abs-state">draft</span></h3><p>The space need not be paracompact or <a class="pn-xlink" data-xlink="def.hausdorff" href="def.hausdorff.en.html" title="Hausdorff">Hausdorff</a>. The corresponding result for soft sheaves holds on closed subsets of paracompact Hausdorff spaces; see <a class="pn-xlink" data-xlink="thm.soft-sheaf-acyclic" href="thm.soft-sheaf-acyclic.en.html" title="soft acyclicity">soft acyclicity</a>.</p><p>An acyclic sheaf need not be flabby. The sheaf of smooth functions on the real line is fine. By <a class="pn-xlink" data-xlink="prop.fine-flabby-soft" href="prop.fine-flabby-soft.en.html" title="Softness of Flabby and Fine Sheaves">Softness of Flabby and Fine Sheaves</a> and <a class="pn-xlink" data-xlink="thm.soft-sheaf-acyclic" href="thm.soft-sheaf-acyclic.en.html" title="soft acyclicity">soft acyclicity</a>, every <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subset</a> of the real line that is open is again a paracompact Hausdorff smooth manifold, on which the restriction of the sheaf of smooth functions is fine and hence has vanishing positive-degree <a class="pn-xlink" data-xlink="def.sheaf-cohomology" href="def.sheaf-cohomology.en.html" title="sheaf cohomology">sheaf cohomology</a>. However, <span class="mx">$1/x$</span> does not extend from the positive half-line to the whole real line.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
 <ul class="edges"><li class="edge" data-kind="implication" id="e-imp.godement-exact">
@@ -118,14 +126,14 @@
       <a href="../browse/hom.sheafcoh.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="prop.flabby-sheaf-acyclic.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="prop.flabby-sheaf-acyclic.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>prop.flabby-sheaf-acyclic</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

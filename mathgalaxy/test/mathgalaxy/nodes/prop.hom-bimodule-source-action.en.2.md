@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.hom-bimodule-source-action)　·　[Chinese page (authoritative)](./prop.hom-bimodule-source-action.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 For the bimodule axiom and the left/right conventions, see `def.bimodule`.
 
 ## Incoming relations and proofs

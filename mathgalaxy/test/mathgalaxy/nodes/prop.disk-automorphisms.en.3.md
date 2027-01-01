@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.disk-automorphisms)　·　[Chinese page (authoritative)](./prop.disk-automorphisms.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 For any $a,b\in\mathbb D$, the map $\varphi_{-b}\circ\varphi_a$ sends $a$ to $b$. Thus these automorphisms can move any point of the disk to any other point.
 
 ## Incoming relations and proofs

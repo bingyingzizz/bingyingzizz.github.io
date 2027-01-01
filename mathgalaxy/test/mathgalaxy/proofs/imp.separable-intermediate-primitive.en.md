@@ -1,4 +1,4 @@
-# imp.separable-intermediate-primitive · implication · draft translation
+# imp.separable-intermediate-primitive · implication · reviewed translation
 
 thm.primitive-element + thm.simple-iff-finite-intermediate-fields ⇒ cor.separable-finite-intermediate-fields
 

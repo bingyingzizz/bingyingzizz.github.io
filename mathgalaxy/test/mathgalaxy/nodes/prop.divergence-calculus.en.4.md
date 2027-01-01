@@ -4,7 +4,7 @@ English entry · root `../`
 
 If $\nabla$ is the Levi-Civita connection, then $\operatorname{div}_gX=\operatorname{tr}(v\mapsto\nabla_vX)$.
 
-## Notes · **draft**
+## Notes · **reviewed**
 The formulas are independent of orientation. For the standard Euclidean metric $w=1$, divergence is simply the sum of the partial derivatives of the vector components.
 
 ## Incoming relations and proofs

@@ -7,10 +7,10 @@ For a nonnegative, finite-valued Lebesgue measurable function $f$, define on Bor
 
 ## Incoming relations and proofs
 
-- [dep.diff-density-borel](../proofs/dep.diff-density-borel.en.md) · definition (draft)
+- [dep.diff-density-borel](../proofs/dep.diff-density-borel.en.md) · definition (reviewed)
 
-- [dep.diff-density-measure](../proofs/dep.diff-density-measure.en.md) · definition (draft)
+- [dep.diff-density-measure](../proofs/dep.diff-density-measure.en.md) · definition (reviewed)
 
-- [dep.diff-density-regular](../proofs/dep.diff-density-regular.en.md) · definition (draft)
+- [dep.diff-density-regular](../proofs/dep.diff-density-regular.en.md) · definition (reviewed)
 
 > continued in nodes/prop.regular-density.en.3.md

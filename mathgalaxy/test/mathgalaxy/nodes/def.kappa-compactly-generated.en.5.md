@@ -4,9 +4,9 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.chaus-in-kappa-compactly-generated](../proofs/dep.chaus-in-kappa-compactly-generated.en.md) · definition (draft)
+- [dep.chaus-in-kappa-compactly-generated](../proofs/dep.chaus-in-kappa-compactly-generated.en.md) · definition (reviewed)
 
-- [dep.continuous-map-in-kappa-compactly-generated](../proofs/dep.continuous-map-in-kappa-compactly-generated.en.md) · definition (draft)
+- [dep.continuous-map-in-kappa-compactly-generated](../proofs/dep.continuous-map-in-kappa-compactly-generated.en.md) · definition (reviewed)
 
 - [dep.topology-in-kappa-compactly-generated](../proofs/dep.topology-in-kappa-compactly-generated.en.md) · definition (draft)
 

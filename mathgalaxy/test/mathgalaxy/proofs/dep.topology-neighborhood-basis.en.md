@@ -1,4 +1,4 @@
-# dep.topology-neighborhood-basis · definition · draft translation
+# dep.topology-neighborhood-basis · definition · reviewed translation
 
 def.topology used by def.neighborhood-basis
 

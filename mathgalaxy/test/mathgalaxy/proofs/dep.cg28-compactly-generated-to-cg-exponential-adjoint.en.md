@@ -1,4 +1,4 @@
-# dep.cg28-compactly-generated-to-cg-exponential-adjoint · definition · draft translation
+# dep.cg28-compactly-generated-to-cg-exponential-adjoint · definition · reviewed translation
 
 def.compactly-generated used by cor.cg-exponential-adjoint
 

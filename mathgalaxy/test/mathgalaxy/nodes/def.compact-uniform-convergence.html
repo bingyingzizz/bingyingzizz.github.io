@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 X 是拓扑空间， (Y,d) 是度量空间， fn,f:X→ Y 。若对每个非空紧子集 K⊆ X 都有 supx∈ Kd(fn(x),f(x))⟶0, 则称 fn 在 X 上内闭一致收敛到 f ，也称 fn 在紧子集上一致收敛到 f 。 · English: Uniform convergence on every compact subset">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.compact-uniform-convergence.html">
 <link rel="alternate" type="text/markdown" href="def.compact-uniform-convergence.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.compact-uniform-convergence.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="def.compact-uniform-convergence.en.html">
 <link rel="alternate" hreflang="zh-CN" href="def.compact-uniform-convergence.html">
 <link rel="alternate" hreflang="x-default" href="def.compact-uniform-convergence.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.compact-uniform-convergence.html#concept","name":"紧子集上的一致收敛","alternateName":"Uniform convergence on every compact subset","description":"设 X 是拓扑空间， (Y,d) 是度量空间， fn,f:X→ Y 。若对每个非空紧子集 K⊆ X 都有 supx∈ Kd(fn(x),f(x))⟶0, 则称 fn 在 X 上内闭一致收敛到 f ，也称 fn 在紧子集上一致收敛到 f 。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.compact-uniform-convergence.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.compact-uniform-convergence","keywords":"定义, 一致收敛, 紧集, 内闭一致收敛"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"复变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#complex"},{"@type":"ListItem","position":3,"name":"共形映射与正规族","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.mapping.html"},{"@type":"ListItem","position":4,"name":"紧子集上的一致收敛","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.compact-uniform-convergence.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#3E7FB8">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.compact-uniform-convergence.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#complex">复变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.mapping.html">共形映射与正规族</a><span class="sep">›</span><span aria-current="page">紧子集上的一致收敛</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.compact-uniform-convergence.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>紧子集上的一致收敛<span class="en" lang="en">Uniform convergence on every compact subset</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=def.compact-uniform-convergence">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="def.compact-uniform-convergence.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">在每个紧子集上一致收敛</p>
     <ul class="facts"><li>定义</li><li>依赖深度 layer 23</li><li>复变函数</li><li>共形映射与正规族</li></ul>
@@ -61,7 +69,7 @@
   <section class="sec"><h2>特例</h2><a href="def.compact-interval-uniform-convergence.html">内闭一致收敛</a></section>
 <section class="sec notes"><h2>说明</h2><p>收敛的快慢可以随 <span class="mx">$K$</span> 变化。例如 <span class="mx">$z^n$</span> 在单位圆盘上内闭一致收敛到零，因为每个<a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧子集</a>都含于某个 <span class="mx">$|z|\le r&lt;1$</span>。它在整个圆盘上并不<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>，因为 <span class="mx">$|z|\to1$</span> 时 <span class="mx">$|z^n|\to1$</span>。</p><p>取 <span class="mx">$X$</span> 为<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>轴上的区间、<span class="mx">$Y=\mathbb R$</span>。非空紧子集 <span class="mx">$K$</span> 含于区间中的有界闭区间 <span class="mx">$[\min K,\max K]$</span>，而有界闭区间本身是紧集，故此时得到 <a class="pn-xlink" data-xlink="def.compact-interval-uniform-convergence" href="def.compact-interval-uniform-convergence.html" title="内闭一致收敛">内闭一致收敛</a>。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$X$</span> be a <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">topological space</a>, <span class="mx">$(Y,d)$</span> a <a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.en.html" title="metric space">metric space</a>, and <span class="mx">$f_n,f:X\to Y$</span>. If for every nonempty <a class="pn-xlink" data-xlink="def.compact" href="def.compact.en.html" title="compact">compact</a> <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subset</a> <span class="mx">$K\subseteq X$</span> we have</p><div class="mx mx-d">$$\sup_{x\in K}d(f_n(x),f(x))\longrightarrow0,$$</div><p>then <span class="mx">$f_n$</span> <strong><a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.en.html" title="uniform convergence">converges uniformly</a> on compact subsets</strong> of <span class="mx">$X$</span> to <span class="mx">$f$</span>. This is also called compact convergence of <span class="mx">$f_n$</span> to <span class="mx">$f$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>The rate of convergence can depend on <span class="mx">$K$</span>. For example, <span class="mx">$z^n$</span> converges locally uniformly to zero on the unit disk because every <a class="pn-xlink" data-xlink="def.compact" href="def.compact.en.html" title="compact">compact</a> <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subset</a> lies in some <span class="mx">$|z|\le r&lt;1$</span>. It does not <a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.en.html" title="uniform convergence">converge uniformly</a> on the entire disk, since as <span class="mx">$|z|\to1$</span> we have <span class="mx">$|z^n|\to1$</span>.</p><p>Let <span class="mx">$X$</span> be an interval in the <a class="pn-xlink" data-xlink="def.real" href="def.real.en.html" title="real numbers">real line</a>, with <span class="mx">$Y=\mathbb R$</span>. Every nonempty compact subset <span class="mx">$K$</span> is contained in a bounded closed subinterval <span class="mx">$[\min K,\max K]$</span>, which is itself compact. This gives <a class="pn-xlink" data-xlink="def.compact-interval-uniform-convergence" href="def.compact-interval-uniform-convergence.en.html" title="Uniform convergence on compact subintervals">Uniform convergence on compact subintervals</a> in this case.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$X$</span> be a <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">topological space</a>, <span class="mx">$(Y,d)$</span> a <a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.en.html" title="metric space">metric space</a>, and <span class="mx">$f_n,f:X\to Y$</span>. If for every nonempty <a class="pn-xlink" data-xlink="def.compact" href="def.compact.en.html" title="compact">compact</a> <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subset</a> <span class="mx">$K\subseteq X$</span> we have</p><div class="mx mx-d">$$\sup_{x\in K}d(f_n(x),f(x))\longrightarrow0,$$</div><p>then <span class="mx">$f_n$</span> <strong><a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.en.html" title="uniform convergence">converges uniformly</a> on compact subsets</strong> of <span class="mx">$X$</span> to <span class="mx">$f$</span>. This is also called compact convergence of <span class="mx">$f_n$</span> to <span class="mx">$f$</span>.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>The rate of convergence can depend on <span class="mx">$K$</span>. For example, <span class="mx">$z^n$</span> converges locally uniformly to zero on the unit disk because every <a class="pn-xlink" data-xlink="def.compact" href="def.compact.en.html" title="compact">compact</a> <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subset</a> lies in some <span class="mx">$|z|\le r&lt;1$</span>. It does not <a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.en.html" title="uniform convergence">converge uniformly</a> on the entire disk, since as <span class="mx">$|z|\to1$</span> we have <span class="mx">$|z^n|\to1$</span>.</p><p>Let <span class="mx">$X$</span> be an interval in the <a class="pn-xlink" data-xlink="def.real" href="def.real.en.html" title="real numbers">real line</a>, with <span class="mx">$Y=\mathbb R$</span>. Every nonempty compact subset <span class="mx">$K$</span> is contained in a bounded closed subinterval <span class="mx">$[\min K,\max K]$</span>, which is itself compact. This gives <a class="pn-xlink" data-xlink="def.compact-interval-uniform-convergence" href="def.compact-interval-uniform-convergence.en.html" title="Uniform convergence on compact subintervals">Uniform convergence on compact subintervals</a> in this case.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">定义引用 <span class="n">1</span></h3>
 <ul class="edges"><li class="edge" data-kind="definition" id="e-dep.normal-family-compact-uniform">
@@ -103,14 +111,14 @@
       <a href="../browse/analysis.mapping.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="def.compact-uniform-convergence.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="def.compact-uniform-convergence.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>def.compact-uniform-convergence</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

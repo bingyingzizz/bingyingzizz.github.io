@@ -1,4 +1,4 @@
-# imp.rat-ordered-field · implication · draft translation
+# imp.rat-ordered-field · implication · reviewed translation
 
 def.rat + thm.int-ring ⇒ thm.rat-ordered-field
 

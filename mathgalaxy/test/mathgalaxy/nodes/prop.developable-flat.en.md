@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.developable-flat)　·　[Chinese page (authoritative)](./prop.developable-flat.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 38 · proposition · cluster Theory of Surfaces (`diffgeom.surface`) · Differential Geometry
 
-## Statement · **draft**
+## Statement · **reviewed**
 A smooth regular surface in three-dimensional Euclidean space is developable if and only if its Gauss curvature vanishes identically.
 
 ## Incoming relations and proofs

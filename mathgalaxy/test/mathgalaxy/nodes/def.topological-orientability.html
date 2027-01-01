@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 M 是 n 维拓扑流形（ n≥ 1 ）。称 M 是可定向的，若存在一组图卡 (Uα,φα) 覆盖 M ，使得任意两个图卡之间的转移映射 φβ∘φα^-1: φα(Uα∩ Uβ)⟶ φβ(Uα∩ Uβ) 都保向（ ℝ^n 取标准定向；保向的精确定义见注）。这样的图册叫定向图册。不存在定向图册时称 M 不可定向。 · English: topological orientability">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.topological-orientability.html">
 <link rel="alternate" type="text/markdown" href="def.topological-orientability.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.topological-orientability.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="def.topological-orientability.en.html">
 <link rel="alternate" hreflang="zh-CN" href="def.topological-orientability.html">
 <link rel="alternate" hreflang="x-default" href="def.topological-orientability.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.topological-orientability.html#concept","name":"拓扑可定向性","alternateName":"topological orientability","description":"设 M 是 n 维拓扑流形（ n≥ 1 ）。称 M 是可定向的，若存在一组图卡 (Uα,φα) 覆盖 M ，使得任意两个图卡之间的转移映射 φβ∘φα^-1: φα(Uα∩ Uβ)⟶ φβ(Uα∩ Uβ) 都保向（ ℝ^n 取标准定向；保向的精确定义见注）。这样的图册叫定向图册。不存在定向图册时称 M 不可定向。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.topological-orientability.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.topological-orientability","keywords":"定义, 拓扑, 曲面, 可定向性"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"拓扑学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology"},{"@type":"ListItem","position":3,"name":"曲面的地形","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.surfaces.html"},{"@type":"ListItem","position":4,"name":"拓扑可定向性","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.topological-orientability.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#D9649F">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.topological-orientability.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology">拓扑学</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.surfaces.html">曲面的地形</a><span class="sep">›</span><span aria-current="page">拓扑可定向性</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.topological-orientability.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>拓扑可定向性<span class="en" lang="en">topological orientability</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=def.topological-orientability">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="def.topological-orientability.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">拓扑流形的可定向性（定向图册 / 定向双覆盖）</p>
     <ul class="facts"><li>定义</li><li>依赖深度 layer 24</li><li>拓扑学</li><li>曲面的地形</li></ul>
@@ -61,7 +69,7 @@
   
 <section class="sec notes"><h2>说明</h2><p>这里仅讨论无边界流形。取 <a class="pn-xlink" data-xlink="def.local-homology" href="def.local-homology.html" title="局部同调群"><span class="mx">$H_n(\mathbb R^n,\mathbb R^n\setminus\{0\};\mathbb Z)$</span></a> 的一个标准生成元，平移到各点，并用<a class="pn-xlink" data-xlink="thm.excision" href="thm.excision.html" title="切除定理">切除</a>识别开<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>中的<a class="pn-xlink" data-xlink="def.local-homology" href="def.local-homology.html" title="局部同调群">局部同调</a>。保向指换图在每点诱导的<a class="pn-xlink" data-xlink="def.local-homology" href="def.local-homology.html" title="局部同调群">局部同调同构</a>把标准生成元送到标准生成元。欧氏空间<a class="pn-xlink" data-xlink="def.local-homology" href="def.local-homology.html" title="局部同调群">局部群</a>的计算用到 <a class="pn-xlink" data-xlink="cor.contractible-pair-homology" href="cor.contractible-pair-homology.html" title="可缩空间对的同调">可缩空间对的同调</a> 和 <a class="pn-xlink" data-xlink="thm.sphere-homology" href="thm.sphere-homology.html" title="球面的同调">球面的同调</a>，<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>间的识别用到 <a class="pn-xlink" data-xlink="thm.excision" href="thm.excision.html" title="切除定理">切除定理</a>。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement reviewed · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$M$</span> be a <span class="mx">$n$</span>-dimensional topological manifold (<span class="mx">$n\ge 1$</span>). Call <span class="mx">$M$</span> <strong>orientable</strong> if there is a collection of charts <span class="mx">$(U_{\alpha},\varphi_{\alpha})$</span> covering <span class="mx">$M$</span> such that the transition maps between any two charts,</p><div class="mx mx-d">$$\varphi_{\beta}\circ\varphi_{\alpha}^{-1}:\ \varphi_{\alpha}(U_{\alpha}\cap U_{\beta})\longrightarrow \varphi_{\beta}(U_{\alpha}\cap U_{\beta})$$</div><p>are all <strong>orientation-preserving</strong> (give <span class="mx">$\mathbb{R}^{n}$</span> its standard orientation; see the notes for a precise definition of orientation preservation). Such an atlas is called an <strong>oriented atlas</strong>. If no oriented atlas exists, <span class="mx">$M$</span> is <strong>nonorientable</strong>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>Only manifolds without boundary are considered here. Choose a standard generator of <a class="pn-xlink" data-xlink="def.local-homology" href="def.local-homology.en.html" title="local homology groups"><span class="mx">$H_n(\mathbb R^n,\mathbb R^n\setminus\{0\};\mathbb Z)$</span></a>, translate it to each point, and use excision to identify local homology in open <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subsets</a>. Orientation preservation means that the local homology isomorphism induced by a chart transition at each point takes the standard generator to the standard generator. The calculation of the local groups of Euclidean space uses <a class="pn-xlink" data-xlink="cor.contractible-pair-homology" href="cor.contractible-pair-homology.en.html" title="Relative homology with contractible ambient space">Relative homology with contractible ambient space</a> and <a class="pn-xlink" data-xlink="thm.sphere-homology" href="thm.sphere-homology.en.html" title="homology of spheres">homology of spheres</a>, while the identifications between <a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.en.html" title="Neighborhoods and neighborhood bases">open neighborhoods</a> use <a class="pn-xlink" data-xlink="thm.excision" href="thm.excision.en.html" title="Excision theorem">Excision theorem</a>.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$M$</span> be a <span class="mx">$n$</span>-dimensional topological manifold (<span class="mx">$n\ge 1$</span>). Call <span class="mx">$M$</span> <strong>orientable</strong> if there is a collection of charts <span class="mx">$(U_{\alpha},\varphi_{\alpha})$</span> covering <span class="mx">$M$</span> such that the transition maps between any two charts,</p><div class="mx mx-d">$$\varphi_{\beta}\circ\varphi_{\alpha}^{-1}:\ \varphi_{\alpha}(U_{\alpha}\cap U_{\beta})\longrightarrow \varphi_{\beta}(U_{\alpha}\cap U_{\beta})$$</div><p>are all <strong>orientation-preserving</strong> (give <span class="mx">$\mathbb{R}^{n}$</span> its standard orientation; see the notes for a precise definition of orientation preservation). Such an atlas is called an <strong>oriented atlas</strong>. If no oriented atlas exists, <span class="mx">$M$</span> is <strong>nonorientable</strong>.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>Only manifolds without boundary are considered here. Choose a standard generator of <a class="pn-xlink" data-xlink="def.local-homology" href="def.local-homology.en.html" title="local homology groups"><span class="mx">$H_n(\mathbb R^n,\mathbb R^n\setminus\{0\};\mathbb Z)$</span></a>, translate it to each point, and use excision to identify <a class="pn-xlink" data-xlink="def.local-homology" href="def.local-homology.en.html" title="local homology groups">local homology</a> in open <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subsets</a>. Orientation preservation means that the local homology isomorphism induced by a chart transition at each point takes the standard generator to the standard generator. The calculation of the local groups of Euclidean space uses <a class="pn-xlink" data-xlink="cor.contractible-pair-homology" href="cor.contractible-pair-homology.en.html" title="Relative homology with contractible ambient space">Relative homology with contractible ambient space</a> and <a class="pn-xlink" data-xlink="thm.sphere-homology" href="thm.sphere-homology.en.html" title="homology of spheres">homology of spheres</a>, while the identifications between <a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.en.html" title="Neighborhoods and neighborhood bases">open neighborhoods</a> use <a class="pn-xlink" data-xlink="thm.excision" href="thm.excision.en.html" title="Excision theorem">Excision theorem</a>.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">8</span></h3>
 <ul class="edges"><li class="edge" data-kind="implication" id="e-imp.surface-surgery-sum">
@@ -262,14 +270,14 @@
       <a href="../browse/topology.surfaces.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="def.topological-orientability.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="def.topological-orientability.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>def.topological-orientability</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

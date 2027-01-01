@@ -1,4 +1,4 @@
-# dep.higher-derivative-to-taylor-peano · definition · draft translation
+# dep.higher-derivative-to-taylor-peano · definition · reviewed translation
 
 def.higher-derivative used by prop.taylor-peano
 

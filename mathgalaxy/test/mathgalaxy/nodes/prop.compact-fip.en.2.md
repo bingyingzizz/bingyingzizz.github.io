@@ -7,8 +7,8 @@ A space $X$ is compact if and only if every family of closed sets with the finit
 
 ## Incoming relations and proofs
 
-- [dep.compact-fip-uses-closed-set](../proofs/dep.compact-fip-uses-closed-set.en.md) · definition (draft)
+- [dep.compact-fip-uses-closed-set](../proofs/dep.compact-fip-uses-closed-set.en.md) · definition (reviewed)
 
-- [dep.compact-fip-uses-compact](../proofs/dep.compact-fip-uses-compact.en.md) · definition (draft)
+- [dep.compact-fip-uses-compact](../proofs/dep.compact-fip-uses-compact.en.md) · definition (reviewed)
 
 > continued in nodes/prop.compact-fip.en.3.md

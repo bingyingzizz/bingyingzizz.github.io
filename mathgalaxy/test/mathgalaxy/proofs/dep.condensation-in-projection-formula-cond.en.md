@@ -1,4 +1,4 @@
-# dep.condensation-in-projection-formula-cond · definition · draft translation
+# dep.condensation-in-projection-formula-cond · definition · reviewed translation
 
 def.condensation used by prop.projection-formula-cond
 

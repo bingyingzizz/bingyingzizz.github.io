@@ -1,4 +1,4 @@
-# dep.cg28-real-to-cg-examples · definition · draft translation
+# dep.cg28-real-to-cg-examples · definition · reviewed translation
 
 def.real used by ex.cg-examples
 

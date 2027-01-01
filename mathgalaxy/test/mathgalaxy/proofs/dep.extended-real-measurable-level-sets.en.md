@@ -1,4 +1,4 @@
-# dep.extended-real-measurable-level-sets · definition · draft translation
+# dep.extended-real-measurable-level-sets · definition · reviewed translation
 
 def.extended-real used by prop.measurable-level-sets
 

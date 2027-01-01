@@ -1,7 +1,7 @@
-# dep.tychonoff-cube-uses-completely-regular-space · definition · draft translation
+# dep.tychonoff-cube-uses-completely-regular-space · definition · reviewed translation
 
 def.completely-regular-space used by prop.tychonoff-cube
 
-Complete regularity requires both closedness of singletons and the existence of continuous functions separating each point from each of the closed sets that do not contain it.
+Complete regularity requires separation of a point from a closed set by continuous functions, together with closedness of singletons.
 
 [Chinese original](./dep.tychonoff-cube-uses-completely-regular-space.md)

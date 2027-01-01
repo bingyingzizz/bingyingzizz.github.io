@@ -7,7 +7,7 @@ written $\alpha \simeq_{p} \beta$. Equivalently, $\alpha \simeq \beta \; (\opera
 The **path homotopy class** of $\alpha$ is written $[\alpha]$, i.e. $\{\, \beta : \beta \simeq_{p} \alpha \,\}$.
 A path homotopy class of closed paths is also called a **homotopy class** (based at $x_{0}$).
 
-## Notes · **draft**
+## Notes · **reviewed**
 Path homotopy is homotopy relative to the set of endpoints; see `prop.relative-homotopy-equivalence`. For the criterion when the endpoints are allowed to move, see `prop.free-path-homotopy`.
 
 ## Incoming relations and proofs

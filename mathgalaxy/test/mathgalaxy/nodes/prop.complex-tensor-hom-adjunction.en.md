@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.complex-tensor-hom-adjunction)　·　[Chinese page (authoritative)](./prop.complex-tensor-hom-adjunction.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 20 · proposition · cluster Complexes and Distinguished Triangles (`hom.complex`) · Homological Algebra
 

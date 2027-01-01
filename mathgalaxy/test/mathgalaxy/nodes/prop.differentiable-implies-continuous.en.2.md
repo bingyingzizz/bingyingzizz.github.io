@@ -9,6 +9,6 @@ In the product rule in `thm.derivative-rules`, differentiability justifies the s
 
 ## Incoming relations and proofs
 
-- [dep.interval-to-differentiable-implies-continuous](../proofs/dep.interval-to-differentiable-implies-continuous.en.md) · definition (draft)
+- [dep.interval-to-differentiable-implies-continuous](../proofs/dep.interval-to-differentiable-implies-continuous.en.md) · definition (reviewed)
 
 > continued in nodes/prop.differentiable-implies-continuous.en.3.md

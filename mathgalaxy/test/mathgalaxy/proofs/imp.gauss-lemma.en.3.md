@@ -1,5 +1,5 @@
-# imp.gauss-lemma · implication · draft translation
+# imp.gauss-lemma · implication · reviewed translation
 
-iation below is well defined and smooth.
+, and the geodesic variation below is indeed defined and smooth.
 
 > continued in proofs/imp.gauss-lemma.en.4.md

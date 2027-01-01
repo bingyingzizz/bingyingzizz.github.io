@@ -1,4 +1,4 @@
-# def-link.thm.product-measure-construction-measure-space · definition · draft translation
+# def-link.thm.product-measure-construction-measure-space · definition · reviewed translation
 
 def.sigma-finite-measure used by thm.product-measure-construction
 

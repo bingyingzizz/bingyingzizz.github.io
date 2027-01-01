@@ -1,4 +1,4 @@
-# def-link.prop.choice-forms-choicefn · definition · draft translation
+# def-link.prop.choice-forms-choicefn · definition · reviewed translation
 
 def.choicefn used by prop.choice-forms
 

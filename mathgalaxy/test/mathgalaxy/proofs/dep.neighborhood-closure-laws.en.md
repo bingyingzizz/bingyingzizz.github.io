@@ -1,4 +1,4 @@
-# dep.neighborhood-closure-laws · definition · draft translation
+# dep.neighborhood-closure-laws · definition · reviewed translation
 
 def.neighborhood-basis used by prop.closed-closure-laws
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.crt-rings)　·　[Chinese page (authoritative)](./thm.crt-rings.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 For comaximal ideals, the intersection equals the product; see `prop.comaximal-product-equals-intersection`. Taking the ring of integers and the corresponding principal ideals gives `thm.crt`. An ideal may equal the entire ring, in which case the corresponding factor is the zero ring. If all the ideals equal the entire ring, both sides are zero rings, and the isomorphism means a bijection preserving addition and multiplication.
 
 ## Incoming relations and proofs

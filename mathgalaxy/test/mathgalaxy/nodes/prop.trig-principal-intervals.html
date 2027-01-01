@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="正弦在 [-π/2,π/2] 上严格递增，余弦在 [0,π] 上严格递减，像都为 [-1,1] 。正切在 (-π/2,π/2) 上严格递增，左、右端的单侧极限分别为 -∞,+∞ 。这三个限制都有连续反函数。 · English: Bijections on the principal intervals of trigonometric functions">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.trig-principal-intervals.html">
 <link rel="alternate" type="text/markdown" href="prop.trig-principal-intervals.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.trig-principal-intervals.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="prop.trig-principal-intervals.en.html">
 <link rel="alternate" hreflang="zh-CN" href="prop.trig-principal-intervals.html">
 <link rel="alternate" hreflang="x-default" href="prop.trig-principal-intervals.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.trig-principal-intervals.html#concept","name":"三角函数在主值区间上的双射","alternateName":"Bijections on the principal intervals of trigonometric functions","description":"正弦在 [-π/2,π/2] 上严格递增，余弦在 [0,π] 上严格递减，像都为 [-1,1] 。正切在 (-π/2,π/2) 上严格递增，左、右端的单侧极限分别为 -∞,+∞ 。这三个限制都有连续反函数。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.trig-principal-intervals.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"三角函数在主值区间上的双射"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"数学分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis"},{"@type":"ListItem","position":3,"name":"实数的运算与不等式","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.real-calc.html"},{"@type":"ListItem","position":4,"name":"三角函数在主值区间上的双射","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.trig-principal-intervals.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#3AA8D8">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.trig-principal-intervals.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis">数学分析</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.real-calc.html">实数的运算与不等式</a><span class="sep">›</span><span aria-current="page">三角函数在主值区间上的双射</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.trig-principal-intervals.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>三角函数在主值区间上的双射<span class="en" lang="en">Bijections on the principal intervals of trigonometric functions</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=prop.trig-principal-intervals">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="prop.trig-principal-intervals.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     
     <ul class="facts"><li>命题</li><li>依赖深度 layer 36</li><li>数学分析</li><li>实数的运算与不等式</li></ul>
@@ -58,7 +66,7 @@
     <p><a class="pn-xlink" data-xlink="def.trig-function" href="def.trig-function.html" title="正弦与余弦">正弦</a>在 <span class="mx" data-mg-linked-tex="[-\href{def.pi.html}{\pi}/2,\href{def.pi.html}{\pi}/2]" data-mg-part-links="[{&quot;href&quot;:&quot;def.pi.html&quot;,&quot;target&quot;:&quot;def.pi&quot;},{&quot;href&quot;:&quot;def.pi.html&quot;,&quot;target&quot;:&quot;def.pi&quot;}]">$[-\pi/2,\pi/2]$</span> 上严格递增，<a class="pn-xlink" data-xlink="def.trig-function" href="def.trig-function.html" title="正弦与余弦">余弦</a>在 <span class="mx" data-mg-linked-tex="[0,\href{def.pi.html}{\pi}]" data-mg-part-links="[{&quot;href&quot;:&quot;def.pi.html&quot;,&quot;target&quot;:&quot;def.pi&quot;}]">$[0,\pi]$</span> 上严格递减，像都为 <span class="mx">$[-1,1]$</span>。<a class="pn-xlink" data-xlink="def.tan-cot-sec" href="def.tan-cot-sec.html" title="正切、余切、正割、余割">正切</a>在 <span class="mx" data-mg-linked-tex="(-\href{def.pi.html}{\pi}/2,\href{def.pi.html}{\pi}/2)" data-mg-part-links="[{&quot;href&quot;:&quot;def.pi.html&quot;,&quot;target&quot;:&quot;def.pi&quot;},{&quot;href&quot;:&quot;def.pi.html&quot;,&quot;target&quot;:&quot;def.pi&quot;}]">$(-\pi/2,\pi/2)$</span> 上严格递增，左、右端的<a class="pn-xlink" data-xlink="def.function-limit-onesided" href="def.function-limit-onesided.html" title="单侧极限">单侧极限</a>分别为 <span class="mx">$-\infty,+\infty$</span>。这三个限制都有连续<a class="pn-xlink" data-xlink="def.inverse-trig" href="def.inverse-trig.html" title="反三角函数">反函数</a>。</p>
   </section>
 
-  <section class="sec"><h2>所属主题</h2><a href="def.inverse-trig.html">反三角函数</a></section>
+<figure data-mg-figure="F-144" data-v5-figure="prop.trig-principal-intervals" style="margin:1em auto;max-width:440px;overflow-wrap:anywhere"><img loading="lazy" decoding="async" width="400" height="253" style="display:block;background:#f8fbfd;border-radius:10px;width:100%;height:auto" src="../../assets/mg-r3-prop-trig-principal-intervals.svg" alt="正弦和余弦的曲线两端都有实心点，正切曲线在两条竖直渐近线之间由下向上延伸。"><figcaption style="margin-top:.55em;line-height:1.6;font-size:.94em"><span lang="zh-CN">正弦在 [−π/2, π/2] 上递增，余弦在 [0, π] 上递减，实心点为端值。正切在 (−π/2, π/2) 上递增，虚线标出不取的端点。三图纵向比例不同。</span><small style="display:block;margin-top:.5em">MathGalaxy · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></small></figcaption></figure>  <section class="sec"><h2>所属主题</h2><a href="def.inverse-trig.html">反三角函数</a></section>
 
 
   <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p><a class="pn-xlink" data-xlink="def.trig-function" href="def.trig-function.en.html" title="sine and cosine">Sine</a> is strictly increasing on <span class="mx" data-mg-linked-tex="[-\href{def.pi.en.html}{\pi}/2,\href{def.pi.en.html}{\pi}/2]" data-mg-part-links="[{&quot;href&quot;:&quot;def.pi.en.html&quot;,&quot;target&quot;:&quot;def.pi&quot;},{&quot;href&quot;:&quot;def.pi.en.html&quot;,&quot;target&quot;:&quot;def.pi&quot;}]">$[-\pi/2,\pi/2]$</span>, and <a class="pn-xlink" data-xlink="def.trig-function" href="def.trig-function.en.html" title="sine and cosine">cosine</a> is strictly decreasing on <span class="mx" data-mg-linked-tex="[0,\href{def.pi.en.html}{\pi}]" data-mg-part-links="[{&quot;href&quot;:&quot;def.pi.en.html&quot;,&quot;target&quot;:&quot;def.pi&quot;}]">$[0,\pi]$</span>; both have image <span class="mx">$[-1,1]$</span>. <a class="pn-xlink" data-xlink="def.tan-cot-sec" href="def.tan-cot-sec.en.html" title="tangent, cotangent, secant, cosecant">Tangent</a> is strictly increasing on <span class="mx" data-mg-linked-tex="(-\href{def.pi.en.html}{\pi}/2,\href{def.pi.en.html}{\pi}/2)" data-mg-part-links="[{&quot;href&quot;:&quot;def.pi.en.html&quot;,&quot;target&quot;:&quot;def.pi&quot;},{&quot;href&quot;:&quot;def.pi.en.html&quot;,&quot;target&quot;:&quot;def.pi&quot;}]">$(-\pi/2,\pi/2)$</span>, with respective <a class="pn-xlink" data-xlink="def.function-limit-onesided" href="def.function-limit-onesided.en.html" title="one-sided limit">one-sided limits</a> <span class="mx">$-\infty,+\infty$</span> at the left and right endpoints. All three restrictions have continuous <a class="pn-xlink" data-xlink="def.inverse-trig" href="def.inverse-trig.en.html" title="inverse trigonometric functions">inverse functions</a>.</p></section>
@@ -138,7 +146,7 @@
   <div class="edge-line"><span class="edge-head"><a href="def.tan-cot-sec.html">正切、余切、正割、余割</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
   
   
-  <div class="edge-note"><p>把正切写成<a class="pn-xlink" data-xlink="def.trig-function" href="def.trig-function.html" title="正弦与余弦">正弦与余弦</a>之商，可由分母趋于零时的符号判定端点极限。</p></div>
+  <div class="edge-note"><p>把正切写成<a class="pn-xlink" data-xlink="def.trig-function" href="def.trig-function.html" title="正弦与余弦">正弦与余弦</a>之商。趋近主值区间的左右端点时，余弦均从正侧趋于零，而正弦分别趋于 <span class="mx">$-1$</span> 和 <span class="mx">$1$</span>，因而正切分别趋于 <span class="mx">$-\infty$</span> 和 <span class="mx">$+\infty$</span>。</p></div>
 </li>
 <li class="edge" data-kind="definition" id="e-dep.trig-function-for-trig-principal-intervals">
   <div class="edge-line"><span class="edge-head"><a href="def.trig-function.html">正弦与余弦</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
@@ -160,14 +168,14 @@
       <a href="../browse/analysis.real-calc.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="prop.trig-principal-intervals.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="prop.trig-principal-intervals.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>prop.trig-principal-intervals</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

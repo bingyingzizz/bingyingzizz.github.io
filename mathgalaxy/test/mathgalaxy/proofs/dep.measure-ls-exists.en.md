@@ -1,4 +1,4 @@
-# dep.measure-ls-exists · definition · draft translation
+# dep.measure-ls-exists · definition · reviewed translation
 
 def.measure used by thm.ls-exists
 

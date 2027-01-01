@@ -7,7 +7,7 @@ The input here is a distinguished triangle in the homotopy category. A short exa
 
 ## Incoming relations and proofs
 
-- [dep.corcoh-cohomology](../proofs/dep.corcoh-cohomology.en.md) · definition (draft)
+- [dep.corcoh-cohomology](../proofs/dep.corcoh-cohomology.en.md) · definition (reviewed)
 
 - [dep.corcoh-abelian](../proofs/dep.corcoh-abelian.en.md) · definition (draft)
 

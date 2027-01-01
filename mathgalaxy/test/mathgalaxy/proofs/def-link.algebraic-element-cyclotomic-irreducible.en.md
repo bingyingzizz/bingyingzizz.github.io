@@ -1,4 +1,4 @@
-# def-link.algebraic-element-cyclotomic-irreducible · definition · draft translation
+# def-link.algebraic-element-cyclotomic-irreducible · definition · reviewed translation
 
 def.algebraic-element-minimal-polynomial used by thm.cyclotomic-irreducible
 

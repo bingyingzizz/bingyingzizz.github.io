@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.ruled-surface)　·　[Chinese page (authoritative)](./def.ruled-surface.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 28 · definition · cluster Theory of Surfaces (`diffgeom.surface`) · Differential Geometry
 

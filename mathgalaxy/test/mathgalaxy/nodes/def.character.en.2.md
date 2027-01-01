@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.character)　·　[Chinese page (authoritative)](./def.character.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 For invariance under isomorphism, additivity, and the value at the unit see `prop.algebra-character-laws`. Restricting the character of a unital group-algebra representation to group elements yields `def.group-character`.
 
 ## Incoming relations and proofs

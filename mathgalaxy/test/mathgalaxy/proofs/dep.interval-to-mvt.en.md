@@ -1,4 +1,4 @@
-# dep.interval-to-mvt · definition · draft translation
+# dep.interval-to-mvt · definition · reviewed translation
 
 def.interval used by thm.mvt
 

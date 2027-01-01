@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [e55.definition](../proofs/e55.definition.en.md) · definition (reviewed)
 
-- [e93.analogy](../proofs/e93.analogy.en.md) · analogy (draft)
+- [e93.analogy](../proofs/e93.analogy.en.md) · analogy (reviewed)
 
 - [e185.analogy](../proofs/e185.analogy.en.md) · analogy (draft)
 

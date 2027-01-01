@@ -1,4 +1,4 @@
-# dep.diff-lsc-borel-lsc · definition · draft translation
+# dep.diff-lsc-borel-lsc · definition · reviewed translation
 
 def.lower-semicontinuous used by prop.lsc-borel-measurable
 

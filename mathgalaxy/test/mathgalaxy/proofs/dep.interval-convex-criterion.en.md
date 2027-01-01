@@ -1,4 +1,4 @@
-# dep.interval-convex-criterion · definition · draft translation
+# dep.interval-convex-criterion · definition · reviewed translation
 
 def.interval used by thm.convex-criterion
 

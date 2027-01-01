@@ -1,4 +1,4 @@
-# dep.ff-faithful-in-top-cond-adjoint · definition · draft translation
+# dep.ff-faithful-in-top-cond-adjoint · definition · reviewed translation
 
 def.ff-faithful used by thm.top-cond-adjoint
 

@@ -1,4 +1,4 @@
-# def-link.congruence-primes-one-mod-n · definition · draft translation
+# def-link.congruence-primes-one-mod-n · definition · reviewed translation
 
 def.congruence used by lem.primes-one-mod-n
 

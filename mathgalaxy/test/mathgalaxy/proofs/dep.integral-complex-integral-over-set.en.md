@@ -1,4 +1,4 @@
-# dep.integral-complex-integral-over-set · definition · draft translation
+# dep.integral-complex-integral-over-set · definition · reviewed translation
 
 def.integral-complex used by def.integral-over-set
 

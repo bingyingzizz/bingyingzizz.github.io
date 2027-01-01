@@ -7,7 +7,4 @@ In a model $A$ for a fixed collection of operation symbols and identities, an al
 $$\omega_A(a_1,\ldots,a_n)\sim\omega_A(b_1,\ldots,b_n).$$
 For a nullary operation, this only requires the constant to be equivalent to itself.
 
-## Notes · **draft**
-This is distinct from congruence modulo an integer. A congruence allows the quotient set to inherit all the operations (see `prop.algebra-congruence-quotient`).
-
 > continued in nodes/def.algebra-congruence.en.3.md

@@ -2,6 +2,6 @@
 
 def.cohomology used by thm.ext-balanced
 
-The groups on both sides are the cohomology groups of the Hom cochain complexes in the specified degree.
+The groups on both sides are the $n$-th cohomology groups of the Hom cochain complexes.
 
 [Chinese original](./dep.zh80-extbal-cohom.md)

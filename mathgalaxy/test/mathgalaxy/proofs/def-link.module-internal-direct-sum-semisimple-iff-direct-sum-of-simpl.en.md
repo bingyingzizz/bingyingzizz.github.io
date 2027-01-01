@@ -1,4 +1,4 @@
-# def-link.module-internal-direct-sum-semisimple-iff-direct-sum-of-simpl · definition · draft translation
+# def-link.module-internal-direct-sum-semisimple-iff-direct-sum-of-simpl · definition · reviewed translation
 
 def.module-internal-direct-sum used by thm.semisimple-iff-direct-sum-of-simples
 

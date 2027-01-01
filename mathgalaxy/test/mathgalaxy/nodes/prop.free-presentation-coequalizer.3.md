@@ -3,6 +3,6 @@
 
 ## 为什么成立（入边，证明在 proofs/）（续）
 - [`def.free-presentation`](../nodes/def.free-presentation.md) 自由表示：用到了定义 自由表示　[proofs/dep.free-presentation-for-free-presentation-coequalizer.md](../proofs/dep.free-presentation-for-free-presentation-coequalizer.md)
-- [`def.equalizer`](../nodes/def.equalizer.md) 等化子：用到了定义 等化子　[proofs/dep.equalizer-for-free-presentation-coequalizer.md](../proofs/dep.equalizer-for-free-presentation-coequalizer.md)
+- [`def.equalizer`](../nodes/def.equalizer.md) 等化子 / 余等化子：用到了定义 等化子 / 余等化子　[proofs/dep.equalizer-for-free-presentation-coequalizer.md](../proofs/dep.equalizer-for-free-presentation-coequalizer.md)
 
 > 续见 [nodes/prop.free-presentation-coequalizer.4.md](./prop.free-presentation-coequalizer.4.md)

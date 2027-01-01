@@ -2,7 +2,7 @@
 
 thm.pid-fg-module-structure + def.torsion-free-module + prop.free-module-standard-universal ⇒ cor.pid-fg-torsionfree-free
 
-Torsion-freeness rules out all the cyclic quotients in the structure theorem
+Torsion-freeness rules out the nonzero torsion cyclic summands in the structure theorem
 
 By the structure theorem for finitely generated modules, there are $r,k\ge0$ and nonzero nonunits $d_1,\ldots,d_k$ such that
 $$M\cong R^r\oplus R/(d_1)\oplus\cdots\oplus R/(d_k).$$

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.pd-vanishing)　·　[Chinese page (authoritative)](./prop.pd-vanishing.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The criterion applies to every fixed projective resolution, including the convention for the zeroth syzygy $\Omega^0M=M$. In particular, vanishing of the next Ext group for every coefficient module detects a finite bound on projective dimension. Injective dimension instead fixes the second variable; see `prop.id-vanishing`. For right modules, pass to the opposite ring.
 
 ## Incoming relations and proofs

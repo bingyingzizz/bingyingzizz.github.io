@@ -1,4 +1,4 @@
-# dep.exp-function-to-stirling-with-remainder · definition · draft translation
+# dep.exp-function-to-stirling-with-remainder · definition · reviewed translation
 
 def.exp-function used by thm.stirling-with-remainder
 

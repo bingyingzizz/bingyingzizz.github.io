@@ -3,7 +3,7 @@
 layer 14 · 定义 · 紧 Hausdorff 空间 · 拓扑学
 [在星图里打开](../#n=def.free-presentation)　·　[节点索引](../index.md)
 
-一般概念 · [等化子](./def.equalizer.md)
+一般概念 · [等化子 / 余等化子](./def.equalizer.md)
 相关性质与结果 · [自由表示的余等化子](./prop.free-presentation-coequalizer.md)
 
 紧 Hausdorff 空间 $S$ 的一个**自由表示**是图

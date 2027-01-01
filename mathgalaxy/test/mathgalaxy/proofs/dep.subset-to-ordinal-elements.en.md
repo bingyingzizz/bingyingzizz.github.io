@@ -1,4 +1,4 @@
-# dep.subset-to-ordinal-elements · definition · draft translation
+# dep.subset-to-ordinal-elements · definition · reviewed translation
 
 def.subset used by lem.ordinal-elements
 

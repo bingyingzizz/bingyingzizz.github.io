@@ -10,7 +10,7 @@ It is not enough to assume that just one component is a quasi-isomorphism. If $K
 
 - [dep.qitri-abelian](../proofs/dep.qitri-abelian.en.md) · definition (draft)
 
-- [dep.qitri-kcat](../proofs/dep.qitri-kcat.en.md) · definition (draft)
+- [dep.qitri-kcat](../proofs/dep.qitri-kcat.en.md) · definition (reviewed)
 
 - [dep.qitri-triangle](../proofs/dep.qitri-triangle.en.md) · definition (draft)
 

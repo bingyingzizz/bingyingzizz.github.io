@@ -1,4 +1,4 @@
-# dep.generated-sigma-caratheodory-extension · definition · draft translation
+# dep.generated-sigma-caratheodory-extension · definition · reviewed translation
 
 def.generated-sigma used by prop.caratheodory-extension
 

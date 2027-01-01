@@ -2,7 +2,15 @@
 English entry · root `../`
 [in graph](../#n=thm.finite-jensen)　·　[Chinese page (authoritative)](./thm.finite-jensen.md)
 
-- [dep.interval-jensen](../proofs/dep.interval-jensen.en.md) · definition (draft)
+Only finitely many points are considered here. In complex analysis, `prop.jensen` concerns zeros of holomorphic functions and is a different result.
+
+## Incoming relations and proofs
+
+- [dep.combination-jensen](../proofs/dep.combination-jensen.en.md) · definition (reviewed)
+
+- [dep.convex-jensen](../proofs/dep.convex-jensen.en.md) · definition (reviewed)
+
+- [dep.interval-jensen](../proofs/dep.interval-jensen.en.md) · definition (reviewed)
 
 - [imp.finite-jensen](../proofs/imp.finite-jensen.en.md) · implication (draft)
 

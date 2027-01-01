@@ -1,4 +1,4 @@
-# dep.finite-set-to-countable · definition · draft translation
+# dep.finite-set-to-countable · definition · reviewed translation
 
 def.finite-set used by def.countable
 

@@ -1,4 +1,4 @@
-# dep.ordinal-to-initial-ordinal · definition · draft translation
+# dep.ordinal-to-initial-ordinal · definition · reviewed translation
 
 def.ordinal used by prop.initial-ordinal
 

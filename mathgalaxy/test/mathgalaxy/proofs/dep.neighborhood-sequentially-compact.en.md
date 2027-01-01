@@ -1,4 +1,4 @@
-# dep.neighborhood-sequentially-compact · definition · draft translation
+# dep.neighborhood-sequentially-compact · definition · reviewed translation
 
 def.neighborhood-basis used by def.sequentially-compact
 

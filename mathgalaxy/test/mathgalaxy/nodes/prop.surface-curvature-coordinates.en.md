@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.surface-curvature-coordinates)　·　[Chinese page (authoritative)](./prop.surface-curvature-coordinates.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 40 · proposition · cluster Theory of Surfaces (`diffgeom.surface`) · Differential Geometry
 names: `coordinate formulas for surface curvatures` (short) · `Principal, mean and Gauss curvatures from the two fundamental forms` (full)

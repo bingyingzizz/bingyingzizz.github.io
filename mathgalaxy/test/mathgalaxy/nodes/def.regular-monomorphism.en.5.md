@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [dep.regmono-zero-object](../proofs/dep.regmono-zero-object.en.md) · definition (draft)
 
-- [dep.regmono-kernel-cokernel](../proofs/dep.regmono-kernel-cokernel.en.md) · definition (draft)
+- [dep.regmono-kernel-cokernel](../proofs/dep.regmono-kernel-cokernel.en.md) · definition (reviewed)
 
 - [dep.regmono-equalizer](../proofs/dep.regmono-equalizer.en.md) · definition (reviewed)
 

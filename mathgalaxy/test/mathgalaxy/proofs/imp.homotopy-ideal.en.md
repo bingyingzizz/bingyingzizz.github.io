@@ -2,6 +2,6 @@
 
 def.homotopy + def.homotopy-category + prop.complex-additive + def.additive-functor ⇒ prop.homotopy-ideal
 
-Compatibility of the homotopy formula with addition, composition, and degreewise application of functors
+The homotopy formula is compatible with addition, composition, and termwise functors
 
 > continued in proofs/imp.homotopy-ideal.en.2.md

@@ -11,8 +11,8 @@ Every finite integral domain is a field.
 
 ## Incoming relations and proofs
 
-- [dep.r104-int-domain-for-finite-domain-field](../proofs/dep.r104-int-domain-for-finite-domain-field.en.md) · definition (draft)
+- [dep.r104-int-domain-for-finite-domain-field](../proofs/dep.r104-int-domain-for-finite-domain-field.en.md) · definition (reviewed)
 
-- [dep.r104-field-for-finite-domain-field](../proofs/dep.r104-field-for-finite-domain-field.en.md) · definition (draft)
+- [dep.r104-field-for-finite-domain-field](../proofs/dep.r104-field-for-finite-domain-field.en.md) · definition (reviewed)
 
 > continued in nodes/lem.finite-domain-field.en.2.md

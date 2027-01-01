@@ -1,4 +1,4 @@
-# def-link.field-extension-perfect-field-finite-extension · definition · draft translation
+# def-link.field-extension-perfect-field-finite-extension · definition · reviewed translation
 
 def.field-extension used by prop.perfect-field-finite-extension
 

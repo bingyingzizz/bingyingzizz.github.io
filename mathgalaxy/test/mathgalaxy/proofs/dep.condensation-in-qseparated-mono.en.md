@@ -1,4 +1,4 @@
-# dep.condensation-in-qseparated-mono · definition · draft translation
+# dep.condensation-in-qseparated-mono · definition · reviewed translation
 
 def.condensation used by prop.qseparated-mono
 

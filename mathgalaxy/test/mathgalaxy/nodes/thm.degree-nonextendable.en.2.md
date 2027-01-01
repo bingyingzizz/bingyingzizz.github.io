@@ -11,6 +11,6 @@ For $n=1$ the interval $[-1,1]$ is connected whereas $S^0$ is discrete, so every
 
 - [dep.degreenonext-degree](../proofs/dep.degreenonext-degree.en.md) · definition (reviewed)
 
-- [imp.degreenonext-homotopy](../proofs/imp.degreenonext-homotopy.en.md) · implication (draft)
+- [imp.degreenonext-homotopy](../proofs/imp.degreenonext-homotopy.en.md) · implication (reviewed)
 
 > continued in nodes/thm.degree-nonextendable.en.3.md

@@ -1,4 +1,4 @@
-# dep.zh80-reshomotopy-ext · definition · draft translation
+# dep.zh80-reshomotopy-ext · definition · reviewed translation
 
 def.ext used by prop.resolution-homotopy
 

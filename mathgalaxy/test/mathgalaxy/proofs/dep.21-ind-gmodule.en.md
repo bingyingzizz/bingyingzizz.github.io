@@ -1,4 +1,4 @@
-# dep.21-ind-gmodule · definition · draft translation
+# dep.21-ind-gmodule · definition · reviewed translation
 
 def.g-module used by def.induction-restriction-representation
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.satisfaction-well-defined)　·　[Chinese page (authoritative)](./prop.satisfaction-well-defined.md)
 
-- [def-link.first-order-language-to-satisfaction-well-defined](../proofs/def-link.first-order-language-to-satisfaction-well-defined.en.md) · definition (draft)
+- [def-link.first-order-language-to-satisfaction-well-defined](../proofs/def-link.first-order-language-to-satisfaction-well-defined.en.md) · definition (reviewed)
 
 - [imp.satisfaction-well-defined](../proofs/imp.satisfaction-well-defined.en.md) · implication (draft)
 

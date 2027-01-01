@@ -1,4 +1,4 @@
-# dep.r104-prime-element-for-prime-irreducible-domain · definition · draft translation
+# dep.r104-prime-element-for-prime-irreducible-domain · definition · reviewed translation
 
 def.prime-element used by prop.prime-irreducible-domain
 

@@ -1,5 +1,5 @@
-# imp.integral-manifold-involutive · implication · draft translation
+# imp.integral-manifold-involutive · implication · reviewed translation
 
-eeded.
+ are zero and no computation is needed.
 
 > continued in proofs/imp.integral-manifold-involutive.en.4.md

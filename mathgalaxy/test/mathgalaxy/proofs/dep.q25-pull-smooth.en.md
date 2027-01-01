@@ -1,7 +1,7 @@
-# dep.q25-pull-smooth · definition · draft translation
+# dep.q25-pull-smooth · definition · reviewed translation
 
 def.smooth-map used by def.tensor-pullback
 
-In the purely covariant case, the map is only required to be smooth.
+In the wholly covariant case, smoothness is the only condition on the map.
 
 [Chinese original](./dep.q25-pull-smooth.md)

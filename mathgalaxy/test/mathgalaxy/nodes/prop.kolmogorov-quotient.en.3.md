@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.kolmogorov-quotient)　·　[Chinese page (authoritative)](./prop.kolmogorov-quotient.md)
 
-- [dep.kolmogorov-quotient-uses-t0-space](../proofs/dep.kolmogorov-quotient-uses-t0-space.en.md) · definition (draft)
+- [dep.kolmogorov-quotient-uses-t0-space](../proofs/dep.kolmogorov-quotient-uses-t0-space.en.md) · definition (reviewed)
 
 - [dep.kolmogorov-quotient-uses-quotient-topology](../proofs/dep.kolmogorov-quotient-uses-quotient-topology.en.md) · definition (draft)
 

@@ -1,4 +1,4 @@
-# dep.stonean-surjection-section-uses-chaus · definition · draft translation
+# dep.stonean-surjection-section-uses-chaus · definition · reviewed translation
 
 def.chaus used by prop.stonean-surjection-section
 

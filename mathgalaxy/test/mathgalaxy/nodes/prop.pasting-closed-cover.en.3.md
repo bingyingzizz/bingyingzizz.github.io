@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.pasting-closed-cover)　·　[Chinese page (authoritative)](./prop.pasting-closed-cover.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The finiteness of the closed cover is essential. Write $\mathbb R$ as the union of all its singletons; any map is continuous on each singleton, but need not be continuous on $\mathbb R$.
 
 A common application is dividing an interval into two closed subintervals and joining two paths with matching endpoints, see `def.path-concatenation`.

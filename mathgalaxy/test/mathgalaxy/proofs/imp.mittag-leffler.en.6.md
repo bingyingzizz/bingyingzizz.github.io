@@ -1,5 +1,5 @@
-# imp.mittag-leffler · implication · draft translation
+# imp.mittag-leffler · implication · reviewed translation
 
-First obtain a compact exhaustion with the Runge property from `prop.planar-runge-exhaustion`, then construct the successive corrections using `prop.runge-domain-rational-approximation`. See the latter proposition for the details of replacing poles in the unbounded complementary component by Taylor polynomials.
+Use `prop.planar-runge-exhaustion` for a compact exhaustion with the Runge property, and `prop.runge-domain-rational-approximation` to produce the successive corrections. The latter proposition details how poles in the unbounded complementary component are replaced by Taylor polynomials.
 
 [Chinese original](./imp.mittag-leffler.md)

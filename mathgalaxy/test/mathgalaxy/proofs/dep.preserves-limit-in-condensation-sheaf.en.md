@@ -1,4 +1,4 @@
-# dep.preserves-limit-in-condensation-sheaf · definition · draft translation
+# dep.preserves-limit-in-condensation-sheaf · definition · reviewed translation
 
 def.preserves-limit used by prop.condensation-sheaf
 

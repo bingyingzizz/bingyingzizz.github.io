@@ -1,7 +1,5 @@
-# imp.ind-reflective · implication · draft translation
+# imp.ind-reflective · implication · reviewed translation
 
-For any $X\in\mathcal C$, the target index category is $\mathbf 1$. Thus a morphism $Y\to iX$ is an element of $\varprojlim_{j}\operatorname{Hom}_{\mathcal C}(Y_j,X)$, namely a cocone $(g_j)$ with vertex $X$. By the composition formula, $i(v)\circ\eta_Y=(v\lambda_j)_j$. By the universal property of the colimit in `def.limit`, there is exactly one $v:L_Y\to X$ satisfying $v\lambda_j=g_j$ for every $j$. Consequently
-$$\operatorname{Hom}_{\mathcal C}(L_Y,X)\longrightarrow\operatorname{Hom}_{\operatorname{Ind}(\mathcal C)}(Y,iX),\qquad v\longmapsto i(v)\circ\eta_Y$$
-is a bijection.
+**Universal arrow to the subcategory.** Let $Y=\text{“}\varinjlim_{j\in J}Y_j\text{”}$. By hypothesis, the small filtered diagram formed by the $Y_j$ has a colimit $L_Y$ in $\mathcal C$; write the structure morphisms as $\lambda_j:Y_j\to L_Y$. They are compatible with the arrows of the diagram, and hence give a morphism $\eta_Y=(\lambda_j)_j:Y\to i(L_Y)$ in the Ind category.
 
 > continued in proofs/imp.ind-reflective.en.4.md

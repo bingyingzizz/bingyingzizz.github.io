@@ -1,4 +1,4 @@
-# def-link.bijection-to-order-iso · definition · draft translation
+# def-link.bijection-to-order-iso · definition · reviewed translation
 
 def.bijection used by def.order-iso
 

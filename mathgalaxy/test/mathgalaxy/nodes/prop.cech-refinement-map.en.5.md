@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.cech-refinement-map)　·　[Chinese page (authoritative)](./prop.cech-refinement-map.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 For open covers of a topological space, $a_j$ is the unique inclusion; the refinement map merely chooses for each $V_j$ a containing $U_{a(j)}$. The family $\mathfrak U$ in part 3 may have many members; only one needs to admit a section.
 
 ## Incoming relations and proofs

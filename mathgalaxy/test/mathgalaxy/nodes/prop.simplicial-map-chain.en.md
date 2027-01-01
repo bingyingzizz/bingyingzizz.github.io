@@ -7,7 +7,7 @@ English entry · root `../`
 layer 26 · proposition · cluster Homology Groups (`topology.homology`) · Topology
 
 ## Statement · **draft**
-A simplicial map $f:K\to L$ induces a continuous map $|f|:|K|\to|L|$. With orientations and degeneracies as in `def.simplicial-map`, $\partial f_\#=f_\#\partial$. Consequently $f_*[z]=[f_\#z]$ is well-defined and preserves identities and composition.
+A simplicial map $f:K\to L$ induces a continuous map $|f|:|K|\to|L|$. With the orientation and degeneracy conventions in `def.simplicial-map`, $\partial f_\#=f_\#\partial$. Consequently the induced homology map, defined by $f_*[z]=[f_\#z]$, is well-defined. These induced maps respect identities and composition.
 
 ## Incoming relations and proofs
 

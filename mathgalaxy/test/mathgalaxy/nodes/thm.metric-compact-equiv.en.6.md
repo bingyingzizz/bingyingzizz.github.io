@@ -6,7 +6,7 @@ Both conditions in the third characterization depend on the chosen metric and ne
 
 ## Incoming relations and proofs
 
-- [dep.metric-compact-equiv-uses-metric-space](../proofs/dep.metric-compact-equiv-uses-metric-space.en.md) · definition (draft)
+- [dep.metric-compact-equiv-uses-metric-space](../proofs/dep.metric-compact-equiv-uses-metric-space.en.md) · definition (reviewed)
 
 - [def-link.compact-theorem](../proofs/def-link.compact-theorem.en.md) · definition (reviewed)
 

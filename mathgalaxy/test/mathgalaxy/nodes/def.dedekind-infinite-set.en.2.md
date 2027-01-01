@@ -3,9 +3,9 @@ English entry · root `../`
 [in graph](../#n=def.dedekind-infinite-set)　·　[Chinese page (authoritative)](./def.dedekind-infinite-set.md)
 
 ## Notes · **draft**
-For example, $n\mapsto n+1$ is a bijection from $\mathbb N$ to its proper subset $\mathbb N\setminus\{0\}$, so $\mathbb N$ has Dedekind infinity.
+For example, $n\mapsto n+1$ is a bijection from $\mathbb N$ to its proper subset $\mathbb N\setminus\{0\}$, so $\mathbb N$ is Dedekind-infinite.
 
-In ZF, sets with Dedekind infinity are precisely those containing a countable subset, and all are infinite in the sense of `def.finite-set`; see `prop.dedekind-infinite`. The converse that every infinite set has Dedekind infinity assumes countable choice; see `prop.infinite-countable-subset`.
+In ZF, Dedekind-infinite sets are precisely those containing a countably infinite subset, and all are infinite in the sense of `def.finite-set`; see `prop.dedekind-infinite`. The converse that every infinite set is Dedekind-infinite assumes countable choice; see `prop.infinite-countable-subset`.
 
 ## Incoming relations and proofs
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.derivative-monotone)　·　[Chinese page (authoritative)](./prop.derivative-monotone.md)
 
-- [dep.derivative-to-derivative-monotone](../proofs/dep.derivative-to-derivative-monotone.en.md) · definition (draft)
+- [dep.derivative-to-derivative-monotone](../proofs/dep.derivative-to-derivative-monotone.en.md) · definition (reviewed)
 
 - [imp.derivative-monotone](../proofs/imp.derivative-monotone.en.md) · implication (draft)
 

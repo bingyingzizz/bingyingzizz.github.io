@@ -1,4 +1,4 @@
-# dep.adjunction-universal-arrows-natural · definition · draft translation
+# dep.adjunction-universal-arrows-natural · definition · reviewed translation
 
 def.natural-transformation used by prop.adjunction-universal-arrows
 

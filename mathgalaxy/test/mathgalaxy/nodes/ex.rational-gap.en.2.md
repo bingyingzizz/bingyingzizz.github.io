@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=ex.rational-gap)　·　[Chinese page (authoritative)](./ex.rational-gap.md)
 
-- [dep.bound-for-rational-gap](../proofs/dep.bound-for-rational-gap.en.md) · definition (draft)
+- [dep.bound-for-rational-gap](../proofs/dep.bound-for-rational-gap.en.md) · definition (reviewed)
 
 - [dep.rat-for-rational-gap](../proofs/dep.rat-for-rational-gap.en.md) · definition (draft)
 

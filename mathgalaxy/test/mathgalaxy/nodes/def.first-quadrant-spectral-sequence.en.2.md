@@ -2,8 +2,8 @@
 English entry · root `../`
 [in graph](../#n=def.first-quadrant-spectral-sequence)　·　[Chinese page (authoritative)](./def.first-quadrant-spectral-sequence.md)
 
-## Notes · **draft**
-Fix $(p,q)$ in the first quadrant. When $r>\max(p,q+1)$, the incoming differential comes from a position with first index $p-r<0$ and the outgoing differential goes to a position with second index $q-r+1<0$. Hence this entry has stabilized. This bound depends on position and does not imply degeneration of the whole page, nor does it specify a convergence target.
+## Notes · **reviewed**
+Fix a bidegree $(p,q)$ in the first quadrant. For $r>\max(p,q+1)$, the source of the incoming differential has first index $p-r<0$, and the target of the outgoing differential has second index $q-r+1<0$. Thus this entry has stabilized. The bound is specific to that bidegree; it implies neither degeneration of an entire page nor any particular convergence target.
 
 ## Incoming relations and proofs
 

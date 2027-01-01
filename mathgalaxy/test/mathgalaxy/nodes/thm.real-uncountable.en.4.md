@@ -7,6 +7,6 @@ Trisecting intervals allows us to avoid the terms of any given sequence one at a
 
 ## Incoming relations and proofs
 
-- [def-link.real-real-uncountable](../proofs/def-link.real-real-uncountable.en.md) · definition (draft)
+- [def-link.real-real-uncountable](../proofs/def-link.real-real-uncountable.en.md) · definition (reviewed)
 
 > continued in nodes/thm.real-uncountable.en.5.md

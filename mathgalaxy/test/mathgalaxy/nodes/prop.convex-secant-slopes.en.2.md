@@ -8,7 +8,7 @@ English entry · root `../`
 
 The equivalence still holds if we replace convexity by strict convexity and every $\le$ by $<$.
 
-## Notes · **draft**
+## Notes · **reviewed**
 This characterization does not require $f$ to be differentiable. The third condition says that with one endpoint fixed, the secant slope is nondecreasing as the other endpoint increases. If $f$ is differentiable, letting the endpoints approach each other gives `thm.convex-criterion`.
 
 > continued in nodes/prop.convex-secant-slopes.en.3.md

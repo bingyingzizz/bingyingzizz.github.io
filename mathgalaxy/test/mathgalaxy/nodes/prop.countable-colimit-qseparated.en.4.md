@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [def-link.ccolim-qsep](../proofs/def-link.ccolim-qsep.en.md) · definition (reviewed)
 
-- [imp.countable-colimit-qseparated](../proofs/imp.countable-colimit-qseparated.en.md) · implication (draft)
+- [imp.countable-colimit-qseparated](../proofs/imp.countable-colimit-qseparated.en.md) · implication (reviewed)
 
 - [dep.gap-countable-colimit-qseparated-condensed-set](../proofs/dep.gap-countable-colimit-qseparated-condensed-set.en.md) · definition (reviewed)
 

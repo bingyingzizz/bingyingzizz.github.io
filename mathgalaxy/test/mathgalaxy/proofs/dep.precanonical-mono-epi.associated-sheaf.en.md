@@ -1,4 +1,4 @@
-# dep.precanonical-mono-epi.associated-sheaf · definition · draft translation
+# dep.precanonical-mono-epi.associated-sheaf · definition · reviewed translation
 
 def.associated-sheaf used by prop.precanonical-mono-epi
 

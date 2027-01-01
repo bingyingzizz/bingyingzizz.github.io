@@ -8,6 +8,6 @@ For the subobject classifier and power objects see `prop.set-power-object`. For 
 
 ## Incoming relations and proofs
 
-- [dep.universe.set-category](../proofs/dep.universe.set-category.en.md) · definition (draft)
+- [dep.universe.set-category](../proofs/dep.universe.set-category.en.md) · definition (reviewed)
 
 > continued in nodes/def.category-of-sets.en.3.md

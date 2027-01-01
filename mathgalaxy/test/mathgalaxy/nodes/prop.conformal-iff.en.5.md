@@ -2,8 +2,12 @@
 English entry · root `../`
 [in graph](../#n=prop.conformal-iff)　·　[Chinese page (authoritative)](./prop.conformal-iff.md)
 
-- [imp.conformal](../proofs/imp.conformal.en.md) · implication (reviewed)
+Complex conjugation preserves unoriented angles and reverses orientation. The squaring map doubles the arguments of rays, but its differential at the origin vanishes. The image of any regular curve through the origin therefore has zero velocity there. A Möbius transformation has nonzero derivative $(ad-bc)/(cz+d)^2$ at every finite point other than a pole.
 
+## Incoming relations and proofs
 
-Cite: `prop.conformal-iff` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+- [dep.holomorphic-to-conformal-iff](../proofs/dep.holomorphic-to-conformal-iff.en.md) · definition (reviewed)
 
+- [dep.total-differential-to-conformal-iff](../proofs/dep.total-differential-to-conformal-iff.en.md) · definition (reviewed)
+
+> continued in nodes/prop.conformal-iff.en.6.md

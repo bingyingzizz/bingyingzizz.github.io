@@ -11,6 +11,6 @@ On a locally compact Hausdorff space, a Borel measure is locally finite (each po
 
 ## Incoming relations and proofs
 
-- [dep.borel-local-finite-neighborhood](../proofs/dep.borel-local-finite-neighborhood.en.md) · definition (draft)
+- [dep.borel-local-finite-neighborhood](../proofs/dep.borel-local-finite-neighborhood.en.md) · definition (reviewed)
 
 > continued in nodes/prop.borel-local-finite.en.2.md

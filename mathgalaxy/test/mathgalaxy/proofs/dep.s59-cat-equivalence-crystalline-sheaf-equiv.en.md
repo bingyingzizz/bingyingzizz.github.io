@@ -1,4 +1,4 @@
-# dep.s59-cat-equivalence-crystalline-sheaf-equiv · definition · draft translation
+# dep.s59-cat-equivalence-crystalline-sheaf-equiv · definition · reviewed translation
 
 def.cat-equivalence used by prop.crystalline-sheaf-equiv
 

@@ -4,8 +4,8 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.cond70-def-chaus-to-lem-banach-chaus-cech-bound](../proofs/dep.cond70-def-chaus-to-lem-banach-chaus-cech-bound.en.md) · definition (draft)
+- [dep.cond70-def-chaus-to-lem-banach-chaus-cech-bound](../proofs/dep.cond70-def-chaus-to-lem-banach-chaus-cech-bound.en.md) · definition (reviewed)
 
-- [dep.cond70-def-cech-complex-to-lem-banach-chaus-cech-bound](../proofs/dep.cond70-def-cech-complex-to-lem-banach-chaus-cech-bound.en.md) · definition (draft)
+- [dep.cond70-def-cech-complex-to-lem-banach-chaus-cech-bound](../proofs/dep.cond70-def-cech-complex-to-lem-banach-chaus-cech-bound.en.md) · definition (reviewed)
 
 > continued in nodes/lem.banach-chaus-cech-bound.en.5.md

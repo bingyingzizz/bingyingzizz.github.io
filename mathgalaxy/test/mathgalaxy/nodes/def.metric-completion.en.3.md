@@ -6,8 +6,8 @@ For completion of a seminormed abelian group, see `prop.banach-ab-completion`. T
 
 ## Incoming relations and proofs
 
-- [dep.metric-completion-metric](../proofs/dep.metric-completion-metric.en.md) · definition (draft)
+- [dep.metric-completion-metric](../proofs/dep.metric-completion-metric.en.md) · definition (reviewed)
 
-- [dep.metric-completion-complete](../proofs/dep.metric-completion-complete.en.md) · definition (draft)
+- [dep.metric-completion-complete](../proofs/dep.metric-completion-complete.en.md) · definition (reviewed)
 
 > continued in nodes/def.metric-completion.en.4.md

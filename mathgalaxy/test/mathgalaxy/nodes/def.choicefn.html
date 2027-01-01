@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="对集合族 F ，选择函数是定义域为 F 且对每个 X∈ F 都满足 f(X)∈ X 的函数。对带指标的族 (Ai)i∈ I ，选择函数以 I 为定义域，满足 f(i)∈ Ai 。后一种写法允许同一个集合出现在多个指标处，各处的选择可以不同。 · English: choice function">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.choicefn.html">
 <link rel="alternate" type="text/markdown" href="def.choicefn.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.choicefn.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="def.choicefn.en.html">
 <link rel="alternate" hreflang="zh-CN" href="def.choicefn.html">
 <link rel="alternate" hreflang="x-default" href="def.choicefn.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.choicefn.html#concept","name":"选择函数","alternateName":"choice function","description":"对集合族 F ，选择函数是定义域为 F 且对每个 X∈ F 都满足 f(X)∈ X 的函数。对带指标的族 (Ai)i∈ I ，选择函数以 I 为定义域，满足 f(i)∈ Ai 。后一种写法允许同一个集合出现在多个指标处，各处的选择可以不同。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.choicefn.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.choicefn","keywords":"定义, 选择"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"序理论","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#order-theory"},{"@type":"ListItem","position":3,"name":"选择原理","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/order.choice.html"},{"@type":"ListItem","position":4,"name":"选择函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.choicefn.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#2FA96B">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.choicefn.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#order-theory">序理论</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/order.choice.html">选择原理</a><span class="sep">›</span><span aria-current="page">选择函数</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.choicefn.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>选择函数<span class="en" lang="en">choice function</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=def.choicefn">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="def.choicefn.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     
     <ul class="facts"><li>定义</li><li>依赖深度 layer 4</li><li>序理论</li><li>集合论</li><li>选择原理</li></ul>
@@ -58,10 +66,10 @@
     <p>对集合族 <span class="mx">$F$</span>，<strong>选择函数</strong>是定义域为 <span class="mx">$F$</span> 且对每个 <span class="mx">$X\in F$</span> 都满足 <span class="mx">$f(X)\in X$</span> 的<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">函数</a>。对带指标的族 <span class="mx">$(A_i)_{i\in I}$</span>，选择函数以 <span class="mx">$I$</span> 为定义域，满足 <span class="mx">$f(i)\in A_i$</span>。后一种写法允许同一个集合出现在多个指标处，各处的选择可以不同。</p>
   </section>
 
-  <section class="sec"><h2>相关性质与结果</h2><a href="prop.finite-choice.html">有限选择无需选择公理</a></section>
+<figure data-mg-figure="F-256" data-v5-figure="def.choicefn" style="margin:1em auto;max-width:440px;overflow-wrap:anywhere"><img loading="lazy" decoding="async" width="400" height="257" style="display:block;background:#f8fbfd;border-radius:10px;width:100%;height:auto" src="../../assets/mg-r3-def-choicefn.svg" alt="左图一个集合 X={a,b} 选 a；右图两个指标 1、2 指向相同的集合，分别选择 a 和 b。"><figcaption style="margin-top:.55em;line-height:1.6;font-size:.94em"><span lang="zh-CN">左图以集合为输入，只为 X = {a,b} 指定一个值。右图以指标为输入，虽然 A₁ = A₂ = X，仍可在 1 处选 a，在 2 处选 b。</span><small style="display:block;margin-top:.5em">MathGalaxy · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></small></figcaption></figure>  <section class="sec"><h2>相关性质与结果</h2><a href="prop.finite-choice.html">有限选择无需选择公理</a></section>
 <section class="sec notes"><h2>说明</h2><p>选择函数存在的有限情形见 <a class="pn-xlink" data-xlink="prop.finite-choice" href="prop.finite-choice.html" title="有限选择无需选择公理">有限选择无需选择公理</a>。一般情形的等价表述见 <a class="pn-xlink" data-xlink="prop.choice-forms" href="prop.choice-forms.html" title="选择公理的积与横截集形式">选择公理的积与横截集形式</a>。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>For a family of sets <span class="mx">$F$</span>, a <strong>choice function</strong> is a function with domain <span class="mx">$F$</span> such that, for every <span class="mx">$X\in F$</span>, one has <span class="mx">$f(X)\in X$</span>. For an indexed family <span class="mx">$(A_i)_{i\in I}$</span>, the choice function has domain <span class="mx">$I$</span> and satisfies <span class="mx">$f(i)\in A_i$</span>. The latter formulation allows the same set to occur at multiple indices, with potentially different choices at different indices.</p><h3>Notes <span class="abs-state">draft</span></h3><p>For the existence of choice functions in the finite case, see <a class="pn-xlink" data-xlink="prop.finite-choice" href="prop.finite-choice.en.html" title="Finite choice does not require the axiom of choice">Finite choice does not require the axiom of choice</a>. For equivalent formulations in the general case, see <a class="pn-xlink" data-xlink="prop.choice-forms" href="prop.choice-forms.en.html" title="Cartesian-product and transversal forms of the axiom of choice">Cartesian-product and transversal forms of the axiom of choice</a>.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement reviewed · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>For a family of sets <span class="mx">$F$</span>, a <strong>choice function</strong> is a <a class="pn-xlink" data-xlink="def.function" href="def.function.en.html" title="mapping">function with domain</a> <span class="mx">$F$</span> such that <span class="mx">$f(X)\in X$</span> for every <span class="mx">$X\in F$</span>. For an indexed family <span class="mx">$(A_i)_{i\in I}$</span>, a choice function has domain <span class="mx">$I$</span> and satisfies <span class="mx">$f(i)\in A_i$</span>. The latter form allows the same set to appear at several indices, and the choices at these indices may differ.</p><h3>Notes <span class="abs-state">draft</span></h3><p>For the existence of choice functions in the finite case, see <a class="pn-xlink" data-xlink="prop.finite-choice" href="prop.finite-choice.en.html" title="Finite choice does not require the axiom of choice">Finite choice does not require the axiom of choice</a>. For equivalent formulations in the general case, see <a class="pn-xlink" data-xlink="prop.choice-forms" href="prop.choice-forms.en.html" title="Cartesian-product and transversal forms of the axiom of choice">Cartesian-product and transversal forms of the axiom of choice</a>.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">3</span></h3>
 <ul class="edges"><li class="edge" data-kind="implication" id="e-imp.finite-choice">
@@ -137,14 +145,14 @@
       <a href="../browse/order.choice.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="def.choicefn.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="def.choicefn.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>def.choicefn</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

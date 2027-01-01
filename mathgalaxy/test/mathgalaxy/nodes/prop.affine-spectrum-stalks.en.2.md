@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.affine-spectrum-stalks)　·　[Chinese page (authoritative)](./prop.affine-spectrum-stalks.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Local fractions on the affine spectrum form a sheaf of commutative rings, with unital restriction maps and the zero ring of sections on the empty open set. At each prime ideal $\mathfrak p$, evaluation induces a ring isomorphism from the stalk of the structure sheaf:
 
 $$\mathcal O_{X,\mathfrak p}\cong R_{\mathfrak p}.$$

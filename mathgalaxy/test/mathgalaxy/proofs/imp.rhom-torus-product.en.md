@@ -1,4 +1,4 @@
-# imp.rhom-torus-product · implication · draft translation
+# imp.rhom-torus-product · implication · reviewed translation
 
 prop.rhom-banach-discrete-zero + prop.breen-deligne-ss-stonean + thm.dyckhoff + prop.filtered-limit-cohomology + prop.condab-section + def.condensed-abelian-group + prop.rhom-ze-powers + prop.cond-torus-exact + prop.filtered-exact + thm.cond-equiv-fchaus + prop.stonean-free-retract + prop.spectral-sequence-comparison ⇒ lem.rhom-torus-product
 

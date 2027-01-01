@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [dep.adjoint-to-six-functors](../proofs/dep.adjoint-to-six-functors.en.md) · definition (draft)
 
-- [dep.internal-hom-to-six-functors](../proofs/dep.internal-hom-to-six-functors.en.md) · analogy (draft)
+- [dep.internal-hom-to-six-functors](../proofs/dep.internal-hom-to-six-functors.en.md) · analogy (reviewed)
 
 
 Cite: `def.six-functors` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

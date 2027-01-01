@@ -5,7 +5,7 @@ English entry · root `../`
 ## Statement · **draft**
 The action of a finite group $G$ by left multiplication on the group algebra $F[G]$ is called the **left regular representation**. In the standard basis indexed by $G$, $\rho_{\mathrm{reg}}(g)e_h=e_{gh}$. If the basis vector $e_h$ is identified with the indicator function of the point $h$, the corresponding action on functions is $(gf)(x)=f(g^{-1}x)$.
 
-## Notes · **draft**
+## Notes · **reviewed**
 The representation matrices merely permute the basis vectors. For their traces and the decomposition into irreducibles see `cor.regular-character-decomposition`.
 
 ## Incoming relations and proofs

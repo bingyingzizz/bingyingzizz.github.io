@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.pushforward-enough-injectives)　·　[Chinese page (authoritative)](./thm.pushforward-enough-injectives.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement draft · notes reviewed · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 30 · theorem · cluster Sheaf Cohomology (`hom.sheafcoh`) · Homological Algebra / Category Theory
 names: `Enough Injectives` (short) · `Abelian Sheaves Have Enough Injectives` (full)

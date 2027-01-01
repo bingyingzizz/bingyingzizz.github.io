@@ -1,4 +1,4 @@
-# dep.finite-power-set-count-omega · definition · draft translation
+# dep.finite-power-set-count-omega · definition · reviewed translation
 
 def.omega used by cor.finite-power-set-count
 

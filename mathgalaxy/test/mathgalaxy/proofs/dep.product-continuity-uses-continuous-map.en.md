@@ -1,4 +1,4 @@
-# dep.product-continuity-uses-continuous-map · definition · draft translation
+# dep.product-continuity-uses-continuous-map · definition · reviewed translation
 
 def.continuous-map used by prop.product-continuity
 

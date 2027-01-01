@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.module-constructions-to-hom-fg-direct-sum](../proofs/dep.module-constructions-to-hom-fg-direct-sum.en.md) · definition (draft)
 
-- [def-link.finitely-generated-module-hom-fg-direct-sum](../proofs/def-link.finitely-generated-module-hom-fg-direct-sum.en.md) · definition (draft)
+- [def-link.finitely-generated-module-hom-fg-direct-sum](../proofs/def-link.finitely-generated-module-hom-fg-direct-sum.en.md) · definition (reviewed)
 
 - [def-link.module-hom-hom-fg-direct-sum](../proofs/def-link.module-hom-hom-fg-direct-sum.en.md) · definition (draft)
 

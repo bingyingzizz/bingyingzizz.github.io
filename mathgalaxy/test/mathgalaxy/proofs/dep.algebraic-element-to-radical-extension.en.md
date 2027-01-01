@@ -1,4 +1,4 @@
-# dep.algebraic-element-to-radical-extension · definition · draft translation
+# dep.algebraic-element-to-radical-extension · definition · reviewed translation
 
 def.algebraic-element used by def.radical-extension
 

@@ -1,4 +1,4 @@
-# dep.order-topology-in-ordinal-not-kappa-cg · definition · draft translation
+# dep.order-topology-in-ordinal-not-kappa-cg · definition · reviewed translation
 
 def.order-topology used by ex.ordinal-not-kappa-cg
 

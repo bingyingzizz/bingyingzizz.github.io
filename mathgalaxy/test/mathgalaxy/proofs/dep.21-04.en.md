@@ -1,4 +1,4 @@
-# dep.21-04 · definition · draft translation
+# dep.21-04 · definition · reviewed translation
 
 def.group-representation used by def.direct-sum-representation
 

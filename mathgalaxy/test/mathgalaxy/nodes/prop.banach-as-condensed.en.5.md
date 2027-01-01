@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.banach-as-condensed)　·　[Chinese page (authoritative)](./prop.banach-as-condensed.md)
 
-- [imp.banach-condensed-descent](../proofs/imp.banach-condensed-descent.en.md) · implication (draft)
+- [imp.banach-condensed-descent](../proofs/imp.banach-condensed-descent.en.md) · implication (reviewed)
 
 - [dep.bcd-banach](../proofs/dep.bcd-banach.en.md) · definition (reviewed)
 

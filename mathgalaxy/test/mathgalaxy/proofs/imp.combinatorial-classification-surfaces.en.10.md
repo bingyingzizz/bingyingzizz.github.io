@@ -1,5 +1,5 @@
-# imp.combinatorial-classification-surfaces · implication · draft translation
+# imp.combinatorial-classification-surfaces · implication · reviewed translation
 
-ism of the boundaries extends radially, so this is equivalent to gluing two hemispheres along the equator, giving a sphere.
+other along their entire boundaries. The boundary pairing homeomorphism extends radially, so this amounts to gluing two hemispheres along the equator, which gives the sphere.
 
 > continued in proofs/imp.combinatorial-classification-surfaces.en.11.md

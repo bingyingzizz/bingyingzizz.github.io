@@ -1,4 +1,4 @@
-# dep.dertri-dercat · definition · draft translation
+# dep.dertri-dercat · definition · reviewed translation
 
 def.derived-category used by prop.derived-category-triangulated
 

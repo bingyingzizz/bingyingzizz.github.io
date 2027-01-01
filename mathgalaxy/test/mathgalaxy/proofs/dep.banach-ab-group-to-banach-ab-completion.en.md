@@ -1,4 +1,4 @@
-# dep.banach-ab-group-to-banach-ab-completion · definition · draft translation
+# dep.banach-ab-group-to-banach-ab-completion · definition · reviewed translation
 
 def.banach-ab-group used by prop.banach-ab-completion
 

@@ -14,6 +14,6 @@ Projectivity allows any map to lift along a continuous surjection. For the conve
 
 ## Incoming relations and proofs
 
-- [dep.gleason-uses-chaus](../proofs/dep.gleason-uses-chaus.en.md) · definition (draft)
+- [dep.gleason-uses-chaus](../proofs/dep.gleason-uses-chaus.en.md) · definition (reviewed)
 
 > continued in nodes/thm.gleason.en.2.md

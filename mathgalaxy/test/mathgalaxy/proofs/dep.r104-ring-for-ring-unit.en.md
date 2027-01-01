@@ -1,4 +1,4 @@
-# dep.r104-ring-for-ring-unit · definition · draft translation
+# dep.r104-ring-for-ring-unit · definition · reviewed translation
 
 def.ring used by def.ring-unit
 

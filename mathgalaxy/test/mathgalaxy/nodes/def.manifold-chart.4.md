@@ -1,7 +1,7 @@
 # 图卡　`def.manifold-chart`　·　续页（第 4 页）
 [在星图里打开](../#n=def.manifold-chart)　·　第 1 页 [nodes/def.manifold-chart.md](./def.manifold-chart.md)　·　上一页 [nodes/def.manifold-chart.3.md](./def.manifold-chart.3.md)
 
-## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative（续）
+## English abstract · reviewed by Diamond internal /root/en_f_first (2026-12-30) · Chinese is authoritative（续）
 A chart assigns coordinates to points in an open set. Overlapping coordinate neighborhoods have a transition map relating the two coordinates of each common point.
 
 Let $M$ be a topological space, with $n \ge 0$.

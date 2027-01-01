@@ -1,4 +1,4 @@
-# dep.signed-measure-ac-and-variations · definition · draft translation
+# dep.signed-measure-ac-and-variations · definition · reviewed translation
 
 def.signed-measure used by prop.ac-and-variations
 

@@ -1,4 +1,4 @@
-# imp.gauss-egregium · implication · draft translation
+# imp.gauss-egregium · implication · reviewed translation
 
 thm.gauss-equation + thm.structure-equations + prop.connection-antisymmetric + prop.pullback-forms + lem.adapted-frame + thm.gram-schmidt ⇒ thm.theorema-egregium
 

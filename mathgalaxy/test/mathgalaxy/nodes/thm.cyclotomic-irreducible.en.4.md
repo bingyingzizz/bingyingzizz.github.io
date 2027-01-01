@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.cyclotomic-irreducible)　·　[Chinese page (authoritative)](./thm.cyclotomic-irreducible.md)
 
-- [def-link.generated-field-cyclotomic-irreducible](../proofs/def-link.generated-field-cyclotomic-irreducible.en.md) · definition (draft)
+- [def-link.generated-field-cyclotomic-irreducible](../proofs/def-link.generated-field-cyclotomic-irreducible.en.md) · definition (reviewed)
 
 - [imp.cyclotomic-irreducible](../proofs/imp.cyclotomic-irreducible.en.md) · implication (draft)
 

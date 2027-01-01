@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.countable-to-infinite-countable-subset](../proofs/dep.countable-to-infinite-countable-subset.en.md) · definition (draft)
 
-- [dep.subset-to-infinite-countable-subset](../proofs/dep.subset-to-infinite-countable-subset.en.md) · definition (draft)
+- [dep.subset-to-infinite-countable-subset](../proofs/dep.subset-to-infinite-countable-subset.en.md) · definition (reviewed)
 
 - [imp.infinite-countable-subset](../proofs/imp.infinite-countable-subset.en.md) · implication (draft)
 

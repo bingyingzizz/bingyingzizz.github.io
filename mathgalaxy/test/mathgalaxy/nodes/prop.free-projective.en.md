@@ -16,6 +16,6 @@ To obtain a lift, choose preimages on the basis and extend uniquely.
 
 - [imp.free-projective](../proofs/imp.free-projective.en.md) · implication (draft)
 
-- [dep.free-projective-uses-chaus](../proofs/dep.free-projective-uses-chaus.en.md) · definition (draft)
+- [dep.free-projective-uses-chaus](../proofs/dep.free-projective-uses-chaus.en.md) · definition (reviewed)
 
 > continued in nodes/prop.free-projective.en.2.md

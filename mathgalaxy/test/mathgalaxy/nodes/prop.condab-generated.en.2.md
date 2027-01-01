@@ -2,9 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.condab-generated)　·　[Chinese page (authoritative)](./prop.condab-generated.md)
 
-## Notes · **draft**
-Every object is a quotient of a direct sum of objects in this generating family. The direct sum is still projective, but an infinite direct sum need not be finitely presented. This allows projective resolutions to compute left derived functors in $\mathrm{CondAb}$. Existence of injective resolutions follows from a general property of Grothendieck categories; see `prop.grothendieck-enough-injectives`.
-
-## Incoming relations and proofs
+## Statement · **draft**
+Fix the test-space bound in `def.condensed-set`. The family of free condensed abelian groups $\mathbb Z[F]$ corresponding to a small skeleton of free compact Hausdorff spaces within the bound forms a family of **finitely presented projective generators** of $\mathrm{CondAb}$. In particular this category has enough projective objects.
 
 > continued in nodes/prop.condab-generated.en.3.md

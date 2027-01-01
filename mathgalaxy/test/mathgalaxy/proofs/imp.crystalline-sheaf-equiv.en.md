@@ -2,6 +2,6 @@
 
 def.crystalline-sheaf + def.sheaf + prop.left-adjoint-unique + def.topos-morphism + def.cat-equivalence + prop.lex-continuous-topos-morphism ⇒ prop.crystalline-sheaf-equiv
 
-Realizing at the identity map and taking inverse images along structure maps
+Realize at the identity map, then take inverse images along the structure maps
 
 > continued in proofs/imp.crystalline-sheaf-equiv.en.2.md

@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.scalar-restriction-fg)　·　[Chinese page (authoritative)](./prop.scalar-restriction-fg.md)
 
-- [def-link.finitely-generated-module-scalar-restriction-fg](../proofs/def-link.finitely-generated-module-scalar-restriction-fg.en.md) · definition (draft)
+- [def-link.finitely-generated-module-scalar-restriction-fg](../proofs/def-link.finitely-generated-module-scalar-restriction-fg.en.md) · definition (reviewed)
 
-- [def-link.scalar-restriction-scalar-restriction-fg](../proofs/def-link.scalar-restriction-scalar-restriction-fg.en.md) · definition (draft)
+- [def-link.scalar-restriction-scalar-restriction-fg](../proofs/def-link.scalar-restriction-scalar-restriction-fg.en.md) · definition (reviewed)
 
 - [def-link.ring-hom-scalar-restriction-fg](../proofs/def-link.ring-hom-scalar-restriction-fg.en.md) · definition (draft)
 

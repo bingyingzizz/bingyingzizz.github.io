@@ -1,4 +1,4 @@
-# dep.irreducible-element-for-bezout-irreducible-prime · definition · draft translation
+# dep.irreducible-element-for-bezout-irreducible-prime · definition · reviewed translation
 
 def.irreducible-element used by prop.bezout-irreducible-prime
 

@@ -12,7 +12,7 @@ English entry · root `../`
 
 - [dep.hg81.046](../proofs/dep.hg81.046.en.md) · definition (draft)
 
-- [dep.hg81.047](../proofs/dep.hg81.047.en.md) · definition (draft)
+- [dep.hg81.047](../proofs/dep.hg81.047.en.md) · definition (reviewed)
 
 - [def-link.gring-bar](../proofs/def-link.gring-bar.en.md) · definition (reviewed)
 

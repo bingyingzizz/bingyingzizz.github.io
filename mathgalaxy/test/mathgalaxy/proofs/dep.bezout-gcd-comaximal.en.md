@@ -1,4 +1,4 @@
-# dep.bezout-gcd-comaximal · definition · draft translation
+# dep.bezout-gcd-comaximal · definition · reviewed translation
 
 def.comaximal used by prop.bezout-gcd
 

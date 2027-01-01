@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 Ω⊂mathbb C 为非空开集。取 Kn={z∈Ω:|z|≤ n, dist(z,mathbb C∖Ω)≥1/n} (n≥1), 约定 dist(z,∅)=+∞ 。则各 Kn 紧， Kn⊂intKn+1 ，并且 Ω=⋃n≥1Kn 。每个 Kn 的补集只有有限多个有界连通分支，每一个都与 mathbb C∖Ω… · English: Compact exhaustion of a planar open set, each member having finitely many bounded complementary components, all meeting the complement of the open set">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.planar-runge-exhaustion.html">
 <link rel="alternate" type="text/markdown" href="prop.planar-runge-exhaustion.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.planar-runge-exhaustion.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="prop.planar-runge-exhaustion.en.html">
 <link rel="alternate" hreflang="zh-CN" href="prop.planar-runge-exhaustion.html">
 <link rel="alternate" hreflang="x-default" href="prop.planar-runge-exhaustion.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.planar-runge-exhaustion.html#concept","name":"平面开集的 Runge 穷竭","alternateName":"Compact exhaustion of a planar open set, each member having finitely many bounded complementary components, all meeting the complement of the open set","description":"设 Ω⊂mathbb C 为非空开集。取 Kn={z∈Ω:|z|≤ n, dist(z,mathbb C∖Ω)≥1/n} (n≥1), 约定 dist(z,∅)=+∞ 。则各 Kn 紧， Kn⊂intKn+1 ，并且 Ω=⋃n≥1Kn 。每个 Kn 的补集只有有限多个有界连通分支，每一个都与 mathbb C∖Ω…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.planar-runge-exhaustion.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"复变函数, 平面开集的 Runge 穷竭"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"复变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#complex"},{"@type":"ListItem","position":3,"name":"解析延拓与整函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.entire.html"},{"@type":"ListItem","position":4,"name":"平面开集的 Runge 穷竭","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.planar-runge-exhaustion.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#3E7FB8">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.planar-runge-exhaustion.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#complex">复变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.entire.html">解析延拓与整函数</a><span class="sep">›</span><span aria-current="page">平面开集的 Runge 穷竭</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.planar-runge-exhaustion.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>平面开集的 Runge 穷竭<span class="en" lang="en">Compact exhaustion of a planar open set, each member having finitely many bounded complementary components, all meeting the complement of the open set</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=prop.planar-runge-exhaustion">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="prop.planar-runge-exhaustion.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">平面开集存在其有界补集分支有限且皆遇区域外的紧穷竭</p>
     <ul class="facts"><li>命题</li><li>依赖深度 layer 29</li><li>复变函数</li><li>解析延拓与整函数</li></ul>
@@ -61,7 +69,7 @@
   <section class="sec"><h2>所属主题</h2><a href="thm.runge.html">Runge 逼近定理</a></section>
 <section class="sec notes"><h2>说明</h2><p>其中若干 <span class="mx">$K_n$</span> 可以为空；不要求<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>连通。此穷竭的附加性质使 <a class="pn-xlink" data-xlink="prop.runge-domain-rational-approximation" href="prop.runge-domain-rational-approximation.html" title="区域外极点的有理逼近">区域外极点的有理逼近</a> 可用于各个 <span class="mx">$K_n$</span>。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$\Omega\subset\mathbb C$</span> be a nonempty <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">open set</a>. Take</p><div class="mx mx-d">$$K_n=\{z\in\Omega:|z|\le n,\ \operatorname{dist}(z,\mathbb C\setminus\Omega)\ge1/n\}\qquad(n\ge1),$$</div><p>with the convention <span class="mx">$\operatorname{dist}(z,\emptyset)=+\infty$</span>. Each <span class="mx">$K_n$</span> is compact, <span class="mx">$K_n\subset\operatorname{int}K_{n+1}$</span>, and <span class="mx">$\Omega=\bigcup_{n\ge1}K_n$</span>. The complement of each <span class="mx">$K_n$</span> has only finitely many bounded <a class="pn-xlink" data-xlink="def.connected" href="def.connected.en.html" title="connected">connected components</a>, each intersecting <span class="mx">$\mathbb C\setminus\Omega$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>Some of the <span class="mx">$K_n$</span> may be empty; the <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">open set</a> need not be connected. The additional property of this exhaustion allows <a class="pn-xlink" data-xlink="prop.runge-domain-rational-approximation" href="prop.runge-domain-rational-approximation.en.html" title="Rational approximation with poles outside the open set">Rational approximation with poles outside the open set</a> to be applied to each <span class="mx">$K_n$</span>.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$\Omega\subset\mathbb C$</span> be a nonempty <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">open set</a>. Define</p><div class="mx mx-d">$$K_n=\{z\in\Omega:|z|\le n,\ \operatorname{dist}(z,\mathbb C\setminus\Omega)\ge1/n\}\qquad(n\ge1),$$</div><p>where by convention <span class="mx">$\operatorname{dist}(z,\emptyset)=+\infty$</span>. The sets <span class="mx">$K_n$</span> <a class="pn-xlink" data-xlink="def.compact" href="def.compact.en.html" title="compact">are compact</a>, with <span class="mx">$K_n\subset\operatorname{int}K_{n+1}$</span> and <span class="mx">$\Omega=\bigcup_{n\ge1}K_n$</span>. The complement of each <span class="mx">$K_n$</span> has finitely many bounded <a class="pn-xlink" data-xlink="def.connected" href="def.connected.en.html" title="connected">connected components</a>, each of which intersects <span class="mx">$\mathbb C\setminus\Omega$</span>.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>Some of the <span class="mx">$K_n$</span> are allowed to be empty, and the <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">open set</a> need not be connected. The extra condition on this exhaustion permits the application of <a class="pn-xlink" data-xlink="prop.runge-domain-rational-approximation" href="prop.runge-domain-rational-approximation.en.html" title="Rational approximation with poles outside the open set">Rational approximation with poles outside the open set</a> to each <span class="mx">$K_n$</span>.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
 <ul class="edges"><li class="edge" data-kind="implication" id="e-imp.mittag-leffler">
@@ -106,14 +114,14 @@
       <a href="../browse/analysis.entire.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="prop.planar-runge-exhaustion.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="prop.planar-runge-exhaustion.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>prop.planar-runge-exhaustion</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

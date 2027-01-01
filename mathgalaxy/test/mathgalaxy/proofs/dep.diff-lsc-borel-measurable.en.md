@@ -1,4 +1,4 @@
-# dep.diff-lsc-borel-measurable · definition · draft translation
+# dep.diff-lsc-borel-measurable · definition · reviewed translation
 
 def.measurable-function used by prop.lsc-borel-measurable
 

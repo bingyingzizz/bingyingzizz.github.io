@@ -1,4 +1,4 @@
-# dep.ac-function-integral-is-ac-nbv · definition · draft translation
+# dep.ac-function-integral-is-ac-nbv · definition · reviewed translation
 
 def.ac-function used by cor.integral-is-ac-nbv
 

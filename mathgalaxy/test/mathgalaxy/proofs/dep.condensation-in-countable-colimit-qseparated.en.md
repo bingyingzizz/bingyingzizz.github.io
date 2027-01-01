@@ -1,4 +1,4 @@
-# dep.condensation-in-countable-colimit-qseparated · definition · draft translation
+# dep.condensation-in-countable-colimit-qseparated · definition · reviewed translation
 
 def.condensation used by prop.countable-colimit-qseparated
 

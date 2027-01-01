@@ -16,7 +16,7 @@ English entry · root `../`
 
 - [def-link.dimshift-syzygy](../proofs/def-link.dimshift-syzygy.en.md) · definition (reviewed)
 
-- [imp-link.dimshift-extrhom](../proofs/imp-link.dimshift-extrhom.en.md) · implication (draft)
+- [imp-link.dimshift-extrhom](../proofs/imp-link.dimshift-extrhom.en.md) · implication (reviewed)
 
 
 Cite: `prop.dimension-shift` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

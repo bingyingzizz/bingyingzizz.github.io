@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.diff-rn-ae](../proofs/dep.diff-rn-ae.en.md) · definition (draft)
 
-- [dep.diff-rn-measure](../proofs/dep.diff-rn-measure.en.md) · definition (draft)
+- [dep.diff-rn-measure](../proofs/dep.diff-rn-measure.en.md) · definition (reviewed)
 
 - [dep.shrinks-nicely-rn-pointwise](../proofs/dep.shrinks-nicely-rn-pointwise.en.md) · definition (draft)
 

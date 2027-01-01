@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.k-plus-injectives)　·　[Chinese page (authoritative)](./thm.k-plus-injectives.md)
 
-- [dep.kplus-bounded](../proofs/dep.kplus-bounded.en.md) · definition (draft)
+- [dep.kplus-bounded](../proofs/dep.kplus-bounded.en.md) · definition (reviewed)
 
 - [dep.kplus-enough](../proofs/dep.kplus-enough.en.md) · definition (draft)
 

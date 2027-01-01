@@ -2,12 +2,12 @@
 English entry · root `../`
 [in graph](../#n=prop.metrizable-normal)　·　[Chinese page (authoritative)](./prop.metrizable-normal.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 21 · proposition · cluster Metrizability (`topology.metrizable`) · Topology
 names: `Metrizable Spaces` (short) · `Properties of Metrizable Spaces` (full)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $X$ be a **metrizable** topological space. Then $X$
 1. is **Hausdorff** and **first-countable**;
 2. is **normal** (hence regular, so `lem.urysohn` applies);

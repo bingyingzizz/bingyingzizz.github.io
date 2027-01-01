@@ -1,4 +1,4 @@
-# dep.complex-measure-absolute-continuity · definition · draft translation
+# dep.complex-measure-absolute-continuity · definition · reviewed translation
 
 def.complex-measure used by def.absolute-continuity
 

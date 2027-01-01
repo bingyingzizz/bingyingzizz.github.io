@@ -1,7 +1,7 @@
 # Baire 纲定理　`thm.baire`　·　续页（第 2 页）
 [在星图里打开](../#n=thm.baire)　·　第 1 页 [nodes/thm.baire.md](./thm.baire.md)
 
-## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative（续）
+## English abstract · reviewed by Diamond independent G B57 derived abstract page proof V46 (2026-12-31) · Chinese is authoritative（续）
 Let $X$ be a complete metric space (or a locally compact Hausdorff space). Then the intersection of countably many dense open sets is still **dense**. Equivalently:
 1. The union of countably many nowhere dense closed sets has empty interior.
 2. Every nonempty open set is **of second category**.

@@ -1,4 +1,4 @@
-# dep.r109-module-hom-column-module · definition · draft translation
+# dep.r109-module-hom-column-module · definition · reviewed translation
 
 def.module-hom used by prop.matrix-division-ring-column-module
 

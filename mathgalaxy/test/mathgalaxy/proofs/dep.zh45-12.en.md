@@ -1,4 +1,4 @@
-# dep.zh45-12 · definition · draft translation
+# dep.zh45-12 · definition · reviewed translation
 
 def.derivative used by prop.bv-regularity
 

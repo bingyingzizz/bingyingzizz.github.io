@@ -1,4 +1,4 @@
-# dep.wallis-product-integer · definition · draft translation
+# dep.wallis-product-integer · definition · reviewed translation
 
 def.int used by thm.wallis-product
 

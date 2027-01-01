@@ -1,4 +1,4 @@
-# dep.field-for-radical-common-tower-115 · definition · draft translation
+# dep.field-for-radical-common-tower-115 · definition · reviewed translation
 
 def.field used by lem.radical-common-tower
 

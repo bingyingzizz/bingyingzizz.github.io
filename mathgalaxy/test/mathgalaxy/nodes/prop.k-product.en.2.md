@@ -7,10 +7,10 @@ In general one must apply $k$ once more to the ordinary product; when $Y$ is loc
 
 ## Incoming relations and proofs
 
-- [dep.cg28-locally-compact-space-to-k-product](../proofs/dep.cg28-locally-compact-space-to-k-product.en.md) · definition (draft)
+- [dep.cg28-locally-compact-space-to-k-product](../proofs/dep.cg28-locally-compact-space-to-k-product.en.md) · definition (reviewed)
 
-- [dep.cg28-hausdorff-to-k-product](../proofs/dep.cg28-hausdorff-to-k-product.en.md) · definition (draft)
+- [dep.cg28-hausdorff-to-k-product](../proofs/dep.cg28-hausdorff-to-k-product.en.md) · definition (reviewed)
 
-- [dep.cat-top-prop-k-product](../proofs/dep.cat-top-prop-k-product.en.md) · definition (draft)
+- [dep.cat-top-prop-k-product](../proofs/dep.cat-top-prop-k-product.en.md) · definition (reviewed)
 
 > continued in nodes/prop.k-product.en.3.md

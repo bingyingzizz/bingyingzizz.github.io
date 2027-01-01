@@ -1,4 +1,4 @@
-# dep.universal-arrow-functor · definition · draft translation
+# dep.universal-arrow-functor · definition · reviewed translation
 
 def.functor used by def.universal-arrow
 

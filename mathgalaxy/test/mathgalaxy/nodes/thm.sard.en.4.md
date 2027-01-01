@@ -4,7 +4,7 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.diff-euclidean-lebesgue-sard](../proofs/dep.diff-euclidean-lebesgue-sard.en.md) · definition (draft)
+- [dep.diff-euclidean-lebesgue-sard](../proofs/dep.diff-euclidean-lebesgue-sard.en.md) · definition (reviewed)
 
 - [dep.mv-critical-point-in-sard](../proofs/dep.mv-critical-point-in-sard.en.md) · definition (draft)
 

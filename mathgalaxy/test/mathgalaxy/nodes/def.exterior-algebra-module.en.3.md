@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.exterior-algebra-module)　·　[Chinese page (authoritative)](./def.exterior-algebra-module.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The definition also applies in characteristic $2$; antisymmetry alone is not sufficient to ensure that the squares vanish. The homogeneous components in each degree are `def.exterior-power-module`; see `prop.exterior-algebra-components`. For the model over a field see `def.exterior-algebra`.
 
 ## Incoming relations and proofs

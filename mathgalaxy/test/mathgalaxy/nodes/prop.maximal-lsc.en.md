@@ -7,7 +7,7 @@ English entry · root `../`
 layer 35 · proposition · cluster Differentiation Theorems (`analysis.differentiation`) · Functions of a Real Variable / Mathematical Analysis
 
 ## Statement · **draft**
-If $f\in L^1_{\rm loc}(\mathbb R^n)$, then the maximal function $Hf$ is lower semicontinuous, and hence a measurable function for the Borel sigma-algebras, with values in $[0,\infty]$.
+If $f\in L^1_{\rm loc}(\mathbb R^n)$, then the maximal function $Hf$ is lower semicontinuous and hence Borel measurable, with values in $[0,\infty]$.
 
 ## Incoming relations and proofs
 

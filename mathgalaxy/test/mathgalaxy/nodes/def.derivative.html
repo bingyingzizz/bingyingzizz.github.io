@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 F : (a, b) → ℂ ， x0 ∈ (a, b) 。 F 在 x0 可导，当且仅当极限 F'(x0) := limh → 0 (F(x0 + h) - F(x0))/(h) 存在且有限，其中 h 取使 x0+h∈(a,b) 的非零实数。def.function-limit 只规定实值函数的极限。这里保… · English: derivative">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.derivative.html">
 <link rel="alternate" type="text/markdown" href="def.derivative.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.derivative.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="def.derivative.en.html">
 <link rel="alternate" hreflang="zh-CN" href="def.derivative.html">
 <link rel="alternate" hreflang="x-default" href="def.derivative.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.derivative.html#concept","name":"导数","alternateName":"derivative","description":"设 F : (a, b) → ℂ ， x0 ∈ (a, b) 。 F 在 x0 可导，当且仅当极限 F'(x0) := limh → 0 (F(x0 + h) - F(x0))/(h) 存在且有限，其中 h 取使 x0+h∈(a,b) 的非零实数。def.function-limit 只规定实值函数的极限。这里保…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.derivative.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.derivative","keywords":"定义, 导数"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"数学分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis"},{"@type":"ListItem","position":3,"name":"实数与极限","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.real.html"},{"@type":"ListItem","position":4,"name":"导数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.derivative.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#3AA8D8">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.derivative.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis">数学分析</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.real.html">实数与极限</a><span class="sep">›</span><span aria-current="page">导数</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.derivative.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>导数<span class="en" lang="en">derivative</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=def.derivative">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="def.derivative.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">导数 <span class="mx">$F'$</span></p>
     <ul class="facts"><li>定义</li><li>依赖深度 layer 23</li><li>数学分析</li><li>实数与极限</li></ul>
@@ -82,7 +90,7 @@
   <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.rolle.html">Rolle 中值定理</a> <span class="plus">+</span> <a href="prop.continuous-arithmetic.html">连续函数的运算</a> <span class="plus">+</span> <a href="thm.derivative-rules.html">求导法则</a> <span class="arrow">⟹</span> <a href="thm.mvt.html">Lagrange 中值定理</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.mvt.html" title="证明页（独立网页）">证明页 ↗</a></div>
   <div class="edge-title">Rolle 定理 <span class="mx">$\implies$</span> Lagrange 中值定理</div>
 <div data-conclusion="thm.mvt"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$a &lt; b$</span>，<a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.html" title="函数">实值函数</a> <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上<a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">连续</a>、在 <span class="mx">$(a, b)$</span> 内<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">可导</a>。则存在 <span class="mx">$\xi \in (a, b)$</span> 使</p><div class="mx mx-d" data-mg-linked-tex="f(b) - f(a) = \href{def.derivative.html}{f'(\xi)}\,(b - a)" data-mg-part-links="[{&quot;href&quot;:&quot;def.derivative.html&quot;,&quot;target&quot;:&quot;def.derivative&quot;}]">$$f(b) - f(a) = f'(\xi)\,(b - a)$$</div><p>等价地 <a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数"><span class="mx">$f'(\xi) = \dfrac{f(b) - f(a)}{b - a}$</span></a>：<strong>平均变化率必在某点被瞬时变化率取到</strong>。</p></div></div>
-  <div class="proof"><p>令</p><div class="mx mx-d">$$g(x) := f(x) - \frac{f(b) - f(a)}{b - a}\,(x - a)$$</div><p>即从 <span class="mx">$f$</span> 减去端点连线相对左端点的高度增量。由<a class="pn-xlink" data-xlink="prop.continuous-arithmetic" href="prop.continuous-arithmetic.html" title="连续函数的运算">连续函数的运算</a>，<span class="mx">$g$</span> 在 <span class="mx">$[a,b]$</span> 上<a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">连续</a>。函数 <span class="mx">$x\mapsto x-a$</span> 的差商恒为一，由<a class="pn-xlink" data-xlink="thm.derivative-rules" href="thm.derivative-rules.html" title="求导法则">求导法则</a>，<span class="mx">$g$</span> 在 <span class="mx">$(a,b)$</span> 内<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">可导</a>，且 <span class="mx">$g'(x)=f'(x)-(f(b)-f(a))/(b-a)$</span>。又有</p><div class="mx mx-d">$$g(a) = f(a), \qquad g(b) = f(b) - (f(b) - f(a)) = f(a)$$</div><p>故 <span class="mx">$g(a) = g(b)$</span>。由 <a class="pn-xlink" data-xlink="thm.rolle" href="thm.rolle.html" title="Rolle 中值定理">Rolle 定理</a>，存在 <span class="mx">$\xi \in (a, b)$</span> 使 <a class="pn-xlink" data-xlink="thm.rolle" href="thm.rolle.html" title="Rolle 中值定理"><span class="mx">$g'(\xi) = 0$</span></a>，即</p><div class="mx mx-d">$$f'(\xi) = \frac{f(b) - f(a)}{b - a}$$</div><p>整理即得 <span class="mx">$f(b) - f(a) = f'(\xi)(b - a)$</span>。∎</p></div>
+  <div class="proof"><p>令</p><div class="mx mx-d">$$g(x) := f(x) - \frac{f(b) - f(a)}{b - a}\,(x - a)$$</div><p>即从 <span class="mx">$f$</span> 减去端点连线相对左端点的高度增量。由<a class="pn-xlink" data-xlink="prop.continuous-arithmetic" href="prop.continuous-arithmetic.html" title="连续函数的运算">连续函数的运算</a>，<span class="mx">$g$</span> 在 <span class="mx">$[a,b]$</span> 上<a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">连续</a>。函数 <span class="mx">$x\mapsto x-a$</span> 的差商恒为一，由<a class="pn-xlink" data-xlink="thm.derivative-rules" href="thm.derivative-rules.html" title="求导法则">求导法则</a>，<span class="mx">$g$</span> 在 <span class="mx">$(a,b)$</span> 内<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">可导</a>，且 <span class="mx">$g'(x)=f'(x)-(f(b)-f(a))/(b-a)$</span>。又有</p><div class="mx mx-d">$$g(a) = f(a), \qquad g(b) = f(b) - (f(b) - f(a)) = f(a)$$</div><p>故 <span class="mx">$g(a) = g(b)$</span>。由 <a class="pn-xlink" data-xlink="thm.rolle" href="thm.rolle.html" title="Rolle 中值定理">Rolle 定理</a>，存在 <span class="mx">$\xi \in (a, b)$</span> 使 <a class="pn-xlink" data-xlink="thm.rolle" href="thm.rolle.html" title="Rolle 中值定理"><span class="mx">$g'(\xi) = 0$</span></a>，即</p><div class="mx mx-d">$$f'(\xi) = \frac{f(b) - f(a)}{b - a}$$</div><p>整理即得 <span class="mx">$f(b) - f(a) = f'(\xi)(b - a)$</span>。∎</p></div><figure data-mg-figure="F-138" data-v5-figure="imp.mvt" style="margin:1em auto;max-width:440px;overflow-wrap:anywhere"><img loading="lazy" decoding="async" width="400" height="272" style="display:block;background:#f8fbfd;border-radius:10px;width:100%;height:auto" src="../../assets/mg-old05-f138-v1.svg" alt="左图绿色切线与红色割线平行，右图绿色切线在抛物线最低点水平。两条切线都在横坐标 1/2 处。"><figcaption style="margin-top:.55em;line-height:1.6;font-size:.94em"><span lang="zh-CN">在 [0,1] 上取 f(x)=1+x²。左图红色割线的斜率为 1。减去从左端起算的高度增量 x，右图得到 g(x)=1+x²−x，两端都取 1。Rolle 定理给出水平切线，在本例中 ξ=1/2，左图同一点的切线平行于割线。</span><small style="display:block;margin-top:.5em">MathGalaxy · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></small></figcaption></figure>
   <div class="edge-note"><p><strong>结论。</strong></p><p>设 <span class="mx">$a &lt; b$</span>，<a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.html" title="函数">实值函数</a> <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上<a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">连续</a>、在 <span class="mx">$(a, b)$</span> 内<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">可导</a>。则存在 <span class="mx">$\xi \in (a, b)$</span> 使</p><div class="mx mx-d" data-mg-linked-tex="f(b) - f(a) = \href{def.derivative.html}{f'(\xi)}\,(b - a)" data-mg-part-links="[{&quot;href&quot;:&quot;def.derivative.html&quot;,&quot;target&quot;:&quot;def.derivative&quot;}]">$$f(b) - f(a) = f'(\xi)\,(b - a)$$</div><p>等价地 <a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数"><span class="mx">$f'(\xi) = \dfrac{f(b) - f(a)}{b - a}$</span></a>：<strong>平均变化率必在某点被瞬时变化率取到</strong>。</p><p>减去割线的增量后，两端等值，问题化为 <a class="pn-xlink" data-xlink="thm.rolle" href="thm.rolle.html" title="Rolle 中值定理">Rolle 定理</a>。Cauchy 中值定理的证明也构造了两端等值的辅助函数。</p></div>
 </li>
 <li class="edge" data-kind="implication" id="e-imp.constant-derivative">
@@ -463,14 +471,14 @@
       <a href="../browse/analysis.real.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="def.derivative.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="def.derivative.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>def.derivative</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

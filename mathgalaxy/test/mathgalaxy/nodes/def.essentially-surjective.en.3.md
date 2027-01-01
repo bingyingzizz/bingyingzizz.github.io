@@ -7,7 +7,7 @@ Note $\cong$ rather than $=$. Essential surjectivity requires every target objec
 
 ## Incoming relations and proofs
 
-- [dep.isomorphism-to-essentially-surjective](../proofs/dep.isomorphism-to-essentially-surjective.en.md) · definition (draft)
+- [dep.isomorphism-to-essentially-surjective](../proofs/dep.isomorphism-to-essentially-surjective.en.md) · definition (reviewed)
 
 - [def-dep.functor-eso](../proofs/def-dep.functor-eso.en.md) · definition (reviewed)
 

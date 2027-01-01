@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.second-form-coordinates)　·　[Chinese page (authoritative)](./prop.second-form-coordinates.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The components $h_{ij}$ and $L,M,N$ represent the same tensor in two different bases. In an orthonormal basis, the matrix of the second fundamental form is the matrix of the shape operator. In an arbitrary basis, one raises an index using the matrix of the first fundamental form.
 
 ## Incoming relations and proofs

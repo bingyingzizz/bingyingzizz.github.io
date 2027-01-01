@@ -1,4 +1,4 @@
-# dep.omega-thm-omega · definition · draft translation
+# dep.omega-thm-omega · definition · reviewed translation
 
 def.omega used by thm.omega
 

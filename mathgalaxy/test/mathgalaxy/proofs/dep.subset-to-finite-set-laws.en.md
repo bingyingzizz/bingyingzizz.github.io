@@ -1,4 +1,4 @@
-# dep.subset-to-finite-set-laws · definition · draft translation
+# dep.subset-to-finite-set-laws · definition · reviewed translation
 
 def.subset used by prop.finite-set-laws
 

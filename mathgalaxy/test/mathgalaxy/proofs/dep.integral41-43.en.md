@@ -1,4 +1,4 @@
-# dep.integral41-43 · definition · draft translation
+# dep.integral41-43 · definition · reviewed translation
 
 def.integral-nonneg used by cor.mct-ae
 

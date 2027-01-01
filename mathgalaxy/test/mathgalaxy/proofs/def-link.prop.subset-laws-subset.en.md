@@ -1,4 +1,4 @@
-# def-link.prop.subset-laws-subset · definition · draft translation
+# def-link.prop.subset-laws-subset · definition · reviewed translation
 
 def.subset used by prop.subset-laws
 

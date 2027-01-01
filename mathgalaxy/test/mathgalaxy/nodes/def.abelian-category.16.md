@@ -2,13 +2,13 @@
 [在星图里打开](../#n=def.abelian-category)　·　第 1 页 [nodes/def.abelian-category.md](./def.abelian-category.md)　·　上一页 [nodes/def.abelian-category.15.md](./def.abelian-category.15.md)
 
 ## 它能推出什么 / 谁在用它（续）
-- ⇒ [`thm.five-lemma`](../nodes/thm.five-lemma.md) 五引理
-- ⇒ [`thm.snake-lemma`](../nodes/thm.snake-lemma.md) 蛇引理
-- ⇒ [`prop.exact-at-points`](../nodes/prop.exact-at-points.md) 短正合列的逐项判据
-- ⇒ [`prop.exact-sequence-subcategory`](../nodes/prop.exact-sequence-subcategory.md) 正合列构成子范畴
-- ⇒ [`prop.injective-criterion`](../nodes/prop.injective-criterion.md) 内射对象的判据
-- ⇒ [`prop.left-exact-criterion`](../nodes/prop.left-exact-criterion.md) 左正合性的判据
-- ⇒ [`prop.lc-ab-preabelian`](../nodes/prop.lc-ab-preabelian.md) 局部紧阿贝尔群不是阿贝尔范畴
-- ⇒ [`lem.cartan-eilenberg`](../nodes/lem.cartan-eilenberg.md) Cartan–Eilenberg 分解
+- 被 [`prop.subcat-additive`](../nodes/prop.subcat-additive.md) 子范畴继承加法与阿贝尔性 用
+- 被 [`thm.analytic-modules`](../nodes/thm.analytic-modules.md) 解析环上的完备模与完备复形 用
+- 被 [`lem.solid-completion-criterion`](../nodes/lem.solid-completion-criterion.md) 完备化判据 用
+- 被 [`prop.mitchell-exactness`](../nodes/prop.mitchell-exactness.md) 嵌入定理的细化 用
+- 被 [`def.exact-couple`](../nodes/def.exact-couple.md) 正合偶 用
+- ⇒ [`prop.split-exact-biproduct`](../nodes/prop.split-exact-biproduct.md) 分裂引理
+- 被 [`def.boundary`](../nodes/def.boundary.md) 边缘 用
+- 被 [`def.cycle`](../nodes/def.cycle.md) 闭链 用
 
 > 续见 [nodes/def.abelian-category.17.md](./def.abelian-category.17.md)

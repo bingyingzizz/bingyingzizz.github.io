@@ -1,4 +1,4 @@
-# dep.integral-over-set-integrals-equal-iff · definition · draft translation
+# dep.integral-over-set-integrals-equal-iff · definition · reviewed translation
 
 def.integral-over-set used by prop.integrals-equal-iff
 

@@ -1,4 +1,4 @@
-# dep.higher-derivative-to-convex-criterion · definition · draft translation
+# dep.higher-derivative-to-convex-criterion · definition · reviewed translation
 
 def.higher-derivative used by thm.convex-criterion
 

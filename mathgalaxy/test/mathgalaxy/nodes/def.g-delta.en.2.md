@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.g-delta)　·　[Chinese page (authoritative)](./def.g-delta.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Taking the intersection of countably many copies of the same open set shows that it is a $G_\delta$ set. Similarly, a closed set is an $F_\sigma$ set. For the two other inclusions in metric spaces, see `prop.metric-gdelta`. For an application to sets of continuity points, see `thm.pointwise-limit-continuity`.
 
 ## Incoming relations and proofs

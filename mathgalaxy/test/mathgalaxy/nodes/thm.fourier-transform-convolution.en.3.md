@@ -2,9 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.fourier-transform-convolution)　·　[Chinese page (authoritative)](./thm.fourier-transform-convolution.md)
 
-- [imp.fourier-transform-convolution-fubini](../proofs/imp.fourier-transform-convolution-fubini.en.md) · implication (draft)
-
-- [dep.schwartz-to-transform-convolution](../proofs/dep.schwartz-to-transform-convolution.en.md) · definition (draft)
+- [dep.schwartz-to-transform-convolution](../proofs/dep.schwartz-to-transform-convolution.en.md) · definition (reviewed)
 
 - [imp.fourier-transform-convolution](../proofs/imp.fourier-transform-convolution.en.md) · implication (draft)
 

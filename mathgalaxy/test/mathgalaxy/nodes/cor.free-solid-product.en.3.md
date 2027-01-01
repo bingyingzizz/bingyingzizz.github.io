@@ -2,8 +2,6 @@
 English entry · root `../`
 [in graph](../#n=cor.free-solid-product)　·　[Chinese page (authoritative)](./cor.free-solid-product.md)
 
-## Incoming relations and proofs
-
 - [dep.product-free-solid](../proofs/dep.product-free-solid.en.md) · definition (reviewed)
 
 - [dep.product-int-measure](../proofs/dep.product-int-measure.en.md) · definition (reviewed)

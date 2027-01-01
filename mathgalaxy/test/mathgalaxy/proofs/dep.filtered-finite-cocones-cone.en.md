@@ -1,4 +1,4 @@
-# dep.filtered-finite-cocones-cone · definition · draft translation
+# dep.filtered-finite-cocones-cone · definition · reviewed translation
 
 def.cone used by prop.filtered-finite-cocones
 

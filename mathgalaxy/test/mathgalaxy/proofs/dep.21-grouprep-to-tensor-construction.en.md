@@ -1,4 +1,4 @@
-# dep.21-grouprep-to-tensor-construction · definition · draft translation
+# dep.21-grouprep-to-tensor-construction · definition · reviewed translation
 
 def.g-module used by prop.tensor-representation-construction
 

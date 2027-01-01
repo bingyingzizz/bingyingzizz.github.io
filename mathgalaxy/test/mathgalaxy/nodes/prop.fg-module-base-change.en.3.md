@@ -7,8 +7,8 @@ Commutativity of $R,S$ is not required. See `def.scalar-extension` for the left 
 
 ## Incoming relations and proofs
 
-- [def-link.finitely-generated-module-fg-module-base-change](../proofs/def-link.finitely-generated-module-fg-module-base-change.en.md) · definition (draft)
+- [def-link.finitely-generated-module-fg-module-base-change](../proofs/def-link.finitely-generated-module-fg-module-base-change.en.md) · definition (reviewed)
 
-- [def-link.scalar-extension-fg-module-base-change](../proofs/def-link.scalar-extension-fg-module-base-change.en.md) · definition (draft)
+- [def-link.scalar-extension-fg-module-base-change](../proofs/def-link.scalar-extension-fg-module-base-change.en.md) · definition (reviewed)
 
 > continued in nodes/prop.fg-module-base-change.en.4.md

@@ -2,6 +2,6 @@
 
 def.nonorientable-genus used by ex.projective-plane
 
-The nonorientable genus is the smallest number of projective planes needed to realize the surface.
+The nonorientable genus is the least number of projective-plane summands whose connected sum realizes the surface.
 
 [Chinese original](./dep.rp2-genus.md)

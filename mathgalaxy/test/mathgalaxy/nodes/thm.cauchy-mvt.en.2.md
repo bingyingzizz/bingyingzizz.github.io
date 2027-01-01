@@ -7,11 +7,11 @@ The cross-multiplied form does not require $g'$ to be nonzero. Taking $g(t)=t$ g
 
 ## Incoming relations and proofs
 
-- [dep.interval-to-cauchy-mvt](../proofs/dep.interval-to-cauchy-mvt.en.md) · definition (draft)
+- [dep.interval-to-cauchy-mvt](../proofs/dep.interval-to-cauchy-mvt.en.md) · definition (reviewed)
 
-- [dep.derivative-to-cauchy-mvt](../proofs/dep.derivative-to-cauchy-mvt.en.md) · definition (draft)
+- [dep.derivative-to-cauchy-mvt](../proofs/dep.derivative-to-cauchy-mvt.en.md) · definition (reviewed)
 
-- [dep.metric-continuity-to-cauchy-mvt](../proofs/dep.metric-continuity-to-cauchy-mvt.en.md) · definition (draft)
+- [dep.metric-continuity-to-cauchy-mvt](../proofs/dep.metric-continuity-to-cauchy-mvt.en.md) · definition (reviewed)
 
 - [imp.cauchy-mvt](../proofs/imp.cauchy-mvt.en.md) · implication (draft)
 

@@ -1,4 +1,4 @@
-# dep.mono-pullback-mono · definition · draft translation
+# dep.mono-pullback-mono · definition · reviewed translation
 
 def.mono used by prop.mono-pullback
 

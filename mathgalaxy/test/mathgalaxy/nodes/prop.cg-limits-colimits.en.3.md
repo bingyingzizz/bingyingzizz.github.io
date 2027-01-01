@@ -7,8 +7,8 @@ For weak Hausdorff compactly generated spaces there is a further reflection $h$,
 
 ## Incoming relations and proofs
 
-- [dep.cg28-compactly-generated-to-cg-limits-colimits](../proofs/dep.cg28-compactly-generated-to-cg-limits-colimits.en.md) · definition (draft)
+- [dep.cg28-compactly-generated-to-cg-limits-colimits](../proofs/dep.cg28-compactly-generated-to-cg-limits-colimits.en.md) · definition (reviewed)
 
-- [dep.cg28-category-of-topological-spaces-to-cg-limits-colimits](../proofs/dep.cg28-category-of-topological-spaces-to-cg-limits-colimits.en.md) · definition (draft)
+- [dep.cg28-category-of-topological-spaces-to-cg-limits-colimits](../proofs/dep.cg28-category-of-topological-spaces-to-cg-limits-colimits.en.md) · definition (reviewed)
 
 > continued in nodes/prop.cg-limits-colimits.en.4.md

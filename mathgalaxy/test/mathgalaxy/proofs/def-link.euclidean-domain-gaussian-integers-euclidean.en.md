@@ -1,4 +1,4 @@
-# def-link.euclidean-domain-gaussian-integers-euclidean · definition · draft translation
+# def-link.euclidean-domain-gaussian-integers-euclidean · definition · reviewed translation
 
 def.euclidean-domain used by prop.gaussian-integers-euclidean
 

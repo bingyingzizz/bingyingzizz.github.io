@@ -1,7 +1,7 @@
 # 图与极限 / Diagrams and Limits（cat.limit）· 节点清单（第 1/3 页）
 
 造出「在图上取值」这件事：交换图 → 锥 → 极限（泛锥）→ 积 / 纤维积 / 等化子。
-中心天体 def.limit　·　42 个节点　·　根 `../`　·　续页 `index/cat.limit.2.md`
+中心天体 def.limit　·　41 个节点　·　根 `../`　·　续页 `index/cat.limit.2.md`
 
 - def.connected-category　连通范畴　layer 6
 - def.inverse-limit-sets　集合的有向逆向极限　layer 6

@@ -9,12 +9,8 @@ that is, $M$ is **acyclic** if and only if its higher Čech cohomology vanishes 
 
 ## Incoming relations and proofs
 
-- [imp.acyclic-iff-cech](../proofs/imp.acyclic-iff-cech.en.md) · implication (draft)
+- [imp.acyclic-iff-cech](../proofs/imp.acyclic-iff-cech.en.md) · implication (reviewed)
 
 - [def-dep.acycliccech-acyclic](../proofs/def-dep.acycliccech-acyclic.en.md) · definition (reviewed)
 
-- [def-dep.acycliccech-cech](../proofs/def-dep.acycliccech-cech.en.md) · definition (reviewed)
-
-
-Cite: `prop.acyclic-iff-cech` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/prop.acyclic-iff-cech.en.3.md

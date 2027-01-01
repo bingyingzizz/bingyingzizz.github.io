@@ -1,4 +1,4 @@
-# imp.combinatorial-classification-surfaces · implication · draft translation
+# imp.combinatorial-classification-surfaces · implication · reviewed translation
 
 lem.triangulated-surface-local + def.polygon-representation + prop.polygon-surface-orientation ⇒ lem.combinatorial-classification-surfaces
 

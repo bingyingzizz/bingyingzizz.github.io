@@ -1,4 +1,4 @@
-# dep.balanced-category-isomorphism · definition · draft translation
+# dep.balanced-category-isomorphism · definition · reviewed translation
 
 def.isomorphism used by def.balanced-category
 

@@ -1,4 +1,4 @@
-# dep.omega-to-dependent-choice · definition · draft translation
+# dep.omega-to-dependent-choice · definition · reviewed translation
 
 def.omega used by def.dependent-choice
 

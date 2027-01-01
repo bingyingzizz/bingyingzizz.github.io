@@ -1,4 +1,4 @@
-# dep.number-function-dini-derivative · definition · draft translation
+# dep.number-function-dini-derivative · definition · reviewed translation
 
 def.number-function used by def.dini-derivative
 

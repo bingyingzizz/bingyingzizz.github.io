@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.holomorphic-harmonic)　·　[Chinese page (authoritative)](./prop.holomorphic-harmonic.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $f$ be holomorphic on the plane domain $\Omega$, with $u=\operatorname{Re}f$ and $v=\operatorname{Im}f$. Then its real part $u$ and imaginary part $v$ are both harmonic on $\Omega$.
 
 ## Notes · **draft**

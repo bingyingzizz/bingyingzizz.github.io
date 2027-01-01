@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [imp.bessel-finite-orthogonal](../proofs/imp.bessel-finite-orthogonal.en.md) · implication (draft)
 
-- [dep.u1228-object-bessel-parseval](../proofs/dep.u1228-object-bessel-parseval.en.md) · definition (draft)
+- [dep.u1228-object-bessel-parseval](../proofs/dep.u1228-object-bessel-parseval.en.md) · definition (reviewed)
 
 - [def-link.fa-orthonormal-bessel](../proofs/def-link.fa-orthonormal-bessel.en.md) · definition (reviewed)
 

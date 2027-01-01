@@ -7,8 +7,8 @@ The first three properties say respectively that inclusion is reflexive, transit
 
 ## Incoming relations and proofs
 
-- [imp.subset-laws](../proofs/imp.subset-laws.en.md) · implication (draft)
+- [imp.subset-laws](../proofs/imp.subset-laws.en.md) · implication (reviewed)
 
-- [def-link.prop.subset-laws-empty](../proofs/def-link.prop.subset-laws-empty.en.md) · definition (draft)
+- [def-link.prop.subset-laws-empty](../proofs/def-link.prop.subset-laws-empty.en.md) · definition (reviewed)
 
 > continued in nodes/prop.subset-laws.en.3.md

@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [def-link.toporient-eg](../proofs/def-link.toporient-eg.en.md) · definition (reviewed)
 
-- [imp.eulerchar-inputs](../proofs/imp.eulerchar-inputs.en.md) · implication (draft)
+- [imp.eulerchar-inputs](../proofs/imp.eulerchar-inputs.en.md) · implication (reviewed)
 
 
 Cite: `prop.eulerchar-genus` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

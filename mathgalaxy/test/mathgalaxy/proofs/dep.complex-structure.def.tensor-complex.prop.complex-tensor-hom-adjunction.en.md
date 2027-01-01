@@ -1,7 +1,7 @@
-# dep.complex-structure.def.tensor-complex.prop.complex-tensor-hom-adjunction · definition · draft translation
+# dep.complex-structure.def.tensor-complex.prop.complex-tensor-hom-adjunction · definition · reviewed translation
 
 def.tensor-complex used by prop.complex-tensor-hom-adjunction
 
-The tensor product at the level of complexes is an input.
+The tensor product of complexes is used as input.
 
 [Chinese original](./dep.complex-structure.def.tensor-complex.prop.complex-tensor-hom-adjunction.md)

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.relative-homotopy-equivalence)　·　[Chinese page (authoritative)](./prop.relative-homotopy-equivalence.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Given topological spaces $X,Y$ and a subset $A\subseteq X$, homotopy relative to $A$ is an equivalence relation between continuous maps $X\to Y$. Taking $A=\emptyset$ gives ordinary homotopy; taking $X=[0,1]$ and $A=\{0,1\}$ gives path homotopy.
 
 ## Incoming relations and proofs

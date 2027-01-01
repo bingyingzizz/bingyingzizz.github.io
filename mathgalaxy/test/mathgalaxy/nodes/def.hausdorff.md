@@ -15,7 +15,7 @@ $$\forall x,y\in X,\ x\ne y\implies\exists U,V\in\mathcal T_X:\ x\in U,\ y\in V,
 ## 它能推出什么 / 谁在用它
 - …另有出边，续页见 [第 6 页](./def.hausdorff.6.md)
 
-## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative
+## English abstract · reviewed by Diamond / r11_host_git_prepare / 2026-12-29T14:32Z / B23-B32-non-author (2026-12-29) · Chinese is authoritative
 > English abstract 续见 [第 2 页](./def.hausdorff.2.md)
 
 refs: Engelking, General Topology, Ch. 1 §1.5；Munkres, Topology

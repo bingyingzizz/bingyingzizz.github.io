@@ -1,4 +1,4 @@
-# dep.metric-convergence-uses-metric-space · definition · draft translation
+# dep.metric-convergence-uses-metric-space · definition · reviewed translation
 
 def.metric-space used by def.metric-convergence
 

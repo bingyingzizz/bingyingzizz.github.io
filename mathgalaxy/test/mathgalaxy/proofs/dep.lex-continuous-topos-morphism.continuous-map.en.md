@@ -1,4 +1,4 @@
-# dep.lex-continuous-topos-morphism.continuous-map · definition · draft translation
+# dep.lex-continuous-topos-morphism.continuous-map · definition · reviewed translation
 
 def.continuous-map used by prop.lex-continuous-topos-morphism
 

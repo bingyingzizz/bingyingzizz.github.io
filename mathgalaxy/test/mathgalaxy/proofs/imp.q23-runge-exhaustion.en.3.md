@@ -1,5 +1,5 @@
-# imp.q23-runge-exhaustion · implication · draft translation
+# imp.q23-runge-exhaustion · implication · reviewed translation
 
-Every **bounded** connected component of $\mathbb{C}\setminus K_n$ contains a point of $\mathbb{C}\setminus\Omega$, and there are only finitely many such components.
+o $K_n\subset\operatorname{int}K_{n+1}$ and $\bigcup K_n=\Omega$.
 
 > continued in proofs/imp.q23-runge-exhaustion.en.4.md

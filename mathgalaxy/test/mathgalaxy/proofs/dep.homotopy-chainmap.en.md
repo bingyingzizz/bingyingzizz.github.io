@@ -1,4 +1,4 @@
-# dep.homotopy-chainmap · definition · draft translation
+# dep.homotopy-chainmap · definition · reviewed translation
 
 def.category-of-complexes used by def.homotopy
 

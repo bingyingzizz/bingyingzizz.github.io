@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.hodge-star)　·　[Chinese page (authoritative)](./def.hodge-star.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 For existence, uniqueness, the square formula, and dependence on orientation, see `prop.hodge-star-formula`. On a zero-dimensional manifold the star at each point is multiplication by the point's orientation sign, not necessarily the identity. The star is used to construct `def.codifferential` and `def.hodge-laplacian`.
 
 ## Incoming relations and proofs

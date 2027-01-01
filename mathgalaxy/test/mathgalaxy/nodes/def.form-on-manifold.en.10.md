@@ -2,14 +2,10 @@
 English entry · root `../`
 [in graph](../#n=def.form-on-manifold)　·　[Chinese page (authoritative)](./def.form-on-manifold.md)
 
-- [dep.97-0-form-on-manifold-exterior-power](../proofs/dep.97-0-form-on-manifold-exterior-power.en.md) · definition (reviewed)
+Note that $\binom nk$ is the **fiber dimension** of the exterior power bundle (`prop.exterior-basis-vs`), not the real dimension of the space of global sections $\Omega^k(M)$. The space of smooth functions on a nonempty positive-dimensional manifold is generally infinite-dimensional; in dimension three the fiber dimensions in the four degrees are $1,3,3,1$, explaining the numbers of coordinate components in classical vector analysis.
 
-- [dep.97-1-form-on-manifold-cotangent-bundle](../proofs/dep.97-1-form-on-manifold-cotangent-bundle.en.md) · definition (reviewed)
+## Incoming relations and proofs
 
-- [dep.97-2-form-on-manifold-bundle-section](../proofs/dep.97-2-form-on-manifold-bundle-section.en.md) · definition (draft)
-
-- [dep.97-3-form-on-manifold-module](../proofs/dep.97-3-form-on-manifold-module.en.md) · definition (draft)
-
-- [dep.mf3-form-rn](../proofs/dep.mf3-form-rn.en.md) · definition (reviewed)
+- [dep.matrix17-matrix-minor-form-on-manifold](../proofs/dep.matrix17-matrix-minor-form-on-manifold.en.md) · definition (draft)
 
 > continued in nodes/def.form-on-manifold.en.11.md

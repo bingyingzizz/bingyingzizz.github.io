@@ -1,4 +1,4 @@
-# dep.condensation-in-ordinal-not-kappa-cg · definition · draft translation
+# dep.condensation-in-ordinal-not-kappa-cg · definition · reviewed translation
 
 def.condensation used by ex.ordinal-not-kappa-cg
 

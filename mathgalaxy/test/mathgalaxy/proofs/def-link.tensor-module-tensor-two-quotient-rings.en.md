@@ -1,4 +1,4 @@
-# def-link.tensor-module-tensor-two-quotient-rings · definition · draft translation
+# def-link.tensor-module-tensor-two-quotient-rings · definition · reviewed translation
 
 def.tensor-module used by cor.tensor-two-quotient-rings
 

@@ -12,7 +12,7 @@ $$H^n_{\mathrm{cond}}(S,\underline V)=0.$$
 ## 它能推出什么 / 谁在用它
 - …另有出边，续页见 [第 10 页](./thm.real-banach-chaus-acyclic.10.md)
 
-## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative
+## English abstract · reviewed by Diamond internal independent historical V7 batch3 reviewer en_e_author (2026-12-30) · Chinese is authoritative
 > English abstract 续见 [第 2 页](./thm.real-banach-chaus-acyclic.2.md)
 
 refs: B. Le Stum, An introduction to condensed mathematics (2025-03-10), Theorem 8.2.8, pp. 150–151

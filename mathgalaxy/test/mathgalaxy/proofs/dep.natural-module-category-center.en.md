@@ -1,4 +1,4 @@
-# dep.natural-module-category-center · definition · draft translation
+# dep.natural-module-category-center · definition · reviewed translation
 
 def.natural-transformation used by prop.module-category-center
 

@@ -4,6 +4,6 @@ prop.fourier-gaussian-regularization + cor.approximate-identity-schwartz + thm.f
 
 Gaussian regularization and dominated convergence
 
-Fix $x$ and take $\delta\downarrow0$ in `prop.fourier-gaussian-regularization`. By `cor.approximate-identity-schwartz`, $\sup_x|(f*K_\delta)(x)-f(x)|\to0$, so the left side of the equality tends to $f(x)$.
+Fix $x$ and let $\delta\downarrow0$ in `prop.fourier-gaussian-regularization`. By `cor.approximate-identity-schwartz`, $\sup_x|(f*K_\delta)(x)-f(x)|\to0$, so the left-hand side of the identity tends to $f(x)$.
 
 > continued in proofs/imp.fourier-inversion.en.2.md

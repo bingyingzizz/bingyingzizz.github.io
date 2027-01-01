@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.analytic-examples-ring](../proofs/dep.analytic-examples-ring.en.md) · definition (reviewed)
 
-- [imp.analytic-examples](../proofs/imp.analytic-examples.en.md) · implication (draft)
+- [imp.analytic-examples](../proofs/imp.analytic-examples.en.md) · implication (reviewed)
 
 - [def-link.solid-za](../proofs/def-link.solid-za.en.md) · definition (reviewed)
 

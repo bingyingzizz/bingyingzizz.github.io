@@ -7,7 +7,7 @@ For example, in an open subset of Euclidean space one can take sufficiently smal
 
 ## Incoming relations and proofs
 
-- [dep.locally-path-connected-uses-closed-set](../proofs/dep.locally-path-connected-uses-closed-set.en.md) · definition (draft)
+- [dep.locally-path-connected-uses-closed-set](../proofs/dep.locally-path-connected-uses-closed-set.en.md) · definition (reviewed)
 
 - [dep.locally-path-connected-uses-path-connected](../proofs/dep.locally-path-connected-uses-path-connected.en.md) · definition (draft)
 

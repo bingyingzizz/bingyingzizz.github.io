@@ -1,4 +1,4 @@
-# dep.lp46-12 · definition · draft translation
+# dep.lp46-12 · definition · reviewed translation
 
 def.sigma-algebra used by ex.l1-dual-semifinite
 

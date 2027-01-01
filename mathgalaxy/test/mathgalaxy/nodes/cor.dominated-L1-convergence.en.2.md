@@ -7,8 +7,8 @@ Suppose the measurable functions satisfy $f_n\to f$ almost everywhere and $f$ is
 
 ## Incoming relations and proofs
 
-- [dep.ae-convergence-dominated-L1](../proofs/dep.ae-convergence-dominated-L1.en.md) · definition (draft)
+- [dep.ae-convergence-dominated-L1](../proofs/dep.ae-convergence-dominated-L1.en.md) · definition (reviewed)
 
-- [dep.modes-dominated-L1](../proofs/dep.modes-dominated-L1.en.md) · definition (draft)
+- [dep.modes-dominated-L1](../proofs/dep.modes-dominated-L1.en.md) · definition (reviewed)
 
 > continued in nodes/cor.dominated-L1-convergence.en.3.md

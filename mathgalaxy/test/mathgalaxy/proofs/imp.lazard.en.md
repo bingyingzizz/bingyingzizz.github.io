@@ -1,4 +1,4 @@
-# imp.lazard · implication · draft translation
+# imp.lazard · implication · reviewed translation
 
 def.flat-module + prop.balanced-tensor-universal + def.filtered-category + prop.filtered-exact + prop.free-flat + ax.choice ⇒ thm.lazard
 

@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=thm.multiple-root-gcd)　·　[Chinese page (authoritative)](./thm.multiple-root-gcd.md)
 
-- [dep.gcd-domain-for-multiple-root-gcd](../proofs/dep.gcd-domain-for-multiple-root-gcd.en.md) · definition (draft)
+- [dep.gcd-domain-for-multiple-root-gcd](../proofs/dep.gcd-domain-for-multiple-root-gcd.en.md) · definition (reviewed)
 
-- [dep.formal-derivative-for-multiple-root-gcd](../proofs/dep.formal-derivative-for-multiple-root-gcd.en.md) · definition (draft)
+- [dep.formal-derivative-for-multiple-root-gcd](../proofs/dep.formal-derivative-for-multiple-root-gcd.en.md) · definition (reviewed)
 
-- [imp.mg4h1-multiple-root-gcd](../proofs/imp.mg4h1-multiple-root-gcd.en.md) · implication (draft)
+- [imp.mg4h1-multiple-root-gcd](../proofs/imp.mg4h1-multiple-root-gcd.en.md) · implication (reviewed)
 
 - [dep.mg4h1-d462bc4899e79778c5c0](../proofs/dep.mg4h1-d462bc4899e79778c5c0.en.md) · definition (reviewed)
 

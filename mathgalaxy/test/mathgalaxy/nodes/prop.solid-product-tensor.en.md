@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.solid-product-tensor)　·　[Chinese page (authoritative)](./prop.solid-product-tensor.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 60 · proposition · cluster Solid Abelian Groups (`cond.solid`) · Condensed Mathematics
 
-## Statement · **draft**
+## Statement · **reviewed**
 Fix an uncountable strong-limit testing bound $\kappa$. Suppose $|I|,|J|<\kappa$, $M = \prod_I \mathbb{Z}$, and $N = \prod_J \mathbb{Z}$. Then
 
 $$M \otimes^{L\blacksquare} N \cong \prod_{I \times J} \mathbb{Z},$$

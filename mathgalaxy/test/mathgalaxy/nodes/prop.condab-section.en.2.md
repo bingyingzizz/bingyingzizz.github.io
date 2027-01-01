@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.condab-section)　·　[Chinese page (authoritative)](./prop.condab-section.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Evaluation on every test space preserves small limits. For Stonean spaces within the size bound it also preserves small colimits, because such an evaluation is a retract of evaluation on a free test object. For arbitrary compact Hausdorff test spaces, colimits of sheaves need not be computable pointwise.
 
 ## Incoming relations and proofs

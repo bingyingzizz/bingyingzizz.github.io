@@ -2,6 +2,6 @@
 
 def.stonean-space used by prop.analytic-examples
 
-Analyticity is first tested on extremally disconnected compact Hausdorff test objects in the fixed setting.
+Analyticity is first tested on extremally disconnected compact Hausdorff test objects in the fixed site.
 
 [Chinese original](./dep.analytic74-stonean-space-to-analytic-examples.md)

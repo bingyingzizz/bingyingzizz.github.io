@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=thm.argument-principle)　·　[Chinese page (authoritative)](./thm.argument-principle.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement draft · notes reviewed · name derived
 
 layer 45 · theorem · cluster Residues and the Argument Principle (`analysis.residue`) · Complex Analysis
 

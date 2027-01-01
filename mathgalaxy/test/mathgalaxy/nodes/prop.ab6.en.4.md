@@ -6,9 +6,9 @@ For contrast, take $I=J=\mathbb N$ and $M_j(i)=\mathbb Z/p^i\mathbb Z$ with $p$ 
 
 ## Incoming relations and proofs
 
-- [dep.module-category-to-ab6](../proofs/dep.module-category-to-ab6.en.md) · definition (draft)
+- [dep.module-category-to-ab6](../proofs/dep.module-category-to-ab6.en.md) · definition (reviewed)
 
-- [dep.product-to-ab6](../proofs/dep.product-to-ab6.en.md) · definition (draft)
+- [dep.product-to-ab6](../proofs/dep.product-to-ab6.en.md) · definition (reviewed)
 
 - [dep.cat-ab-prop-ab6](../proofs/dep.cat-ab-prop-ab6.en.md) · definition (reviewed)
 

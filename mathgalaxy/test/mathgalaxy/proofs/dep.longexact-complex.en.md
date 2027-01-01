@@ -1,4 +1,4 @@
-# dep.longexact-complex · definition · draft translation
+# dep.longexact-complex · definition · reviewed translation
 
 def.cochain-complex used by thm.long-exact
 

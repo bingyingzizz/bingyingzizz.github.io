@@ -1,4 +1,4 @@
-# dep.stone-cech-1-bounded-uses-cech-complex · definition · draft translation
+# dep.stone-cech-1-bounded-uses-cech-complex · definition · reviewed translation
 
 def.cech-complex used by lem.stone-cech-1-bounded
 

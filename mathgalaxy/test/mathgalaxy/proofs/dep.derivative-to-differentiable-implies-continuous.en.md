@@ -1,4 +1,4 @@
-# dep.derivative-to-differentiable-implies-continuous · definition · draft translation
+# dep.derivative-to-differentiable-implies-continuous · definition · reviewed translation
 
 def.derivative used by prop.differentiable-implies-continuous
 

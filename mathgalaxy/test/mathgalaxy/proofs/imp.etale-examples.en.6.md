@@ -1,5 +1,5 @@
-# imp.etale-examples · implication · draft translation
+# imp.etale-examples · implication · reviewed translation
 
-The sections of the chosen pieces give an algebra map over $R$, namely $C\to B$. Compatibility says the two composites $C\rightrightarrows B\otimes_R B$ agree, so the map factors uniquely through $R$. The section agrees with the original ones on unchosen pieces because they agree after pullback to the base change of the selected cover, still étale and satisfying the uniqueness just proved. A surjective étale morphism is itself a cover.
+This lets us verify that $R\to B$ is the equalizer of $B\rightrightarrows B\otimes_R B$. Write the difference of the two arrows as $b\mapsto b\otimes1-1\otimes b$. After tensoring with $B$, the first arrow $b\mapsto b\otimes1$ has multiplication as a left inverse. If $\sum_i x_i\otimes y_i\otimes1=\sum_i x_i\otimes1\otimes y_i$, multiplying the first two factors gives $\sum_i x_iy_i\otimes1=\sum_i x_i\otimes y_i$, so the kernel of the difference is exactly the image of the first arrow.
 
 > continued in proofs/imp.etale-examples.en.7.md

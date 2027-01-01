@@ -1,4 +1,4 @@
-# dep.set-effective-quotient.effective-equivalence · definition · draft translation
+# dep.set-effective-quotient.effective-equivalence · definition · reviewed translation
 
 def.effective-equivalence used by prop.set-effective-quotient
 

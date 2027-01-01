@@ -1,4 +1,4 @@
-# dep.r104-pid-for-pid-prime-maximal · definition · draft translation
+# dep.r104-pid-for-pid-prime-maximal · definition · reviewed translation
 
 def.pid used by prop.pid-prime-maximal
 

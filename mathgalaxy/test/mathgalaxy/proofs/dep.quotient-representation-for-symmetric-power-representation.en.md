@@ -1,4 +1,4 @@
-# dep.quotient-representation-for-symmetric-power-representation · definition · draft translation
+# dep.quotient-representation-for-symmetric-power-representation · definition · reviewed translation
 
 def.quotient-representation used by def.symmetric-power-representation
 

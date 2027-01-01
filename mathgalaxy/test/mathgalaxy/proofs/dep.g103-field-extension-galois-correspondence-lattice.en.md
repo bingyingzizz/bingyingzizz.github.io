@@ -1,4 +1,4 @@
-# dep.g103-field-extension-galois-correspondence-lattice · definition · draft translation
+# dep.g103-field-extension-galois-correspondence-lattice · definition · reviewed translation
 
 def.field-extension used by prop.galois-correspondence-lattice
 

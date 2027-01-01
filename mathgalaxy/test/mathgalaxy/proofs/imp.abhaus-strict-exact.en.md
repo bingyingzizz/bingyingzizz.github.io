@@ -1,4 +1,4 @@
-# imp.abhaus-strict-exact · implication · draft translation
+# imp.abhaus-strict-exact · implication · reviewed translation
 
 def.quotient-topology + def.topo-ab-group + def.kernel-cokernel + def.exact-sequence ⇒ prop.abhaus-strict-exact
 

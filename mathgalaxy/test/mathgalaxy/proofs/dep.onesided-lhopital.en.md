@@ -1,4 +1,4 @@
-# dep.onesided-lhopital · definition · draft translation
+# dep.onesided-lhopital · definition · reviewed translation
 
 def.function-limit-onesided used by thm.lhopital
 

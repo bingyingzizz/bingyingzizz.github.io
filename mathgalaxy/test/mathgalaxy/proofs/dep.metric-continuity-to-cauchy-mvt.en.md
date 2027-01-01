@@ -1,4 +1,4 @@
-# dep.metric-continuity-to-cauchy-mvt · definition · draft translation
+# dep.metric-continuity-to-cauchy-mvt · definition · reviewed translation
 
 def.metric-continuity used by thm.cauchy-mvt
 

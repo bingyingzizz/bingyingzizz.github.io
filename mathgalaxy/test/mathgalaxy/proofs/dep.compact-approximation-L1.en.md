@@ -1,4 +1,4 @@
-# dep.compact-approximation-L1 · definition · draft translation
+# dep.compact-approximation-L1 · definition · reviewed translation
 
 def.compact used by thm.approximation-L1
 

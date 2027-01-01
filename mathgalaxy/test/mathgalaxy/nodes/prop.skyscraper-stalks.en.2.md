@@ -9,7 +9,7 @@ If $A\ne0$, the set of points with nonzero stalk is $\overline{\{x\}}$. In a $T_
 
 ## Incoming relations and proofs
 
-- [dep.s59-stalk-skyscraper-stalks](../proofs/dep.s59-stalk-skyscraper-stalks.en.md) · definition (draft)
+- [dep.s59-stalk-skyscraper-stalks](../proofs/dep.s59-stalk-skyscraper-stalks.en.md) · definition (reviewed)
 
 - [imp.skyscraper-stalks](../proofs/imp.skyscraper-stalks.en.md) · implication (reviewed)
 

@@ -1,5 +1,5 @@
-# imp.rational-cauchy-operations · implication · draft translation
+# imp.rational-cauchy-operations · implication · reviewed translation
 
-**Part 3.** Since $x$ is not a null sequence, there exists a positive rational number $\varepsilon$ such that for every $N$ there is some $n\ge N$ with $|x_n|\ge\varepsilon$. By the Cauchy condition, choose $N$ so that $m,n\ge N$ implies $|x_m-x_n|<\varepsilon/2$. Now choose $k\ge N$ such that $|x_k|\ge\varepsilon$. If $x_k\ge\varepsilon$, then for $n\ge N$ we have $x_n>x_k-\varepsilon/2\ge\varepsilon/2$. If $x_k\le-\varepsilon$, then for $n\ge N$ we have $x_n<-\varepsilon/2$. Take $\delta=\varepsilon/2$.
+**Item 3.** $x$ is not a null sequence, so there is a positive rational number $\varepsilon$ such that for every $N$ some $n\ge N$ satisfies $|x_n|\ge\varepsilon$. By the Cauchy condition, take $N$ with $|x_m-x_n|<\varepsilon/2$ for $m,n\ge N$, and then take $k\ge N$ with $|x_k|\ge\varepsilon$. If $x_k\ge\varepsilon$, then $x_n>x_k-\varepsilon/2\ge\varepsilon/2$ for $n\ge N$. If $x_k\le-\varepsilon$, then $x_n<-\varepsilon/2$ for $n\ge N$. Take $\delta=\varepsilon/2$.
 
 > continued in proofs/imp.rational-cauchy-operations.en.5.md

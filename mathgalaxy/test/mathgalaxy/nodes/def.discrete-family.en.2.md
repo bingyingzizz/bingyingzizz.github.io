@@ -2,8 +2,6 @@
 English entry · root `../`
 [in graph](../#n=def.discrete-family)　·　[Chinese page (authoritative)](./def.discrete-family.md)
 
-$$\#\{\, s \in S : U \cap A_{s} \ne \emptyset \,\} \le 1.$$
-
 For example, the integer singletons on the real line form a discrete family: an open interval of radius less than $1/2$ meets at most one integer.
 
 ## Notes · **reviewed**

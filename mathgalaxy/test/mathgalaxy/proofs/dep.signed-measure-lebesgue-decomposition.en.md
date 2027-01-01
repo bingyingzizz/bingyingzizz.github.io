@@ -1,4 +1,4 @@
-# dep.signed-measure-lebesgue-decomposition · definition · draft translation
+# dep.signed-measure-lebesgue-decomposition · definition · reviewed translation
 
 def.signed-measure used by def.lebesgue-decomposition
 

@@ -1,4 +1,4 @@
-# dep.total-separation-uses-clopen · definition · draft translation
+# dep.total-separation-uses-clopen · definition · reviewed translation
 
 def.clopen used by prop.total-separation
 

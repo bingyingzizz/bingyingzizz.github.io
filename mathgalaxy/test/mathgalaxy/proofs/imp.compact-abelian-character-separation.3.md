@@ -3,4 +3,6 @@
 
 `lem.connected-abelian-lie-coordinates` 连通交换 Lie 群的坐标 + `prop.character-cogenerator` 特征标分离点 + `thm.pid-injective-divisible` 内射等价于可除 + `prop.compact-basic-operations` 紧性的基本操作 + `prop.topological-group-translations` 拓扑群的平移是同胚 + `prop.circle-group-quotient` 圆群的指数商表示 → `lem.compact-abelian-character-separation` 紧交换群的连续特征标分离点
 
-由 `prop.circle-group-quotient`，圆群作为阿贝尔群可除。由 `thm.pid-injective-divisible`，它是内射整数模，故该特征标延拓为 $K$ 上的群同态。延拓在开邻域 $H$ 上连续，故在单位元处连续，平移即得处处连续。
+若 $y\notin L^0$，则 $L/L^0$ 是离散阿贝尔群，$y+L^0$ 非零。再次由 `prop.character-cogenerator` 及 $\mathbb Q/\mathbb Z\to\mathbb T$ 的上述嵌入得到 $L$ 上分离 $y$ 的连续特征标。若 $0\ne y\in L^0$，由 `lem.connected-abelian-lie-coordinates`，$L^0$ 是有限维环面，故至少有一个圆群坐标在 $y$ 处不等于 $1$。由 `prop.circle-group-quotient`，圆群作为阿贝尔群可除；由 `thm.pid-injective-divisible`，它是内射整数模，故这个坐标特征标延拓为 $L$ 上
+
+> 续见 proofs/imp.compact-abelian-character-separation.4.md

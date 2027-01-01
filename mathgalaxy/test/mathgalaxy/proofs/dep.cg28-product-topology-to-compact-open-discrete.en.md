@@ -1,4 +1,4 @@
-# dep.cg28-product-topology-to-compact-open-discrete · definition · draft translation
+# dep.cg28-product-topology-to-compact-open-discrete · definition · reviewed translation
 
 def.product-topology used by prop.compact-open-discrete
 

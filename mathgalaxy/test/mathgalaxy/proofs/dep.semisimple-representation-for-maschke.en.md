@@ -1,4 +1,4 @@
-# dep.semisimple-representation-for-maschke · definition · draft translation
+# dep.semisimple-representation-for-maschke · definition · reviewed translation
 
 def.semisimple-representation used by thm.maschke
 

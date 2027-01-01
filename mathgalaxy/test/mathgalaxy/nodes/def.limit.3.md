@@ -2,7 +2,6 @@
 [在星图里打开](../#n=def.limit)　·　第 1 页 [nodes/def.limit.md](./def.limit.md)　·　上一页 [nodes/def.limit.2.md](./def.limit.2.md)
 
 ## 主题与特例（续）
-- 进一步的特例 · [态射的核对](./def.kernel-pair.md)
 - 进一步的特例 · [自由表示](./def.free-presentation.md)
 - 进一步的特例 · [商群](./def.quotient-group.md)
 - 进一步的特例 · [群同态的核](./def.group-kernel.md)
@@ -16,5 +15,6 @@
 - 进一步的特例 · [余核（范畴论）](./def.cokernel.md)
 - 进一步的特例 · [线性映射的核](./def.kernel-image-vs.md)
 - 进一步的特例 · [商空间](./def.quotient-vs.md)
+- 进一步的特例 · [剩余类环](./def.zmodn.md)
 
 > 续见 [nodes/def.limit.4.md](./def.limit.4.md)

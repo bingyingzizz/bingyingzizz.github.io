@@ -4,11 +4,11 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.diff-max-dominates-ae](../proofs/dep.diff-max-dominates-ae.en.md) · definition (draft)
+- [dep.diff-max-dominates-ae](../proofs/dep.diff-max-dominates-ae.en.md) · definition (reviewed)
 
-- [dep.diff-max-dominates-max](../proofs/dep.diff-max-dominates-max.en.md) · definition (draft)
+- [dep.diff-max-dominates-max](../proofs/dep.diff-max-dominates-max.en.md) · definition (reviewed)
 
-- [dep.diff-max-dominates-local](../proofs/dep.diff-max-dominates-local.en.md) · definition (draft)
+- [dep.diff-max-dominates-local](../proofs/dep.diff-max-dominates-local.en.md) · definition (reviewed)
 
 - [imp.maximal-dominates](../proofs/imp.maximal-dominates.en.md) · implication (draft)
 

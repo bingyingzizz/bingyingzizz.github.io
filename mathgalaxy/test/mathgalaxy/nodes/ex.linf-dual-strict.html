@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="在 [0,1] 上取 Lebesgue 测度。映射 g↦φg 从 L^1 等距嵌入 (L^∞)^ ，但不满射。此处 L^1 与 L^∞ 都不自反。 · English: On the unit interval, $L^1$ does not exhaust the dual of $L^\infty$">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/ex.linf-dual-strict.html">
 <link rel="alternate" type="text/markdown" href="ex.linf-dual-strict.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="ex.linf-dual-strict.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="ex.linf-dual-strict.en.html">
 <link rel="alternate" hreflang="zh-CN" href="ex.linf-dual-strict.html">
 <link rel="alternate" hreflang="x-default" href="ex.linf-dual-strict.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/ex.linf-dual-strict.html#concept","name":"单位区间上 L¹ 不能穷尽 L∞ 的对偶","alternateName":"On the unit interval, $L^1$ does not exhaust the dual of $L^\\infty$","description":"在 [0,1] 上取 Lebesgue 测度。映射 g↦φg 从 L^1 等距嵌入 (L^∞)^ ，但不满射。此处 L^1 与 L^∞ 都不自反。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/ex.linf-dual-strict.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"单位区间上 L¹ 不能穷尽 L∞ 的对偶"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"实变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure"},{"@type":"ListItem","position":3,"name":"L^p 空间","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.lp.html"},{"@type":"ListItem","position":4,"name":"单位区间上 L¹ 不能穷尽 L∞ 的对偶","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/ex.linf-dual-strict.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#1C86B0">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="ex.linf-dual-strict.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure">实变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.lp.html">L^p 空间</a><span class="sep">›</span><span aria-current="page">单位区间上 L¹ 不能穷尽 L∞ 的对偶</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="ex.linf-dual-strict.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>单位区间上 L¹ 不能穷尽 L∞ 的对偶<span class="en" lang="en">On the unit interval, $L^1$ does not exhaust the dual of $L^\infty$</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=ex.linf-dual-strict">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="ex.linf-dual-strict.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">单位区间上 <span class="mx">$L^1$</span> 不能穷尽 <span class="mx">$L^\infty$</span> 的对偶</p>
     <ul class="facts"><li>例</li><li>依赖深度 layer 40</li><li>实变函数</li><li>数学分析</li><li>L^p 空间</li></ul>
@@ -58,7 +66,7 @@
     <p>在 <span class="mx">$[0,1]$</span> 上取 Lebesgue 测度。映射 <a class="pn-xlink" data-xlink="def.duality-map" href="def.duality-map.html" title="对偶配对 φ_g"><span class="mx">$g\mapsto\varphi_g$</span></a> 从 <a class="pn-xlink" data-xlink="def.lp-norm" href="def.lp-norm.html" title="L^p 空间与（拟）范数"><span class="mx">$L^1$</span></a> 等距嵌入 <a class="pn-xlink" data-xlink="def.dual-banach" href="def.dual-banach.html" title="连续对偶空间"><span class="mx">$(L^\infty)^*$</span></a>，但不<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>。此处 <span class="mx">$L^1$</span> 与 <a class="pn-xlink" data-xlink="def.essential-sup" href="def.essential-sup.html" title="本性上确界与 L∞"><span class="mx">$L^\infty$</span></a> 都不<a class="pn-xlink" data-xlink="def.reflexive-space" href="def.reflexive-space.html" title="自反空间">自反</a>。</p>
   </section>
 
-  <section class="sec"><h2>所属主题</h2><a href="def.duality-map.html">对偶配对 φ_g</a></section>
+<figure data-mg-figure="F-123" data-v5-figure="ex.linf-dual-strict" style="margin:1em auto;max-width:440px;overflow-wrap:anywhere"><img loading="lazy" decoding="async" width="400" height="241" style="display:block;background:#f8fbfd;border-radius:10px;width:100%;height:auto" src="../../assets/mg-original-ex-linf-dual-strict.svg" alt="三条从同一点 (0,1) 下降的直线分别在 1、1/2、1/4 到达零；n 越大支撑越窄，而端点值仍为 1。"><figcaption style="margin-top:.55em;line-height:1.6;font-size:.94em"><span lang="zh-CN">连续尖峰 uₙ(x) = max(1 − nx, 0) 在 0 处都取 1，支撑却不断缩小。乘以任意可积函数再积分，结果趋于 0。这里的点值先在连续函数子空间上定义。 由 Hahn–Banach 将连续函数的端点求值延拓到 L∞，此图说明它不能由任一 L¹ 函数积分表示；并不是对 L∞ 的任意等价类直接取点值。</span><small style="display:block;margin-top:.5em">MathGalaxy · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></small></figcaption></figure>  <section class="sec"><h2>所属主题</h2><a href="def.duality-map.html">对偶配对 φ_g</a></section>
 
 
   <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Equip <span class="mx">$[0,1]$</span> with Lebesgue measure. The map <a class="pn-xlink" data-xlink="def.duality-map" href="def.duality-map.en.html" title="dual pairing"><span class="mx">$g\mapsto\varphi_g$</span></a> is an isometric embedding of <a class="pn-xlink" data-xlink="def.lp-norm" href="def.lp-norm.en.html" title="Lp norm"><span class="mx">$L^1$</span></a> into <a class="pn-xlink" data-xlink="def.dual-banach" href="def.dual-banach.en.html" title="the continuous dual space"><span class="mx">$(L^\infty)^*$</span></a>, but it is not <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.en.html" title="injective, surjective, bijective">surjective</a>. Neither <span class="mx">$L^1$</span> nor <a class="pn-xlink" data-xlink="def.essential-sup" href="def.essential-sup.en.html" title="essential supremum"><span class="mx">$L^\infty$</span></a> is <a class="pn-xlink" data-xlink="def.reflexive-space" href="def.reflexive-space.en.html" title="reflexive Banach space">reflexive</a> here.</p></section>
@@ -117,14 +125,14 @@
       <a href="../browse/analysis.lp.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="ex.linf-dual-strict.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="ex.linf-dual-strict.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>ex.linf-dual-strict</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

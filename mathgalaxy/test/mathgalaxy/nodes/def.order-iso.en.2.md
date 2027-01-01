@@ -7,7 +7,7 @@ Using strict orders, the same condition is written $a<b\iff f(a)<f(b)$. If two d
 
 ## Incoming relations and proofs
 
-- [def-link.bijection-to-order-iso](../proofs/def-link.bijection-to-order-iso.en.md) · definition (draft)
+- [def-link.bijection-to-order-iso](../proofs/def-link.bijection-to-order-iso.en.md) · definition (reviewed)
 
 - [dep.poset-order-iso](../proofs/dep.poset-order-iso.en.md) · definition (reviewed)
 

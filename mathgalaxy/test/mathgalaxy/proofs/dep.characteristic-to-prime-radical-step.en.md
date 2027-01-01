@@ -1,4 +1,4 @@
-# dep.characteristic-to-prime-radical-step · definition · draft translation
+# dep.characteristic-to-prime-radical-step · definition · reviewed translation
 
 def.characteristic used by lem.prime-radical-step
 

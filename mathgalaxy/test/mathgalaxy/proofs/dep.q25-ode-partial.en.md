@@ -1,7 +1,7 @@
-# dep.q25-ode-partial · definition · draft translation
+# dep.q25-ode-partial · definition · reviewed translation
 
 def.partial-derivative used by thm.smooth-autonomous-ode
 
-The solution depends on time and initial values; the equation specifies the partial derivative in time.
+The solution is a function of time and the initial value; its partial derivative with respect to time is given by the equation.
 
 [Chinese original](./dep.q25-ode-partial.md)

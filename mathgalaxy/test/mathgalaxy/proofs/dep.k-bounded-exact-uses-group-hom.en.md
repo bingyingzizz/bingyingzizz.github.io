@@ -1,4 +1,4 @@
-# dep.k-bounded-exact-uses-group-hom · definition · draft translation
+# dep.k-bounded-exact-uses-group-hom · definition · reviewed translation
 
 def.group-hom used by def.k-bounded-exact
 

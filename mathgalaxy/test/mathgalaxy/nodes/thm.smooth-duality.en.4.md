@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.smooth-duality)　·　[Chinese page (authoritative)](./thm.smooth-duality.md)
 
-- [dep.q19-finite-type-to-smooth-duality](../proofs/dep.q19-finite-type-to-smooth-duality.en.md) · definition (draft)
+- [dep.q19-finite-type-to-smooth-duality](../proofs/dep.q19-finite-type-to-smooth-duality.en.md) · definition (reviewed)
 
 - [dep.dual-core-14](../proofs/dep.dual-core-14.en.md) · definition (draft)
 

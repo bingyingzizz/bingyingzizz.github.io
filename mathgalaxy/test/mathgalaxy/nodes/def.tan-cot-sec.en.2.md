@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.tan-cot-sec)　·　[Chinese page (authoritative)](./def.tan-cot-sec.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 For quotient differentiation and the squared identities, see `prop.trig-quotient-rules`. The principal interval of tangent and the behavior at its two endpoints are given in `prop.trig-principal-intervals`.
 
 ## Incoming relations and proofs

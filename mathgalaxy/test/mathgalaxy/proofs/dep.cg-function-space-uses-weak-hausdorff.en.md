@@ -1,4 +1,4 @@
-# dep.cg-function-space-uses-weak-hausdorff · definition · draft translation
+# dep.cg-function-space-uses-weak-hausdorff · definition · reviewed translation
 
 def.weak-hausdorff used by prop.cg-function-space
 

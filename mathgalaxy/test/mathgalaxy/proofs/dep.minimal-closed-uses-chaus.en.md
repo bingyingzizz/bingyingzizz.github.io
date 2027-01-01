@@ -1,4 +1,4 @@
-# dep.minimal-closed-uses-chaus · definition · draft translation
+# dep.minimal-closed-uses-chaus · definition · reviewed translation
 
 def.chaus used by lem.minimal-closed-surjection
 

@@ -1,7 +1,7 @@
-# dep.q29-rpn-equivalence · definition · draft translation
+# dep.q29-rpn-equivalence · definition · reviewed translation
 
 def.equivalence-relation used by def.real-projective-space
 
-Two unit vectors are identified if they are equal or antipodal; this defines an equivalence relation on the sphere.
+Equality or antipodality of two unit vectors defines an equivalence relation on the sphere.
 
 [Chinese original](./dep.q29-rpn-equivalence.md)

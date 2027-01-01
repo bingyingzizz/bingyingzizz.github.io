@@ -1,4 +1,4 @@
-# dep.abtop-exact-groups · definition · draft translation
+# dep.abtop-exact-groups · definition · reviewed translation
 
 def.topo-ab-group used by prop.exact-sequence-topo-ab
 

@@ -1,4 +1,4 @@
-# def-link.galois-group-finite-galois-embedding-count · definition · draft translation
+# def-link.galois-group-finite-galois-embedding-count · definition · reviewed translation
 
 def.galois-group used by cor.finite-galois-embedding-count
 

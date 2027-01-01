@@ -1,11 +1,9 @@
 # Hilbert 空间　`def.hilbert-space`　·　续页（第 2 页）
 [在星图里打开](../#n=def.hilbert-space)　·　第 1 页 [nodes/def.hilbert-space.md](./def.hilbert-space.md)
 
-## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative（续）
-Let $(H, \langle\cdot, \cdot\rangle)$ be an inner product space over $\mathbb{K}$ (**linear in the first variable, conjugate-linear in the second**) with norm $\|x\| := \sqrt{\langle x, x\rangle}$. If $(H, \|\cdot\|)$ is complete it is called a **Hilbert space**.
+## 陈述（续）
+设 $(H, \langle\cdot, \cdot\rangle)$ 是 $\mathbb{K}$ 上的内积空间（**对第一变元线性，对第二变元共轭线性**），配范数 $\|x\| := \sqrt{\langle x, x\rangle}$。
 
-Keeping the norm induced by the inner product and forgetting the inner product gives a `def.banach-space`.
-
-Typical examples are $L^2(\Omega,\mu)$ and $\ell^2(I)$. Finite-dimensional inner product spaces are automatically complete.
+若 $(H, \|\cdot\|)$ 完备，则叫 **Hilbert 空间**。
 
 > 续见 [nodes/def.hilbert-space.3.md](./def.hilbert-space.3.md)

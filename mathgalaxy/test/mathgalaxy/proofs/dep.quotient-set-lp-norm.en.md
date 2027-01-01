@@ -1,4 +1,4 @@
-# dep.quotient-set-lp-norm · definition · draft translation
+# dep.quotient-set-lp-norm · definition · reviewed translation
 
 def.quotient-set used by def.lp-norm
 

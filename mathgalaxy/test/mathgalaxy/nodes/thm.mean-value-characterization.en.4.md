@@ -2,8 +2,10 @@
 English entry · root `../`
 [in graph](../#n=thm.mean-value-characterization)　·　[Chinese page (authoritative)](./thm.mean-value-characterization.md)
 
-- [dep.riemann-integrable-to-mean-value-characterization](../proofs/dep.riemann-integrable-to-mean-value-characterization.en.md) · definition (draft)
+- [dep.number-function-to-mean-value-characterization](../proofs/dep.number-function-to-mean-value-characterization.en.md) · definition (reviewed)
 
+- [dep.harmonic-to-mean-value-characterization](../proofs/dep.harmonic-to-mean-value-characterization.en.md) · definition (draft)
 
-Cite: `thm.mean-value-characterization` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+- [dep.metric-continuity-to-mean-value-characterization](../proofs/dep.metric-continuity-to-mean-value-characterization.en.md) · definition (draft)
 
+> continued in nodes/thm.mean-value-characterization.en.5.md

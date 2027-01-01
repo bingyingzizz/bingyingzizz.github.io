@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.de-rham-pullback)　·　[Chinese page (authoritative)](./prop.de-rham-pullback.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 A smooth map $F:M\to N$ induces a real-linear map $F^*:H^k_{\mathrm{dR}}(N)\to H^k_{\mathrm{dR}}(M)$, given by $[\omega]\mapsto[F^*\omega]$. For a smooth map $G:N\to P$, one has $(G\circ F)^*=F^*\circ G^*$, and the pullback of the identity map is the identity.
 
 ## Incoming relations and proofs

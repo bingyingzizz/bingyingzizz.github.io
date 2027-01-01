@@ -2,7 +2,7 @@
 
 def.lie-algebra + def.algebra-over-ring ⇒ prop.commutator-lie-algebra
 
-Expand the double commutators and cancel paired triple products
+Expand the double commutators and cancel the triple products in pairs
 
 Multiplication in $A$ is bilinear, so $[\cdot,\cdot]$ is real-bilinear. Also $[b,a]=ba-ab=-[a,b]$, proving skew-symmetry.
 

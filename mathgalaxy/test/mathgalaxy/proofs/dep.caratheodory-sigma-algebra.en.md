@@ -1,4 +1,4 @@
-# dep.caratheodory-sigma-algebra · definition · draft translation
+# dep.caratheodory-sigma-algebra · definition · reviewed translation
 
 def.sigma-algebra used by thm.caratheodory
 

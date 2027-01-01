@@ -1,4 +1,4 @@
-# dep.21-functor-tensor-construction · definition · draft translation
+# dep.21-functor-tensor-construction · definition · reviewed translation
 
 def.functor used by prop.tensor-representation-construction
 

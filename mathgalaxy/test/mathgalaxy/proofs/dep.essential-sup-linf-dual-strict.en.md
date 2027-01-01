@@ -1,4 +1,4 @@
-# dep.essential-sup-linf-dual-strict · definition · draft translation
+# dep.essential-sup-linf-dual-strict · definition · reviewed translation
 
 def.essential-sup used by ex.linf-dual-strict
 

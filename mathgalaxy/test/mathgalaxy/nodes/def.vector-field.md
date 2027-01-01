@@ -19,7 +19,7 @@ layer 27 · 定义 · 向量场与 Lie 结构 · 微分几何
 
 - …另有出边，续页见 [第 13 页](./def.vector-field.13.md)
 
-## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative
+## English abstract · reviewed by Diamond internal /root/en_f_second (2026-12-30) · Chinese is authoritative
 > English abstract 续见 [第 4 页](./def.vector-field.4.md)
 
 refs: Tu, An Introduction to Manifolds, 2nd ed., Ch. 3 §14

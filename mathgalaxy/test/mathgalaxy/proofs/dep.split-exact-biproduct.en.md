@@ -1,4 +1,4 @@
-# dep.split-exact-biproduct · definition · draft translation
+# dep.split-exact-biproduct · definition · reviewed translation
 
 def.split-exact used by prop.split-exact-biproduct
 

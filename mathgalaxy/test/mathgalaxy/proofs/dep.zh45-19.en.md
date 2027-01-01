@@ -1,4 +1,4 @@
-# dep.zh45-19 · definition · draft translation
+# dep.zh45-19 · definition · reviewed translation
 
 def.derivative used by cor.integral-is-ac-nbv
 

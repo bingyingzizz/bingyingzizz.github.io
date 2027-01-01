@@ -7,7 +7,7 @@ English entry · root `../`
 layer 16 · definition · cluster Cyclotomic and Radical Extensions (`algebra.radical-extensions`) · Abstract Algebra
 
 ## Statement · **draft**
-Let $a$ be an algebraic element over a `def.field` $F$. If there is a radical tower with base $F$ whose top field contains $a$, then $a$ is said to be **expressible by radicals**. Here the levels may be chosen in a larger extension field containing $F(a)$.
+Let $a$ be an algebraic element over a field $F$ (see `def.field`). If there is a radical tower with base $F$ whose top field contains $a$, then $a$ is said to be **expressible by radicals**. Here the levels may be chosen in a larger extension field containing $F(a)$.
 
 ## Incoming relations and proofs
 

@@ -1,4 +1,4 @@
-# dep.metric-compact-equiv-uses-metric-space · definition · draft translation
+# dep.metric-compact-equiv-uses-metric-space · definition · reviewed translation
 
 def.metric-space used by thm.metric-compact-equiv
 

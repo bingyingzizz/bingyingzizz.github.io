@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=lem.simplex-stokes)　·　[Chinese page (authoritative)](./lem.simplex-stokes.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The proof works directly on the standard simplex parameter domain with corners, rather than incorrectly treating it as a smooth manifold with boundary. For the cubical chain version, see `thm.stokes-chain`.
 
 ## Incoming relations and proofs

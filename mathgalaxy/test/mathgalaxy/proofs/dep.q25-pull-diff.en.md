@@ -1,7 +1,7 @@
-# dep.q25-pull-diff · definition · draft translation
+# dep.q25-pull-diff · definition · reviewed translation
 
 def.differential-map used by def.tensor-pullback
 
-In the vector slots use the tangent map, and in the covector slots precompose with its inverse.
+Apply the tangent map in the vector slots, and precompose with its inverse in the covector slots.
 
 [Chinese original](./dep.q25-pull-diff.md)

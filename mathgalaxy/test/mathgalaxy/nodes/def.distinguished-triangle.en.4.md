@@ -2,12 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.distinguished-triangle)　·　[Chinese page (authoritative)](./def.distinguished-triangle.md)
 
-It is called **distinguished** if it is isomorphic in $\mathbf{K}(\mathcal{C})$ to a mapping-cone triangle
+The shape of a triangle alone does not guarantee that it is distinguished. An isomorphism with a cone triangle is also required. For example, in the homotopy category of complexes of abelian groups, $0\to0\to\mathbb Z[0]\to0$ cannot be isomorphic to the cone triangle of the zero map $0\to0$.
 
-$$K \xrightarrow{\ f\ } L \xrightarrow{\ \iota\ } M(f) \xrightarrow{\ \pi\ } K[1],$$
+## Statement · **draft**
+Let $\mathcal C$ be an additive category. A triangle in the homotopy category $\mathbf K(\mathcal C)$ is a diagram of the form
 
-where $\iota$ is the inclusion $l \mapsto (0, l)$ and $\pi$ is the projection $(k, l) \mapsto k$.
-
-A **morphism** of triangles is a family of maps $(u, v, w, u[1])$ making all squares commute.
+$$K \longrightarrow L \longrightarrow M \longrightarrow K[1]$$
 
 > continued in nodes/def.distinguished-triangle.en.5.md

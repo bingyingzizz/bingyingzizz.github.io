@@ -1,6 +1,6 @@
 # imp.sheaf-epi-regular · implication · draft translation
 
-prop.site-properties + thm.sheafification + prop.cech-properties + lem.yoneda + prop.set-effective-quotient + def.regular-epi + def.mono + def.equalizer + def.fibered-product + def.image + def.kernel-pair + def.coequalizer ⇒ prop.sheaf-epi-regular
+prop.site-properties + thm.sheafification + prop.cech-properties + lem.yoneda + prop.set-effective-quotient + def.regular-epi + def.mono + def.equalizer + def.fibered-product + def.image + def.kernel-pair ⇒ prop.sheaf-epi-regular
 
 Balancedness and the presheaf image as a kernel pair quotient
 

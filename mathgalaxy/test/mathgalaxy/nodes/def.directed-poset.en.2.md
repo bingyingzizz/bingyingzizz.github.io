@@ -2,8 +2,8 @@
 English entry · root `../`
 [in graph](../#n=def.directed-poset)　·　[Chinese page (authoritative)](./def.directed-poset.md)
 
-## Notes · **draft**
-Directedness does not require every pair of elements to be comparable. For example, finite subsets ordered by inclusion form a directed partially ordered set, since the union is still finite.
+## Notes · **reviewed**
+Directedness does not require any two elements to be comparable; for example, the finite subsets ordered by inclusion form a directed partially ordered set, because a union of two of them is still a finite subset.
 
 ## Incoming relations and proofs
 

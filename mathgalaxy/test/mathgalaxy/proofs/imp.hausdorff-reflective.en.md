@@ -1,9 +1,9 @@
-# imp.hausdorff-reflective · implication · draft translation
+# imp.hausdorff-reflective · implication · reviewed translation
 
 def.hausdorff + def.reflective-subcategory + def.quotient-topology + prop.quotient-continuity ⇒ prop.hausdorff-reflective
 
-Intersect the equivalence relations corresponding to all Hausdorff quotients
+Take the intersection of the equivalence relations corresponding to all Hausdorff quotients
 
-Let $\mathcal R$ be the set of all equivalence relations on $X$ for which the quotient space $X/R$ is Hausdorff, where $R$ denotes the equivalence relation under consideration. This is a subset of $\mathcal P(X\times X)$ and includes the full relation, since its quotient has at most one point. Put $E=\bigcap_{R\in\mathcal R}R$, which is an equivalence relation.
+Let $\mathcal R$ be the collection of all equivalence relations on $X$ for which the quotient $X/R$ is Hausdorff, denoting such a relation by $R$. It is a subset of $\mathcal P(X\times X)$ and includes the universal relation, whose quotient has at most one point. Set $E=\bigcap_{R\in\mathcal R}R$; this is an equivalence relation.
 
 > continued in proofs/imp.hausdorff-reflective.en.2.md

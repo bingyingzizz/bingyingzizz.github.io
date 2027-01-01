@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.q1516.derived-sheaf-tensor.prop.rhom-dual-tensor](../proofs/dep.q1516.derived-sheaf-tensor.prop.rhom-dual-tensor.en.md) · definition (draft)
 
-- [dep.72-complex-shift-to-rhom-dual-tensor](../proofs/dep.72-complex-shift-to-rhom-dual-tensor.en.md) · definition (draft)
+- [dep.72-complex-shift-to-rhom-dual-tensor](../proofs/dep.72-complex-shift-to-rhom-dual-tensor.en.md) · definition (reviewed)
 
 - [dep.rhom-dual-tensor-uses-internal-hom](../proofs/dep.rhom-dual-tensor-uses-internal-hom.en.md) · definition (draft)
 

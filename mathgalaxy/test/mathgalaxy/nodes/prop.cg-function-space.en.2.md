@@ -7,9 +7,9 @@ Probes from a singleton give continuity of evaluation at each point. Two functio
 
 ## Incoming relations and proofs
 
-- [dep.cg-function-space-uses-k-topology](../proofs/dep.cg-function-space-uses-k-topology.en.md) · definition (draft)
+- [dep.cg-function-space-uses-k-topology](../proofs/dep.cg-function-space-uses-k-topology.en.md) · definition (reviewed)
 
-- [dep.cg-function-space-uses-weak-hausdorff](../proofs/dep.cg-function-space-uses-weak-hausdorff.en.md) · definition (draft)
+- [dep.cg-function-space-uses-weak-hausdorff](../proofs/dep.cg-function-space-uses-weak-hausdorff.en.md) · definition (reviewed)
 
 - [imp.cg-function-space](../proofs/imp.cg-function-space.en.md) · implication (draft)
 

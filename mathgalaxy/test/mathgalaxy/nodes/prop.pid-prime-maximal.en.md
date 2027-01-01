@@ -11,7 +11,7 @@ Let $R$ be a principal ideal domain. Every nonzero prime ideal of $R$ is maximal
 
 ## Incoming relations and proofs
 
-- [dep.r104-pid-for-pid-prime-maximal](../proofs/dep.r104-pid-for-pid-prime-maximal.en.md) · definition (draft)
+- [dep.r104-pid-for-pid-prime-maximal](../proofs/dep.r104-pid-for-pid-prime-maximal.en.md) · definition (reviewed)
 
 - [dep.r104-prime-ideal-for-pid-prime-maximal](../proofs/dep.r104-prime-ideal-for-pid-prime-maximal.en.md) · definition (draft)
 

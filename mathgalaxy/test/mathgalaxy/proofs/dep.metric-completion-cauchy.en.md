@@ -1,4 +1,4 @@
-# dep.metric-completion-cauchy · definition · draft translation
+# dep.metric-completion-cauchy · definition · reviewed translation
 
 def.complete used by thm.metric-completion
 

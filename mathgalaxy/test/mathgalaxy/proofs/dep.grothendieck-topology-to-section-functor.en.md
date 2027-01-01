@@ -1,4 +1,4 @@
-# dep.grothendieck-topology-to-section-functor · definition · draft translation
+# dep.grothendieck-topology-to-section-functor · definition · reviewed translation
 
 def.grothendieck-topology used by def.section-functor
 

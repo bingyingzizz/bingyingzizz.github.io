@@ -1,7 +1,7 @@
-# dep.q25-r2-flow-curve · definition · draft translation
+# dep.q25-r2-flow-curve · definition · reviewed translation
 
 def.integral-curve used by def.flow
 
-With an initial value fixed, the flow gives an integral curve as a function of time.
+Fixing the initial value, the time variable of the flow traces an integral curve.
 
 [Chinese original](./dep.q25-r2-flow-curve.md)

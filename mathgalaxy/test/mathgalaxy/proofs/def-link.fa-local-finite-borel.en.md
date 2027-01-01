@@ -1,4 +1,4 @@
-# def-link.fa-local-finite-borel · definition · draft translation
+# def-link.fa-local-finite-borel · definition · reviewed translation
 
 def.borel used by prop.borel-local-finite
 

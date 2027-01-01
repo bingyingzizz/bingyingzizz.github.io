@@ -1,4 +1,4 @@
-# dep.r109-finitely-generated-column-module · definition · draft translation
+# dep.r109-finitely-generated-column-module · definition · reviewed translation
 
 def.finitely-generated-module used by prop.matrix-division-ring-column-module
 

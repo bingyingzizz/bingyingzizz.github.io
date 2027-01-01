@@ -1,4 +1,4 @@
-# def-link.mc-continuous · definition · draft translation
+# def-link.mc-continuous · definition · reviewed translation
 
 def.metric-continuity used by def.continuous
 

@@ -9,6 +9,6 @@ The proof is in ZF and does not use the axiom of choice. It does not assert that
 
 ## Incoming relations and proofs
 
-- [def-link.cardinal-to-schroder-bernstein](../proofs/def-link.cardinal-to-schroder-bernstein.en.md) · definition (draft)
+- [def-link.cardinal-to-schroder-bernstein](../proofs/def-link.cardinal-to-schroder-bernstein.en.md) · definition (reviewed)
 
 > continued in nodes/thm.schroder-bernstein.en.3.md

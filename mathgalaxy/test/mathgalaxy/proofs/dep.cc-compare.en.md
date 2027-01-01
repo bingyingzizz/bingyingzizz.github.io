@@ -2,6 +2,6 @@
 
 def.chern-class used by thm.chern-curvature-comparison
 
-After changing coefficients of the integral $j$-th Chern class, compare with the coefficient classes of $t^{k-j}$ term by term.
+After changing the coefficients of the integral $j$-th Chern class, compare the resulting cohomology class with the coefficient of $t^{k-j}$, term by term.
 
 [Chinese original](./dep.cc-compare.md)

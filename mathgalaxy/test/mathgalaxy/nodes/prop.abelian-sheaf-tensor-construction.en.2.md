@@ -7,6 +7,6 @@ On a small site, given abelian sheaves $M,N$, abelian sheafification of the abel
 
 ## Incoming relations and proofs
 
-- [dep.sheaf66-tensor-construction-abp](../proofs/dep.sheaf66-tensor-construction-abp.en.md) · definition (draft)
+- [dep.sheaf66-tensor-construction-abp](../proofs/dep.sheaf66-tensor-construction-abp.en.md) · definition (reviewed)
 
 > continued in nodes/prop.abelian-sheaf-tensor-construction.en.3.md

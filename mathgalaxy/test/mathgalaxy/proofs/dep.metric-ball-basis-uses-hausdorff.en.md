@@ -1,4 +1,4 @@
-# dep.metric-ball-basis-uses-hausdorff · definition · draft translation
+# dep.metric-ball-basis-uses-hausdorff · definition · reviewed translation
 
 def.hausdorff used by prop.metric-ball-basis
 

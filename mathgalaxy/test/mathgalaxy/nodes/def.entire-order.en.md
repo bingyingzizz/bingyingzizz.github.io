@@ -3,10 +3,11 @@ English entry · root `../`
 [in graph](../#n=def.entire-order)　·　[Chinese page (authoritative)](./def.entire-order.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement reviewed · notes draft · name derived
 
 layer 26 · definition · cluster Analytic Continuation and Entire Functions (`analysis.entire`) · Complex Analysis
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $f$ be entire. Its **order** is defined by the limit superior as the radius tends to positive infinity:
 
 $$\rho := \limsup_{r \to \infty} \frac{\log^{+} \log^{+} M(r)}{\log r},\qquad M(r) := \max_{|z| = r} |f(z)|.$$

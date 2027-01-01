@@ -4,7 +4,7 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.totally-disconnected-stone-space](../proofs/dep.totally-disconnected-stone-space.en.md) · definition (draft)
+- [dep.totally-disconnected-stone-space](../proofs/dep.totally-disconnected-stone-space.en.md) · definition (reviewed)
 
 - [def-dep.connected-stone](../proofs/def-dep.connected-stone.en.md) · definition (reviewed)
 

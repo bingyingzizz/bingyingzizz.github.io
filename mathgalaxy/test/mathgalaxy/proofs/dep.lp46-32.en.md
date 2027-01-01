@@ -1,4 +1,4 @@
-# dep.lp46-32 · definition · draft translation
+# dep.lp46-32 · definition · reviewed translation
 
 def.measure used by prop.bounded-functional-gives-lq
 

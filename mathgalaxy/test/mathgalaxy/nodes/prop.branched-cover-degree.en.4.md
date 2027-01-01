@@ -2,8 +2,8 @@
 English entry · root `../`
 [in graph](../#n=prop.branched-cover-degree)　·　[Chinese page (authoritative)](./prop.branched-cover-degree.md)
 
-## Notes · **draft**
-The summation formula implies $1\le e_q\le d$, with $e_q=d$ if and only if $q$ is the unique point of its fiber. For example, the map $z\mapsto z^3+z^2$ extended to the sphere has degree $3$. The preimages of $0$ are $0$ and $-1$, with ramification indices $2$ and $1$ respectively. The only preimage of $\infty$ is $\infty$, with ramification index $3$.
+## Notes · **reviewed**
+The sum formula yields $1\le e_q\le d$, and $e_q=d$ holds exactly when $q$ is alone in its fiber. For instance, extending $z\mapsto z^3+z^2$ to the sphere gives a map of degree $3$. The points above $0$ are $0$ and $-1$, of ramification indices $2$ and $1$, respectively. The fiber over $\infty$ consists solely of $\infty$, of ramification index $3$.
 
 ## Incoming relations and proofs
 

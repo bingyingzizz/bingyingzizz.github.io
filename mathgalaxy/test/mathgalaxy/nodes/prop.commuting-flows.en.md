@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=prop.commuting-flows)　·　[Chinese page (authoritative)](./prop.commuting-flows.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement draft · notes reviewed · name derived
 
 layer 42 · proposition · cluster Vector Fields and Lie Structures (`diffgeom.vector`) · Differential Geometry
 names: `Commuting vector fields and flows` (short) · `Vanishing Lie bracket is equivalent to commuting flows` (full)

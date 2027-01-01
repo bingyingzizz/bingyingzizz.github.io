@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.second-countable)　·　[Chinese page (authoritative)](./def.second-countable.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Second countability requires the same at most countable basis to work at every point. In an uncountable discrete space each point only needs its singleton as a local basis, but any global basis must contain every singleton. See `prop.second-countable-consequences` for the relation between separability and open covers, and `prop.metric-countability` for the converse in metric spaces.
 
 ## Incoming relations and proofs

@@ -2,6 +2,6 @@
 
 def.vector-bundle used by def.characteristic-class
 
-The chosen bundles may be smooth vector bundles over smooth manifolds, and Chern classes are defined within this setting.
+Smooth complex vector bundles over smooth manifolds provide one setting in which Chern classes are defined.
 
 [Chinese original](./dep-cc-vector.md)

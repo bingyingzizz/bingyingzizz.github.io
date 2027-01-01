@@ -1,4 +1,4 @@
-# dep.sequentially-compact-uses-topology · definition · draft translation
+# dep.sequentially-compact-uses-topology · definition · reviewed translation
 
 def.topology used by def.sequentially-compact
 

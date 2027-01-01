@@ -1,7 +1,7 @@
-# dep.q1516.spectral-sequence.def.spectral-sequence-convergence · definition · draft translation
+# dep.q1516.spectral-sequence.def.spectral-sequence-convergence · definition · reviewed translation
 
 def.spectral-sequence used by def.spectral-sequence-convergence
 
-Use the differential on each page and the cohomology isomorphisms between successive pages.
+Use the pagewise differentials and the cohomology isomorphisms linking consecutive pages.
 
 [Chinese original](./dep.q1516.spectral-sequence.def.spectral-sequence-convergence.md)

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.precanonical-topology)　·　[Chinese page (authoritative)](./def.precanonical-topology.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 For verification of the covering axioms, see `prop.precanonical-site`; for subcanonicity, see `prop.precanonical-subcanonical`.
 
 ## Incoming relations and proofs

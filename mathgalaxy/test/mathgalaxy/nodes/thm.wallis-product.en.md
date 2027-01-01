@@ -2,12 +2,12 @@
 English entry · root `../`
 [in graph](../#n=thm.wallis-product)　·　[Chinese page (authoritative)](./thm.wallis-product.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 37 · theorem · cluster Mean Value Theorems and Taylor (`analysis.mvt`) · Mathematical Analysis
 names: `Wallis product` (short) · `Wallis product formula` (full)
 
-## Statement · **draft**
+## Statement · **reviewed**
 For a positive integer $n$ set $c_n=(2n)!/(4^n(n!)^2)$. Then
 $$\lim_{n\to\infty}nc_n^2=\frac{1}{\pi}.$$
 Equivalently, the Wallis product satisfies

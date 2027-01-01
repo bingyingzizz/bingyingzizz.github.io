@@ -1,4 +1,4 @@
-# dep.quotient-mobius · definition · draft translation
+# dep.quotient-mobius · definition · reviewed translation
 
 def.quotient-group used by prop.mobius-group
 

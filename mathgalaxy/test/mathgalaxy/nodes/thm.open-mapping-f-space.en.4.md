@@ -2,6 +2,6 @@
 English entry · root `../`
 [in graph](../#n=thm.open-mapping-f-space)　·　[Chinese page (authoritative)](./thm.open-mapping-f-space.md)
 
-with `thm.open-mapping` for holomorphic functions.
+se it with `thm.open-mapping` for holomorphic functions.
 
 > continued in nodes/thm.open-mapping-f-space.en.5.md

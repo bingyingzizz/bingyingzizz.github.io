@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=def.hyperbolic-plane)　·　[Chinese page (authoritative)](./def.hyperbolic-plane.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement draft · notes reviewed · name derived
 
 layer 13 · definition · cluster Multilinear Algebra and Tensors (`algebra.multilinear`) · Abstract Algebra
 

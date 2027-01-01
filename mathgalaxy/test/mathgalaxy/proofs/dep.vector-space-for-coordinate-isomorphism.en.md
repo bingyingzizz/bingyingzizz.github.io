@@ -1,4 +1,4 @@
-# dep.vector-space-for-coordinate-isomorphism · definition · draft translation
+# dep.vector-space-for-coordinate-isomorphism · definition · reviewed translation
 
 def.vector-space used by prop.coordinate-isomorphism
 

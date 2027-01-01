@@ -4,12 +4,12 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.metric-ball-basis-uses-hausdorff](../proofs/dep.metric-ball-basis-uses-hausdorff.en.md) · definition (draft)
+- [dep.metric-ball-basis-uses-hausdorff](../proofs/dep.metric-ball-basis-uses-hausdorff.en.md) · definition (reviewed)
 
-- [dep.metric-ball-basis-uses-first-countable](../proofs/dep.metric-ball-basis-uses-first-countable.en.md) · definition (draft)
+- [dep.metric-ball-basis-uses-first-countable](../proofs/dep.metric-ball-basis-uses-first-countable.en.md) · definition (reviewed)
 
-- [dep.metric-ball-basis-uses-topology-base](../proofs/dep.metric-ball-basis-uses-topology-base.en.md) · definition (draft)
+- [dep.metric-ball-basis-uses-topology-base](../proofs/dep.metric-ball-basis-uses-topology-base.en.md) · definition (reviewed)
 
-- [dep.metric-ball-basis-uses-metric-space](../proofs/dep.metric-ball-basis-uses-metric-space.en.md) · definition (draft)
+- [dep.metric-ball-basis-uses-metric-space](../proofs/dep.metric-ball-basis-uses-metric-space.en.md) · definition (reviewed)
 
 > continued in nodes/prop.metric-ball-basis.en.3.md

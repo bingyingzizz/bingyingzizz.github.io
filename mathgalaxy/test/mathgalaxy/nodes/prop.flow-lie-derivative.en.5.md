@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.flow-lie-derivative-tensor](../proofs/dep.flow-lie-derivative-tensor.en.md) · definition (draft)
 
-- [dep.q25-time-pull](../proofs/dep.q25-time-pull.en.md) · definition (draft)
+- [dep.q25-time-pull](../proofs/dep.q25-time-pull.en.md) · definition (reviewed)
 
 
 Cite: `prop.flow-lie-derivative` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

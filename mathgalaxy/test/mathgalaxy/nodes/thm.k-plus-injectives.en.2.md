@@ -9,6 +9,6 @@ The superscript $+$ means bounded below. An injective replacement is constructed
 
 ## Incoming relations and proofs
 
-- [dep.notes10-k-plus-injectives](../proofs/dep.notes10-k-plus-injectives.en.md) · definition (draft)
+- [dep.notes10-k-plus-injectives](../proofs/dep.notes10-k-plus-injectives.en.md) · definition (reviewed)
 
 > continued in nodes/thm.k-plus-injectives.en.3.md

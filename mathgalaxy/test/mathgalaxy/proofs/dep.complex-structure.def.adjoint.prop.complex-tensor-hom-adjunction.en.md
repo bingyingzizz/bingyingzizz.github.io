@@ -1,7 +1,7 @@
-# dep.complex-structure.def.adjoint.prop.complex-tensor-hom-adjunction · definition · draft translation
+# dep.complex-structure.def.adjoint.prop.complex-tensor-hom-adjunction · definition · reviewed translation
 
 def.adjoint used by prop.complex-tensor-hom-adjunction
 
-Lifted from the natural adjunction on objects.
+This is lifted from the natural adjunction at the level of objects.
 
 [Chinese original](./dep.complex-structure.def.adjoint.prop.complex-tensor-hom-adjunction.md)

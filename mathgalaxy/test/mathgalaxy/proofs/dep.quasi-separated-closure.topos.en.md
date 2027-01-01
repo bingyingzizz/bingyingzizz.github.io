@@ -1,4 +1,4 @@
-# dep.quasi-separated-closure.topos · definition · draft translation
+# dep.quasi-separated-closure.topos · definition · reviewed translation
 
 def.topos used by prop.quasi-separated-closure
 

@@ -1,4 +1,4 @@
-# dep.irreducible-representation-for-regular-character-decomposition · definition · draft translation
+# dep.irreducible-representation-for-regular-character-decomposition · definition · reviewed translation
 
 def.irreducible-representation used by cor.regular-character-decomposition
 

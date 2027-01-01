@@ -1,4 +1,4 @@
-# dep.lp46-scope-06 · definition · draft translation
+# dep.lp46-scope-06 · definition · reviewed translation
 
 def.finite-measure used by prop.dense-simple-compact-support
 

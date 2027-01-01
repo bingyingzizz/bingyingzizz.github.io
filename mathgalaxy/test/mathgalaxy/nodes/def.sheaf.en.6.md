@@ -4,7 +4,7 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.s59-separated-presheaf-sheaf](../proofs/dep.s59-separated-presheaf-sheaf.en.md) · definition (draft)
+- [dep.s59-separated-presheaf-sheaf](../proofs/dep.s59-separated-presheaf-sheaf.en.md) · definition (reviewed)
 
 - [dep.cat-sets-def-sheaf](../proofs/dep.cat-sets-def-sheaf.en.md) · definition (reviewed)
 

@@ -1,4 +1,4 @@
-# dep.extrhom-bounded · definition · draft translation
+# dep.extrhom-bounded · definition · reviewed translation
 
 def.bounded-complex used by prop.ext-is-rhom
 

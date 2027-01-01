@@ -6,7 +6,7 @@ Metric completeness requires that Cauchy sequences converge within the original 
 
 ## Incoming relations and proofs
 
-- [dep.complete-uses-metric-convergence](../proofs/dep.complete-uses-metric-convergence.en.md) · definition (draft)
+- [dep.complete-uses-metric-convergence](../proofs/dep.complete-uses-metric-convergence.en.md) · definition (reviewed)
 
 - [def-dep.metric-complete](../proofs/def-dep.metric-complete.en.md) · definition (reviewed)
 

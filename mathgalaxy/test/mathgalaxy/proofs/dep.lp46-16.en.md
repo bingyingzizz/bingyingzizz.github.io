@@ -1,4 +1,4 @@
-# dep.lp46-16 · definition · draft translation
+# dep.lp46-16 · definition · reviewed translation
 
 def.integrable used by ex.l1-dual-semifinite
 

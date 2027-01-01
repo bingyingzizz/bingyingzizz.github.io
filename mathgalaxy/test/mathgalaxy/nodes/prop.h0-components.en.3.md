@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [dep.group-image-for-h0-components](../proofs/dep.group-image-for-h0-components.en.md) · definition (draft)
 
-- [e85.implication](../proofs/e85.implication.en.md) · implication (draft)
+- [e85.implication](../proofs/e85.implication.en.md) · implication (reviewed)
 
 
 Cite: `prop.h0-components` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

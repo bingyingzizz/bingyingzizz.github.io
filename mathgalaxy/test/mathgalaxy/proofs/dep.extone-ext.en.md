@@ -1,4 +1,4 @@
-# dep.extone-ext · definition · draft translation
+# dep.extone-ext · definition · reviewed translation
 
 def.ext used by prop.ext-one-extensions
 

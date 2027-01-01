@@ -1,4 +1,4 @@
-# dep.sheaf-tens-module · definition · draft translation
+# dep.sheaf-tens-module · definition · reviewed translation
 
 def.tensor-module used by prop.abelian-sheaf-tensor-construction
 

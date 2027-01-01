@@ -1,4 +1,4 @@
-# dep.integral-complex-to-integrability-criteria · definition · draft translation
+# dep.integral-complex-to-integrability-criteria · definition · reviewed translation
 
 def.integral-real used by prop.integrability-criteria
 

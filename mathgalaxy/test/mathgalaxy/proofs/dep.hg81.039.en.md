@@ -1,4 +1,4 @@
-# dep.hg81.039 · definition · draft translation
+# dep.hg81.039 · definition · reviewed translation
 
 def.group used by def.g-module
 

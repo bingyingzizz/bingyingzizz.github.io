@@ -1,4 +1,4 @@
-# dep.power-set-to-cardinal · definition · draft translation
+# dep.power-set-to-cardinal · definition · reviewed translation
 
 def.power-set used by def.cardinal
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.tensor-algebra-module)　·　[Chinese page (authoritative)](./def.tensor-algebra-module.md)
 
-- [def-link.tensor-module-tensor-algebra-module](../proofs/def-link.tensor-module-tensor-algebra-module.en.md) · definition (draft)
+- [def-link.tensor-module-tensor-algebra-module](../proofs/def-link.tensor-module-tensor-algebra-module.en.md) · definition (reviewed)
 
 - [def-link.module-tensor-algebra-module](../proofs/def-link.module-tensor-algebra-module.en.md) · definition (draft)
 

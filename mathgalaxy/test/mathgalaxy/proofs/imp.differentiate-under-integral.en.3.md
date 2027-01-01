@@ -1,4 +1,4 @@
-# imp.differentiate-under-integral · implication · draft translation
+# imp.differentiate-under-integral · implication · reviewed translation
 
 **Differentiation.** Under (b), change every section $f(\cdot,t)$ to zero on the common measurable null set $N$, and set $g$ to zero there too. The section integrals do not change; on the null set the parameter function is identically zero, so its difference quotients and partial derivative are also zero. Then let
 

@@ -1,4 +1,4 @@
-# dep.null-set-product-incomplete · definition · draft translation
+# dep.null-set-product-incomplete · definition · reviewed translation
 
 def.null-set used by prop.product-incomplete
 

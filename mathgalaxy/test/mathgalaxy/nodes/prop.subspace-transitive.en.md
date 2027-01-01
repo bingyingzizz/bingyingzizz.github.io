@@ -11,6 +11,6 @@ Let $A\subseteq Y\subseteq X$, with $Y$ carrying the subspace topology. The topo
 
 ## Incoming relations and proofs
 
-- [dep.subspace-transitive-uses-compact](../proofs/dep.subspace-transitive-uses-compact.en.md) · definition (draft)
+- [dep.subspace-transitive-uses-compact](../proofs/dep.subspace-transitive-uses-compact.en.md) · definition (reviewed)
 
 > continued in nodes/prop.subspace-transitive.en.2.md

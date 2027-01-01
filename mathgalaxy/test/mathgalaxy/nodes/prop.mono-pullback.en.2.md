@@ -4,11 +4,11 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.mono-pullback-mono](../proofs/dep.mono-pullback-mono.en.md) · definition (draft)
+- [dep.mono-pullback-mono](../proofs/dep.mono-pullback-mono.en.md) · definition (reviewed)
 
-- [dep.mono-pullback-isomorphism](../proofs/dep.mono-pullback-isomorphism.en.md) · definition (draft)
+- [dep.mono-pullback-isomorphism](../proofs/dep.mono-pullback-isomorphism.en.md) · definition (reviewed)
 
-- [imp.mono-pullback](../proofs/imp.mono-pullback.en.md) · implication (draft)
+- [imp.mono-pullback](../proofs/imp.mono-pullback.en.md) · implication (reviewed)
 
 - [def-dep.fibered-mono](../proofs/def-dep.fibered-mono.en.md) · definition (reviewed)
 

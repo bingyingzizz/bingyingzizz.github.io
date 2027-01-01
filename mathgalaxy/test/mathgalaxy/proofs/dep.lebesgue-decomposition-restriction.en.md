@@ -1,4 +1,4 @@
-# dep.lebesgue-decomposition-restriction · definition · draft translation
+# dep.lebesgue-decomposition-restriction · definition · reviewed translation
 
 def.lebesgue-decomposition used by prop.lebesgue-decomposition-restriction
 

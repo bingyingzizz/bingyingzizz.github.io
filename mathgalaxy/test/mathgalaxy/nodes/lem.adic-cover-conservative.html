@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 (A,A^+) 是离散 Huber 对， X=Spa(A,A^+) 由有限个有理开集 Ui 覆盖。若 M∈ D((A,A^+)■) 沿每个 (A,A^+)→(mathcal OX(Ui),mathcal OX^+(Ui)) 的导出扩张标量都为零，则 M=0 。 · English: Finite rational covers jointly detect zero objects">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/lem.adic-cover-conservative.html">
 <link rel="alternate" type="text/markdown" href="lem.adic-cover-conservative.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="lem.adic-cover-conservative.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="lem.adic-cover-conservative.en.html">
 <link rel="alternate" hreflang="zh-CN" href="lem.adic-cover-conservative.html">
 <link rel="alternate" hreflang="x-default" href="lem.adic-cover-conservative.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/lem.adic-cover-conservative.html#concept","name":"有限有理覆盖联合检测零对象","alternateName":"Finite rational covers jointly detect zero objects","description":"设 (A,A^+) 是离散 Huber 对， X=Spa(A,A^+) 由有限个有理开集 Ui 覆盖。若 M∈ D((A,A^+)■) 沿每个 (A,A^+)→(mathcal OX(Ui),mathcal OX^+(Ui)) 的导出扩张标量都为零，则 M=0 。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/lem.adic-cover-conservative.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"解析几何, adic"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"解析空间","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analytic"},{"@type":"ListItem","position":3,"name":"adic 空间","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analytic.adic.html"},{"@type":"ListItem","position":4,"name":"有限有理覆盖联合检测零对象","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/lem.adic-cover-conservative.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#7A4E9E">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="lem.adic-cover-conservative.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analytic">解析空间</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analytic.adic.html">adic 空间</a><span class="sep">›</span><span aria-current="page">有限有理覆盖联合检测零对象</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="lem.adic-cover-conservative.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>有限有理覆盖联合检测零对象<span class="en" lang="en">Finite rational covers jointly detect zero objects</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=lem.adic-cover-conservative">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="lem.adic-cover-conservative.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     
     <ul class="facts"><li>引理</li><li>依赖深度 layer 27</li><li>解析空间</li><li>adic 空间</li></ul>
@@ -61,7 +69,7 @@
   <section class="sec"><h2>所属主题</h2><a href="def.adic-spectrum.html">离散 Huber 对的谱</a></section>
 <section class="sec notes"><h2>说明</h2><p>外部输入：Scholze Lecture X, Lemma 10.3(ii), pp. 67–68。原书先借命题 10.2 把二元覆盖的消失问题归约到 Z[T]，用 Lecture VIII 的解析完备化计算；再用 Lemma 10.4 (pp. 68–69) 的标准有理覆盖细化和有限归纳。不能把普通底环的局部化联合检测零对象直接替代此解析结论。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <a class="pn-xlink" data-xlink="def.discrete-huber-pair" href="def.discrete-huber-pair.en.html" title="discrete Huber pair"><span class="mx">$(A,A^+)$</span></a> be a discrete Huber pair and suppose <a class="pn-xlink" data-xlink="def.adic-spectrum" href="def.adic-spectrum.en.html" title="the adic spectrum"><span class="mx">$X=\operatorname{Spa}(A,A^+)$</span></a> is covered by finitely many rational opens <span class="mx">$U_i$</span>. If <span class="mx">$M\in D((A,A^+)_\blacksquare)$</span> becomes zero after derived extension of scalars along each <span class="mx">$(A,A^+)\to(\mathcal O_X(U_i),\mathcal O_X^+(U_i))$</span>, then <span class="mx">$M=0$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>External input: Scholze, Lecture X, Lemma 10.3(ii), pp. 67–68. The original argument uses Proposition 10.2 to reduce the vanishing problem for a two-member cover to the polynomial ring Z[T], then applies the analytic completion computations of Lecture VIII. It then uses the standard rational cover refinements of Lemma 10.4 (pp. 68–69) and proceeds by finite induction. Joint detection of zero objects by localizations of ordinary underlying rings cannot replace this analytic result.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement reviewed · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <a class="pn-xlink" data-xlink="def.discrete-huber-pair" href="def.discrete-huber-pair.en.html" title="discrete Huber pair"><span class="mx">$(A,A^+)$</span></a> be a <a class="pn-xlink" data-xlink="def.discrete-huber-pair" href="def.discrete-huber-pair.en.html" title="discrete Huber pair">discrete Huber pair</a> and suppose <a class="pn-xlink" data-xlink="def.adic-spectrum" href="def.adic-spectrum.en.html" title="the adic spectrum"><span class="mx">$X=\operatorname{Spa}(A,A^+)$</span></a> is covered by finitely many <a class="pn-xlink" data-xlink="def.discrete-adic-rational-open" href="def.discrete-adic-rational-open.en.html" title="Rational opens in the spectrum of a discrete Huber pair">rational opens</a> <span class="mx">$U_i$</span>. If <span class="mx">$M\in D((A,A^+)_\blacksquare)$</span> becomes zero after <a class="pn-xlink" data-xlink="prop.analytic-base-change" href="prop.analytic-base-change.en.html" title="base change for analytic rings">derived extension of scalars</a> along each <span class="mx">$(A,A^+)\to(\mathcal O_X(U_i),\mathcal O_X^+(U_i))$</span>, then <span class="mx">$M=0$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>External input: Scholze, Lecture X, Lemma 10.3(ii), pp. 67–68. The original argument uses Proposition 10.2 to reduce the vanishing problem for a two-member cover to the polynomial ring Z[T], then applies the analytic completion computations of Lecture VIII. It then uses the standard rational cover refinements of Lemma 10.4 (pp. 68–69) and proceeds by finite induction. Joint detection of zero objects by localizations of ordinary underlying rings cannot replace this analytic result.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
 <ul class="edges"><li class="edge" data-kind="implication" id="e-imp.adic-gluing">
@@ -104,14 +112,14 @@
       <a href="../browse/analytic.adic.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="lem.adic-cover-conservative.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="lem.adic-cover-conservative.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>lem.adic-cover-conservative</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

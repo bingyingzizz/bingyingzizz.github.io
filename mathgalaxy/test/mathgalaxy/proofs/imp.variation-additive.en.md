@@ -1,4 +1,4 @@
-# imp.variation-additive · implication · draft translation
+# imp.variation-additive · implication · reviewed translation
 
 def.bounded-variation ⇒ prop.variation-additive
 

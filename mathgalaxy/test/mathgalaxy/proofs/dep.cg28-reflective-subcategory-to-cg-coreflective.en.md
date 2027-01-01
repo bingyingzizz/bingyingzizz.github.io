@@ -1,4 +1,4 @@
-# dep.cg28-reflective-subcategory-to-cg-coreflective · definition · draft translation
+# dep.cg28-reflective-subcategory-to-cg-coreflective · definition · reviewed translation
 
 def.reflective-subcategory used by prop.cg-coreflective
 

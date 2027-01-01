@@ -1,4 +1,4 @@
-# dep.cond70-def-chaus-to-lem-banach-chaus-cech-bound · definition · draft translation
+# dep.cond70-def-chaus-to-lem-banach-chaus-cech-bound · definition · reviewed translation
 
 def.chaus used by lem.banach-chaus-cech-bound
 

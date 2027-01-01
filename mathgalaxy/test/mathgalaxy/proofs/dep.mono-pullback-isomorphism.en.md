@@ -1,4 +1,4 @@
-# dep.mono-pullback-isomorphism · definition · draft translation
+# dep.mono-pullback-isomorphism · definition · reviewed translation
 
 def.isomorphism used by prop.mono-pullback
 

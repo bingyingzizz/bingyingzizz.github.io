@@ -7,9 +7,9 @@ For the criterion in terms of jumps and continuity for finite complex Borel meas
 
 ## Incoming relations and proofs
 
-- [imp.ls-atom](../proofs/imp.ls-atom.en.md) · implication (draft)
+- [imp.ls-atom](../proofs/imp.ls-atom.en.md) · implication (reviewed)
 
-- [dep.ls-atom-lebesgue-stieltjes](../proofs/dep.ls-atom-lebesgue-stieltjes.en.md) · definition (draft)
+- [dep.ls-atom-lebesgue-stieltjes](../proofs/dep.ls-atom-lebesgue-stieltjes.en.md) · definition (reviewed)
 
 - [dep.ls-atom-onesided](../proofs/dep.ls-atom-onesided.en.md) · definition (draft)
 

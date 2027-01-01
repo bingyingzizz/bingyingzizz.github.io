@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=def.bounded-variation)　·　[Chinese page (authoritative)](./def.bounded-variation.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: abstract draft · statement draft · notes reviewed · name derived
 
 layer 20 · definition · cluster Bounded Variation and Absolute Continuity (`analysis.bv`) · Functions of a Real Variable / Mathematical Analysis
 

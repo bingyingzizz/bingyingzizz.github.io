@@ -1,4 +1,4 @@
-# dep.omega-to-at-most-countable-criteria · definition · draft translation
+# dep.omega-to-at-most-countable-criteria · definition · reviewed translation
 
 def.omega used by prop.at-most-countable-criteria
 

@@ -1,4 +1,4 @@
-# dep.s59-stalk-sheaf-stalk-iso · definition · draft translation
+# dep.s59-stalk-sheaf-stalk-iso · definition · reviewed translation
 
 def.stalk used by prop.sheaf-stalk-iso
 

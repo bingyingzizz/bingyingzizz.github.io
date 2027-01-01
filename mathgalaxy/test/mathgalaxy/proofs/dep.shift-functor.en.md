@@ -1,4 +1,4 @@
-# dep.shift-functor · definition · draft translation
+# dep.shift-functor · definition · reviewed translation
 
 def.functor used by def.complex-shift
 

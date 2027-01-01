@@ -1,7 +1,7 @@
-# def-link.jordan-curve-planar-divergence-c1 · definition · draft translation
+# def-link.jordan-curve-planar-divergence-c1 · definition · reviewed translation
 
 def.jordan-curve used by lem.planar-divergence-c1
 
-The region's boundary is a Jordan curve.
+The boundary of the domain is a Jordan curve.
 
 [Chinese original](./def-link.jordan-curve-planar-divergence-c1.md)

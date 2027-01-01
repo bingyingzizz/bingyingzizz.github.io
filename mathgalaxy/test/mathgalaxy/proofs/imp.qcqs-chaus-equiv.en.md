@@ -1,4 +1,4 @@
-# imp.qcqs-chaus-equiv · implication · draft translation
+# imp.qcqs-chaus-equiv · implication · reviewed translation
 
 prop.free-chaus-clopen + prop.chaus-closed-equivalence + prop.compact-hausdorff-closed-map + prop.compact-basic-operations + prop.free-projective + def.chaus-pretopos + def.quasi-separated + prop.quasi-compact-properties + prop.chaus-quotient-of-free + prop.precanonical-mono-epi + prop.precanonical-preserves + prop.cond-epi + prop.cond-limits-colimits + prop.cond-epi-regular + prop.condensation-sheaf ⇒ thm.qcqs-chaus-equiv
 

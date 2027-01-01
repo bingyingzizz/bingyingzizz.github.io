@@ -1,4 +1,4 @@
-# def-link.metric-continuity-real-continuity-sequence · definition · draft translation
+# def-link.metric-continuity-real-continuity-sequence · definition · reviewed translation
 
 def.metric-continuity used by prop.real-continuity-sequence
 

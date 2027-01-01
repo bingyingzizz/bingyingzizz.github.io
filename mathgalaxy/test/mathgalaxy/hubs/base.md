@@ -6,7 +6,7 @@
 - **98 / 112** `def.ring` 环 · layer 7 · 环、理想与局部化
 - **93 / 123** `def.compact` 紧 · layer 8 · 拓扑空间的基本语汇
 - **89 / 89** `def.topology` 拓扑空间与开集 · layer 2 · 拓扑空间的基本语汇
-- **85 / 117** `def.limit` 极限/余极限 · layer 12 · 图与极限
+- **84 / 116** `def.limit` 极限/余极限 · layer 12 · 图与极限
 - **84 / 106** `def.continuous-map` 连续映射 · layer 5 · 拓扑空间的基本语汇
 - **79 / 114** `def.adjoint` 伴随函子 · layer 9 · 伴随与反射
 - **75 / 88** `def.closed-set` 闭集与闭包 · layer 3 · 拓扑空间的基本语汇

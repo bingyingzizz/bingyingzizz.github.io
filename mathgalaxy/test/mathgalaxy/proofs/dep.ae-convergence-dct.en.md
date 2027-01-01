@@ -1,4 +1,4 @@
-# dep.ae-convergence-dct · definition · draft translation
+# dep.ae-convergence-dct · definition · reviewed translation
 
 def.ae-convergence used by thm.dct
 

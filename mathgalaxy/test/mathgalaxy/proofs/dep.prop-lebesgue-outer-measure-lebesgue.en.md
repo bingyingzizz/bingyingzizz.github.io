@@ -1,4 +1,4 @@
-# dep.prop-lebesgue-outer-measure-lebesgue · definition · draft translation
+# dep.prop-lebesgue-outer-measure-lebesgue · definition · reviewed translation
 
 def.lebesgue-stieltjes used by prop.lebesgue-outer-measure
 

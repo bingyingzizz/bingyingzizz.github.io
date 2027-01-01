@@ -1,4 +1,4 @@
-# dep.adjoint-in-kappa-cg-basic · definition · draft translation
+# dep.adjoint-in-kappa-cg-basic · definition · reviewed translation
 
 def.adjoint used by prop.kappa-cg-basic
 

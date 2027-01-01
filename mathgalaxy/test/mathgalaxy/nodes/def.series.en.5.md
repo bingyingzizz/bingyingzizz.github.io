@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.series)　·　[Chinese page (authoritative)](./def.series.md)
 
-- [def-link.extended-real-series](../proofs/def-link.extended-real-series.en.md) · definition (draft)
+- [def-link.extended-real-series](../proofs/def-link.extended-real-series.en.md) · definition (reviewed)
 
 - [dep.5f3-complex-series](../proofs/dep.5f3-complex-series.en.md) · definition (reviewed)
 

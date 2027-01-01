@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.completely-normal-space)　·　[Chinese page (authoritative)](./def.completely-normal-space.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Two disjoint closed sets are separated, but separated sets need not be closed. For example, $(0,1)$ and $(1,2)$ on the real line are separated although their closures share $1$. Characterizing complete normality by separated sets also requires closedness of singletons; see `prop.completely-normal-separated`.
 
 ## Incoming relations and proofs

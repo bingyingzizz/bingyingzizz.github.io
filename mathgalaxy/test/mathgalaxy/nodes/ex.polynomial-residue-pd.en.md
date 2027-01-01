@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=ex.polynomial-residue-pd)　·　[Chinese page (authoritative)](./ex.polynomial-residue-pd.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 32 · example · cluster Resolutions and Dimensions (`hom.resolution`) · Homological Algebra
 

@@ -1,4 +1,4 @@
-# dep.filtered-finite-cocones-graph · definition · draft translation
+# dep.filtered-finite-cocones-graph · definition · reviewed translation
 
 def.graph used by prop.filtered-finite-cocones
 

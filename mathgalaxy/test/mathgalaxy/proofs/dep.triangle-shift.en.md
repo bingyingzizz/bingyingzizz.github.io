@@ -1,4 +1,4 @@
-# dep.triangle-shift · definition · draft translation
+# dep.triangle-shift · definition · reviewed translation
 
 def.complex-shift used by def.distinguished-triangle
 

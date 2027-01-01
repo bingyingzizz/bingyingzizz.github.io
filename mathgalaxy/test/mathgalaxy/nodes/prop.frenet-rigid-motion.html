@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 F(x)=Rx+b ，其中 R 是三阶正交矩阵， b∈mathbb R^3 。设 γ:I→mathbb R^3 是单位速 C^2 曲线。 F∘γ 也是单位速 C^2 曲线，曲率与 γ 相同。 若 γ 的曲率处处为正，Frenet 标架为 (T,N,B) ，则 F∘γ 的 Frenet 标架为 (RT,RN,(… · English: Curvature and torsion under rigid motions">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.frenet-rigid-motion.html">
 <link rel="alternate" type="text/markdown" href="prop.frenet-rigid-motion.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.frenet-rigid-motion.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="prop.frenet-rigid-motion.en.html">
 <link rel="alternate" hreflang="zh-CN" href="prop.frenet-rigid-motion.html">
 <link rel="alternate" hreflang="x-default" href="prop.frenet-rigid-motion.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.frenet-rigid-motion.html#concept","name":"曲率与挠率的刚体运动不变性","alternateName":"Curvature and torsion under rigid motions","description":"设 F(x)=Rx+b ，其中 R 是三阶正交矩阵， b∈mathbb R^3 。设 γ:I→mathbb R^3 是单位速 C^2 曲线。 F∘γ 也是单位速 C^2 曲线，曲率与 γ 相同。 若 γ 的曲率处处为正，Frenet 标架为 (T,N,B) ，则 F∘γ 的 Frenet 标架为 (RT,RN,(…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.frenet-rigid-motion.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"曲线, 曲率, 挠率, 刚体运动, 反射"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"活动标架与结构方程","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.frame.html"},{"@type":"ListItem","position":4,"name":"曲率与挠率的刚体运动不变性","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.frenet-rigid-motion.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#C2703F">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.frenet-rigid-motion.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.frame.html">活动标架与结构方程</a><span class="sep">›</span><span aria-current="page">曲率与挠率的刚体运动不变性</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.frenet-rigid-motion.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>曲率与挠率的刚体运动不变性<span class="en" lang="en">Curvature and torsion under rigid motions</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=prop.frenet-rigid-motion">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="prop.frenet-rigid-motion.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">欧氏等距下的曲率、Frenet 标架与挠率</p>
     <ul class="facts"><li>命题</li><li>依赖深度 layer 33</li><li>微分几何</li><li>活动标架与结构方程</li></ul>
@@ -61,7 +69,7 @@
   <section class="sec"><h2>所属主题</h2><a href="def.frenet-frame.html">曲率与挠率</a></section>
 
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$F(x)=Rx+b$</span>, where <span class="mx">$R$</span> is a three-by-three <a class="pn-xlink" data-xlink="def.unitary-matrix" href="def.unitary-matrix.en.html" title="Unitary / Orthogonal Matrix">orthogonal matrix</a> and <span class="mx">$b\in\mathbb R^3$</span>. Let <span class="mx">$\gamma:I\to\mathbb R^3$</span> be a unit-speed <span class="mx">$C^2$</span> curve.</p><ol><li value="1"><span class="mx">$F\circ\gamma$</span> is also a unit-speed <span class="mx">$C^2$</span> curve, and its <a class="pn-xlink" data-xlink="def.frenet-frame" href="def.frenet-frame.en.html" title="Frenet Frame">curvature</a> is the same as that of <span class="mx">$\gamma$</span>.</li><li value="2">If <span class="mx">$\gamma$</span> has everywhere positive curvature and <a class="pn-xlink" data-xlink="def.frenet-frame" href="def.frenet-frame.en.html" title="Frenet Frame">Frenet frame</a> <span class="mx">$(T,N,B)$</span>, then the Frenet frame of <span class="mx">$F\circ\gamma$</span> is <span class="mx">$(RT,RN,(\det R)RB)$</span>.</li><li value="3">If additionally <span class="mx">$N\in C^1$</span> and <span class="mx">$\gamma$</span> has <a class="pn-xlink" data-xlink="def.frenet-frame" href="def.frenet-frame.en.html" title="Frenet Frame">torsion</a> <span class="mx">$\tau$</span>, then the torsion of <span class="mx">$F\circ\gamma$</span> is <span class="mx" data-mg-linked-tex="(\href{def.determinant.en.html}{\det R})\tau" data-mg-part-links="[{&quot;href&quot;:&quot;def.determinant.en.html&quot;,&quot;target&quot;:&quot;def.determinant&quot;}]">$(\det R)\tau$</span>.</li></ol><p>Thus, where torsion is defined, orientation-preserving rigid motions (<span class="mx">$\det R=1$</span>) preserve both curvature and torsion, while orientation-reversing isometries (<span class="mx">$\det R=-1$</span>) preserve curvature and reverse the sign of torsion.</p><p>Now let <span class="mx">$\gamma$</span> be a general <span class="mx">$C^2$</span> <a class="pn-xlink" data-xlink="def.regular-curve" href="def.regular-curve.en.html" title="Regular Curve">regular curve</a>, not necessarily unit-speed. Then <span class="mx">$F\circ\gamma$</span> is also a <span class="mx">$C^2$</span> regular curve, with the same speed as <span class="mx">$\gamma$</span> at every parameter value and the same curvature. At parameter values of positive curvature the Frenet frame transforms according to item 2. If the curvature is positive on a nondegenerate subinterval containing a parameter value and the <a class="pn-xlink" data-xlink="def.frenet-frame" href="def.frenet-frame.en.html" title="Frenet Frame">principal normal</a> as a function of <a class="pn-xlink" data-xlink="def.arc-length" href="def.arc-length.en.html" title="Arc Length">arc length</a> belongs to <span class="mx">$C^1$</span>, then the torsion at that point is multiplied by <span class="mx">$\det R$</span>.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$F(x)=Rx+b$</span>, where <span class="mx">$R$</span> is a three-by-three <a class="pn-xlink" data-xlink="def.orthogonal-matrix" href="def.orthogonal-matrix.en.html" title="Orthogonal matrix">orthogonal matrix</a> and <span class="mx">$b\in\mathbb R^3$</span>. Let <span class="mx">$\gamma:I\to\mathbb R^3$</span> be a unit-speed <span class="mx">$C^2$</span> curve.</p><ol><li value="1"><span class="mx">$F\circ\gamma$</span> is also a unit-speed <span class="mx">$C^2$</span> curve, and its <a class="pn-xlink" data-xlink="def.frenet-frame" href="def.frenet-frame.en.html" title="Frenet Frame">curvature</a> is the same as that of <span class="mx">$\gamma$</span>.</li><li value="2">If <span class="mx">$\gamma$</span> has everywhere positive curvature and <a class="pn-xlink" data-xlink="def.frenet-frame" href="def.frenet-frame.en.html" title="Frenet Frame">Frenet frame</a> <span class="mx">$(T,N,B)$</span>, then the Frenet frame of <span class="mx">$F\circ\gamma$</span> is <span class="mx">$(RT,RN,(\det R)RB)$</span>.</li><li value="3">If additionally <span class="mx">$N\in C^1$</span> and <span class="mx">$\gamma$</span> has <a class="pn-xlink" data-xlink="def.frenet-frame" href="def.frenet-frame.en.html" title="Frenet Frame">torsion</a> <span class="mx">$\tau$</span>, then the torsion of <span class="mx">$F\circ\gamma$</span> is <span class="mx" data-mg-linked-tex="(\href{def.determinant.en.html}{\det R})\tau" data-mg-part-links="[{&quot;href&quot;:&quot;def.determinant.en.html&quot;,&quot;target&quot;:&quot;def.determinant&quot;}]">$(\det R)\tau$</span>.</li></ol><p>Thus, where torsion is defined, orientation-preserving rigid motions (<span class="mx">$\det R=1$</span>) preserve both curvature and torsion, while orientation-reversing isometries (<span class="mx">$\det R=-1$</span>) preserve curvature and reverse the sign of torsion.</p><p>Now let <span class="mx">$\gamma$</span> be a general <span class="mx">$C^2$</span> <a class="pn-xlink" data-xlink="def.regular-curve" href="def.regular-curve.en.html" title="Regular Curve">regular curve</a>, not necessarily unit-speed. Then <span class="mx">$F\circ\gamma$</span> is also a <span class="mx">$C^2$</span> regular curve, with the same speed as <span class="mx">$\gamma$</span> at every parameter value and the same curvature. At parameter values of positive curvature the Frenet frame transforms according to item 2. If the curvature is positive on a nondegenerate subinterval containing a parameter value and the <a class="pn-xlink" data-xlink="def.frenet-frame" href="def.frenet-frame.en.html" title="Frenet Frame">principal normal</a> as a function of <a class="pn-xlink" data-xlink="def.arc-length" href="def.arc-length.en.html" title="Arc Length">arc length</a> belongs to <span class="mx">$C^1$</span>, then the torsion at that point is multiplied by <span class="mx">$\det R$</span>.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
 <ul class="edges"><li class="edge" data-kind="implication" id="e-imp.tu-curve-fundamental">
@@ -118,14 +126,14 @@
       <a href="../browse/diffgeom.frame.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="prop.frenet-rigid-motion.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="prop.frenet-rigid-motion.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>prop.frenet-rigid-motion</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

@@ -1,4 +1,4 @@
-# dep.metric-ball-basis-uses-first-countable · definition · draft translation
+# dep.metric-ball-basis-uses-first-countable · definition · reviewed translation
 
 def.first-countable used by prop.metric-ball-basis
 

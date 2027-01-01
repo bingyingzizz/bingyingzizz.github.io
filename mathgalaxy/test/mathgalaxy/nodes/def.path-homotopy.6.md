@@ -1,14 +1,10 @@
 # 道路同伦　`def.path-homotopy`　·　续页（第 6 页）
 [在星图里打开](../#n=def.path-homotopy)　·　第 1 页 [nodes/def.path-homotopy.md](./def.path-homotopy.md)　·　上一页 [nodes/def.path-homotopy.5.md](./def.path-homotopy.5.md)
 
-## 它能推出什么 / 谁在用它（续）
-- 被 [`def.path-concatenation`](../nodes/def.path-concatenation.md) 道路拼接 用
-- 被 [`def.fundamental-groupoid`](../nodes/def.fundamental-groupoid.md) 基本群胚 用
-- ⇒ [`prop.fundamental-groupoid-functor`](../nodes/prop.fundamental-groupoid-functor.md) 基本群胚的函子性
-- ⇒ [`prop.pi1-free-homotopy`](../nodes/prop.pi1-free-homotopy.md) 基本群的同伦不变性
-- 被 [`prop.free-path-homotopy`](../nodes/prop.free-path-homotopy.md) 允许端点移动时的道路同伦判据 用
-- ⇒ [`prop.free-path-homotopy`](../nodes/prop.free-path-homotopy.md) 允许端点移动时的道路同伦判据
-- 被 [`def.path-connected`](../nodes/def.path-connected.md) 道路连通 用
-- 被 [`lem.path-product`](../nodes/lem.path-product.md) 道路拼接的算律 用
+## 为什么成立（入边，证明在 proofs/）（续）
+- [`def.quotient-set`](../nodes/def.quotient-set.md) 商集与等价类：用到了定义 商集与等价类　[proofs/dep.quotient-set-path-homotopy.md](../proofs/dep.quotient-set-path-homotopy.md)
+- [`def.function`](../nodes/def.function.md) 映射：用到了定义 映射　[proofs/e34.definition.md](../proofs/e34.definition.md)
+- [`def.continuous-map`](../nodes/def.continuous-map.md) 连续映射：用到了定义 连续映射　[proofs/e35.definition.md](../proofs/e35.definition.md)
+- [`def.homotopy-maps`](../nodes/def.homotopy-maps.md) 映射同伦：用到了定义 映射同伦　[proofs/e53.definition.md](../proofs/e53.definition.md)
 
 > 续见 [nodes/def.path-homotopy.7.md](./def.path-homotopy.7.md)

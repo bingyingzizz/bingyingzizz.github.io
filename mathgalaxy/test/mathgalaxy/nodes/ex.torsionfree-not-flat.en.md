@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=ex.torsionfree-not-flat)　·　[Chinese page (authoritative)](./ex.torsionfree-not-flat.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 27 · example · cluster Flat Modules (`hom.flat`) · Homological Algebra
 names: `Torsion-free but not flat` (short) · `A torsion-free module that is not flat` (full)

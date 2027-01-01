@@ -1,4 +1,4 @@
-# dep.adjunction-universal-arrows-definition · definition · draft translation
+# dep.adjunction-universal-arrows-definition · definition · reviewed translation
 
 def.universal-arrow used by prop.adjunction-universal-arrows
 

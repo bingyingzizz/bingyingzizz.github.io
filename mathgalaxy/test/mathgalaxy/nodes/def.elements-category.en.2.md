@@ -9,6 +9,6 @@ For example, $\mathbb{Z}$ is initial in the category of unital rings and identit
 
 ## Incoming relations and proofs
 
-- [dep.functor-elements-cat-direct](../proofs/dep.functor-elements-cat-direct.en.md) · definition (draft)
+- [dep.functor-elements-cat-direct](../proofs/dep.functor-elements-cat-direct.en.md) · definition (reviewed)
 
 > continued in nodes/def.elements-category.en.3.md

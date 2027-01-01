@@ -1,4 +1,4 @@
-# dep.interval-to-cauchy-mvt · definition · draft translation
+# dep.interval-to-cauchy-mvt · definition · reviewed translation
 
 def.interval used by thm.cauchy-mvt
 

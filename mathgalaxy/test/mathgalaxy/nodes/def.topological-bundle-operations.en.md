@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.topological-bundle-operations)　·　[Chinese page (authoritative)](./def.topological-bundle-operations.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 24 · definition · cluster Manifolds and Vector Bundles (`diffgeom.manifold`) · Differential Geometry
 names: `Fiberwise operations on topological vector bundles` (short) · `Direct sums, duals, tensor products, and exterior powers of topological vector bundles` (full)

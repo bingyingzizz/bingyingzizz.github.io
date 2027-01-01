@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.f-shriek-existence)　·　[Chinese page (authoritative)](./thm.f-shriek-existence.md)
 
-- [dep.q19-finite-type-to-f-shriek-existence](../proofs/dep.q19-finite-type-to-f-shriek-existence.en.md) · definition (draft)
+- [dep.q19-finite-type-to-f-shriek-existence](../proofs/dep.q19-finite-type-to-f-shriek-existence.en.md) · definition (reviewed)
 
 - [dep.fshriek-existence](../proofs/dep.fshriek-existence.en.md) · definition (reviewed)
 

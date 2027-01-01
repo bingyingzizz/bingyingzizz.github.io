@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.tensor-algebra-universal)　·　[Chinese page (authoritative)](./prop.tensor-algebra-universal.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The tensor algebra construction is left adjoint to the forgetful functor from unital associative algebras to modules. The target algebra need not be commutative.
 
 ## Incoming relations and proofs

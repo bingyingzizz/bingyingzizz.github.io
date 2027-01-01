@@ -1,4 +1,4 @@
-# dep.radon-measure-bound · definition · draft translation
+# dep.radon-measure-bound · definition · reviewed translation
 
 def.bound used by def.radon-measure
 

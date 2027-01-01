@@ -1,4 +1,4 @@
-# dep.measure-space-fubini-tonelli · definition · draft translation
+# dep.measure-space-fubini-tonelli · definition · reviewed translation
 
 def.sigma-finite-measure used by thm.fubini-tonelli
 

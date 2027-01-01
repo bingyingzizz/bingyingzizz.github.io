@@ -1,4 +1,4 @@
-# dep.set-ring-product-measure-construction · definition · draft translation
+# dep.set-ring-product-measure-construction · definition · reviewed translation
 
 def.set-ring used by thm.product-measure-construction
 

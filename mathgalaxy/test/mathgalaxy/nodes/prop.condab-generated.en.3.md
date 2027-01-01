@@ -2,16 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.condab-generated)　·　[Chinese page (authoritative)](./prop.condab-generated.md)
 
-- [dep.gap-condab-generated-condensed-abelian-group](../proofs/dep.gap-condab-generated-condensed-abelian-group.en.md) · definition (reviewed)
+## Notes · **reviewed**
+Every object is a quotient of a direct sum of objects in this generating family. The direct sum is still projective, but an infinite direct sum need not be finitely presented. This allows projective resolutions to compute left derived functors in $\mathrm{CondAb}$. Existence of injective resolutions follows from a general property of Grothendieck categories; see `prop.grothendieck-enough-injectives`.
 
-- [imp.condab-generated](../proofs/imp.condab-generated.en.md) · implication (draft)
+## Incoming relations and proofs
 
-- [def-dep.generator-condab-generated](../proofs/def-dep.generator-condab-generated.en.md) · definition (reviewed)
-
-- [def-dep.projective-condab-generated](../proofs/def-dep.projective-condab-generated.en.md) · definition (reviewed)
-
-- [dep.condab-generated-finitely-presented](../proofs/dep.condab-generated-finitely-presented.en.md) · definition (draft)
-
-
-Cite: `prop.condab-generated` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/prop.condab-generated.en.4.md

@@ -1,4 +1,4 @@
-# dep.real-banach-chaus-acyclic-uses-sheaf-cohomology · definition · draft translation
+# dep.real-banach-chaus-acyclic-uses-sheaf-cohomology · definition · reviewed translation
 
 def.sheaf-cohomology used by thm.real-banach-chaus-acyclic
 

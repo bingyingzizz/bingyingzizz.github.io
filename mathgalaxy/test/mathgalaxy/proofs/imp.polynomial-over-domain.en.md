@@ -1,4 +1,4 @@
-# imp.polynomial-over-domain · implication · draft translation
+# imp.polynomial-over-domain · implication · reviewed translation
 
 def.polynomial-ring-over-ring + def.int-domain ⇒ prop.polynomial-over-domain
 

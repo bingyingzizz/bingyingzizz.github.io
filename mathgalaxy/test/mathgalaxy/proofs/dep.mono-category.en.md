@@ -1,4 +1,4 @@
-# dep.mono-category · definition · draft translation
+# dep.mono-category · definition · reviewed translation
 
 def.category used by def.mono
 

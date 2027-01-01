@@ -6,12 +6,12 @@ These results hold in ZF. All choices of minima in the proof occur among natural
 
 ## Incoming relations and proofs
 
-- [dep.finite-set-to-finite-set-laws](../proofs/dep.finite-set-to-finite-set-laws.en.md) · definition (draft)
+- [dep.finite-set-to-finite-set-laws](../proofs/dep.finite-set-to-finite-set-laws.en.md) · definition (reviewed)
 
-- [dep.bijection-to-finite-set-laws](../proofs/dep.bijection-to-finite-set-laws.en.md) · definition (draft)
+- [dep.bijection-to-finite-set-laws](../proofs/dep.bijection-to-finite-set-laws.en.md) · definition (reviewed)
 
-- [dep.equinumerous-to-finite-set-laws](../proofs/dep.equinumerous-to-finite-set-laws.en.md) · definition (draft)
+- [dep.equinumerous-to-finite-set-laws](../proofs/dep.equinumerous-to-finite-set-laws.en.md) · definition (reviewed)
 
-- [dep.subset-to-finite-set-laws](../proofs/dep.subset-to-finite-set-laws.en.md) · definition (draft)
+- [dep.subset-to-finite-set-laws](../proofs/dep.subset-to-finite-set-laws.en.md) · definition (reviewed)
 
 > continued in nodes/prop.finite-set-laws.en.4.md

@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=thm.gauss-bonnet)　·　[Chinese page (authoritative)](./thm.gauss-bonnet.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: abstract draft · statement reviewed · notes draft · name derived
 
 layer 41 · theorem · cluster Intrinsic Geometry (`diffgeom.intrinsic`) · Differential Geometry
 

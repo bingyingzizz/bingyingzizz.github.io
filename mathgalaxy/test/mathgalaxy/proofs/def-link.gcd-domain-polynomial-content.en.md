@@ -1,4 +1,4 @@
-# def-link.gcd-domain-polynomial-content · definition · draft translation
+# def-link.gcd-domain-polynomial-content · definition · reviewed translation
 
 def.domain-gcd used by def.polynomial-content
 

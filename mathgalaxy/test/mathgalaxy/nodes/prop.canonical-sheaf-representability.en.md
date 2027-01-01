@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.canonical-sheaf-representability)　·　[Chinese page (authoritative)](./prop.canonical-sheaf-representability.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 21 · proposition · cluster Toposes (`cat.topos`) · Category Theory
 names: `Representability for sheaves on the canonical site of a topos` (short) · `Representability of sheaves on a topos endowed with its canonical topology` (full)

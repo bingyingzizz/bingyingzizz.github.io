@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.lagrange-identity)　·　[Chinese page (authoritative)](./thm.lagrange-identity.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 26 · theorem · cluster Multilinear Algebra and Tensors (`algebra.multilinear`) · Abstract Algebra
 

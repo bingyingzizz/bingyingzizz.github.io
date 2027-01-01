@@ -1,4 +1,4 @@
-# def-link.prop.bound-laws-poset · definition · draft translation
+# def-link.prop.bound-laws-poset · definition · reviewed translation
 
 def.poset used by prop.bound-laws
 

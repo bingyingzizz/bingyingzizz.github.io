@@ -1,4 +1,4 @@
-# dep.free-chaus-clopen-uses-cardinal · definition · draft translation
+# dep.free-chaus-clopen-uses-cardinal · definition · reviewed translation
 
 def.cardinal used by prop.free-chaus-clopen
 

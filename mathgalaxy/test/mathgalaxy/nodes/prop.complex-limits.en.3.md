@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.complex-limits)　·　[Chinese page (authoritative)](./prop.complex-limits.md)
 
-- [dep.complex-limits-limit](../proofs/dep.complex-limits-limit.en.md) · definition (draft)
+- [dep.complex-limits-limit](../proofs/dep.complex-limits-limit.en.md) · definition (reviewed)
 
 - [dep.complex-limits-additive-category](../proofs/dep.complex-limits-additive-category.en.md) · definition (draft)
 
-- [imp.complex-limits](../proofs/imp.complex-limits.en.md) · implication (draft)
+- [imp.complex-limits](../proofs/imp.complex-limits.en.md) · implication (reviewed)
 
 - [dep.gap-complex-additive-kernel-cokernel](../proofs/dep.gap-complex-additive-kernel-cokernel.en.md) · definition (reviewed)
 

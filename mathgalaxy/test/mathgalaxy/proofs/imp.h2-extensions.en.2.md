@@ -4,6 +4,6 @@
 $$\sigma(g)\sigma(h)=i(c(g,h))\sigma(gh).$$
 Using $\sigma(g)i(a)=i(g\cdot a)\sigma(g)$, comparing the two bracketings of $\sigma(g)\sigma(h)\sigma(k)$ gives
 $$c(g,h)+c(gh,k)=g\cdot c(h,k)+c(g,hk).$$
-and $c(1,g)=c(g,1)=0$, called normalization. On replacing the section by $\sigma'(g)=i(u(g))\sigma(g)$, 
+Moreover, $c(1,g)=c(g,1)=0$, which is the normalization condition. On replacing the section by 
 
 > continued in proofs/imp.h2-extensions.en.3.md

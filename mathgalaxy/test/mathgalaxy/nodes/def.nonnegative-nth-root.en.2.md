@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.nonnegative-nth-root)　·　[Chinese page (authoritative)](./def.nonnegative-nth-root.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 In any ordered field, a nonnegative root is unique if it exists; see “Strict Monotonicity of Positive Integer Powers on Nonnegative Bases”. Existence is not guaranteed in general; for existence in a complete ordered field, see the “Nth-Root Theorem”. The nonnegative root of zero is always zero.
 
 ## Incoming relations and proofs

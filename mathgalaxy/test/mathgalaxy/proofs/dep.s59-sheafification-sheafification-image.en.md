@@ -1,4 +1,4 @@
-# dep.s59-sheafification-sheafification-image · definition · draft translation
+# dep.s59-sheafification-sheafification-image · definition · reviewed translation
 
 def.adjoint used by prop.sheafification-image
 

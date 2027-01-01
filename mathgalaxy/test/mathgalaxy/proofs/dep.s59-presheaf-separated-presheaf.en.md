@@ -1,4 +1,4 @@
-# dep.s59-presheaf-separated-presheaf · definition · draft translation
+# dep.s59-presheaf-separated-presheaf · definition · reviewed translation
 
 def.presheaf used by def.separated-presheaf
 

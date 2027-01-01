@@ -8,8 +8,7 @@ $$F'(t)=\int_X\partial_t f(x,t)\,d\mu(x),$$
 
 其中偏导数在 $N$ 上统一补零。本命题中的参数导数指以下有限复数极限：对参数函数 $G:[a,b]\to\mathbb C$（取 $G=F$ 或 $G(t)=f(x,t)$），
 
-$$G'(t)=\lim_{\substack{h\to 0,\ h
-e0\\ t+h\in[a,b]}}\frac{G(t+h)-G(t)}{h}.$$
+$$G'(t)=\lim_{\substack{h\to 0,\ h\ne0\\ t+h\in[a,b]}}\frac{G(t+h)-G(t)}{h}.$$
 
 在内点这就是通常的导数；两个端点都只让 $t+h$ 从区间内趋近。
 

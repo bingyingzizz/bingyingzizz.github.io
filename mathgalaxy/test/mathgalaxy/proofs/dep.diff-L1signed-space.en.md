@@ -1,4 +1,4 @@
-# dep.diff-L1signed-space · definition · draft translation
+# dep.diff-L1signed-space · definition · reviewed translation
 
 def.sigma-algebra used by prop.L1-signed
 

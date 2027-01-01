@@ -1,4 +1,4 @@
-# dep.r104-domain-divisibility-for-associates-principal-ideals · definition · draft translation
+# dep.r104-domain-divisibility-for-associates-principal-ideals · definition · reviewed translation
 
 def.domain-divisibility used by prop.associates-principal-ideals
 

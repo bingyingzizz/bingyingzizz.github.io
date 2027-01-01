@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [def-link.adic-spectrum-comparison](../proofs/def-link.adic-spectrum-comparison.en.md) · definition (reviewed)
 
-- [dep.q19-finite-type-to-scheme-embeds-adic](../proofs/dep.q19-finite-type-to-scheme-embeds-adic.en.md) · definition (draft)
+- [dep.q19-finite-type-to-scheme-embeds-adic](../proofs/dep.q19-finite-type-to-scheme-embeds-adic.en.md) · definition (reviewed)
 
 
 Cite: `prop.scheme-embeds-adic` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

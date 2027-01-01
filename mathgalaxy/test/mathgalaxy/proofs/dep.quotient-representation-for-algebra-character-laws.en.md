@@ -1,4 +1,4 @@
-# dep.quotient-representation-for-algebra-character-laws · definition · draft translation
+# dep.quotient-representation-for-algebra-character-laws · definition · reviewed translation
 
 def.quotient-representation used by prop.algebra-character-laws
 

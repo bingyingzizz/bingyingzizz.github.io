@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=lem.solid-matrix-kernel)　·　[Chinese page (authoritative)](./lem.solid-matrix-kernel.md)
 
-## Statement · **draft**
-In the category of condensed abelian groups at a fixed uncountable strong-limit cardinal $\kappa$, all spaces and index sets of powers have cardinality $<\kappa$. Write $T=\mathbb R/\mathbb Z$. Every morphism of condensed groups $\mathbb Z^K\to\bigoplus_j\mathbb Z^{K_j}$ factors through finitely many target summands and each output coordinate depends on only finitely many input coordinates, so it is represented by a row-finite integer matrix. Replacing the coefficients by $\mathbb R$ or 
+## Statement · **reviewed**
+In the category of condensed abelian groups at a fixed uncountable strong-limit cardinal $\kappa$, all spaces and index sets of powers have cardinality $<\kappa$. Write $T=\mathbb R/\mathbb Z$. Every morphism of condensed groups $\mathbb Z^K\to\bigoplus_j\mathbb Z^{K_j}$ factors through finitely many target summands and each output coordinate depends on only finitely many input coordinates, so it is represented by a row-finite integer matrix. Replacing the coefficients by $\mathbb R$ o
 
 > continued in nodes/lem.solid-matrix-kernel.en.3.md

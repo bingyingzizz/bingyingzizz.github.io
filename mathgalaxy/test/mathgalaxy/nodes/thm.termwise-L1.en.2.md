@@ -9,8 +9,8 @@ When the integrals of the absolute values have finite sum, the series of absolut
 
 ## Incoming relations and proofs
 
-- [dep.integral41-20](../proofs/dep.integral41-20.en.md) · definition (draft)
+- [dep.integral41-20](../proofs/dep.integral41-20.en.md) · definition (reviewed)
 
-- [dep.ae-termwise-L1](../proofs/dep.ae-termwise-L1.en.md) · definition (draft)
+- [dep.ae-termwise-L1](../proofs/dep.ae-termwise-L1.en.md) · definition (reviewed)
 
 > continued in nodes/thm.termwise-L1.en.3.md

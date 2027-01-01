@@ -1,4 +1,4 @@
-# dep.set-initial-final.empty · definition · draft translation
+# dep.set-initial-final.empty · definition · reviewed translation
 
 def.empty used by prop.set-initial-final
 

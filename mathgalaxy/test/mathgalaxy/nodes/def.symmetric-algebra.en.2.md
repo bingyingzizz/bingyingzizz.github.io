@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.symmetric-algebra)　·　[Chinese page (authoritative)](./def.symmetric-algebra.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The symmetric algebra permits repeated factors. The distinction from the exterior algebra persists in characteristic two. Well-definedness and commutativity of multiplication are provided by `prop.symmetric-algebra-components-universal`; its degree-one elements also satisfy the corresponding universal property.
 
 ## Incoming relations and proofs

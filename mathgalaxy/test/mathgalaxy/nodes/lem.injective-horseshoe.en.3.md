@@ -10,7 +10,7 @@ English entry · root `../`
 
 - [dep.horseshoe-inj-exact](../proofs/dep.horseshoe-inj-exact.en.md) · definition (draft)
 
-- [imp.injective-horseshoe](../proofs/imp.injective-horseshoe.en.md) · implication (draft)
+- [imp.injective-horseshoe](../proofs/imp.injective-horseshoe.en.md) · implication (reviewed)
 
 
 Cite: `lem.injective-horseshoe` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

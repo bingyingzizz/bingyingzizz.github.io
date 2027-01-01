@@ -1,7 +1,5 @@
-# imp.universal-coefficients-cohomology · implication · draft translation
+# imp.universal-coefficients-cohomology · implication · reviewed translation
 
-If $\rho([f])=0$, then $f$ vanishes on $Z_n$, so it uniquely has the form $\psi d_n$, $\psi:B_{n-1}\to A$. In this description the coboundaries correspond to restrictions of homomorphisms from $C_{n-1}$ to $B_{n-1}$. Since $Z_{n-1}$ is a direct summand of $C_{n-1}$, their image under restriction is precisely the image obtained by restricting from $Z_{n-1}$. By `thm.ext-balanced`, the free resolution
-$$0\to B_{n-1}\hookrightarrow Z_{n-1}\to H_{n-1}(C)\to0$$
-shows that the cokernel of the restriction map $\operatorname{Hom}_R(Z_{n-1},A)\to\operatorname{Hom}_R(B_{n-1},A)$ is precisely $\operatorname{Ext}^1_R(H_{n-1}(C),A)$. Therefore this cokernel embeds naturally into co
+The above splitting permits a choice of projection $p_n:C_n\to Z_n$, so any $\varphi:H_n(C)\to A$ extends as $\varphi q_np_n$, where $q_n:Z_n\to H_n(C)$ denotes the quotient map. The extension is a cocycle because it annihilates $B_n$, and its restriction is exactly $\varphi$. Thus $\rho$ is surjective, and the choice gives a linear section.
 
 > continued in proofs/imp.universal-coefficients-cohomology.en.5.md

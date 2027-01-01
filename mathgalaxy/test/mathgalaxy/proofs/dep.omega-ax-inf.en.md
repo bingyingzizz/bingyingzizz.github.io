@@ -1,4 +1,4 @@
-# dep.omega-ax-inf · definition · draft translation
+# dep.omega-ax-inf · definition · reviewed translation
 
 def.omega used by ax.inf
 

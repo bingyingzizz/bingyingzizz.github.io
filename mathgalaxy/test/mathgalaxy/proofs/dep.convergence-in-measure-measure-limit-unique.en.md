@@ -1,4 +1,4 @@
-# dep.convergence-in-measure-measure-limit-unique · definition · draft translation
+# dep.convergence-in-measure-measure-limit-unique · definition · reviewed translation
 
 def.convergence-in-measure used by prop.measure-limit-unique
 

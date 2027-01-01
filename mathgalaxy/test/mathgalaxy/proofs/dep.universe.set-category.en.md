@@ -1,4 +1,4 @@
-# dep.universe.set-category · definition · draft translation
+# dep.universe.set-category · definition · reviewed translation
 
 def.universe used by def.category-of-sets
 

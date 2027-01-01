@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [dep.coh-homotopy-homotopy](../proofs/dep.coh-homotopy-homotopy.en.md) · definition (draft)
 
-- [dep.coh-homotopy-kcat](../proofs/dep.coh-homotopy-kcat.en.md) · definition (draft)
+- [dep.coh-homotopy-kcat](../proofs/dep.coh-homotopy-kcat.en.md) · definition (reviewed)
 
 - [dep.coh-homotopy-additive](../proofs/dep.coh-homotopy-additive.en.md) · definition (draft)
 

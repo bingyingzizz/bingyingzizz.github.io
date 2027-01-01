@@ -6,6 +6,6 @@ A derivative that vanishes almost everywhere does not suffice. The Cantor functi
 
 ## Incoming relations and proofs
 
-- [dep.interval-to-constant-iff-zero-derivative](../proofs/dep.interval-to-constant-iff-zero-derivative.en.md) · definition (draft)
+- [dep.interval-to-constant-iff-zero-derivative](../proofs/dep.interval-to-constant-iff-zero-derivative.en.md) · definition (reviewed)
 
 > continued in nodes/cor.constant-iff-zero-derivative.en.4.md

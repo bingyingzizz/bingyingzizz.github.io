@@ -2,13 +2,14 @@
 English entry · root `../`
 [in graph](../#n=prop.pretopos-factorization)　·　[Chinese page (authoritative)](./prop.pretopos-factorization.md)
 
-## Notes · **draft**
-All three assertions are immediate in $\mathbf{Set}$, but in a general category they require proof. Together they say that **images in a pretopos are quotients by kernel pairs**, as in the category of sets. A topos is also a pretopos; see `prop.topos-is-pretopos`.
+- [dep.pretopos-factorization.balanced-category](../proofs/dep.pretopos-factorization.balanced-category.en.md) · definition (reviewed)
 
-## Incoming relations and proofs
+- [dep.pretopos-factorization.strict-morphism](../proofs/dep.pretopos-factorization.strict-morphism.en.md) · definition (reviewed)
 
-- [imp.pretopos-factorization](../proofs/imp.pretopos-factorization.en.md) · implication (draft)
+- [def-dep.pretopos-factorization](../proofs/def-dep.pretopos-factorization.en.md) · definition (reviewed)
 
-- [dep.pretopos-factorization.balanced-category](../proofs/dep.pretopos-factorization.balanced-category.en.md) · definition (draft)
+- [def-dep.image-pretopos-factorization](../proofs/def-dep.image-pretopos-factorization.en.md) · definition (reviewed)
 
-> continued in nodes/prop.pretopos-factorization.en.4.md
+
+Cite: `prop.pretopos-factorization` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+

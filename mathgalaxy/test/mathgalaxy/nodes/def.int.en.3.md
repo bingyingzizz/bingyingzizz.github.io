@@ -6,7 +6,7 @@ The additive identity is $[0, 0]$, and the additive inverse is given by $-[a, b]
 
 The map $n \mapsto [n, 0]$ is injective and preserves the operations and order. When we regard the natural number $3$ as an integer, we mean $[3,0]$.
 
-## Statement · **draft**
+## Statement · **reviewed**
 On $\mathbb{N} \times \mathbb{N}$ define
 
 $$(a, b) \sim (c, d) :\iff a + d = b + c$$

@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=ex.klein-bottle)　·　[Chinese page (authoritative)](./ex.klein-bottle.md)
 
-## Notes · **draft**
-The definition gives an intrinsic quotient space construction without specifying a realization in three dimensions. The familiar picture of the neck passing through the body illustrates the distinction between a self-intersecting immersion and an embedding. The two points superimposed at a self-intersection in the picture are distinct in $K$.
+## Notes · **reviewed**
+The definition concerns only the intrinsic quotient space construction and does not specify a three-dimensional realization. The usual picture of the neck crossing the body illustrates the difference between a self-intersecting immersion and an embedding. Do not identify the two points shown in the same position as a single point of $K$.
 
-For related properties, see `prop.klein-bottle-orientation`, `prop.klein-bottle-decomposition`, `prop.klein-bottle-euler-genus`, and `prop.klein-bottle-homology`.
+Related properties are `prop.klein-bottle-orientation`, `prop.klein-bottle-decomposition`, `prop.klein-bottle-euler-genus`, and `prop.klein-bottle-homology`.
 
 > continued in nodes/ex.klein-bottle.en.3.md

@@ -9,7 +9,7 @@ The transform here is defined only on $\mathcal S(\mathbb R)$.
 
 - [dep.fourier-schwartz-exp](../proofs/dep.fourier-schwartz-exp.en.md) · definition (draft)
 
-- [def-link.schwartz-space-fourier-transform-schwartz](../proofs/def-link.schwartz-space-fourier-transform-schwartz.en.md) · definition (draft)
+- [def-link.schwartz-space-fourier-transform-schwartz](../proofs/def-link.schwartz-space-fourier-transform-schwartz.en.md) · definition (reviewed)
 
 - [def-link.integral-complex-fourier-transform-schwartz](../proofs/def-link.integral-complex-fourier-transform-schwartz.en.md) · definition (draft)
 

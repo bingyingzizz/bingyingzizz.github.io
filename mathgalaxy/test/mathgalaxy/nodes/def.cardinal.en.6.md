@@ -2,20 +2,9 @@
 English entry · root `../`
 [in graph](../#n=def.cardinal)　·　[Chinese page (authoritative)](./def.cardinal.md)
 
-## Incoming relations and proofs
+## Notes · **draft**
+When ordinals represent cardinals, the two interpretations give the same comparisons; see `prop.initial-ordinal`. Under the axiom of choice every set has such a representative. Without choice, sizes may still be compared using injections and bijections, but some sets lack ordinal representatives and there may be pairs of sets with no injection in either direction.
 
-- [dep.bijection-to-cardinal](../proofs/dep.bijection-to-cardinal.en.md) · definition (draft)
+For transitivity and antisymmetry of comparison and independence of $2^{\#A}$ from the choice of representative sets, see `prop.cardinal-comparison-laws`. The notation $2^{\#A}$ comes from the correspondence between subsets and two-valued maps; see `prop.power-set-binary-functions`.
 
-- [dep.wellorder-to-cardinal](../proofs/dep.wellorder-to-cardinal.en.md) · definition (draft)
-
-- [dep.omega-to-cardinal](../proofs/dep.omega-to-cardinal.en.md) · definition (draft)
-
-- [dep.power-set-to-cardinal](../proofs/dep.power-set-to-cardinal.en.md) · definition (draft)
-
-- [dep.equinumerous-cardinal](../proofs/dep.equinumerous-cardinal.en.md) · definition (draft)
-
-- [def-link.ordinal-cardinal](../proofs/def-link.ordinal-cardinal.en.md) · definition (draft)
-
-
-Cite: `def.cardinal` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/def.cardinal.en.7.md

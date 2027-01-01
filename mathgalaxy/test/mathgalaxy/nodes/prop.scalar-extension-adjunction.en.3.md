@@ -7,9 +7,9 @@ Extension of scalars preserves colimits and in particular is right exact. Restri
 
 ## Incoming relations and proofs
 
-- [dep.extens-adj-res](../proofs/dep.extens-adj-res.en.md) · definition (draft)
+- [dep.extens-adj-res](../proofs/dep.extens-adj-res.en.md) · definition (reviewed)
 
-- [dep.extens-adj-ext](../proofs/dep.extens-adj-ext.en.md) · definition (draft)
+- [dep.extens-adj-ext](../proofs/dep.extens-adj-ext.en.md) · definition (reviewed)
 
 - [dep.extens-adj-adj](../proofs/dep.extens-adj-adj.en.md) · definition (draft)
 

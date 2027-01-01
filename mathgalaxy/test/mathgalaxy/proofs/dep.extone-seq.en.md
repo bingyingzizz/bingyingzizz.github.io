@@ -1,4 +1,4 @@
-# dep.extone-seq · definition · draft translation
+# dep.extone-seq · definition · reviewed translation
 
 def.exact-sequence used by prop.ext-one-extensions
 

@@ -1,4 +1,4 @@
-# def-link.ufd-polynomial-content · definition · draft translation
+# def-link.ufd-polynomial-content · definition · reviewed translation
 
 def.ufd used by def.polynomial-content
 

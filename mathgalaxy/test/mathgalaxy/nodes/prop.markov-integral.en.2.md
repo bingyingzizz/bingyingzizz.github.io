@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.markov-integral)　·　[Chinese page (authoritative)](./prop.markov-integral.md)
 
-- [dep.lplus-markov-integral](../proofs/dep.lplus-markov-integral.en.md) · definition (draft)
+- [dep.lplus-markov-integral](../proofs/dep.lplus-markov-integral.en.md) · definition (reviewed)
 
-- [dep.integral-nonneg-markov-integral](../proofs/dep.integral-nonneg-markov-integral.en.md) · definition (draft)
+- [dep.integral-nonneg-markov-integral](../proofs/dep.integral-nonneg-markov-integral.en.md) · definition (reviewed)
 
 - [imp.markov-integral](../proofs/imp.markov-integral.en.md) · implication (draft)
 

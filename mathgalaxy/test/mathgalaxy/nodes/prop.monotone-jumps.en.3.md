@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.monotone-jumps)　·　[Chinese page (authoritative)](./prop.monotone-jumps.md)
 
-- [dep.countable-to-monotone-jumps](../proofs/dep.countable-to-monotone-jumps.en.md) · definition (draft)
+- [dep.countable-to-monotone-jumps](../proofs/dep.countable-to-monotone-jumps.en.md) · definition (reviewed)
 
 - [dep.continuous-to-monotone-jumps](../proofs/dep.continuous-to-monotone-jumps.en.md) · definition (draft)
 

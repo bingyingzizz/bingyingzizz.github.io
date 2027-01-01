@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.filtered-complex-exact-couple)　·　[Chinese page (authoritative)](./prop.filtered-complex-exact-couple.md)
 
-- [dep.q1516.spectral-sequence-convergence.prop.filtered-complex-exact-couple](../proofs/dep.q1516.spectral-sequence-convergence.prop.filtered-complex-exact-couple.en.md) · definition (draft)
+- [dep.q1516.spectral-sequence-convergence.prop.filtered-complex-exact-couple](../proofs/dep.q1516.spectral-sequence-convergence.prop.filtered-complex-exact-couple.en.md) · definition (reviewed)
 
 - [dep.filtcouple-filtration](../proofs/dep.filtcouple-filtration.en.md) · definition (draft)
 

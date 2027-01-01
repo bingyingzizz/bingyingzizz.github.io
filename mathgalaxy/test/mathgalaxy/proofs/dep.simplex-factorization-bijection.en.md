@@ -1,4 +1,4 @@
-# dep.simplex-factorization-bijection · definition · draft translation
+# dep.simplex-factorization-bijection · definition · reviewed translation
 
 def.bijection used by prop.simplex-factorization
 

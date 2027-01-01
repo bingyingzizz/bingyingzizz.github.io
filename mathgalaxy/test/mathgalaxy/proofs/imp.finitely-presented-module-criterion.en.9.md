@@ -1,7 +1,5 @@
-# imp.finitely-presented-module-criterion · implication · draft translation
+# imp.finitely-presented-module-criterion · implication · reviewed translation
 
-Applying the comparison condition to the identity once more gives, at some stage, a natural surjection $u:F/K_i\to M$ and a module homomorphism $s:M\to F/K_i$ satisfying $us=1_M$. Hence
+s. Taking these $m$ generators as the images of the standard basis defines $d:R^m\to F$, which gives the required exact sequence.
 
-$$K/K_i=\ker u=\operatorname{im}(1_{F/K_i}-su).$$
-
-> continued in proofs/imp.finitely-presented-module-criterion.en.10.md
+[Chinese original](./imp.finitely-presented-module-criterion.md)

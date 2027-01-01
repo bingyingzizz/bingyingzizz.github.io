@@ -11,6 +11,6 @@ In an incomplete measure space, even if a function is modified only on a measura
 
 ## Incoming relations and proofs
 
-- [dep.measurable-function-complete-measurable](../proofs/dep.measurable-function-complete-measurable.en.md) · definition (draft)
+- [dep.measurable-function-complete-measurable](../proofs/dep.measurable-function-complete-measurable.en.md) · definition (reviewed)
 
 > continued in nodes/prop.complete-measurable.en.3.md

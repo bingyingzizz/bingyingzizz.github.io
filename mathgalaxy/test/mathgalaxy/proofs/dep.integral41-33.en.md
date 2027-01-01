@@ -1,4 +1,4 @@
-# dep.integral41-33 · definition · draft translation
+# dep.integral41-33 · definition · reviewed translation
 
 def.integral-real used by def.integral-over-set
 

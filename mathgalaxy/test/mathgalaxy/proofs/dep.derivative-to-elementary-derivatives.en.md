@@ -1,4 +1,4 @@
-# dep.derivative-to-elementary-derivatives · definition · draft translation
+# dep.derivative-to-elementary-derivatives · definition · reviewed translation
 
 def.derivative used by thm.elementary-derivatives
 

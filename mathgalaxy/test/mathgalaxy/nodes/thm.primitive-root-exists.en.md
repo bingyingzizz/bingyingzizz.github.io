@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.primitive-root-exists)　·　[Chinese page (authoritative)](./thm.primitive-root-exists.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement reviewed · notes draft · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 23 · theorem · cluster Quadratic Residues and Primitive Roots (`number.quadratic`) · Number Theory
 

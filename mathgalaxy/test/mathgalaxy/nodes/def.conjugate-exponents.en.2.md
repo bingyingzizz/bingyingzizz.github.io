@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.conjugate-exponents)　·　[Chinese page (authoritative)](./def.conjugate-exponents.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Conjugacy is symmetric; exponent two is conjugate to itself. The functional induced by the pairing is given in `def.duality-map`, and the endpoint restrictions of the representation theorem appear in `thm.riesz-sigma-finite` and `ex.linf-dual-strict`.
 
 ## Incoming relations and proofs

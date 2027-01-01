@@ -1,4 +1,4 @@
-# imp.nonnegative-integral-order · implication · draft translation
+# imp.nonnegative-integral-order · implication · reviewed translation
 
 def.integral-nonneg + def.ae + prop.simple-integral-props ⇒ prop.nonnegative-integral-order
 

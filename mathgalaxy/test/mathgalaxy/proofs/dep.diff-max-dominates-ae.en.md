@@ -1,4 +1,4 @@
-# dep.diff-max-dominates-ae · definition · draft translation
+# dep.diff-max-dominates-ae · definition · reviewed translation
 
 def.ae used by cor.maximal-dominates
 

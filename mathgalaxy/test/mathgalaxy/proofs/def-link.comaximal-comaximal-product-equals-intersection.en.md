@@ -1,4 +1,4 @@
-# def-link.comaximal-comaximal-product-equals-intersection · definition · draft translation
+# def-link.comaximal-comaximal-product-equals-intersection · definition · reviewed translation
 
 def.comaximal used by prop.comaximal-product-equals-intersection
 

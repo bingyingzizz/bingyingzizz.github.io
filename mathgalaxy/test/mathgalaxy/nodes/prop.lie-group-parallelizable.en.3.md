@@ -2,8 +2,8 @@
 English entry · root `../`
 [in graph](../#n=prop.lie-group-parallelizable)　·　[Chinese page (authoritative)](./prop.lie-group-parallelizable.md)
 
-## Notes · **draft**
-Compactness, connectedness, and commutativity are not required. Orientability follows from parallelizability; see `prop.parallelizable-criterion`. There is also a direct construction of a left-invariant orientation of a Lie group by means of a left-invariant top-degree form; see `prop.lie-group-orientable`. The two arguments give different conclusions.
+## Notes · **reviewed**
+No assumption of compactness, connectedness or commutativity is needed. Orientability is a consequence of parallelizability; see `prop.parallelizable-criterion`. For a Lie group, a left-invariant orientation can also be constructed directly using a left-invariant top-degree form; see `prop.lie-group-orientable`. These two arguments establish different conclusions.
 
 ## Incoming relations and proofs
 

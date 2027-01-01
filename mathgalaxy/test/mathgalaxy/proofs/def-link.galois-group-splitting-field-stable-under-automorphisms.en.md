@@ -1,4 +1,4 @@
-# def-link.galois-group-splitting-field-stable-under-automorphisms · definition · draft translation
+# def-link.galois-group-splitting-field-stable-under-automorphisms · definition · reviewed translation
 
 def.galois-group used by lem.splitting-field-stable-under-automorphisms
 

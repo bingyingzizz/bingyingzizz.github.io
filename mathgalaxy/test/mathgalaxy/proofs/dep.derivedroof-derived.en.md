@@ -1,4 +1,4 @@
-# dep.derivedroof-derived · definition · draft translation
+# dep.derivedroof-derived · definition · reviewed translation
 
 def.derived-category used by prop.derived-roof
 

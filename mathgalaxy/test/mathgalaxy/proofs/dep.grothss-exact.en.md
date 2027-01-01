@@ -1,4 +1,4 @@
-# dep.grothss-exact · definition · draft translation
+# dep.grothss-exact · definition · reviewed translation
 
 def.exact-functor used by cor.grothendieck-spectral
 

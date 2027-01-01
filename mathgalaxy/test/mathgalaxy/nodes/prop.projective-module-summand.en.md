@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.projective-module-summand)　·　[Chinese page (authoritative)](./prop.projective-module-summand.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 23 · proposition · cluster Injective Modules and Divisible Groups (`hom.injective`) · Homological Algebra
 names: `Direct summand criterion for projective modules` (short) · `Projective modules are precisely direct summands of free modules` (full)

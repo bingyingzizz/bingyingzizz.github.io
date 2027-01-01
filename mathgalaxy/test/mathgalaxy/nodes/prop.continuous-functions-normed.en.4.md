@@ -6,6 +6,6 @@ The density of the group of continuous functions with discrete coefficients refe
 
 ## Incoming relations and proofs
 
-- [dep.cond70-def-chaus-to-prop-continuous-functions-normed](../proofs/dep.cond70-def-chaus-to-prop-continuous-functions-normed.en.md) · definition (draft)
+- [dep.cond70-def-chaus-to-prop-continuous-functions-normed](../proofs/dep.cond70-def-chaus-to-prop-continuous-functions-normed.en.md) · definition (reviewed)
 
 > continued in nodes/prop.continuous-functions-normed.en.5.md

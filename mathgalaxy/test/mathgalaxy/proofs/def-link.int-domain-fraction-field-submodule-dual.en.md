@@ -1,4 +1,4 @@
-# def-link.int-domain-fraction-field-submodule-dual · definition · draft translation
+# def-link.int-domain-fraction-field-submodule-dual · definition · reviewed translation
 
 def.int-domain used by prop.fraction-field-submodule-dual
 

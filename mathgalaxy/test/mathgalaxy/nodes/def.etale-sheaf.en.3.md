@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.etale-sheaf)　·　[Chinese page (authoritative)](./def.etale-sheaf.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Compatibility means that the two sections have equal pullbacks to the overlap. Exactness requires every compatible family to come from a unique global section. For set-valued étale sheaves, the same condition is expressed as an equalizer of the two pullback maps. Even for a cover consisting of one member, compatibility must be checked on its fiber product with itself.
 
 ## Incoming relations and proofs

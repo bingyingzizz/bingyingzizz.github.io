@@ -1,4 +1,4 @@
-# dep.s59-neighborhood-basis-stalk · definition · draft translation
+# dep.s59-neighborhood-basis-stalk · definition · reviewed translation
 
 def.neighborhood-basis used by def.stalk
 

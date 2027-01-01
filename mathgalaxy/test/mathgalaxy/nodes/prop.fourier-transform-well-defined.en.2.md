@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.fourier-well-defined-lp](../proofs/dep.fourier-well-defined-lp.en.md) · definition (draft)
 
-- [def-link.fourier-transform-schwartz-fourier-transform-well-defined](../proofs/def-link.fourier-transform-schwartz-fourier-transform-well-defined.en.md) · definition (draft)
+- [def-link.fourier-transform-schwartz-fourier-transform-well-defined](../proofs/def-link.fourier-transform-schwartz-fourier-transform-well-defined.en.md) · definition (reviewed)
 
 - [def-link.schwartz-space-fourier-transform-well-defined](../proofs/def-link.schwartz-space-fourier-transform-well-defined.en.md) · definition (draft)
 

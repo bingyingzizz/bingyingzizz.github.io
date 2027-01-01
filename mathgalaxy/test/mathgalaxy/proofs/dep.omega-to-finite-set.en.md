@@ -1,4 +1,4 @@
-# dep.omega-to-finite-set · definition · draft translation
+# dep.omega-to-finite-set · definition · reviewed translation
 
 def.omega used by def.finite-set
 

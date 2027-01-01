@@ -1,4 +1,4 @@
-# dep.chaus-quotient-free-uses-quotient · definition · draft translation
+# dep.chaus-quotient-free-uses-quotient · definition · reviewed translation
 
 def.quotient-topology used by prop.chaus-quotient-of-free
 

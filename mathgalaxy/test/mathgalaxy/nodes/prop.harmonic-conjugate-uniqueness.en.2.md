@@ -2,8 +2,8 @@
 English entry · root `../`
 [in graph](../#n=prop.harmonic-conjugate-uniqueness)　·　[Chinese page (authoritative)](./prop.harmonic-conjugate-uniqueness.md)
 
-## Statement · **draft**
-Suppose $u$ is harmonic on a connected plane domain $\Omega$. If $v_1,v_2$ are both harmonic conjugates of $u$, then $v_1-v_2$ is a real constant. Conversely, adding a real constant to any harmonic conjugate again gives a harmonic conjugate. Equivalently, all holomorphic functions with real part $u$ differ by purely imaginary constants.
+## Statement · **reviewed**
+Let $u$ be harmonic on a connected plane domain $\Omega$. If $v_1,v_2$ are both harmonic conjugates of $u$, their difference $v_1-v_2$ is a real constant. Conversely, adding a real constant to any harmonic conjugate again yields a harmonic conjugate. Equivalently, any two holomorphic functions with real part $u$ differ by purely imaginary constants.
 
 ## Incoming relations and proofs
 

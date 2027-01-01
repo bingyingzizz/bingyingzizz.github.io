@@ -1,4 +1,4 @@
-# def-link.separable-extension-separable-intermediate · definition · draft translation
+# def-link.separable-extension-separable-intermediate · definition · reviewed translation
 
 def.separable-extension used by prop.separable-intermediate
 

@@ -1,4 +1,4 @@
-# dep.small-complete-preorder-category · definition · draft translation
+# dep.small-complete-preorder-category · definition · reviewed translation
 
 def.category used by prop.small-complete-preorder
 

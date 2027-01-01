@@ -1,4 +1,4 @@
-# def-link.ring-hom-normal-extension-embedding-extends · definition · draft translation
+# def-link.ring-hom-normal-extension-embedding-extends · definition · reviewed translation
 
 def.ring-hom used by thm.normal-extension-embedding-extends
 

@@ -1,4 +1,4 @@
-# dep.s59-stalk-etale-space-sheaf-equiv · definition · draft translation
+# dep.s59-stalk-etale-space-sheaf-equiv · definition · reviewed translation
 
 def.stalk used by prop.etale-space-sheaf-equiv
 

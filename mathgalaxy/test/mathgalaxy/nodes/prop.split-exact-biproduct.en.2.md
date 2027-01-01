@@ -10,8 +10,6 @@ Given either splitting map, the other can be chosen uniquely so that $ir+sp=1_B$
 
 ## Incoming relations and proofs
 
-- [dep.split-exact-biproduct](../proofs/dep.split-exact-biproduct.en.md) · definition (draft)
-
-- [dep.section-retraction-to-split-exact](../proofs/dep.section-retraction-to-split-exact.en.md) · definition (draft)
+- [dep.split-exact-biproduct](../proofs/dep.split-exact-biproduct.en.md) · definition (reviewed)
 
 > continued in nodes/prop.split-exact-biproduct.en.3.md

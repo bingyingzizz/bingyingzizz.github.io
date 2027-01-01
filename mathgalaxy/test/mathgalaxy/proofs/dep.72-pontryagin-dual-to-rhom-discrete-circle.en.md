@@ -1,4 +1,4 @@
-# dep.72-pontryagin-dual-to-rhom-discrete-circle · definition · draft translation
+# dep.72-pontryagin-dual-to-rhom-discrete-circle · definition · reviewed translation
 
 def.pontryagin-dual used by prop.rhom-discrete-circle
 

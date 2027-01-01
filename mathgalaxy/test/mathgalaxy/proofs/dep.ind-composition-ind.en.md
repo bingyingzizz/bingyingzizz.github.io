@@ -1,4 +1,4 @@
-# dep.ind-composition-ind · definition · draft translation
+# dep.ind-composition-ind · definition · reviewed translation
 
 def.ind-object used by prop.ind-composition
 

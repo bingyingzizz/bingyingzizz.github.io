@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.cohomology-slice-identification)　·　[Chinese page (authoritative)](./prop.cohomology-slice-identification.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $\mathcal T$ be a Grothendieck topos, $X\in\mathcal T$, and $M^\bullet$ a bounded-below complex of abelian sheaves on $\mathcal T$. Denote the slice projection by $j_X$. For each integer $n$ there is a natural isomorphism
 
 $$H^{n}\bigl(\mathbf{1}_{X},\ j_{X}^{-1}M^{\bullet}\bigr) \cong H^{n}\bigl(X,\ M^{\bullet}\bigr),$$

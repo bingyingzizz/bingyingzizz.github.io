@@ -1,4 +1,4 @@
-# dep.lp46-18 · definition · draft translation
+# dep.lp46-18 · definition · reviewed translation
 
 def.duality-map used by ex.l1-dual-semifinite
 

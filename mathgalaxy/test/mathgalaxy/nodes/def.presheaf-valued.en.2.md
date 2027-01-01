@@ -11,6 +11,6 @@ Here gluing is tested with morphisms from $Y$ into $F(X)$. Given a covering siev
 
 - [dep.valued-fun](../proofs/dep.valued-fun.en.md) · definition (draft)
 
-- [dep.valued-sheaf](../proofs/dep.valued-sheaf.en.md) · definition (draft)
+- [dep.valued-sheaf](../proofs/dep.valued-sheaf.en.md) · definition (reviewed)
 
 > continued in nodes/def.presheaf-valued.en.3.md

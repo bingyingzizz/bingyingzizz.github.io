@@ -1,4 +1,4 @@
-# dep.lp46-01 · definition · draft translation
+# dep.lp46-01 · definition · reviewed translation
 
 def.vector-space used by def.quasi-norm
 

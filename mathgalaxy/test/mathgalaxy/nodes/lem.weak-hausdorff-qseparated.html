@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 X 是弱 Hausdorff 空间。则： 对紧 Hausdorff 空间 S1,S2 与连续映射 fi:Si→ X ，纤维积 S1×XS2 是紧 Hausdorff 空间； 凝聚态集 underlineX 是拟分离的：对任意两个拟紧凝聚态集 A,B 与态射 A,B→underlineX ，纤维积 A×unde… · English: weak Hausdorff quasi-separated">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/lem.weak-hausdorff-qseparated.html">
 <link rel="alternate" type="text/markdown" href="lem.weak-hausdorff-qseparated.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="lem.weak-hausdorff-qseparated.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="lem.weak-hausdorff-qseparated.en.html">
 <link rel="alternate" hreflang="zh-CN" href="lem.weak-hausdorff-qseparated.html">
 <link rel="alternate" hreflang="x-default" href="lem.weak-hausdorff-qseparated.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/lem.weak-hausdorff-qseparated.html#concept","name":"弱 Hausdorff 空间的凝聚态化拟分离","alternateName":"weak Hausdorff quasi-separated","description":"设 X 是弱 Hausdorff 空间。则： 对紧 Hausdorff 空间 S1,S2 与连续映射 fi:Si→ X ，纤维积 S1×XS2 是紧 Hausdorff 空间； 凝聚态集 underlineX 是拟分离的：对任意两个拟紧凝聚态集 A,B 与态射 A,B→underlineX ，纤维积 A×unde…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/lem.weak-hausdorff-qseparated.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"凝聚态数学, 弱 Hausdorff, 拟分离, 纤维积"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"凝聚态数学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#condensed"},{"@type":"ListItem","position":3,"name":"凝聚态集","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/cond.set.html"},{"@type":"ListItem","position":4,"name":"弱 Hausdorff 空间的凝聚态化拟分离","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/lem.weak-hausdorff-qseparated.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#1F8A70">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="lem.weak-hausdorff-qseparated.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#condensed">凝聚态数学</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/cond.set.html">凝聚态集</a><span class="sep">›</span><span aria-current="page">弱 Hausdorff 空间的凝聚态化拟分离</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="lem.weak-hausdorff-qseparated.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>弱 Hausdorff 空间的凝聚态化拟分离<span class="en" lang="en">weak Hausdorff quasi-separated</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=lem.weak-hausdorff-qseparated">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="lem.weak-hausdorff-qseparated.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">弱 Hausdorff 空间给出拟分离的凝聚态集</p>
     <ul class="facts"><li>引理</li><li>依赖深度 layer 36</li><li>凝聚态数学</li><li>凝聚态集</li></ul>
@@ -76,7 +84,7 @@
   <div class="edge-line"><span class="edge-head"><a href="thm.qcqs-chaus-equiv.html">拟紧与拟紧拟分离的判据</a>、<a href="prop.chaus-limits.html">紧 Hausdorff 空间的小极限</a>、<a href="thm.cond-topos.html">固定规模下的凝聚态集范畴是拓扑斯</a>、<a href="prop.compact-basic-operations.html">紧性的基本操作</a>、<a href="prop.weak-hausdorff-basic.html">弱 Hausdorff 的基本性质</a>、<a href="prop.topos-is-pretopos.html">拓扑斯的预拓扑斯性质</a>、<a href="prop.condensation-sheaf.html">凝聚态化的层条件与极限</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">7 前提</span><a class="edge-perma" href="../proofs/imp.weak-hausdorff-qseparated.html" title="证明页（独立网页）">证明页 ↗</a></div>
   <div class="edge-title">在两像之并中取闭对角线的逆像，再用满态射的拉回</div>
 <div data-conclusion="lem.weak-hausdorff-qseparated"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$X$</span> 是<a class="pn-xlink" data-xlink="def.weak-hausdorff" href="def.weak-hausdorff.html" title="弱 Hausdorff 空间">弱 Hausdorff 空间</a>。则：</p><ol><li value="1">对<a class="pn-xlink" data-xlink="def.chaus" href="def.chaus.html" title="紧 Hausdorff 空间范畴">紧 Hausdorff 空间</a> <span class="mx">$S_1,S_2$</span> 与<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a> <span class="mx">$f_i:S_i\to X$</span>，<a class="pn-xlink" data-xlink="def.fibered-product" href="def.fibered-product.html" title="纤维积 / 纤维余积">纤维积</a> <a class="pn-xlink" data-xlink="def.fibered-product" href="def.fibered-product.html" title="纤维积 / 纤维余积"><span class="mx">$S_1\times_XS_2$</span></a> 是紧 Hausdorff 空间；</li><li value="2"><a class="pn-xlink" data-xlink="def.condensed-set" href="def.condensed-set.html" title="凝聚态集">凝聚态集</a> <a class="pn-xlink" data-xlink="def.condensation" href="def.condensation.html" title="拓扑空间的凝聚态化"><span class="mx">$\underline{X}$</span></a> 是<strong><a class="pn-xlink" data-xlink="def.quasi-separated" href="def.quasi-separated.html" title="拟分离对象">拟分离</a></strong>的：对任意两个<a class="pn-xlink" data-xlink="def.quasi-compact" href="def.quasi-compact.html" title="拟紧对象">拟紧</a>凝聚态集 <span class="mx">$A,B$</span> 与态射 <span class="mx">$A,B\to\underline{X}$</span>，纤维积 <a class="pn-xlink" data-xlink="def.fibered-product" href="def.fibered-product.html" title="纤维积 / 纤维余积"><span class="mx">$A\times_{\underline{X}}B$</span></a> 拟紧。</li></ol></div></div>
-  <div class="proof"><p><strong>(1)</strong> 令 <span class="mx">$K=f_1(S_1)\cup f_2(S_2)$</span>，它是 <span class="mx">$S_1\sqcup S_2$</span> 的像，故由 <a class="pn-xlink" data-xlink="prop.weak-hausdorff-basic" href="prop.weak-hausdorff-basic.html" title="弱 Hausdorff 的基本性质">弱 Hausdorff 的基本性质</a> 知 <span class="mx">$K$</span> <a class="pn-xlink" data-xlink="def.chaus" href="def.chaus.html" title="紧 Hausdorff 空间范畴">紧 Hausdorff</a>。<span class="mx">$S_1\times_XS_2=S_1\times_KS_2$</span> 是 <span class="mx">$S_1\times S_2$</span> 中到 Hausdorff 空间的两个<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>的<a class="pn-xlink" data-xlink="def.equalizer" href="def.equalizer.html" title="等化子">等化子</a>，故闭，从而紧 Hausdorff。</p><p><strong>(2)</strong> <span class="mx">$A$</span> <a class="pn-xlink" data-xlink="def.quasi-compact" href="def.quasi-compact.html" title="拟紧对象">拟紧</a>，由 <a class="pn-xlink" data-xlink="thm.qcqs-chaus-equiv" href="thm.qcqs-chaus-equiv.html" title="拟紧与拟紧拟分离的判据">拟紧与拟紧拟分离的判据</a> 可取界内<a class="pn-xlink" data-xlink="def.chaus" href="def.chaus.html" title="紧 Hausdorff 空间范畴">紧 Hausdorff 空间</a> <span class="mx">$S_1$</span> 与<a class="pn-xlink" data-xlink="def.mono" href="def.mono.html" title="单态射与满态射">满态射</a> <span class="mx">$\underline{S_1}\to A$</span>（可取<a class="pn-xlink" data-xlink="def.free-compact-hausdorff" href="def.free-compact-hausdorff.html" title="自由紧 Hausdorff 空间">自由紧 Hausdorff 空间</a>）；<span class="mx">$B$</span> 同样有 <span class="mx">$\underline{S_2}\to B$</span>。由 <a class="pn-xlink" data-xlink="prop.topos-is-pretopos" href="prop.topos-is-pretopos.html" title="拓扑斯的预拓扑斯性质">拓扑斯的预拓扑斯性质</a>，<a class="pn-xlink" data-xlink="def.topos" href="def.topos.html" title="拓扑斯">拓扑斯</a>中满态射在<a class="pn-xlink" data-xlink="def.fibered-product" href="def.fibered-product.html" title="纤维积 / 纤维余积">拉回</a>下稳定。先在第一分量拉回，再在第二分量拉回，两次所得满态射的复合</p><div class="mx mx-d" data-mg-linked-tex="\underline{S_1}\times_{\href{def.condensation.html}{\underline{X}}}\underline{S_2}\to A\times_{\underline{X}}B" data-mg-part-links="[{&quot;href&quot;:&quot;def.condensation.html&quot;,&quot;target&quot;:&quot;def.condensation&quot;}]">$$\underline{S_1}\times_{\underline{X}}\underline{S_2}\to A\times_{\underline{X}}B$$</div><p>仍是满态射。由 <a class="pn-xlink" data-xlink="prop.condensation-sheaf" href="prop.condensation-sheaf.html" title="凝聚态化的层条件与极限">凝聚态化的层条件与极限</a>，左端同构于 <span class="mx">$\underline{S_1\times_XS_2}$</span>，由 (1) 它由紧 Hausdorff 空间表示，拟紧。把像上的覆盖拉回后可取有限子覆盖，再复合原满态射，即得像上的有限子覆盖。<span class="mx">$\blacksquare$</span></p></div>
+  <div class="proof"><p><strong>(1)</strong> 令 <span class="mx">$K=f_1(S_1)\cup f_2(S_2)$</span>，它是 <span class="mx">$S_1\sqcup S_2$</span> 的像，故由 <a class="pn-xlink" data-xlink="prop.weak-hausdorff-basic" href="prop.weak-hausdorff-basic.html" title="弱 Hausdorff 的基本性质">弱 Hausdorff 的基本性质</a> 知 <span class="mx">$K$</span> <a class="pn-xlink" data-xlink="def.chaus" href="def.chaus.html" title="紧 Hausdorff 空间范畴">紧 Hausdorff</a>。<span class="mx">$S_1\times_XS_2=S_1\times_KS_2$</span> 是 <span class="mx">$S_1\times S_2$</span> 中到 Hausdorff 空间的两个<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>的<a class="pn-xlink" data-xlink="def.equalizer" href="def.equalizer.html" title="等化子 / 余等化子">等化子</a>，故闭，从而紧 Hausdorff。</p><p><strong>(2)</strong> <span class="mx">$A$</span> <a class="pn-xlink" data-xlink="def.quasi-compact" href="def.quasi-compact.html" title="拟紧对象">拟紧</a>，由 <a class="pn-xlink" data-xlink="thm.qcqs-chaus-equiv" href="thm.qcqs-chaus-equiv.html" title="拟紧与拟紧拟分离的判据">拟紧与拟紧拟分离的判据</a> 可取界内<a class="pn-xlink" data-xlink="def.chaus" href="def.chaus.html" title="紧 Hausdorff 空间范畴">紧 Hausdorff 空间</a> <span class="mx">$S_1$</span> 与<a class="pn-xlink" data-xlink="def.mono" href="def.mono.html" title="单态射与满态射">满态射</a> <span class="mx">$\underline{S_1}\to A$</span>（可取<a class="pn-xlink" data-xlink="def.free-compact-hausdorff" href="def.free-compact-hausdorff.html" title="自由紧 Hausdorff 空间">自由紧 Hausdorff 空间</a>）；<span class="mx">$B$</span> 同样有 <span class="mx">$\underline{S_2}\to B$</span>。由 <a class="pn-xlink" data-xlink="prop.topos-is-pretopos" href="prop.topos-is-pretopos.html" title="拓扑斯的预拓扑斯性质">拓扑斯的预拓扑斯性质</a>，<a class="pn-xlink" data-xlink="def.topos" href="def.topos.html" title="拓扑斯">拓扑斯</a>中满态射在<a class="pn-xlink" data-xlink="def.fibered-product" href="def.fibered-product.html" title="纤维积 / 纤维余积">拉回</a>下稳定。先在第一分量拉回，再在第二分量拉回，两次所得满态射的复合</p><div class="mx mx-d" data-mg-linked-tex="\underline{S_1}\times_{\href{def.condensation.html}{\underline{X}}}\underline{S_2}\to A\times_{\underline{X}}B" data-mg-part-links="[{&quot;href&quot;:&quot;def.condensation.html&quot;,&quot;target&quot;:&quot;def.condensation&quot;}]">$$\underline{S_1}\times_{\underline{X}}\underline{S_2}\to A\times_{\underline{X}}B$$</div><p>仍是满态射。由 <a class="pn-xlink" data-xlink="prop.condensation-sheaf" href="prop.condensation-sheaf.html" title="凝聚态化的层条件与极限">凝聚态化的层条件与极限</a>，左端同构于 <span class="mx">$\underline{S_1\times_XS_2}$</span>，由 (1) 它由紧 Hausdorff 空间表示，拟紧。把像上的覆盖拉回后可取有限子覆盖，再复合原满态射，即得像上的有限子覆盖。<span class="mx">$\blacksquare$</span></p></div>
   
 </li></ul>
 <h3 class="kind-h">定义引用 <span class="n">3</span></h3>
@@ -112,14 +120,14 @@
       <a href="../browse/cond.set.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="lem.weak-hausdorff-qseparated.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="lem.weak-hausdorff-qseparated.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>lem.weak-hausdorff-qseparated</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

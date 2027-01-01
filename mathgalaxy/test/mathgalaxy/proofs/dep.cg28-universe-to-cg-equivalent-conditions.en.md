@@ -1,4 +1,4 @@
-# dep.cg28-universe-to-cg-equivalent-conditions · definition · draft translation
+# dep.cg28-universe-to-cg-equivalent-conditions · definition · reviewed translation
 
 def.universe used by prop.cg-equivalent-conditions
 

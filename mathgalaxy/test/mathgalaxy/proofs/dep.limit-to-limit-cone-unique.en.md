@@ -1,4 +1,4 @@
-# dep.limit-to-limit-cone-unique · definition · draft translation
+# dep.limit-to-limit-cone-unique · definition · reviewed translation
 
 def.limit used by prop.limit-cone-unique
 

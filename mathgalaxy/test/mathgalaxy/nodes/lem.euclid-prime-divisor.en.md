@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=lem.euclid-prime-divisor)　·　[Chinese page (authoritative)](./lem.euclid-prime-divisor.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 19 · proposition · cluster Divisibility and Congruences (`number.basic`) · Number Theory
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $p>1$ be an integer. Then $p$ is prime if and only if, for every pair of integers $a,b$, $p\mid ab$ implies $p\mid a$ or $p\mid b$.
 
 ## Incoming relations and proofs

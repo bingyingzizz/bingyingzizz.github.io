@@ -1,4 +1,4 @@
-# imp.ss-tfae · implication · draft translation
+# imp.ss-tfae · implication · reviewed translation
 
 def.semisimple-representation + def.irreducible-representation + def.direct-sum-representation + def.subrepresentation ⇒ thm.semisimple-characterizations
 

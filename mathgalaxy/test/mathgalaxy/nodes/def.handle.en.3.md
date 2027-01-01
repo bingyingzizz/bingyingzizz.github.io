@@ -2,6 +2,6 @@
 English entry · root `../`
 [in graph](../#n=def.handle)　·　[Chinese page (authoritative)](./def.handle.md)
 
-is required. This is called **adding a handle**.
+ce is required. This is called **adding a handle**.
 
 > continued in nodes/def.handle.en.4.md

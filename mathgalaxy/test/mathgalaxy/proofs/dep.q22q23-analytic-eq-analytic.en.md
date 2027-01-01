@@ -1,7 +1,7 @@
-# dep.q22q23-analytic-eq-analytic · definition · draft translation
+# dep.q22q23-analytic-eq-analytic · definition · reviewed translation
 
 def.complex-analytic used by prop.holomorphic-analytic-equivalence
 
-The second condition is representation by a power series near every point.
+The second condition requires a power-series representation in a neighborhood of each point.
 
 [Chinese original](./dep.q22q23-analytic-eq-analytic.md)

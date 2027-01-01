@@ -9,6 +9,6 @@ General colimits require sheafification; see `prop.cond-limits-colimits`. Here i
 
 - [imp.cond-filtered-colimit](../proofs/imp.cond-filtered-colimit.en.md) · implication (draft)
 
-- [dep.filtered-category-in-cond-filtered-colimit](../proofs/dep.filtered-category-in-cond-filtered-colimit.en.md) · definition (draft)
+- [dep.filtered-category-in-cond-filtered-colimit](../proofs/dep.filtered-category-in-cond-filtered-colimit.en.md) · definition (reviewed)
 
 > continued in nodes/prop.cond-filtered-colimit.en.4.md

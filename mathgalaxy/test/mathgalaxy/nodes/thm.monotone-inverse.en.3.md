@@ -2,9 +2,12 @@
 English entry · root `../`
 [in graph](../#n=thm.monotone-inverse)　·　[Chinese page (authoritative)](./thm.monotone-inverse.md)
 
-## Notes · **draft**
-The exponential function is strictly increasing and continuous, and its inverse is the natural logarithm. The sine function takes repeated values on the whole real line. It becomes invertible onto its image when restricted to the interval $[-\pi/2,\pi/2]$. See `prop.trig-principal-intervals` for the corresponding intervals of monotonicity. For discontinuities of monotone functions at interior points of an interval, see `prop.monotone-jumps`.
+- [dep.interval-to-monotone-inverse](../proofs/dep.interval-to-monotone-inverse.en.md) · definition (draft)
 
-## Incoming relations and proofs
+- [dep.metric-continuity-to-monotone-inverse](../proofs/dep.metric-continuity-to-monotone-inverse.en.md) · definition (draft)
 
-> continued in nodes/thm.monotone-inverse.en.4.md
+- [imp.monotone-inverse](../proofs/imp.monotone-inverse.en.md) · implication (reviewed)
+
+
+Cite: `thm.monotone-inverse` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+

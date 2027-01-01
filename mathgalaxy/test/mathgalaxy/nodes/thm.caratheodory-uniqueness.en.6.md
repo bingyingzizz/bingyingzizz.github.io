@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.caratheodory-uniqueness)　·　[Chinese page (authoritative)](./thm.caratheodory-uniqueness.md)
 
-- [dep.caratheodory-uniqueness-generated-sigma](../proofs/dep.caratheodory-uniqueness-generated-sigma.en.md) · definition (draft)
+- [dep.caratheodory-uniqueness-generated-sigma](../proofs/dep.caratheodory-uniqueness-generated-sigma.en.md) · definition (reviewed)
 
 - [imp.carath-unique](../proofs/imp.carath-unique.en.md) · implication (draft)
 

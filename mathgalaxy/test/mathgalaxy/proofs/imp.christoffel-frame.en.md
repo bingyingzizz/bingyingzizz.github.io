@@ -1,4 +1,4 @@
-# imp.christoffel-frame · implication · draft translation
+# imp.christoffel-frame · implication · reviewed translation
 
 prop.levi-civita-connection + def.affine-connection ⇒ prop.christoffel-frame
 

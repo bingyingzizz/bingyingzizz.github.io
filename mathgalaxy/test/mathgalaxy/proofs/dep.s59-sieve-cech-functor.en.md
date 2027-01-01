@@ -1,4 +1,4 @@
-# dep.s59-sieve-cech-functor · definition · draft translation
+# dep.s59-sieve-cech-functor · definition · reviewed translation
 
 def.sieve used by def.cech-functor
 

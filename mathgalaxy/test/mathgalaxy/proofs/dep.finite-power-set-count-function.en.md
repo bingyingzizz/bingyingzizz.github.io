@@ -1,4 +1,4 @@
-# dep.finite-power-set-count-function · definition · draft translation
+# dep.finite-power-set-count-function · definition · reviewed translation
 
 def.function used by cor.finite-power-set-count
 

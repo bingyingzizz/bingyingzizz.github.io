@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.borel-measurable-level-sets](../proofs/dep.borel-measurable-level-sets.en.md) · definition (draft)
 
-- [dep.extended-real-measurable-level-sets](../proofs/dep.extended-real-measurable-level-sets.en.md) · definition (draft)
+- [dep.extended-real-measurable-level-sets](../proofs/dep.extended-real-measurable-level-sets.en.md) · definition (reviewed)
 
 - [dep.measurable-function-measurable-level-sets](../proofs/dep.measurable-function-measurable-level-sets.en.md) · definition (draft)
 

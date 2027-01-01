@@ -1,4 +1,4 @@
-# dep.complex-limits-limit · definition · draft translation
+# dep.complex-limits-limit · definition · reviewed translation
 
 def.limit used by prop.complex-limits
 

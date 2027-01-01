@@ -1,4 +1,4 @@
-# imp.lagrangian-graph · implication · draft translation
+# imp.lagrangian-graph · implication · reviewed translation
 
 def.lagrangian-submanifold + prop.cotangent-symplectic + prop.differential-chain-rule + prop.pullback-form-manifold + prop.exterior-derivative-manifold + thm.inverse-function + lem.poincare-lemma ⇒ prop.lagrangian-graph
 

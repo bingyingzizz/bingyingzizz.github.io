@@ -1,4 +1,4 @@
-# def-link.field-extension-separable-finite-intermediate-fields · definition · draft translation
+# def-link.field-extension-separable-finite-intermediate-fields · definition · reviewed translation
 
 def.field-extension used by cor.separable-finite-intermediate-fields
 

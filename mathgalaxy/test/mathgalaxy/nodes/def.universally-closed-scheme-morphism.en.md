@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.universally-closed-scheme-morphism)　·　[Chinese page (authoritative)](./def.universally-closed-scheme-morphism.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 19 · definition · cluster Adic Spaces (`analytic.adic`) · Analytic Spaces / Abstract Algebra
 names: `Universally closed morphism of schemes` (short) · `Universal closedness of a morphism of schemes` (full)

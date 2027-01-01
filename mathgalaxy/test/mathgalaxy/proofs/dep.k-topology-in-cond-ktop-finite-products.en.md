@@ -1,4 +1,4 @@
-# dep.k-topology-in-cond-ktop-finite-products · definition · draft translation
+# dep.k-topology-in-cond-ktop-finite-products · definition · reviewed translation
 
 def.k-topology used by cor.cond-ktop-finite-products
 

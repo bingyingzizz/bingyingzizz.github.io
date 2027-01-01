@@ -1,4 +1,4 @@
-# dep.character-for-algebra-character-laws · definition · draft translation
+# dep.character-for-algebra-character-laws · definition · reviewed translation
 
 def.character used by prop.algebra-character-laws
 

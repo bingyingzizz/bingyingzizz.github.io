@@ -1,7 +1,7 @@
-# dep.q1516.spectral-sequence-convergence.def.spectral-sequence-morphism · definition · draft translation
+# dep.q1516.spectral-sequence-convergence.def.spectral-sequence-morphism · definition · reviewed translation
 
 def.spectral-sequence-convergence used by def.spectral-sequence-morphism
 
-Convergence identifies the stable terms with the filtration's graded pieces of the target.
+Convergence relates the stable terms to the graded pieces of the target filtration.
 
 [Chinese original](./dep.q1516.spectral-sequence-convergence.def.spectral-sequence-morphism.md)

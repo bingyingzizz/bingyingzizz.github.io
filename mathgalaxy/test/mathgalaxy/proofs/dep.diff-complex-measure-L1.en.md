@@ -1,4 +1,4 @@
-# dep.diff-complex-measure-L1 · definition · draft translation
+# dep.diff-complex-measure-L1 · definition · reviewed translation
 
 def.complex-measure used by prop.L1-signed
 

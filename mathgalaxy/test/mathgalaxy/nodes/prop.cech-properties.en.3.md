@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.cech-properties)　·　[Chinese page (authoritative)](./prop.cech-properties.md)
 
-- [dep.s59-separated-presheaf-cech-properties](../proofs/dep.s59-separated-presheaf-cech-properties.en.md) · definition (draft)
+- [dep.s59-separated-presheaf-cech-properties](../proofs/dep.s59-separated-presheaf-cech-properties.en.md) · definition (reviewed)
 
-- [imp.cech-properties](../proofs/imp.cech-properties.en.md) · implication (draft)
+- [imp.cech-properties](../proofs/imp.cech-properties.en.md) · implication (reviewed)
 
 - [def-dep.cech-properties](../proofs/def-dep.cech-properties.en.md) · definition (reviewed)
 

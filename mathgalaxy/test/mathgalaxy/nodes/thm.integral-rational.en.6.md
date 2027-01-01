@@ -2,8 +2,14 @@
 English entry · root `../`
 [in graph](../#n=thm.integral-rational)　·　[Chinese page (authoritative)](./thm.integral-rational.md)
 
-so the integral $= 2\pi i \cdot \left( -\dfrac{\sqrt{2}}{4} i \right) = \dfrac{\pi\sqrt{2}}{2} = \dfrac{\pi}{\sqrt{2}}$. $\checkmark$
+Real poles must be absent for the ordinary integral to converge. For simple poles one can compute the principal value by detouring along small semicircles and including their contributions. At higher-order poles the principal value may fail to exist, as for the reciprocal square near zero.
 
-The hypothesis $\deg Q \ge \deg P + 2$ matters. When the denominator degree exceeds the numerator degree by just one, $\int R$ diverges as an ordinary improper integral. In the absence of real poles the symmetric **principal value** exists, but the large semicircle contribution no longer tends to zero and the formula changes.
+## Incoming relations and proofs
 
-> continued in nodes/thm.integral-rational.en.7.md
+- [imp.integral-rational](../proofs/imp.integral-rational.en.md) · implication (reviewed)
+
+- [def-link.rational-residue](../proofs/def-link.rational-residue.en.md) · definition (reviewed)
+
+
+Cite: `thm.integral-rational` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+

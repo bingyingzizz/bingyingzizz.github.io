@@ -1,4 +1,4 @@
-# dep.r104-accp-domain-for-accp-factorization · definition · draft translation
+# dep.r104-accp-domain-for-accp-factorization · definition · reviewed translation
 
 def.accp-domain used by prop.accp-factorization
 

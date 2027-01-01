@@ -1,4 +1,4 @@
-# dep.72-product-to-rhom-ze-powers · definition · draft translation
+# dep.72-product-to-rhom-ze-powers · definition · reviewed translation
 
 def.product used by prop.rhom-ze-powers
 

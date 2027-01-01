@@ -2,6 +2,8 @@
 English entry · root `../`
 [in graph](../#n=def.refinement)　·　[Chinese page (authoritative)](./def.refinement.md)
 
+- [dep.refinement-discrete](../proofs/dep.refinement-discrete.en.md) · definition (draft)
+
 - [def-link.refinement-topology](../proofs/def-link.refinement-topology.en.md) · definition (reviewed)
 
 

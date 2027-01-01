@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.schur-sectional-curvature)　·　[Chinese page (authoritative)](./thm.schur-sectional-curvature.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 In dimension two the hypothesis holds automatically but the conclusion generally fails, for example on a nonspherical ellipsoid of revolution; see `def.sectional-curvature`. This lemma is distinct from Schur's lemma of the same name in representation theory.
 
 ## Incoming relations and proofs

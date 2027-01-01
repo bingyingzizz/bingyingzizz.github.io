@@ -4,14 +4,12 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.integrable-to-linf-dual-strict](../proofs/dep.integrable-to-linf-dual-strict.en.md) · definition (draft)
+- [dep.integrable-to-linf-dual-strict](../proofs/dep.integrable-to-linf-dual-strict.en.md) · definition (reviewed)
 
-- [dep.duality-map-to-linf-dual-strict](../proofs/dep.duality-map-to-linf-dual-strict.en.md) · definition (draft)
+- [dep.duality-map-to-linf-dual-strict](../proofs/dep.duality-map-to-linf-dual-strict.en.md) · definition (reviewed)
 
-- [dep.reflexive-space-linf-dual-strict](../proofs/dep.reflexive-space-linf-dual-strict.en.md) · definition (draft)
+- [dep.reflexive-space-linf-dual-strict](../proofs/dep.reflexive-space-linf-dual-strict.en.md) · definition (reviewed)
 
-- [dep.dual-banach-linf-dual-strict](../proofs/dep.dual-banach-linf-dual-strict.en.md) · definition (draft)
-
-- [dep.essential-sup-linf-dual-strict](../proofs/dep.essential-sup-linf-dual-strict.en.md) · definition (draft)
+- [dep.dual-banach-linf-dual-strict](../proofs/dep.dual-banach-linf-dual-strict.en.md) · definition (reviewed)
 
 > continued in nodes/ex.linf-dual-strict.en.3.md

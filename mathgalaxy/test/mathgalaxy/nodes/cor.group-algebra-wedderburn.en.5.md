@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=cor.group-algebra-wedderburn)　·　[Chinese page (authoritative)](./cor.group-algebra-wedderburn.md)
 
-- [dep.group-ring-for-group-algebra-wedderburn](../proofs/dep.group-ring-for-group-algebra-wedderburn.en.md) · definition (draft)
+- [dep.group-ring-for-group-algebra-wedderburn](../proofs/dep.group-ring-for-group-algebra-wedderburn.en.md) · definition (reviewed)
 
 - [imp.group-algebra-wedderburn](../proofs/imp.group-algebra-wedderburn.en.md) · implication (draft)
 

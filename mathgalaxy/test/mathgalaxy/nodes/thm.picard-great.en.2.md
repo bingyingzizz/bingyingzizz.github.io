@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.picard-great)　·　[Chinese page (authoritative)](./thm.picard-great.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 An exceptional value means one omitted in some sufficiently small punctured disk. For instance, $\exp(1/z)$ omits zero near the origin. The change of variable $w=1/(z-z_0)$ only transfers the problem to an exterior domain; the little theorem about entire functions cannot be applied directly.
 
 ## Incoming relations and proofs

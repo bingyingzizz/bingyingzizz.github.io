@@ -1,4 +1,4 @@
-# imp.discrete-iff-constant · implication · draft translation
+# imp.discrete-iff-constant · implication · reviewed translation
 
 def.condensed-set + prop.condensed-criterion + thm.sheafification ⇒ prop.discrete-iff-constant
 

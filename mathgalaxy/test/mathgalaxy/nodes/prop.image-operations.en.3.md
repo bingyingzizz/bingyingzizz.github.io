@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.image-operations)　·　[Chinese page (authoritative)](./prop.image-operations.md)
 
-- [def-link.union-inter-to-image-operations](../proofs/def-link.union-inter-to-image-operations.en.md) · definition (draft)
+- [def-link.union-inter-to-image-operations](../proofs/def-link.union-inter-to-image-operations.en.md) · definition (reviewed)
 
 - [imp.image-operations](../proofs/imp.image-operations.en.md) · implication (draft)
 

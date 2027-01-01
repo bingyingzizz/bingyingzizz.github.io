@@ -6,10 +6,10 @@ English entry · root `../`
 
 - [dep.cat-top-thm-top-cond-adjoint](../proofs/dep.cat-top-thm-top-cond-adjoint.en.md) · definition (draft)
 
-- [dep.condensation-in-top-cond-adjoint](../proofs/dep.condensation-in-top-cond-adjoint.en.md) · definition (draft)
+- [dep.condensation-in-top-cond-adjoint](../proofs/dep.condensation-in-top-cond-adjoint.en.md) · definition (reviewed)
 
-- [dep.underlying-topological-space-in-top-cond-adjoint](../proofs/dep.underlying-topological-space-in-top-cond-adjoint.en.md) · definition (draft)
+- [dep.underlying-topological-space-in-top-cond-adjoint](../proofs/dep.underlying-topological-space-in-top-cond-adjoint.en.md) · definition (reviewed)
 
-- [dep.adjoint-in-top-cond-adjoint](../proofs/dep.adjoint-in-top-cond-adjoint.en.md) · definition (draft)
+- [dep.adjoint-in-top-cond-adjoint](../proofs/dep.adjoint-in-top-cond-adjoint.en.md) · definition (reviewed)
 
 > continued in nodes/thm.top-cond-adjoint.en.6.md

@@ -1,5 +1,5 @@
-# imp.inf-to-omega · implication · draft translation
+# imp.inf-to-omega · implication · reviewed translation
 
-Thus $\omega$ is the least inductive set. A set that belongs to every inductive set belongs, in particular, to every inductive subset of $I$, so it lies in $\omega$. The converse follows from minimality. Any two least inductive sets contain each other and are therefore equal by `ax.ext`.
+So $\omega$ is the least inductive set. Any set belonging to every inductive set belongs in particular to each inductive subset of $I$ and hence to $\omega$. The converse follows by minimality. Two least inductive sets contain one another and are equal by `ax.ext`.
 
 [Chinese original](./imp.inf-to-omega.md)

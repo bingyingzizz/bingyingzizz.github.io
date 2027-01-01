@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.bdss-cohom](../proofs/dep.bdss-cohom.en.md) · definition (reviewed)
 
-- [imp.bd-ss-stonean](../proofs/imp.bd-ss-stonean.en.md) · implication (draft)
+- [imp.bd-ss-stonean](../proofs/imp.bd-ss-stonean.en.md) · implication (reviewed)
 
 - [def-dep.bdss-spectral](../proofs/def-dep.bdss-spectral.en.md) · definition (draft)
 

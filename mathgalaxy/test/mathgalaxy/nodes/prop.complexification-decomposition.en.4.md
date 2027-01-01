@@ -4,7 +4,7 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [imp.complexification-decomposition](../proofs/imp.complexification-decomposition.en.md) · implication (draft)
+- [imp.complexification-decomposition](../proofs/imp.complexification-decomposition.en.md) · implication (reviewed)
 
 - [dep.complexification-decomposition-def](../proofs/dep.complexification-decomposition-def.en.md) · definition (draft)
 

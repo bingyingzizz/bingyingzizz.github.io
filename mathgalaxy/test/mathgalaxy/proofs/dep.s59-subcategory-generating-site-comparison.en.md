@@ -1,4 +1,4 @@
-# dep.s59-subcategory-generating-site-comparison · definition · draft translation
+# dep.s59-subcategory-generating-site-comparison · definition · reviewed translation
 
 def.subcategory used by prop.generating-site-comparison
 

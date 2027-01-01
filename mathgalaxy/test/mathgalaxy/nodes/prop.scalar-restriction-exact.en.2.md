@@ -4,7 +4,7 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.restriction-scalar-exact](../proofs/dep.restriction-scalar-exact.en.md) · definition (draft)
+- [dep.restriction-scalar-exact](../proofs/dep.restriction-scalar-exact.en.md) · definition (reviewed)
 
 - [dep.restriction-faithful](../proofs/dep.restriction-faithful.en.md) · definition (draft)
 

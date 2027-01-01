@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.associates-principal-ideals)　·　[Chinese page (authoritative)](./prop.associates-principal-ideals.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 10 · property · cluster Integral Domains and Factorisation (`algebra.rings`) · Abstract Algebra
 names: `Principal-ideal criterion for associates` (short) · `Equivalence of association, equality of principal ideals and mutual divisibility` (full)

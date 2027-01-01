@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=cor.cond-ktop-finite-products)　·　[Chinese page (authoritative)](./cor.cond-ktop-finite-products.md)
 
-- [dep.compactly-generated-in-cond-ktop-finite-products](../proofs/dep.compactly-generated-in-cond-ktop-finite-products.en.md) · definition (draft)
+- [dep.compactly-generated-in-cond-ktop-finite-products](../proofs/dep.compactly-generated-in-cond-ktop-finite-products.en.md) · definition (reviewed)
 
 - [def-link.condktop-underlying](../proofs/def-link.condktop-underlying.en.md) · definition (reviewed)
 

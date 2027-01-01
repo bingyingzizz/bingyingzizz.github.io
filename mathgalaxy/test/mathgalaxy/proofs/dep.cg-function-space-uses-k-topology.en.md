@@ -1,4 +1,4 @@
-# dep.cg-function-space-uses-k-topology · definition · draft translation
+# dep.cg-function-space-uses-k-topology · definition · reviewed translation
 
 def.k-topology used by prop.cg-function-space
 

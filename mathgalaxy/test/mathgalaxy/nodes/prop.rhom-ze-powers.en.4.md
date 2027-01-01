@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.rhom-ze-powers)　·　[Chinese page (authoritative)](./prop.rhom-ze-powers.md)
 
-- [dep.72-right-derived-functor-to-rhom-ze-powers](../proofs/dep.72-right-derived-functor-to-rhom-ze-powers.en.md) · definition (draft)
+- [dep.72-right-derived-functor-to-rhom-ze-powers](../proofs/dep.72-right-derived-functor-to-rhom-ze-powers.en.md) · definition (reviewed)
 
 - [dep.rhom-ze-powers-uses-internal-hom](../proofs/dep.rhom-ze-powers-uses-internal-hom.en.md) · definition (draft)
 

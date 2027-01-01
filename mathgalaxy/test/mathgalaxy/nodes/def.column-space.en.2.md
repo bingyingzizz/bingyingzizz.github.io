@@ -4,7 +4,7 @@ English entry · root `../`
 
 is the **column space** of $A$, namely, the **image** of the linear map $T_A : K^{n} \to K^{m}$ given by $T_A(x) = Ax$. Its dimension is called the **column rank** and equals $\operatorname{rank} A$.
 
-## Notes · **draft**
+## Notes · **reviewed**
 To find a basis for the column space, take columns from the original matrix at the pivot column positions; see `thm.rref-unique`.
 
 ## Incoming relations and proofs

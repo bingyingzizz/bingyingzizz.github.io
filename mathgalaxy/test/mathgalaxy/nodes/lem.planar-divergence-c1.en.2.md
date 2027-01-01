@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=lem.planar-divergence-c1)　·　[Chinese page (authoritative)](./lem.planar-divergence-c1.md)
 
-- [def-link.jordan-curve-planar-divergence-c1](../proofs/def-link.jordan-curve-planar-divergence-c1.en.md) · definition (draft)
+- [def-link.jordan-curve-planar-divergence-c1](../proofs/def-link.jordan-curve-planar-divergence-c1.en.md) · definition (reviewed)
 
 - [def-link.partition-of-unity-planar-divergence-c1](../proofs/def-link.partition-of-unity-planar-divergence-c1.en.md) · definition (reviewed)
 

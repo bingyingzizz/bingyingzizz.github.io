@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.tangent-space-coordinates)　·　[Chinese page (authoritative)](./prop.tangent-space-coordinates.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 35 · proposition · cluster Intrinsic Geometry (`diffgeom.intrinsic`) · Differential Geometry
 

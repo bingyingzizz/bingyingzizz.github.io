@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=ex.chaus-not-topos)　·　[Chinese page (authoritative)](./ex.chaus-not-topos.md)
 
-- [dep.chaus-not-topos-uses-chaus](../proofs/dep.chaus-not-topos-uses-chaus.en.md) · definition (draft)
+- [dep.chaus-not-topos-uses-chaus](../proofs/dep.chaus-not-topos-uses-chaus.en.md) · definition (reviewed)
 
-- [dep.chaus-not-topos-uses-pretopos](../proofs/dep.chaus-not-topos-uses-pretopos.en.md) · definition (draft)
+- [dep.chaus-not-topos-uses-pretopos](../proofs/dep.chaus-not-topos-uses-pretopos.en.md) · definition (reviewed)
 
-- [dep.chaus-not-topos](../proofs/dep.chaus-not-topos.en.md) · definition (draft)
+- [dep.chaus-not-topos](../proofs/dep.chaus-not-topos.en.md) · definition (reviewed)
 
 - [dep.chaus-not-topos-exp](../proofs/dep.chaus-not-topos-exp.en.md) · definition (draft)
 

@@ -1,4 +1,4 @@
-# dep.lch-base-local · definition · draft translation
+# dep.lch-base-local · definition · reviewed translation
 
 def.locally-compact-space used by prop.lch-compact-neighborhood-base
 

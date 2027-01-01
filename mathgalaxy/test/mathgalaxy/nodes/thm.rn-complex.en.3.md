@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=thm.rn-complex)　·　[Chinese page (authoritative)](./thm.rn-complex.md)
 
-- [dep.lebesgue-decomposition-rn-complex](../proofs/dep.lebesgue-decomposition-rn-complex.en.md) · definition (draft)
+- [dep.lebesgue-decomposition-rn-complex](../proofs/dep.lebesgue-decomposition-rn-complex.en.md) · definition (reviewed)
 
-- [dep.ae-rn-complex](../proofs/dep.ae-rn-complex.en.md) · definition (draft)
+- [dep.ae-rn-complex](../proofs/dep.ae-rn-complex.en.md) · definition (reviewed)
 
 - [dep.mutually-singular-rn-complex](../proofs/dep.mutually-singular-rn-complex.en.md) · definition (draft)
 

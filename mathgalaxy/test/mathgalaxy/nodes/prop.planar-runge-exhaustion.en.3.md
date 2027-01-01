@@ -2,6 +2,6 @@
 English entry · root `../`
 [in graph](../#n=prop.planar-runge-exhaustion)　·　[Chinese page (authoritative)](./prop.planar-runge-exhaustion.md)
 
-$\mathbb C\setminus\Omega$.
+ intersects $\mathbb C\setminus\Omega$.
 
 > continued in nodes/prop.planar-runge-exhaustion.en.4.md

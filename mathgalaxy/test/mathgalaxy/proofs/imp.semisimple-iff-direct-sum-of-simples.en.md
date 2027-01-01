@@ -1,4 +1,4 @@
-# imp.semisimple-iff-direct-sum-of-simples · implication · draft translation
+# imp.semisimple-iff-direct-sum-of-simples · implication · reviewed translation
 
 prop.semisimple-middle-exact-sequence-splits + def.semisimple-module + def.module-internal-direct-sum ⇒ thm.semisimple-iff-direct-sum-of-simples
 

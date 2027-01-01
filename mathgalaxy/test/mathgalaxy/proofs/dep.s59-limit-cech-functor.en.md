@@ -1,4 +1,4 @@
-# dep.s59-limit-cech-functor · definition · draft translation
+# dep.s59-limit-cech-functor · definition · reviewed translation
 
 def.limit used by def.cech-functor
 

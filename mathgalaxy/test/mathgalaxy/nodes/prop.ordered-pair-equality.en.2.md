@@ -8,7 +8,7 @@ Consequently, for every fixed $n\ge3$, the $n$-tuple $(a_1,\ldots,a_n)$ also exi
 
 - [def-link.pair-to-ordered-pair-equality](../proofs/def-link.pair-to-ordered-pair-equality.en.md) · definition (draft)
 
-- [imp.ordered-pair-equality](../proofs/imp.ordered-pair-equality.en.md) · implication (draft)
+- [imp.ordered-pair-equality](../proofs/imp.ordered-pair-equality.en.md) · implication (reviewed)
 
 
 Cite: `prop.ordered-pair-equality` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

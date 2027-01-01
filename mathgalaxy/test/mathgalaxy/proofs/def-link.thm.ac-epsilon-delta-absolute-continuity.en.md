@@ -1,4 +1,4 @@
-# def-link.thm.ac-epsilon-delta-absolute-continuity · definition · draft translation
+# def-link.thm.ac-epsilon-delta-absolute-continuity · definition · reviewed translation
 
 def.absolute-continuity used by thm.ac-epsilon-delta
 

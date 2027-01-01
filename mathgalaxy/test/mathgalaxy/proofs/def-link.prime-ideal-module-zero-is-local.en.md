@@ -1,4 +1,4 @@
-# def-link.prime-ideal-module-zero-is-local · definition · draft translation
+# def-link.prime-ideal-module-zero-is-local · definition · reviewed translation
 
 def.prime-ideal used by prop.module-zero-is-local
 

@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.holomorphic-to-taylor-complex](../proofs/dep.holomorphic-to-taylor-complex.en.md) · definition (reviewed)
 
-- [imp.complex-taylor](../proofs/imp.complex-taylor.en.md) · implication (draft)
+- [imp.complex-taylor](../proofs/imp.complex-taylor.en.md) · implication (reviewed)
 
 - [def-link.taylor-power-series](../proofs/def-link.taylor-power-series.en.md) · definition (reviewed)
 

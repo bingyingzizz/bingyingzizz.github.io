@@ -1,4 +1,4 @@
-# dep.splitting-field-for-radical-common-tower · definition · draft translation
+# dep.splitting-field-for-radical-common-tower · definition · reviewed translation
 
 def.splitting-field used by lem.radical-common-tower
 

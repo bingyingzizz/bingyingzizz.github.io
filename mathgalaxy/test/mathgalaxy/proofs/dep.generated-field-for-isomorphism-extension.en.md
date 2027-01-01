@@ -1,4 +1,4 @@
-# dep.generated-field-for-isomorphism-extension · definition · draft translation
+# dep.generated-field-for-isomorphism-extension · definition · reviewed translation
 
 def.generated-field used by lem.isomorphism-extension
 

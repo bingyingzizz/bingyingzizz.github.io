@@ -1,4 +1,4 @@
-# def-link.lem.fatou-integral-nonneg · definition · draft translation
+# def-link.lem.fatou-integral-nonneg · definition · reviewed translation
 
 def.integral-nonneg used by lem.fatou
 

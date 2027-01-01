@@ -1,4 +1,4 @@
-# imp.artin-fixed-field-degree · implication · draft translation
+# imp.artin-fixed-field-degree · implication · reviewed translation
 
 prop.fixed-field-order + thm.steinitz + lem.dedekind-independence + prop.prime-subfield ⇒ thm.artin-fixed-field-degree
 

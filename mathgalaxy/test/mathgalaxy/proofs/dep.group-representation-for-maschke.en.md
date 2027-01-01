@@ -1,4 +1,4 @@
-# dep.group-representation-for-maschke · definition · draft translation
+# dep.group-representation-for-maschke · definition · reviewed translation
 
 def.group-representation used by thm.maschke
 

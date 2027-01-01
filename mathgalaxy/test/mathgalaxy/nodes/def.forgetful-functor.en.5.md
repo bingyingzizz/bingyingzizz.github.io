@@ -6,7 +6,7 @@ $U$ is both a right adjoint and a left adjoint, hence preserves limits and colim
 
 ## Incoming relations and proofs
 
-- [dep.ff-faithful-to-forgetful-functor](../proofs/dep.ff-faithful-to-forgetful-functor.en.md) · definition (draft)
+- [dep.ff-faithful-to-forgetful-functor](../proofs/dep.ff-faithful-to-forgetful-functor.en.md) · definition (reviewed)
 
 - [dep.forgetful-functor](../proofs/dep.forgetful-functor.en.md) · definition (reviewed)
 

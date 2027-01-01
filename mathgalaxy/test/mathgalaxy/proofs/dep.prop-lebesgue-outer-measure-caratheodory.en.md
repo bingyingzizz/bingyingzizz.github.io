@@ -1,4 +1,4 @@
-# dep.prop-lebesgue-outer-measure-caratheodory · definition · draft translation
+# dep.prop-lebesgue-outer-measure-caratheodory · definition · reviewed translation
 
 def.caratheodory-measurable used by prop.lebesgue-outer-measure
 

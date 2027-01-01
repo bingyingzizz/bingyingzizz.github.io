@@ -1,4 +1,4 @@
-# dep.grothss-acyclic · definition · draft translation
+# dep.grothss-acyclic · definition · reviewed translation
 
 def.f-acyclic used by cor.grothendieck-spectral
 

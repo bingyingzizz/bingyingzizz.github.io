@@ -6,11 +6,11 @@ The nonemptiness condition cannot be omitted; see the convention for the empty f
 
 ## Incoming relations and proofs
 
-- [def-link.union-inter-to-family-intersection](../proofs/def-link.union-inter-to-family-intersection.en.md) · definition (draft)
+- [def-link.union-inter-to-family-intersection](../proofs/def-link.union-inter-to-family-intersection.en.md) · definition (reviewed)
 
-- [def-link.subset-to-family-intersection](../proofs/def-link.subset-to-family-intersection.en.md) · definition (draft)
+- [def-link.subset-to-family-intersection](../proofs/def-link.subset-to-family-intersection.en.md) · definition (reviewed)
 
-- [imp.family-intersection](../proofs/imp.family-intersection.en.md) · implication (draft)
+- [imp.family-intersection](../proofs/imp.family-intersection.en.md) · implication (reviewed)
 
 
 Cite: `prop.family-intersection` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

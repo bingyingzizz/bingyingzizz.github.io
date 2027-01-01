@@ -1,4 +1,4 @@
-# dep.21-frob-gmodule · definition · draft translation
+# dep.21-frob-gmodule · definition · reviewed translation
 
 def.g-module used by prop.frobenius-reciprocity
 

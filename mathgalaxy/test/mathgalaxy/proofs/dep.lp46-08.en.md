@@ -1,4 +1,4 @@
-# dep.lp46-08 · definition · draft translation
+# dep.lp46-08 · definition · reviewed translation
 
 def.lp-norm used by def.ell-p-space
 

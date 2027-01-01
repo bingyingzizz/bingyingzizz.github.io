@@ -7,10 +7,10 @@ The inequality compares the integral of the pointwise lower limit with the lower
 
 ## Incoming relations and proofs
 
-- [dep.integral41-09](../proofs/dep.integral41-09.en.md) · definition (draft)
+- [dep.integral41-09](../proofs/dep.integral41-09.en.md) · definition (reviewed)
 
-- [def-link.lem.fatou-lplus](../proofs/def-link.lem.fatou-lplus.en.md) · definition (draft)
+- [def-link.lem.fatou-lplus](../proofs/def-link.lem.fatou-lplus.en.md) · definition (reviewed)
 
-- [def-link.lem.fatou-integral-nonneg](../proofs/def-link.lem.fatou-integral-nonneg.en.md) · definition (draft)
+- [def-link.lem.fatou-integral-nonneg](../proofs/def-link.lem.fatou-integral-nonneg.en.md) · definition (reviewed)
 
 > continued in nodes/lem.fatou.en.3.md

@@ -2,12 +2,12 @@
 English entry · root `../`
 [in graph](../#n=prop.t0-criteria)　·　[Chinese page (authoritative)](./prop.t0-criteria.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Distinct closures need not be disjoint. In the Sierpiński space $\overline{\{1\}}$ is the entire space, and $\overline{\{0\}}=\{0\}$; the former contains the latter. Requiring that each singleton equal its own closure gives $T_1$.
 
 ## Incoming relations and proofs
 
-- [dep.t0-criteria-uses-t0-space](../proofs/dep.t0-criteria-uses-t0-space.en.md) · definition (draft)
+- [dep.t0-criteria-uses-t0-space](../proofs/dep.t0-criteria-uses-t0-space.en.md) · definition (reviewed)
 
 - [dep.t0-criteria-uses-closed-set](../proofs/dep.t0-criteria-uses-closed-set.en.md) · definition (draft)
 

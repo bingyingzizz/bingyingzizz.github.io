@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [dep.hg81.026](../proofs/dep.hg81.026.en.md) · definition (draft)
 
-- [dep.hg81.027](../proofs/dep.hg81.027.en.md) · definition (draft)
+- [dep.hg81.027](../proofs/dep.hg81.027.en.md) · definition (reviewed)
 
 - [imp.bar-resolution-exact](../proofs/imp.bar-resolution-exact.en.md) · implication (draft)
 

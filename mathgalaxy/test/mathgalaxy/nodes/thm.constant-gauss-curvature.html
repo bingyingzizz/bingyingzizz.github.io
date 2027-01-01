@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 S 是欧氏三维空间中的光滑正则曲面，def.gauss-curvature K 为常数。则每一点都有与下列模型的开集等距的邻域。 K=0 时为欧氏平面。 K0 时为半径 1/sqrt K 的圆球面。 K&lt;0 时为双曲圆盘 |z|&lt;1 ，度量为 4|mathrm dz|^2/[(-K)(1-|z|^2)^2]… · English: surfaces of constant Gauss curvature">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.constant-gauss-curvature.html">
 <link rel="alternate" type="text/markdown" href="thm.constant-gauss-curvature.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.constant-gauss-curvature.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="thm.constant-gauss-curvature.en.html">
 <link rel="alternate" hreflang="zh-CN" href="thm.constant-gauss-curvature.html">
 <link rel="alternate" hreflang="x-default" href="thm.constant-gauss-curvature.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.constant-gauss-curvature.html#concept","name":"常 Gauss 曲率曲面","alternateName":"surfaces of constant Gauss curvature","description":"设 S 是欧氏三维空间中的光滑正则曲面，def.gauss-curvature K 为常数。则每一点都有与下列模型的开集等距的邻域。 K=0 时为欧氏平面。 K0 时为半径 1/sqrt K 的圆球面。 K<0 时为双曲圆盘 |z|<1 ，度量为 4|mathrm dz|^2/[(-K)(1-|z|^2)^2]…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.constant-gauss-curvature.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"定理, 微分几何, 常曲率, 测地极坐标, 高斯曲率"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"内蕴几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.intrinsic.html"},{"@type":"ListItem","position":4,"name":"常 Gauss 曲率曲面","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.constant-gauss-curvature.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#C2703F">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.constant-gauss-curvature.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.intrinsic.html">内蕴几何</a><span class="sep">›</span><span aria-current="page">常 Gauss 曲率曲面</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.constant-gauss-curvature.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>常 Gauss 曲率曲面<span class="en" lang="en">surfaces of constant Gauss curvature</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=thm.constant-gauss-curvature">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="thm.constant-gauss-curvature.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">常 Gauss 曲率曲面的局部等距分类</p>
     <ul class="facts"><li>定理</li><li>依赖深度 layer 37</li><li>微分几何</li><li>内蕴几何</li></ul>
@@ -66,12 +74,12 @@ S_K(\rho)=\begin{cases}
   
 <section class="sec notes"><h2>说明</h2><p>这里的<a class="pn-xlink" data-xlink="prop.poincare-disk" href="prop.poincare-disk.html" title="Poincaré 圆盘与双曲几何">双曲圆盘</a>是常负曲率的<a class="pn-xlink" data-xlink="def.riemannian-metric" href="def.riemannian-metric.html" title="Riemann 度量">黎曼度量</a>模型；它的度量是 <a class="pn-xlink" data-xlink="prop.poincare-disk" href="prop.poincare-disk.html" title="Poincaré 圆盘与双曲几何">Poincaré 圆盘与双曲几何</a> 的度量乘以 <span class="mx">$1/(-K)$</span>，不是欧氏双曲面。仅从欧氏空间中某个双曲面的形状不能推出它具有常负曲率。</p><p><a class="pn-xlink" data-xlink="def.isometry-surface" href="def.isometry-surface.html" title="等距">局部等距</a>不必延拓为整体<a class="pn-xlink" data-xlink="def.isometry-surface" href="def.isometry-surface.html" title="等距">等距</a>。例如平坦圆柱面上有闭测地线，欧氏平面上没有非恒定的闭测地线。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$S$</span> be a smooth regular surface in three-dimensional Euclidean space whose <a class="pn-xlink" data-xlink="def.gauss-curvature" href="def.gauss-curvature.en.html" title="Gaussian Curvature">Gaussian Curvature</a> <span class="mx">$K$</span> is constant. Then each point has a <a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.en.html" title="Neighborhoods and neighborhood bases">neighborhood</a> <a class="pn-xlink" data-xlink="def.isometry-surface" href="def.isometry-surface.en.html" title="Isometry">isometric</a> to an <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">open</a> <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subset</a> of the following models:</p><ul><li>If <span class="mx">$K=0$</span>, the Euclidean plane.</li><li>If <span class="mx">$K&gt;0$</span>, the round sphere of radius <span class="mx">$1/\sqrt K$</span>.</li><li>If <span class="mx">$K&lt;0$</span>, the hyperbolic disk <span class="mx">$|z|&lt;1$</span>, with metric <span class="mx">$4|\mathrm dz|^2/[(-K)(1-|z|^2)^2]$</span>.</li></ul><p>More explicitly, near any point, after removing the center and locally choosing the angle, the <a class="pn-xlink" data-xlink="def.first-fundamental-form" href="def.first-fundamental-form.en.html" title="First Fundamental Form">first fundamental form</a> in geodesic polar coordinates is</p><div class="mx mx-d">$$I=\mathrm d\rho^2+S_K(\rho)^2\,\mathrm d\theta^2,\qquad
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$S$</span> be a smooth regular surface in three-dimensional Euclidean space whose <a class="pn-xlink" data-xlink="def.gauss-curvature" href="def.gauss-curvature.en.html" title="Gaussian Curvature">Gaussian Curvature</a> <span class="mx">$K$</span> is constant. Then each point has a <a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.en.html" title="Neighborhoods and neighborhood bases">neighborhood</a> <a class="pn-xlink" data-xlink="def.isometry-surface" href="def.isometry-surface.en.html" title="Isometry">isometric</a> to an <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">open</a> <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subset</a> of the following models:</p><ul><li>If <span class="mx">$K=0$</span>, the Euclidean plane.</li><li>If <span class="mx">$K&gt;0$</span>, the round sphere of radius <span class="mx">$1/\sqrt K$</span>.</li><li>If <span class="mx">$K&lt;0$</span>, the <a class="pn-xlink" data-xlink="prop.poincare-disk" href="prop.poincare-disk.en.html" title="Poincaré disk and hyperbolic geometry">hyperbolic disk</a> <span class="mx">$|z|&lt;1$</span>, with metric <span class="mx">$4|\mathrm dz|^2/[(-K)(1-|z|^2)^2]$</span>.</li></ul><p>More explicitly, near any point, after removing the center and locally choosing the angle, the <a class="pn-xlink" data-xlink="def.first-fundamental-form" href="def.first-fundamental-form.en.html" title="First Fundamental Form">first fundamental form</a> in <a class="pn-xlink" data-xlink="def.exponential-map" href="def.exponential-map.en.html" title="Exponential Map">geodesic polar coordinates</a> is</p><div class="mx mx-d">$$I=\mathrm d\rho^2+S_K(\rho)^2\,\mathrm d\theta^2,\qquad
 S_K(\rho)=\begin{cases}
 \rho &amp; K=0,\\
 \sin(\sqrt K\,\rho)/\sqrt K &amp; K&gt;0,\\
 \sinh(\sqrt{-K}\,\rho)/\sqrt{-K} &amp; K&lt;0.
-\end{cases}$$</div><h3>Notes <span class="abs-state">draft</span></h3><p>The hyperbolic disk here is a <a class="pn-xlink" data-xlink="def.riemannian-metric" href="def.riemannian-metric.en.html" title="Riemannian Metric">Riemannian metric</a> model of constant negative curvature. Its metric is that of <a class="pn-xlink" data-xlink="prop.poincare-disk" href="prop.poincare-disk.en.html" title="Poincaré disk and hyperbolic geometry">Poincaré disk and hyperbolic geometry</a> multiplied by <span class="mx">$1/(-K)$</span>, not that of a Euclidean hyperboloid. The shape of a hyperboloid in Euclidean space alone does not imply constant negative curvature.</p><p>A <a class="pn-xlink" data-xlink="def.isometry-surface" href="def.isometry-surface.en.html" title="Isometry">local isometry</a> need not extend to a global isometry. For example, there are closed geodesics on the flat cylinder, while the Euclidean plane has no nonconstant closed geodesic.</p></section>
+\end{cases}$$</div><h3>Notes <span class="abs-state">reviewed</span></h3><p>The <a class="pn-xlink" data-xlink="prop.poincare-disk" href="prop.poincare-disk.en.html" title="Poincaré disk and hyperbolic geometry">hyperbolic disk</a> here is a <a class="pn-xlink" data-xlink="def.riemannian-metric" href="def.riemannian-metric.en.html" title="Riemannian Metric">Riemannian metric</a> model of constant negative curvature. Its metric is that of <a class="pn-xlink" data-xlink="prop.poincare-disk" href="prop.poincare-disk.en.html" title="Poincaré disk and hyperbolic geometry">Poincaré disk and hyperbolic geometry</a> multiplied by <span class="mx">$1/(-K)$</span>, not that of a Euclidean hyperboloid. The shape of a hyperboloid in Euclidean space alone does not imply constant negative curvature.</p><p>A <a class="pn-xlink" data-xlink="def.isometry-surface" href="def.isometry-surface.en.html" title="Isometry">local isometry</a> need not extend to a <a class="pn-xlink" data-xlink="def.isometry-surface" href="def.isometry-surface.en.html" title="Isometry">global isometry</a>. For example, there are closed geodesics on the flat cylinder, while the Euclidean plane has no nonconstant closed geodesic.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
 <ul class="edges"><li class="edge" data-kind="implication" id="e-imp.developable-flat">
@@ -140,14 +148,14 @@ f_\rho\,\mathrm d\rho\wedge\mathrm d\theta=\mathrm d\omega^2=-\omega^1\wedge\ome
       <a href="../browse/diffgeom.intrinsic.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="thm.constant-gauss-curvature.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="thm.constant-gauss-curvature.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>thm.constant-gauss-curvature</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

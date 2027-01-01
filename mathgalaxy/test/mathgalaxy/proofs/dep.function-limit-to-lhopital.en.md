@@ -1,4 +1,4 @@
-# dep.function-limit-to-lhopital · definition · draft translation
+# dep.function-limit-to-lhopital · definition · reviewed translation
 
 def.function-limit used by thm.lhopital
 

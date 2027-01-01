@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.wellorder-comparison)　·　[Chinese page (authoritative)](./thm.wellorder-comparison.md)
 
-- [dep.order-iso-to-wellorder-comparison](../proofs/dep.order-iso-to-wellorder-comparison.en.md) · definition (draft)
+- [dep.order-iso-to-wellorder-comparison](../proofs/dep.order-iso-to-wellorder-comparison.en.md) · definition (reviewed)
 
 - [imp.wellorder-comparison](../proofs/imp.wellorder-comparison.en.md) · implication (draft)
 

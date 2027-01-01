@@ -1,4 +1,4 @@
-# dep.closed-normal-subspace-uses-subspace-topology · definition · draft translation
+# dep.closed-normal-subspace-uses-subspace-topology · definition · reviewed translation
 
 def.subspace-topology used by prop.closed-normal-subspace
 

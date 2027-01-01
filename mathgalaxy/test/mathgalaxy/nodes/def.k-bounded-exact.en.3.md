@@ -7,6 +7,6 @@ This condition controls the distance from $s$ to the subgroup of boundaries. For
 
 ## Incoming relations and proofs
 
-- [dep.cond70-def-bounded-seminormed-ab-hom-to-def-k-bounded-exact](../proofs/dep.cond70-def-bounded-seminormed-ab-hom-to-def-k-bounded-exact.en.md) · definition (draft)
+- [dep.cond70-def-bounded-seminormed-ab-hom-to-def-k-bounded-exact](../proofs/dep.cond70-def-bounded-seminormed-ab-hom-to-def-k-bounded-exact.en.md) · definition (reviewed)
 
 > continued in nodes/def.k-bounded-exact.en.4.md

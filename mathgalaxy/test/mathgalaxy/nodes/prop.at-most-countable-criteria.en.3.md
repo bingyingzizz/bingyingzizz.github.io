@@ -7,6 +7,6 @@ The third assertion assumes that the whole family of injections $(u_i)_{i\in I}$
 
 ## Incoming relations and proofs
 
-- [imp.at-most-countable-criteria](../proofs/imp.at-most-countable-criteria.en.md) · implication (draft)
+- [imp.at-most-countable-criteria](../proofs/imp.at-most-countable-criteria.en.md) · implication (reviewed)
 
 > continued in nodes/prop.at-most-countable-criteria.en.4.md

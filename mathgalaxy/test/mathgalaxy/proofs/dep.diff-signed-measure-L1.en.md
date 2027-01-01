@@ -1,4 +1,4 @@
-# dep.diff-signed-measure-L1 · definition · draft translation
+# dep.diff-signed-measure-L1 · definition · reviewed translation
 
 def.signed-measure used by prop.L1-signed
 

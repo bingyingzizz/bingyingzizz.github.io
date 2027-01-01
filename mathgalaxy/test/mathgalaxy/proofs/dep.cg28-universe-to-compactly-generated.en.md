@@ -1,4 +1,4 @@
-# dep.cg28-universe-to-compactly-generated · definition · draft translation
+# dep.cg28-universe-to-compactly-generated · definition · reviewed translation
 
 def.universe used by def.compactly-generated
 

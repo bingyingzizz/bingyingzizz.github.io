@@ -1,6 +1,6 @@
 # imp.set-effective-quotient · implication · draft translation
 
-prop.quotient-factorization + def.quotient-set + def.kernel-pair + def.coequalizer + def.effective-equivalence + def.regular-epi ⇒ prop.set-effective-quotient
+prop.quotient-factorization + def.quotient-set + def.kernel-pair + def.equalizer + def.effective-equivalence + def.regular-epi ⇒ prop.set-effective-quotient
 
 Characterizing coequalizers and kernel pairs via equivalence classes
 

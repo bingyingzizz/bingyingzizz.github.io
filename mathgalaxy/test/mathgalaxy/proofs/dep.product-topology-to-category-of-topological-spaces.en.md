@@ -1,4 +1,4 @@
-# dep.product-topology-to-category-of-topological-spaces · definition · draft translation
+# dep.product-topology-to-category-of-topological-spaces · definition · reviewed translation
 
 def.product-topology used by def.category-of-topological-spaces
 

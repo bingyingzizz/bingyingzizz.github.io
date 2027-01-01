@@ -2,6 +2,6 @@
 
 def.enough-projectives used by thm.mod-enough-projectives
 
-The conclusion requires every left module to be a quotient of a projective module.
+The conclusion is that every left module is a quotient of a projective module.
 
 [Chinese original](./dep.modproj-enough.md)

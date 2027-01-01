@@ -2,7 +2,9 @@
 English entry · root `../`
 [in graph](../#n=lem.stone-cech-1-bounded)　·　[Chinese page (authoritative)](./lem.stone-cech-1-bounded.md)
 
-- [imp.stone-cech-1-bounded](../proofs/imp.stone-cech-1-bounded.en.md) · implication (draft)
+- [dep.stone-cech-1-bounded-uses-cech-complex](../proofs/dep.stone-cech-1-bounded-uses-cech-complex.en.md) · definition (reviewed)
+
+- [imp.stone-cech-1-bounded](../proofs/imp.stone-cech-1-bounded.en.md) · implication (reviewed)
 
 - [def-dep.stonecech-stone](../proofs/def-dep.stonecech-stone.en.md) · definition (reviewed)
 

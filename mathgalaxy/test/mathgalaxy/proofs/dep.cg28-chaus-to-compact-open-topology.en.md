@@ -1,4 +1,4 @@
-# dep.cg28-chaus-to-compact-open-topology · definition · draft translation
+# dep.cg28-chaus-to-compact-open-topology · definition · reviewed translation
 
 def.chaus used by def.compact-open-topology
 

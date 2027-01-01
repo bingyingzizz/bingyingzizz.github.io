@@ -1,4 +1,4 @@
-# dep.ring-hom-for-algebraic-closure-unique · definition · draft translation
+# dep.ring-hom-for-algebraic-closure-unique · definition · reviewed translation
 
 def.ring-hom used by thm.algebraic-closure-unique
 

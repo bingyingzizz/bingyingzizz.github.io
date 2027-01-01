@@ -1,4 +1,4 @@
-# def-link.tensor-module-fg-module-base-change · definition · draft translation
+# def-link.tensor-module-fg-module-base-change · definition · reviewed translation
 
 def.tensor-module used by prop.fg-module-base-change
 

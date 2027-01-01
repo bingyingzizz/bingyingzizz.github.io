@@ -1,5 +1,5 @@
-# imp.resolution-homotopy-from-hom-k-d · implication (derived) · draft translation
+# imp.resolution-homotopy-from-hom-k-d · implication (derived) · reviewed translation
 
-jectivity of the comparison map again to the projective source $P^\bullet$ and target $M[0]$ gives $[qf]=[p]$; similarly, $[pg]=[q]$. By `def.homotopy`, all degree-minus-one homotopy components from a complex vanishing in positive degrees to $M[0]$ are zero (the only potentially nonzero component goes from degree $1$ to degree $0$, but the source in degree $1$ is zero). Hence in fact $qf=p$ and $pg=q$. This shows that the representatives really lift the identity on the augmented object; the homotopy class, not the chain-map representative, is unique.
+$L([qf])=\bar p$, the comparison map is injective for the projective source $P^\bullet$ and the target $M[0]$, so $[qf]=[p]$; likewise $[pg]=[q]$. By `def.homotopy`, every degree-minus-one homotopy component from a complex with zero terms in positive degrees to $M[0]$ must vanish (only the component from degree $1$ to degree $0$ could be nonzero, but the source has zero term in degree $1$). It follows that the actual equalities $qf=p$, $pg=q$ hold. Thus the chosen representatives genuinely lift the identity of the augmentation; uniqueness concerns the homotopy class, not its cochain-map representatives.
 
 > continued in proofs/imp.resolution-homotopy-from-hom-k-d.en.6.md

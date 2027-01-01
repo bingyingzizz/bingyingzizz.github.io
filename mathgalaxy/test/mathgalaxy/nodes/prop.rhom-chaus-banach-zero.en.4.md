@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.rhom-chaus-banach-zero)　·　[Chinese page (authoritative)](./prop.rhom-chaus-banach-zero.md)
 
-- [dep.72-right-derived-functor-to-rhom-chaus-banach-zero](../proofs/dep.72-right-derived-functor-to-rhom-chaus-banach-zero.en.md) · definition (draft)
+- [dep.72-right-derived-functor-to-rhom-chaus-banach-zero](../proofs/dep.72-right-derived-functor-to-rhom-chaus-banach-zero.en.md) · definition (reviewed)
 
 - [dep.rhom-chaus-banach-zero-uses-internal-hom](../proofs/dep.rhom-chaus-banach-zero-uses-internal-hom.en.md) · definition (draft)
 

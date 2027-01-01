@@ -1,4 +1,4 @@
-# dep.ordered-rat · definition · draft translation
+# dep.ordered-rat · definition · reviewed translation
 
 def.ordered-field used by thm.rat-ordered-field
 

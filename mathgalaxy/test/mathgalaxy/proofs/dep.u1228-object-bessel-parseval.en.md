@@ -1,7 +1,7 @@
-# dep.u1228-object-bessel-parseval · definition · draft translation
+# dep.u1228-object-bessel-parseval · definition · reviewed translation
 
 def.net used by thm.bessel-parseval
 
-Finite subsets of the index set, ordered by inclusion, form a directed set, so the finite partial sums form a net.
+The finite subsets of the index set are directed by inclusion; hence the finite partial sums constitute a net.
 
 [Chinese original](./dep.u1228-object-bessel-parseval.md)

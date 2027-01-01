@@ -1,8 +1,6 @@
 # 别名 → 节点 · 范畴论
 根 `../../`　·　索引 `../../alias.md`　·　问法在 `../category.md`
 
-- 保拉回保单态射 | Exercise 1.46 → prop.preserves-fibered-products-mono
-
 - Ab(C) 的极限 | Exercise 1.52 → prop.ab-limits-forgetful
 
 - 左伴随唯一 | Exercise 1.58 → prop.left-adjoint-unique
@@ -20,5 +18,7 @@
 - Čech 上同调 | Cech 上同调 | Čech cohomology | Definition 7.3.5 | Def 7.3.5 → def.cech-cohomology
 
 - Čech 复形 | Cech complex | Čech 上链复形 → def.cech-complex
+
+- 拓扑斯态射的导出函子 | Proposition 7.4.1 | Prop 7.4.1 | Exercise 7.53 → prop.topos-morphism-derived
 
 > 续见 alias/aka/category.12.md

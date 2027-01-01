@@ -1,4 +1,4 @@
-# dep.s59-stalk-stalk-separated · definition · draft translation
+# dep.s59-stalk-stalk-separated · definition · reviewed translation
 
 def.stalk used by prop.stalk-separated
 

@@ -1,4 +1,4 @@
-# dep.sheaf66-repr-exp · definition · draft translation
+# dep.sheaf66-repr-exp · definition · reviewed translation
 
 def.power-object used by prop.internal-hom-representation
 

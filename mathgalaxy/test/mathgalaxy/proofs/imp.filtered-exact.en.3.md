@@ -1,5 +1,5 @@
-# imp.filtered-exact · implication · draft translation
+# imp.filtered-exact · implication · reviewed translation
 
- quotient set is $\varinjlim X_{i}$. Regard $\mathbf{Set}^I$ as the category of presheaves on $I^{\mathrm{op}}$; by `thm.presheaf-limits-colimits` its finite limits are computed pointwise. By `prop.limit-construction`, finite limits require only finite products and equalizers, and finite products can be constructed inductively from a terminal object and binary products. It therefore suffices to check the following three cases.
+t is $\varinjlim X_{i}$. Regarding $\mathbf{Set}^I$ as the category of presheaves on $I^{\mathrm{op}}$, `thm.presheaf-limits-colimits` shows that its finite limits are computed pointwise. By `prop.limit-construction`, finite limits need only finite products and equalizers, and finite products are built inductively from the terminal object and binary products. So it suffices to check the following three items.
 
 > continued in proofs/imp.filtered-exact.en.4.md

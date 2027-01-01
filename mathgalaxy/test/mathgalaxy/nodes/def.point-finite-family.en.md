@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=def.point-finite-family)　·　[Chinese page (authoritative)](./def.point-finite-family.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement draft · notes reviewed · name derived
 
 layer 8 · definition · cluster Paracompact Spaces and Partitions of Unity (`topology.paracompact`) · Topology
 names: `Point-finite family` (short) · `Point-finite family of sets` (full)

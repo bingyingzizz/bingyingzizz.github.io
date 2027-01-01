@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.monotone-integral-derivative)　·　[Chinese page (authoritative)](./prop.monotone-integral-derivative.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 41 · proposition · cluster Bounded Variation and Absolute Continuity (`analysis.bv`) · Functions of a Real Variable / Mathematical Analysis
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $F:\mathbb R\to\mathbb R$ be increasing, with $a<b$. Then the original function satisfies
 
 $$\int_a^b F' \le F(b) - F(a)$$

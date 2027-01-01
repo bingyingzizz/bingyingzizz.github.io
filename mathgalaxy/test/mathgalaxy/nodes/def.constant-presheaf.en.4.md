@@ -2,8 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.constant-presheaf)　·　[Chinese page (authoritative)](./def.constant-presheaf.md)
 
-- [dep.s59-category-of-sets-constant-presheaf](../proofs/dep.s59-category-of-sets-constant-presheaf.en.md) · definition (draft)
+## Notes · **reviewed**
+A constant presheaf need not be a sheaf. If the empty sieve covers an object, the sheaf's value there must be the terminal object of the target category. In the set-valued case, sheafifying the constant presheaf gives `def.constant-sheaf`. A constant abelian-group-valued presheaf is similarly constructed from a constant group with identity restriction maps.
 
+## Incoming relations and proofs
 
-Cite: `def.constant-presheaf` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+- [dep.s59-presheaf-constant-presheaf](../proofs/dep.s59-presheaf-constant-presheaf.en.md) · definition (draft)
 
+> continued in nodes/def.constant-presheaf.en.5.md

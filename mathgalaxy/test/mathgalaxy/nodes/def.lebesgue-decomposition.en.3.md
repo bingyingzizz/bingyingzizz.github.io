@@ -7,6 +7,6 @@ If $\nu\ll\mu$, the singular part is zero. If $\nu\perp\mu$, the absolutely cont
 
 ## Incoming relations and proofs
 
-- [dep.ac-lebesgue-decomposition](../proofs/dep.ac-lebesgue-decomposition.en.md) · definition (draft)
+- [dep.ac-lebesgue-decomposition](../proofs/dep.ac-lebesgue-decomposition.en.md) · definition (reviewed)
 
 > continued in nodes/def.lebesgue-decomposition.en.4.md

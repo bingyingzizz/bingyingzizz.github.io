@@ -1,4 +1,4 @@
-# dep.interval-to-derivative-rules · definition · draft translation
+# dep.interval-to-derivative-rules · definition · reviewed translation
 
 def.interval used by thm.derivative-rules
 

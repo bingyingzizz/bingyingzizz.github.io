@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.witt-cancellation)　·　[Chinese page (authoritative)](./thm.witt-cancellation.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The given isometric isomorphism need not carry the first copy of $W$ to the designated copy of $W$ on the second side. The extension lemma is used to align the two subspaces.
 
 ## Incoming relations and proofs

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock data-node="thm.jordan-schoenflies">
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock data-node="thm.jordan-schoenflies">
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 C⊂mathbb R^2 是一条 Jordan 曲线， S^1 是单位圆周。则存在平面的自同胚 h:mathbb R^2→mathbb R^2 ，使 h(C)=S^1 。 · English: The planar Jordan–Schönflies theorem">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.jordan-schoenflies.html">
 <link rel="alternate" type="text/markdown" href="thm.jordan-schoenflies.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.jordan-schoenflies.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="thm.jordan-schoenflies.en.html">
 <link rel="alternate" hreflang="zh-CN" href="thm.jordan-schoenflies.html">
 <link rel="alternate" hreflang="x-default" href="thm.jordan-schoenflies.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.jordan-schoenflies.html#concept","name":"Jordan–Schönflies 定理","alternateName":"The planar Jordan–Schönflies theorem","description":"设 C⊂mathbb R^2 是一条 Jordan 曲线， S^1 是单位圆周。则存在平面的自同胚 h:mathbb R^2→mathbb R^2 ，使 h(C)=S^1 。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.jordan-schoenflies.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"定理, 拓扑, Jordan, Schönflies, 平面同胚"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"拓扑学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology"},{"@type":"ListItem","position":3,"name":"拓扑空间的基本语汇","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.general.html"},{"@type":"ListItem","position":4,"name":"Jordan–Schönflies 定理","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.jordan-schoenflies.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 <link rel="stylesheet" href="../../people/art.css"><link rel="stylesheet" href="../../people/panel.css"><script defer src="../../people/art.js"></script><script defer src="../../people/panel.js"></script></head>
 <body class="node-page" style="--rc:#D9649F">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.jordan-schoenflies.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology">拓扑学</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.general.html">拓扑空间的基本语汇</a><span class="sep">›</span><span aria-current="page">Jordan–Schönflies 定理</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.jordan-schoenflies.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head hd">
     <h1>Jordan–Schönflies 定理<span class="en" lang="en">The planar Jordan–Schönflies theorem</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=thm.jordan-schoenflies">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="thm.jordan-schoenflies.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">平面 Jordan–Schönflies 定理</p>
     <ul class="facts"><li>定理</li><li>依赖深度 layer 21</li><li>拓扑学</li><li>拓扑空间的基本语汇</li></ul>
@@ -61,7 +69,7 @@
   
 <section class="sec notes"><h2>说明</h2><p><a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a> <span class="mx">$h$</span> 把 <span class="mx">$C$</span> 的补集的两个分量送到 <span class="mx">$S^1$</span> 的补集的两个分量。<a class="pn-xlink" data-xlink="thm.jordan-curve" href="thm.jordan-curve.html" title="Jordan 曲线定理">内域</a>连同 <span class="mx">$C$</span> 是紧集，像有界，所以内域对应开单位圆盘，外域对应单位圆的外部。因此内域的<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭包</a>同胚于闭圆盘。</p><p><a class="pn-xlink" data-xlink="thm.jordan-curve" href="thm.jordan-curve.html" title="Jordan 曲线定理">Jordan 曲线定理</a>只给出分离和共同边界，见 <a class="pn-xlink" data-xlink="thm.jordan-curve" href="thm.jordan-curve.html" title="Jordan 曲线定理">Jordan 曲线定理</a>。它不提供上述同胚，不能代替本定理。在 <a class="pn-xlink" data-xlink="thm.rado" href="thm.rado.html" title="Radó 定理">Radó 定理</a> 的剖分和球面连通和的证明中，用到的正是这个同胚。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$C\subset\mathbb R^2$</span> be a <a class="pn-xlink" data-xlink="def.jordan-curve" href="def.jordan-curve.en.html" title="Jordan curve">Jordan curve</a> and <span class="mx">$S^1$</span> the unit circle. Then there exists a <a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.en.html" title="homeomorphism">homeomorphism</a> of the plane onto itself <span class="mx">$h:\mathbb R^2\to\mathbb R^2$</span> such that <span class="mx">$h(C)=S^1$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>The <a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.en.html" title="homeomorphism">homeomorphism</a> <span class="mx">$h$</span> sends the two components of the complement of <span class="mx">$C$</span> onto the two components of the complement of <span class="mx">$S^1$</span>. The interior together with <span class="mx">$C$</span> is <a class="pn-xlink" data-xlink="def.compact" href="def.compact.en.html" title="compact">compact</a>, so its image is bounded. Thus the interior corresponds to the open unit disk and the exterior to the outside of the unit circle. The <a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.en.html" title="closed set and closure">closure</a> of the interior is therefore homeomorphic to the closed disk.</p><p>The Jordan curve theorem establishes only separation and the common boundary, see <a class="pn-xlink" data-xlink="thm.jordan-curve" href="thm.jordan-curve.en.html" title="Jordan curve theorem">Jordan curve theorem</a>. It does not provide such a homeomorphism and cannot replace this theorem. It is precisely this homeomorphism that is used in the decomposition of <a class="pn-xlink" data-xlink="thm.rado" href="thm.rado.en.html" title="Rado theorem: every compact surface is triangulable">Rado theorem: every compact surface is triangulable</a> and the proof of connected sums of spheres.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$C\subset\mathbb R^2$</span> be a <a class="pn-xlink" data-xlink="def.jordan-curve" href="def.jordan-curve.en.html" title="Jordan curve">Jordan curve</a> and <span class="mx">$S^1$</span> the unit circle. Then there exists a <a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.en.html" title="homeomorphism">homeomorphism</a> of the plane onto itself <span class="mx">$h:\mathbb R^2\to\mathbb R^2$</span> such that <span class="mx">$h(C)=S^1$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>The <a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.en.html" title="homeomorphism">homeomorphism</a> <span class="mx">$h$</span> sends the two components of the complement of <span class="mx">$C$</span> onto the two components of the complement of <span class="mx">$S^1$</span>. The interior together with <span class="mx">$C$</span> is <a class="pn-xlink" data-xlink="def.compact" href="def.compact.en.html" title="compact">compact</a>, so its image is bounded. Thus the interior corresponds to the open unit disk and the exterior to the outside of the unit circle. The <a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.en.html" title="closed set and closure">closure</a> of the interior is therefore homeomorphic to the closed disk.</p><p>The Jordan curve theorem establishes only separation and the common boundary; see <a class="pn-xlink" data-xlink="thm.jordan-curve" href="thm.jordan-curve.en.html" title="Jordan curve theorem">Jordan curve theorem</a>. It does not provide such a homeomorphism and cannot replace this theorem. It is precisely this homeomorphism that is used in the triangulation in <a class="pn-xlink" data-xlink="thm.rado" href="thm.rado.en.html" title="Rado theorem: every compact surface is triangulable">Rado theorem: every compact surface is triangulable</a> and in the proof concerning connected sums of spheres.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
 <ul class="edges"><li class="edge" data-kind="implication" id="e-imp.rado-finite-crosscuts">
@@ -105,14 +113,14 @@
       <a href="../browse/topology.general.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="thm.jordan-schoenflies.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="thm.jordan-schoenflies.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>thm.jordan-schoenflies</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

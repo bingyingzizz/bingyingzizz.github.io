@@ -1,4 +1,4 @@
-# imp.convolution-well-defined · implication · draft translation
+# imp.convolution-well-defined · implication · reviewed translation
 
 lem.schwartz-integrable-bounded + cor.continuous-measurable + prop.integration-substitution + prop.integrable-examples + prop.riemann-implies-lebesgue + thm.dct + def.integral-complex + prop.integral-abs-ineq ⇒ prop.convolution-well-defined
 

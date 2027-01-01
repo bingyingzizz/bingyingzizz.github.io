@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.euclid-algorithm)　·　[Chinese page (authoritative)](./thm.euclid-algorithm.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement reviewed · notes draft · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 18 · theorem · cluster Divisibility and Congruences (`number.basic`) · Number Theory
 

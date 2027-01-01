@@ -7,7 +7,7 @@ This is a weak-type $(1,1)$ estimate, with $C=3^n$ admissible. It controls the s
 
 ## Incoming relations and proofs
 
-- [dep.integrable-maximal-theorem](../proofs/dep.integrable-maximal-theorem.en.md) · definition (draft)
+- [dep.integrable-maximal-theorem](../proofs/dep.integrable-maximal-theorem.en.md) · definition (reviewed)
 
 - [imp.maximal-theorem](../proofs/imp.maximal-theorem.en.md) · implication (draft)
 

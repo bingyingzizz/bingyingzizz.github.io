@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.total-separation)　·　[Chinese page (authoritative)](./prop.total-separation.md)
 
-- [dep.total-separation-uses-topology-base](../proofs/dep.total-separation-uses-topology-base.en.md) · definition (draft)
+- [dep.total-separation-uses-topology-base](../proofs/dep.total-separation-uses-topology-base.en.md) · definition (reviewed)
 
 - [imp.total-separation](../proofs/imp.total-separation.en.md) · implication (draft)
 

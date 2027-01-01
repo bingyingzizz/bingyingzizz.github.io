@@ -1,4 +1,4 @@
-# dep.dc-relation · definition · draft translation
+# dep.dc-relation · definition · reviewed translation
 
 def.rel used by def.dependent-choice
 

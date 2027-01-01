@@ -2,6 +2,6 @@
 
 thm.frechet-derivative used by prop.frechet-calculus
 
-Differentiability means that a bounded linear principal part approximates the original map with a remainder of higher order than the norm of the increment.
+Differentiability means that a bounded linear map gives the first-order approximation, with a remainder that is $o(\|h\|)$ as the increment $h$ tends to zero.
 
 [Chinese original](./dep-fd-calculus.md)

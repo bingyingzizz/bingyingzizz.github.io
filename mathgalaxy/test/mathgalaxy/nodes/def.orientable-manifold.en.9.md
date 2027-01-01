@@ -2,8 +2,18 @@
 English entry · root `../`
 [in graph](../#n=def.orientable-manifold)　·　[Chinese page (authoritative)](./def.orientable-manifold.md)
 
-**Embedded surfaces and line bundles.** For a surface of class $C^2$ embedded in $\mathbb R^3$, see `prop.surface-orientation` for the equivalence between the existence of a continuous unit normal field and that of an atlas with orientation-preserving transitions. An orientation on an abstract manifold requires no ambient space. For the correspondence between orientations of a positive-dimensional smooth manifold without boundary and nowhere vanishing top forms up to multiplication by positive functions, see `prop.volume-form-orientation`.
+- [dep.mf-det-orientable](../proofs/dep.mf-det-orientable.en.md) · definition (reviewed)
 
-## Incoming relations and proofs
+- [dep.c04-orient-point](../proofs/dep.c04-orient-point.en.md) · definition (draft)
 
-> continued in nodes/def.orientable-manifold.en.10.md
+- [dep.c04-orient-tangent](../proofs/dep.c04-orient-tangent.en.md) · definition (draft)
+
+- [dep.orientable-smooth-manifold](../proofs/dep.orientable-smooth-manifold.en.md) · definition (draft)
+
+- [dep.orientable-chart](../proofs/dep.orientable-chart.en.md) · definition (draft)
+
+- [dep.orientable-jacobian](../proofs/dep.orientable-jacobian.en.md) · definition (draft)
+
+
+Cite: `def.orientable-manifold` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+

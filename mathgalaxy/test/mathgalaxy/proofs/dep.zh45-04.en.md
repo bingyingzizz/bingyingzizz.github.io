@@ -1,4 +1,4 @@
-# dep.zh45-04 · definition · draft translation
+# dep.zh45-04 · definition · reviewed translation
 
 def.derivative used by prop.bv-examples
 

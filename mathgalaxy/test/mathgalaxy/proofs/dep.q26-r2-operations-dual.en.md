@@ -1,7 +1,7 @@
-# dep.q26-r2-operations-dual · definition · draft translation
+# dep.q26-r2-operations-dual · definition · reviewed translation
 
 def.dual-space used by def.topological-bundle-operations
 
-The dual bundle takes the linear dual fiber by fiber.
+The dual bundle is obtained by taking the linear dual of each fiber.
 
 [Chinese original](./dep.q26-r2-operations-dual.md)

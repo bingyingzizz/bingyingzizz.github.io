@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.rhom-banach-discrete-zero)　·　[Chinese page (authoritative)](./prop.rhom-banach-discrete-zero.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $N$ be a **discrete** abelian group (the constant condensed abelian group), and let $M$ be a **finite-dimensional real Banach space**. Then the internal derived Hom satisfies
 
 $$\operatorname{RHom}_{\mathbb{Z}}(M,\ N) = 0.$$

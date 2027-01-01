@@ -1,5 +1,5 @@
-# imp.complex-limits · implication · draft translation
+# imp.complex-limits · implication · reviewed translation
 
-e zero morphism, and the cokernel is their coequalizer, so both are special cases.
+el is the coequalizer, so both are special cases of the above.
 
 [Chinese original](./imp.complex-limits.md)

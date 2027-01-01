@@ -1,4 +1,4 @@
-# dep.groupoid-uses-category · definition · draft translation
+# dep.groupoid-uses-category · definition · reviewed translation
 
 def.category used by def.groupoid
 

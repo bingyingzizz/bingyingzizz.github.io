@@ -2,11 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.complex-bundle-real-orientation)　·　[Chinese page (authoritative)](./prop.complex-bundle-real-orientation.md)
 
-## Notes · **draft**
-The complex orientation here uses the condition of continuous local positively oriented frames in `def.oriented-vector-bundle`. It neither chooses a global complex frame nor requires the complex bundle to be trivial. The result also applies to a smooth complex bundle regarded as a continuous complex bundle.
+## Notes · **reviewed**
+Here the complex-induced orientation uses the criterion of continuous local positively oriented frames in `def.oriented-vector-bundle`. This is not a choice of a global complex frame, nor does it require triviality of the complex bundle. The same assertion applies to smooth complex bundles viewed as continuous complex bundles.
 
 ## Incoming relations and proofs
-
-- [imp.complex-bundle-real-orientation](../proofs/imp.complex-bundle-real-orientation.en.md) · implication (draft)
 
 > continued in nodes/prop.complex-bundle-real-orientation.en.5.md

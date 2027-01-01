@@ -1,4 +1,4 @@
-# dep.lp46-35 · definition · draft translation
+# dep.lp46-35 · definition · reviewed translation
 
 def.bounded-operator used by thm.riesz-sigma-finite
 

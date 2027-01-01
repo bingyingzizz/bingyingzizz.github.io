@@ -1,4 +1,4 @@
-# dep.r104-ring-for-domain-cancellation · definition · draft translation
+# dep.r104-ring-for-domain-cancellation · definition · reviewed translation
 
 def.ring used by prop.domain-cancellation
 

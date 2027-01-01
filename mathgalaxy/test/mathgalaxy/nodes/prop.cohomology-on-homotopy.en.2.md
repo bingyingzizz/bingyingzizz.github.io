@@ -7,6 +7,6 @@ Let $\mathcal A$ be an abelian category. Each cochain map $f:K\to L$ induces $H^
 
 ## Incoming relations and proofs
 
-- [dep.coh-homotopy-abelian](../proofs/dep.coh-homotopy-abelian.en.md) · definition (draft)
+- [dep.coh-homotopy-abelian](../proofs/dep.coh-homotopy-abelian.en.md) · definition (reviewed)
 
 > continued in nodes/prop.cohomology-on-homotopy.en.3.md

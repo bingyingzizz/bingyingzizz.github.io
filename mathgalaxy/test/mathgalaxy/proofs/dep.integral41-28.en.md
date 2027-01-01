@@ -1,4 +1,4 @@
-# dep.integral41-28 · definition · draft translation
+# dep.integral41-28 · definition · reviewed translation
 
 def.lplus used by def.integral-real
 

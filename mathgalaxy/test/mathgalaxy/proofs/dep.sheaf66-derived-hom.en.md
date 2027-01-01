@@ -1,4 +1,4 @@
-# dep.sheaf66-derived-hom · definition · draft translation
+# dep.sheaf66-derived-hom · definition · reviewed translation
 
 def.internal-hom used by prop.derived-abelian-sheaf-tensor-hom-adjunction
 

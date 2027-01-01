@@ -4,9 +4,9 @@ English entry · root `../`
 
 - [dep.condensed-set-in-cond-filtered-colimit](../proofs/dep.condensed-set-in-cond-filtered-colimit.en.md) · definition (draft)
 
-- [dep.limit-in-cond-filtered-colimit](../proofs/dep.limit-in-cond-filtered-colimit.en.md) · definition (draft)
+- [dep.limit-in-cond-filtered-colimit](../proofs/dep.limit-in-cond-filtered-colimit.en.md) · definition (reviewed)
 
-- [dep.mono-in-cond-filtered-colimit](../proofs/dep.mono-in-cond-filtered-colimit.en.md) · definition (draft)
+- [dep.mono-in-cond-filtered-colimit](../proofs/dep.mono-in-cond-filtered-colimit.en.md) · definition (reviewed)
 
 - [dep.condensation-in-cond-filtered-colimit](../proofs/dep.condensation-in-cond-filtered-colimit.en.md) · definition (draft)
 

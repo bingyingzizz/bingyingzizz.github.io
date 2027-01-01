@@ -1,4 +1,4 @@
-# dep.category-of-groups-to-ab-of-categories · definition · draft translation
+# dep.category-of-groups-to-ab-of-categories · definition · reviewed translation
 
 def.category-of-groups used by ex.ab-of-categories
 

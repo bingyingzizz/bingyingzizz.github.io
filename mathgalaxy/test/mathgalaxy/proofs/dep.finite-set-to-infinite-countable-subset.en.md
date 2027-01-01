@@ -1,4 +1,4 @@
-# dep.finite-set-to-infinite-countable-subset · definition · draft translation
+# dep.finite-set-to-infinite-countable-subset · definition · reviewed translation
 
 def.finite-set used by prop.infinite-countable-subset
 

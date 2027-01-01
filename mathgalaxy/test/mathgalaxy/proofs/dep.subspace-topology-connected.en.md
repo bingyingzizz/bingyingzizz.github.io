@@ -1,4 +1,4 @@
-# dep.subspace-topology-connected · definition · draft translation
+# dep.subspace-topology-connected · definition · reviewed translation
 
 def.subspace-topology used by def.connected
 

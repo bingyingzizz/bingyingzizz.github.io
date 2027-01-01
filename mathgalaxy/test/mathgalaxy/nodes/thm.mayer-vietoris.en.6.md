@@ -10,7 +10,7 @@ English entry · root `../`
 
 - [imp.mf-mayer-vietoris](../proofs/imp.mf-mayer-vietoris.en.md) · implication (draft)
 
-- [e175.analogy](../proofs/e175.analogy.en.md) · analogy (draft)
+- [e175.analogy](../proofs/e175.analogy.en.md) · analogy (reviewed)
 
 
 Cite: `thm.mayer-vietoris` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

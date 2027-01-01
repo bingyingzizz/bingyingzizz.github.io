@@ -1,7 +1,7 @@
-# dep.u1228-object-hausdorff-net-unique · definition · draft translation
+# dep.u1228-object-hausdorff-net-unique · definition · reviewed translation
 
 def.net used by prop.hausdorff-net-unique
 
-The converse organizes points in intersecting neighborhoods into a net indexed by a nonempty directed preordered set.
+In the converse argument, points in intersecting neighborhoods are organized into a net indexed by a nonempty directed preordered set.
 
 [Chinese original](./dep.u1228-object-hausdorff-net-unique.md)

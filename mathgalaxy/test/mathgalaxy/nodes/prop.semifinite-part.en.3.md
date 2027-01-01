@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.semifinite-part)　·　[Chinese page (authoritative)](./prop.semifinite-part.md)
 
-- [dep.semifinite-part-prop-measure](../proofs/dep.semifinite-part-prop-measure.en.md) · definition (draft)
+- [dep.semifinite-part-prop-measure](../proofs/dep.semifinite-part-prop-measure.en.md) · definition (reviewed)
 
 - [def-link.semifinite-measure-space](../proofs/def-link.semifinite-measure-space.en.md) · definition (reviewed)
 

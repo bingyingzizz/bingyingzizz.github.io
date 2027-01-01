@@ -8,6 +8,6 @@ $$H^n(\check C^\bullet(\mathfrak X,M))\cong H^n(X,M)\quad(n\ge0).$$
 
 ## Incoming relations and proofs
 
-- [imp.cech-acyclic-cover](../proofs/imp.cech-acyclic-cover.en.md) · implication (draft)
+- [imp.cech-acyclic-cover](../proofs/imp.cech-acyclic-cover.en.md) · implication (reviewed)
 
 > continued in nodes/cor.cech-acyclic-cover.en.3.md

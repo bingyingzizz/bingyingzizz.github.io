@@ -1,4 +1,4 @@
-# dep.formula-replacement-forms · definition · draft translation
+# dep.formula-replacement-forms · definition · reviewed translation
 
 def.formula used by prop.replacement-forms
 

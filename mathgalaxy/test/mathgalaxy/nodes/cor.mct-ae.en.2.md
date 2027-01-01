@@ -9,9 +9,9 @@ All exceptional points can be included in a single measurable null set. In parti
 
 - [dep.integral41-08](../proofs/dep.integral41-08.en.md) · definition (draft)
 
-- [dep.integral41-42](../proofs/dep.integral41-42.en.md) · definition (draft)
+- [dep.integral41-42](../proofs/dep.integral41-42.en.md) · definition (reviewed)
 
-- [dep.integral41-43](../proofs/dep.integral41-43.en.md) · definition (draft)
+- [dep.integral41-43](../proofs/dep.integral41-43.en.md) · definition (reviewed)
 
 - [def-link.nullset-ae-mct](../proofs/def-link.nullset-ae-mct.en.md) · definition (reviewed)
 

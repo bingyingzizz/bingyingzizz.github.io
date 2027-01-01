@@ -1,4 +1,4 @@
-# imp.chaus-pretopos · implication · draft translation
+# imp.chaus-pretopos · implication · reviewed translation
 
 def.pretopos + prop.chaus-reflective + prop.reflective-limits + prop.chaus-limits + prop.coproduct-chaus + prop.quotient-continuity + prop.chaus-closed-equivalence + prop.chaus-quotient-equiv + prop.compact-basic-operations + prop.compact-hausdorff-closed-map ⇒ def.chaus-pretopos
 

@@ -1,4 +1,4 @@
-# dep.language-replacement-forms · definition · draft translation
+# dep.language-replacement-forms · definition · reviewed translation
 
 def.first-order-language used by prop.replacement-forms
 

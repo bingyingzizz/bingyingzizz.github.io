@@ -1,4 +1,4 @@
-# dep.lp46-13 · definition · draft translation
+# dep.lp46-13 · definition · reviewed translation
 
 def.semifinite-measure used by ex.l1-dual-semifinite
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.projection-formula-cond)　·　[Chinese page (authoritative)](./prop.projection-formula-cond.md)
 
-- [dep.condensation-in-projection-formula-cond](../proofs/dep.condensation-in-projection-formula-cond.en.md) · definition (draft)
+- [dep.condensation-in-projection-formula-cond](../proofs/dep.condensation-in-projection-formula-cond.en.md) · definition (reviewed)
 
 - [dep.projcond-set](../proofs/dep.projcond-set.en.md) · definition (draft)
 

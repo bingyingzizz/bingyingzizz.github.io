@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.pre-analytic-ring)　·　[Chinese page (authoritative)](./def.pre-analytic-ring.md)
 
-- [dep.72-condensed-module-to-pre-analytic-ring](../proofs/dep.72-condensed-module-to-pre-analytic-ring.en.md) · definition (draft)
+- [dep.72-condensed-module-to-pre-analytic-ring](../proofs/dep.72-condensed-module-to-pre-analytic-ring.en.md) · definition (reviewed)
 
 - [dep.analytic74-condensed-set-category-to-pre-analytic-ring](../proofs/dep.analytic74-condensed-set-category-to-pre-analytic-ring.en.md) · definition (draft)
 

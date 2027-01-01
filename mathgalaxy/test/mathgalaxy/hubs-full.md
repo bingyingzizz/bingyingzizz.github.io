@@ -14,7 +14,7 @@
 - **98 / 112** `def.ring` 环 · layer 7 · 环、理想与局部化
 - **93 / 123** `def.compact` 紧 · layer 8 · 拓扑空间的基本语汇
 - **89 / 89** `def.topology` 拓扑空间与开集 · layer 2 · 拓扑空间的基本语汇
-- **85 / 117** `def.limit` 极限/余极限 · layer 12 · 图与极限
+- **84 / 116** `def.limit` 极限/余极限 · layer 12 · 图与极限
 - **84 / 106** `def.continuous-map` 连续映射 · layer 5 · 拓扑空间的基本语汇
 - **79 / 114** `def.adjoint` 伴随函子 · layer 9 · 伴随与反射
 - **75 / 88** `def.closed-set` 闭集与闭包 · layer 3 · 拓扑空间的基本语汇
@@ -31,7 +31,7 @@
 - **63 / 76** `def.sheaf` 层 · layer 13 · 层与拓扑
 - **62 / 78** `def.product` 积 / 余积 · layer 13 · 图与极限
 
-（共 2808 个节点有非零计数；这里列前 20 条。）
+（共 2807 个节点有非零计数；这里列前 20 条。）
 
 ## 综合结论榜
 
@@ -58,7 +58,7 @@
 - **19 / 9** `thm.pontryagin-van-kampen` Pontryagin–van Kampen 对偶 · layer 45 · 拓扑阿贝尔群
 - **19 / 8** `prop.eulerchar-genus` Euler 示性数与亏格 · layer 34 · 曲面的地形
 
-（共 3427 个节点有非零计数；这里列前 20 条。）
+（共 3426 个节点有非零计数；这里列前 20 条。）
 
 ## 跨领域连接榜
 
@@ -78,12 +78,12 @@
 - **22 团 / 73 节点** `def.field` 域 · layer 7 · 环、理想与局部化
 - **22 团 / 71 节点** `def.vector-space` 向量空间 · layer 8 · 向量空间与基
 - **21 团 / 98 节点** `def.ring` 环 · layer 7 · 环、理想与局部化
-- **21 团 / 85 节点** `def.limit` 极限/余极限 · layer 12 · 图与极限
+- **21 团 / 84 节点** `def.limit` 极限/余极限 · layer 12 · 图与极限
 - **21 团 / 71 节点** `def.real` 实数系 ℝ · layer 18 · 数系的构造
 - **20 团 / 74 节点** `def.group-hom` 群同态 · layer 6 · 代数结构
 - **20 团 / 62 节点** `def.product` 积 / 余积 · layer 13 · 图与极限
 - **20 团 / 58 节点** `def.fibered-product` 纤维积 / 纤维余积 · layer 13 · 图与极限
 - **20 团 / 57 节点** `def.projective-object` 投射 / 内射对象 · layer 9 · 紧 Hausdorff 空间
 
-（共 2808 个节点有非零计数；这里列前 20 条。）
+（共 2807 个节点有非零计数；这里列前 20 条。）
 

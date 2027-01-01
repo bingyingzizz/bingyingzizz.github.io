@@ -7,7 +7,7 @@ By monotonicity every measurable set of a finite measure space has finite measur
 
 ## Incoming relations and proofs
 
-- [dep.finite-measure-measure](../proofs/dep.finite-measure-measure.en.md) · definition (draft)
+- [dep.finite-measure-measure](../proofs/dep.finite-measure-measure.en.md) · definition (reviewed)
 
 
 Cite: `def.finite-measure` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [def-link.pdvan-projobj](../proofs/def-link.pdvan-projobj.en.md) · definition (reviewed)
 
-- [imp-link.dimshift-pdvan](../proofs/imp-link.dimshift-pdvan.en.md) · implication (draft)
+- [imp-link.dimshift-pdvan](../proofs/imp-link.dimshift-pdvan.en.md) · implication (reviewed)
 
 
 Cite: `prop.pd-vanishing` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

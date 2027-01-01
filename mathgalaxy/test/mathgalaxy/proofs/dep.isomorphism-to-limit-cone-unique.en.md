@@ -1,4 +1,4 @@
-# dep.isomorphism-to-limit-cone-unique · definition · draft translation
+# dep.isomorphism-to-limit-cone-unique · definition · reviewed translation
 
 def.isomorphism used by prop.limit-cone-unique
 

@@ -1,4 +1,4 @@
-# dep.cg28-closed-set-to-sequential-space · definition · draft translation
+# dep.cg28-closed-set-to-sequential-space · definition · reviewed translation
 
 def.closed-set used by def.sequential-space
 

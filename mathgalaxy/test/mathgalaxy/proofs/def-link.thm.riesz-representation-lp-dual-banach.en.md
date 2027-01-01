@@ -1,4 +1,4 @@
-# def-link.thm.riesz-representation-lp-dual-banach · definition · draft translation
+# def-link.thm.riesz-representation-lp-dual-banach · definition · reviewed translation
 
 def.dual-banach used by thm.riesz-representation-lp
 

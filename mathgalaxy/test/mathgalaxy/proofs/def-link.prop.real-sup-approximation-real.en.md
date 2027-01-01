@@ -1,4 +1,4 @@
-# def-link.prop.real-sup-approximation-real · definition · draft translation
+# def-link.prop.real-sup-approximation-real · definition · reviewed translation
 
 def.real used by prop.real-sup-approximation
 

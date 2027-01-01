@@ -1,4 +1,4 @@
-# dep.sup-series · definition · draft translation
+# dep.sup-series · definition · reviewed translation
 
 def.bound used by def.series
 

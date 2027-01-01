@@ -1,4 +1,4 @@
-# imp.filtered-exact · implication · draft translation
+# imp.filtered-exact · implication · reviewed translation
 
 prop.limit-construction + thm.presheaf-limits-colimits + def.category-of-sets + def.limit + def.commutative-diagram + def.filtered-category ⇒ prop.filtered-exact
 

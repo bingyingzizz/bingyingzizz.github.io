@@ -1,7 +1,7 @@
-# dep.q23-small-component-connected · definition · draft translation
+# dep.q23-small-component-connected · definition · reviewed translation
 
 def.connected used by prop.jordan-small-arc-component
 
-Explicitly require that deleting the arc leaves exactly two connected components.
+Explicitly require exactly two connected components after removing the arc.
 
 [Chinese original](./dep.q23-small-component-connected.md)

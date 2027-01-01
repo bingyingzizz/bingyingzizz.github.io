@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="若拓扑空间 X 的每个单点集都闭，则称 X 是 T1 空间（也称 Fréchet 空间）。 等价条件见 prop.t1-criteria。 T1 允许分开两点的两个开邻域相交，Hausdorff 条件要求能选到不交的开邻域。 泛函分析中也有同名的 Fréchet 空间，指可用平移不变的完备度量给出拓扑的局部凸空间… · English: T1 Space">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.t1-space.html">
 <link rel="alternate" type="text/markdown" href="def.t1-space.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.t1-space.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="def.t1-space.en.html">
 <link rel="alternate" hreflang="zh-CN" href="def.t1-space.html">
 <link rel="alternate" hreflang="x-default" href="def.t1-space.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.t1-space.html#concept","name":"T1 空间","alternateName":"T1 Space","description":"若拓扑空间 X 的每个单点集都闭，则称 X 是 T1 空间（也称 Fréchet 空间）。 等价条件见 prop.t1-criteria。 T1 允许分开两点的两个开邻域相交，Hausdorff 条件要求能选到不交的开邻域。 泛函分析中也有同名的 Fréchet 空间，指可用平移不变的完备度量给出拓扑的局部凸空间…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.t1-space.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.t1-space","keywords":"定义, 拓扑, 分离公理, T1, Fréchet"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"拓扑学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology"},{"@type":"ListItem","position":3,"name":"分离公理","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.separation.html"},{"@type":"ListItem","position":4,"name":"T1 空间","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.t1-space.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#D9649F">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.t1-space.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology">拓扑学</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.separation.html">分离公理</a><span class="sep">›</span><span aria-current="page">T1 空间</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.t1-space.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>T1 空间<span class="en" lang="en">T1 Space</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=def.t1-space">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="def.t1-space.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">T1 空间（Fréchet）：单点是闭集</p>
     <ul class="facts"><li>定义</li><li>依赖深度 layer 4</li><li>拓扑学</li><li>分离公理</li></ul>
@@ -61,7 +69,7 @@
   <section class="sec"><h2>相关性质与结果</h2><a href="prop.t1-criteria.html">T₁ 空间的等价判据</a></section>
 <section class="sec notes"><h2>说明</h2><p>等价条件见 <a class="pn-xlink" data-xlink="prop.t1-criteria" href="prop.t1-criteria.html" title="T₁ 空间的等价判据">T₁ 空间的等价判据</a>。<span class="mx">$T_1$</span> 允许分开两点的两个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>相交，<a class="pn-xlink" data-xlink="def.hausdorff" href="def.hausdorff.html" title="Hausdorff 空间">Hausdorff 条件</a>要求能选到不交的开邻域。</p><p><a class="pn-xlink" data-xlink="def.f-space" href="def.f-space.html" title="F 空间与 Fréchet 空间">泛函分析中也有同名的 Fréchet 空间</a>，指可用平移不变的完备度量给出拓扑的局部凸空间，含义与此处的分离条件不同。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>If every singleton of a <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">topological space</a> <span class="mx">$X$</span> is closed, then <span class="mx">$X$</span> is called a <strong><span class="mx">$T_1$</span> space</strong> (also called a Fréchet space).</p><h3>Notes <span class="abs-state">draft</span></h3><p>See <a class="pn-xlink" data-xlink="prop.t1-criteria" href="prop.t1-criteria.en.html" title="Equivalent criteria for T₁ spaces">Equivalent criteria for T₁ spaces</a> for equivalent conditions. <span class="mx">$T_1$</span> allows the two open neighborhoods separating distinct points to intersect; the Hausdorff condition requires that disjoint neighborhoods can be chosen.</p><p>A Fréchet space in functional analysis is a locally convex space whose topology is induced by a translation-invariant complete metric; that meaning differs from this separation condition.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>If every singleton of a <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">topological space</a> <span class="mx">$X$</span> is closed, then <span class="mx">$X$</span> is called a <strong><span class="mx">$T_1$</span> space</strong> (also called a Fréchet space in this separation-axiom terminology, not in the sense of a Fréchet topological <a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.en.html" title="vector space">vector space</a>).</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>See <a class="pn-xlink" data-xlink="prop.t1-criteria" href="prop.t1-criteria.en.html" title="Equivalent criteria for T₁ spaces">Equivalent criteria for T₁ spaces</a> for equivalent conditions. <span class="mx">$T_1$</span> allows the two <a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.en.html" title="Neighborhoods and neighborhood bases">open neighborhoods</a> separating distinct points to intersect; the <a class="pn-xlink" data-xlink="def.hausdorff" href="def.hausdorff.en.html" title="Hausdorff">Hausdorff condition</a> requires that disjoint neighborhoods can be chosen.</p><p>A <a class="pn-xlink" data-xlink="def.f-space" href="def.f-space.en.html" title="F-spaces and Fréchet spaces">Fréchet space in functional analysis</a> is a locally convex space whose topology is induced by a translation-invariant complete metric; that meaning differs from this separation condition.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">7</span></h3>
 <ul class="edges"><li class="edge" data-kind="implication" id="e-imp.urysohn">
@@ -227,14 +235,14 @@
       <a href="../browse/topology.separation.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="def.t1-space.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="def.t1-space.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>def.t1-space</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

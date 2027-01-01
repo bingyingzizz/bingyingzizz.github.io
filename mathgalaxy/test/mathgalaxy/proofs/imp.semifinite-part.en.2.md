@@ -1,4 +1,4 @@
-# imp.semifinite-part · implication · draft translation
+# imp.semifinite-part · implication · reviewed translation
 
 Let $E=\bigsqcup_{j\ge1}E_j$. For every measurable subset $F\subseteq E$ of finite measure,
 $$\mu(F)=\sum_j\mu(F\cap E_j)\le\sum_j\mu_0(E_j).$$

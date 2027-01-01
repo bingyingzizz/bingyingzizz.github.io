@@ -1,5 +1,5 @@
-# imp.lagrangian-graph · implication · draft translation
+# imp.lagrangian-graph · implication · reviewed translation
 
-iation commutes with pullback, so the graph is Lagrangian if and only if $\mathrm d\alpha=0$, in particular for $\alpha=\mathrm dF$. On a cotangent fibre, the base coordinates are constant, so the symplectic form restricts to zero. The fibre also has the dimension of the base and is therefore a Lagrangian submanifold. On every graph the projection has invertible differential. Conversely, on a Lagrangian submanifold, if this differential is invertible, the inverse function theorem in local coordinates gives a section. By the criterion above, its one-form is closed, so shrinking to a coordinate ball gives a primitive by the Poincaré lemma.
+. Pullback commutes with exterior differentiation, so the graph is a Lagrangian submanifold if and only if $\mathrm d\alpha=0$; this applies in particular to $\alpha=\mathrm dF$. For a cotangent fiber, the base coordinates are constant, so the symplectic form restricts to zero, and its dimension equals that of the base, so it is also a Lagrangian submanifold. On any graph, the differential of the projection is invertible. Conversely, if this differential is invertible, the inverse function theorem in local coordinates gives a section, whose one-form is closed by the criterion above; after shrinking to a coordinate ball, the Poincaré lemma gives a primitive.
 
 [Chinese original](./imp.lagrangian-graph.md)

@@ -1,4 +1,4 @@
-# dep.sheaf-in-fchaus-sheaf · definition · draft translation
+# dep.sheaf-in-fchaus-sheaf · definition · reviewed translation
 
 def.sheaf used by prop.fchaus-sheaf
 

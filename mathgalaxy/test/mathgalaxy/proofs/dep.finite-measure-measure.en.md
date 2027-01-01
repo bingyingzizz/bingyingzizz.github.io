@@ -1,4 +1,4 @@
-# dep.finite-measure-measure · definition · draft translation
+# dep.finite-measure-measure · definition · reviewed translation
 
 def.measure used by def.finite-measure
 

@@ -1,4 +1,4 @@
-# dep.preserves-limit-to-yoneda-embedding · definition · draft translation
+# dep.preserves-limit-to-yoneda-embedding · definition · reviewed translation
 
 def.preserves-limit used by prop.yoneda-embedding
 

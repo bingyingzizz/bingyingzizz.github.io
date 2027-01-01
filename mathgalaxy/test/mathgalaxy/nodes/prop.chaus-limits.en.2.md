@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.chaus-limits)　·　[Chinese page (authoritative)](./prop.chaus-limits.md)
 
-- [dep.chaus-limits-uses-limit](../proofs/dep.chaus-limits-uses-limit.en.md) · definition (draft)
+- [dep.chaus-limits-uses-limit](../proofs/dep.chaus-limits-uses-limit.en.md) · definition (reviewed)
 
-- [dep.chaus-limits-uses-fibered-product](../proofs/dep.chaus-limits-uses-fibered-product.en.md) · definition (draft)
+- [dep.chaus-limits-uses-fibered-product](../proofs/dep.chaus-limits-uses-fibered-product.en.md) · definition (reviewed)
 
 - [dep.chaus-limits-uses-top](../proofs/dep.chaus-limits-uses-top.en.md) · definition (draft)
 

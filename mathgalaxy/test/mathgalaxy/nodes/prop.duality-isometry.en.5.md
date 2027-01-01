@@ -2,6 +2,8 @@
 English entry · root `../`
 [in graph](../#n=prop.duality-isometry)　·　[Chinese page (authoritative)](./prop.duality-isometry.md)
 
+- [def-link.duality-holder](../proofs/def-link.duality-holder.en.md) · definition (reviewed)
+
 - [def-link.conjugate-duality](../proofs/def-link.conjugate-duality.en.md) · definition (reviewed)
 
 - [imp.duality-isometry](../proofs/imp.duality-isometry.en.md) · implication (draft)

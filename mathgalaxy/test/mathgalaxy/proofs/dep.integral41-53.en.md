@@ -1,4 +1,4 @@
-# dep.integral41-53 · definition · draft translation
+# dep.integral41-53 · definition · reviewed translation
 
 def.extended-real used by prop.integrability-criteria
 

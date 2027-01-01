@@ -1,4 +1,4 @@
-# dep.normal-shrink-uses-normal-space · definition · draft translation
+# dep.normal-shrink-uses-normal-space · definition · reviewed translation
 
 def.normal-space used by prop.normal-shrink
 

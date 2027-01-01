@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [dep.condensed-set-in-condensation-sheaf](../proofs/dep.condensed-set-in-condensation-sheaf.en.md) · definition (draft)
 
-- [dep.preserves-limit-in-condensation-sheaf](../proofs/dep.preserves-limit-in-condensation-sheaf.en.md) · definition (draft)
+- [dep.preserves-limit-in-condensation-sheaf](../proofs/dep.preserves-limit-in-condensation-sheaf.en.md) · definition (reviewed)
 
 
 Cite: `prop.condensation-sheaf` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

@@ -1,4 +1,4 @@
-# dep.21-07 · definition · draft translation
+# dep.21-07 · definition · reviewed translation
 
 def.representation-morphism used by prop.group-algebra-representation
 

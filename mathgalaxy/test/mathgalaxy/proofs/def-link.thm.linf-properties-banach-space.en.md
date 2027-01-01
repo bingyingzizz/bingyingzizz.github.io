@@ -1,4 +1,4 @@
-# def-link.thm.linf-properties-banach-space · definition · draft translation
+# def-link.thm.linf-properties-banach-space · definition · reviewed translation
 
 def.banach-space used by thm.linf-properties
 

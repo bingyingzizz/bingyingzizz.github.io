@@ -1,4 +1,4 @@
-# dep.vector-space-for-basis-count · definition · draft translation
+# dep.vector-space-for-basis-count · definition · reviewed translation
 
 def.vector-space used by prop.finite-dimensional-basis-count
 

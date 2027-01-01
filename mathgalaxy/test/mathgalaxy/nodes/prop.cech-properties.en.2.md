@@ -7,7 +7,7 @@ English entry · root `../`
 2. $T$ is a presheaf $\implies$ $\widehat{H}(T)$ is **separated**. Also, $T$ is separated $\implies$ $\widehat{H}(T)$ is a **sheaf**.
 3. $T$ is separated (respectively, a sheaf) $\iff$ the canonical map $T \to \widehat{H}(T)$ is a monomorphism (respectively, an isomorphism).
 
-## Notes · **draft**
+## Notes · **reviewed**
 Applying `def.cech-functor` twice sends any presheaf to a sheaf. For the universal property of this construction see `thm.sheafification`.
 
 ## Incoming relations and proofs

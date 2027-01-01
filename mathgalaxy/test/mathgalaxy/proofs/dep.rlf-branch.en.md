@@ -1,7 +1,7 @@
-# dep.rlf-branch · definition · draft translation
+# dep.rlf-branch · definition · reviewed translation
 
 def.branched-cover used by prop.ramification-local-form
 
-The proposition describes the local form of a branched covering near a point and determines whether the point is a ramification point.
+The proposition gives the local form of the branched covering near a point and tests whether that point is a ramification point.
 
 [Chinese original](./dep.rlf-branch.md)

@@ -4,12 +4,12 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.open-closed-quotient-quotient](../proofs/dep.open-closed-quotient-quotient.en.md) · definition (draft)
+- [dep.open-closed-quotient-quotient](../proofs/dep.open-closed-quotient-quotient.en.md) · definition (reviewed)
 
 - [dep.open-closed-quotient-open](../proofs/dep.open-closed-quotient-open.en.md) · definition (draft)
 
 - [dep.open-closed-quotient-closed](../proofs/dep.open-closed-quotient-closed.en.md) · definition (draft)
 
-- [dep.open-closed-quotient-continuous](../proofs/dep.open-closed-quotient-continuous.en.md) · definition (draft)
+- [dep.open-closed-quotient-continuous](../proofs/dep.open-closed-quotient-continuous.en.md) · definition (reviewed)
 
 > continued in nodes/prop.open-or-closed-surjection-quotient.en.4.md

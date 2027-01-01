@@ -13,7 +13,7 @@ A category is **balanced** if every morphism that is both monic and epic is an i
 
 - [dep.balanced-category-mono](../proofs/dep.balanced-category-mono.en.md) · definition (draft)
 
-- [dep.balanced-category-isomorphism](../proofs/dep.balanced-category-isomorphism.en.md) · definition (draft)
+- [dep.balanced-category-isomorphism](../proofs/dep.balanced-category-isomorphism.en.md) · definition (reviewed)
 
 
 Cite: `def.balanced-category` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

@@ -1,4 +1,4 @@
-# dep.wellorder-to-initial-ordinal · definition · draft translation
+# dep.wellorder-to-initial-ordinal · definition · reviewed translation
 
 def.wellorder used by prop.initial-ordinal
 

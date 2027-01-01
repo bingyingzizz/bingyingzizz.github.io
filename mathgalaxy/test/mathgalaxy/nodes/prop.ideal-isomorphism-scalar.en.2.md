@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.ideal-isomorphism-scalar)　·　[Chinese page (authoritative)](./prop.ideal-isomorphism-scalar.md)
 
-- [def-link.int-domain-ideal-isomorphism-scalar](../proofs/def-link.int-domain-ideal-isomorphism-scalar.en.md) · definition (draft)
+- [def-link.int-domain-ideal-isomorphism-scalar](../proofs/def-link.int-domain-ideal-isomorphism-scalar.en.md) · definition (reviewed)
 
 - [def-link.field-of-fractions-ideal-isomorphism-scalar](../proofs/def-link.field-of-fractions-ideal-isomorphism-scalar.en.md) · definition (draft)
 

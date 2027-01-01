@@ -4,9 +4,9 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.21-06](../proofs/dep.21-06.en.md) · definition (draft)
+- [dep.21-06](../proofs/dep.21-06.en.md) · definition (reviewed)
 
-- [dep.21-07](../proofs/dep.21-07.en.md) · definition (draft)
+- [dep.21-07](../proofs/dep.21-07.en.md) · definition (reviewed)
 
 - [imp.group-algebra-representation](../proofs/imp.group-algebra-representation.en.md) · implication (draft)
 

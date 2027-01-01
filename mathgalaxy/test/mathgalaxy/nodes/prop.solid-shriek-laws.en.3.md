@@ -8,6 +8,6 @@ English entry · root `../`
 
 - [dep.adic75-proper-scheme-morphism-to-solid-shriek-laws](../proofs/dep.adic75-proper-scheme-morphism-to-solid-shriek-laws.en.md) · definition (draft)
 
-- [dep.q19-finite-type-to-solid-shriek-laws](../proofs/dep.q19-finite-type-to-solid-shriek-laws.en.md) · definition (draft)
+- [dep.q19-finite-type-to-solid-shriek-laws](../proofs/dep.q19-finite-type-to-solid-shriek-laws.en.md) · definition (reviewed)
 
 > continued in nodes/prop.solid-shriek-laws.en.4.md

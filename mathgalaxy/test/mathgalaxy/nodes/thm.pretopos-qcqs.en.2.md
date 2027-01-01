@@ -9,7 +9,7 @@ One recovers the original pretopos up to equivalence from the corresponding shea
 
 - [imp.qcqs](../proofs/imp.qcqs.en.md) · implication (draft)
 
-- [dep.pretopos-qcqs.pretopos](../proofs/dep.pretopos-qcqs.pretopos.en.md) · definition (draft)
+- [dep.pretopos-qcqs.pretopos](../proofs/dep.pretopos-qcqs.pretopos.en.md) · definition (reviewed)
 
 - [dep.pretopos-qcqs.precanonical-topology](../proofs/dep.pretopos-qcqs.precanonical-topology.en.md) · definition (reviewed)
 

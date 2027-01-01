@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.euler-criterion)　·　[Chinese page (authoritative)](./thm.euler-criterion.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Modulo an odd prime, $1$ and $-1$ belong to distinct classes. Thus if two integers taking values in $\{1,-1\}$ are congruent modulo $p$, they are equal. This criterion yields `prop.legendre-multiplicativity`.
 
 ## Incoming relations and proofs

@@ -11,7 +11,7 @@ The free abelian sheaf functor sends binary products in the topos to tensor prod
 
 - [def-link.freetensor-free](../proofs/def-link.freetensor-free.en.md) · definition (reviewed)
 
-- [imp.free-sheaf-tensor](../proofs/imp.free-sheaf-tensor.en.md) · implication (draft)
+- [imp.free-sheaf-tensor](../proofs/imp.free-sheaf-tensor.en.md) · implication (reviewed)
 
 
 Cite: `prop.free-sheaf-tensor` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

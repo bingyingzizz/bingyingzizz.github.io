@@ -1,4 +1,4 @@
-# dep.free-compact-hausdorff-in-cond-equiv-fchaus · definition · draft translation
+# dep.free-compact-hausdorff-in-cond-equiv-fchaus · definition · reviewed translation
 
 def.free-compact-hausdorff used by thm.cond-equiv-fchaus
 

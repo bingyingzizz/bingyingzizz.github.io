@@ -1,9 +1,9 @@
-# imp.q19-local-ringed-is-ringed · implication · draft translation
+# imp.q19-local-ringed-is-ringed · implication · reviewed translation
 
 def.locally-ringed-space + def.ringed-space ⇒ prop.q19-local-ringed-is-ringed
 
-Directly verify all conditions of the more general definition
+Verification of all the requirements of the more general definition
 
-By `def.locally-ringed-space`, the underlying object must first be a `def.ringed-space`, with each stalk additionally a local ring. A morphism must first be a morphism of ringed spaces and must additionally induce local homomorphisms at each point. Forgetting these additional locality conditions leaves objects and morphisms satisfying the definition of ringed spaces. The pointwise conditions on the empty space hold vacuously.
+By `def.locally-ringed-space`, the underlying object is first a `def.ringed-space`, with the additional requirement that every stalk be a local ring. A morphism is first a morphism of ringed spaces and must also induce local homomorphisms at each point. Forgetting the additional locality conditions yields objects and morphisms satisfying the definition of ringed spaces. On the empty space these pointwise conditions hold vacuously.
 
 [Chinese original](./imp.q19-local-ringed-is-ringed.md)

@@ -1,4 +1,4 @@
-# def-link.prime-primes-one-mod-n · definition · draft translation
+# def-link.prime-primes-one-mod-n · definition · reviewed translation
 
 def.prime used by lem.primes-one-mod-n
 

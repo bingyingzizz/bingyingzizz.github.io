@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.nbv-atom)　·　[Chinese page (authoritative)](./prop.nbv-atom.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 37 · proposition · cluster Bounded Variation and Absolute Continuity (`analysis.bv`) · Functions of a Real Variable / Mathematical Analysis
 
-## Statement · **draft**
+## Statement · **reviewed**
 Suppose $F\in NBV$, and let $\mu_F$ be the corresponding finite complex Borel measure. For each $x\in\mathbb R$,
 
 $$\mu_F(\{x\})=F(x)-F(x^-),\qquad |\mu_F|(\{x\})=|F(x)-F(x^-)|.$$

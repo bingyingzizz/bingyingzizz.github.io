@@ -1,4 +1,4 @@
-# dep.hg81.101 · definition · draft translation
+# dep.hg81.101 · definition · reviewed translation
 
 def.group used by def.group-extension-general
 

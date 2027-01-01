@@ -1,4 +1,4 @@
-# dep.freyd-mitchell-module-category · definition · draft translation
+# dep.freyd-mitchell-module-category · definition · reviewed translation
 
 def.module-category used by thm.freyd-mitchell
 

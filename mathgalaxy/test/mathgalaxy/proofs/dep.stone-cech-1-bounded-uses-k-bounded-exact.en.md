@@ -1,4 +1,4 @@
-# dep.stone-cech-1-bounded-uses-k-bounded-exact · definition · draft translation
+# dep.stone-cech-1-bounded-uses-k-bounded-exact · definition · reviewed translation
 
 def.k-bounded-exact used by lem.stone-cech-1-bounded
 

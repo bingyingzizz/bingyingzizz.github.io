@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=thm.no-retraction-disk)　·　[Chinese page (authoritative)](./thm.no-retraction-disk.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 32 · theorem · cluster The Fundamental Group (`topology.fg`) · Topology
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $D^{2} := \{\, z \in \mathbb{C} : |z| \le 1 \,\}$ be the closed disk and $S^{1} = \partial D^{2}$ its boundary circle. There **does not exist** a continuous map
 
 $$r : D^{2} \longrightarrow S^{1}$$

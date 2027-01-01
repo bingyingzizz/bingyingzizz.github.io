@@ -8,7 +8,7 @@ Examples: $A\text{-}\mathbf{Mod}$, $\mathbf{Ab}$, and $K\text{-}\mathbf{Vect}$ a
 
 ## Incoming relations and proofs
 
-- [dep.preadd-hom-functor](../proofs/dep.preadd-hom-functor.en.md) · definition (draft)
+- [dep.preadd-hom-functor](../proofs/dep.preadd-hom-functor.en.md) · definition (reviewed)
 
 - [def-dep.preadd-cat](../proofs/def-dep.preadd-cat.en.md) · definition (reviewed)
 

@@ -6,7 +6,7 @@ For any small diagram in $\mathbf{CHaus}$, the colimit may likewise be formed fi
 
 ## Incoming relations and proofs
 
-- [dep.coproduct-chaus-uses-top](../proofs/dep.coproduct-chaus-uses-top.en.md) · definition (draft)
+- [dep.coproduct-chaus-uses-top](../proofs/dep.coproduct-chaus-uses-top.en.md) · definition (reviewed)
 
 - [imp.coproduct-chaus](../proofs/imp.coproduct-chaus.en.md) · implication (draft)
 

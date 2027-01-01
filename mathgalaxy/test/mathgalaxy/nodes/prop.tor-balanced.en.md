@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.tor-balanced)　·　[Chinese page (authoritative)](./prop.tor-balanced.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 31 · proposition · cluster Flat Modules (`hom.flat`) · Homological Algebra
 

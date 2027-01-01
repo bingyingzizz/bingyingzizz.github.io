@@ -7,6 +7,6 @@ For example, a Hausdorff space with a compact neighborhood within the bound at e
 
 ## Incoming relations and proofs
 
-- [dep.kappa-compactly-generated-in-projection-formula-cond](../proofs/dep.kappa-compactly-generated-in-projection-formula-cond.en.md) · definition (draft)
+- [dep.kappa-compactly-generated-in-projection-formula-cond](../proofs/dep.kappa-compactly-generated-in-projection-formula-cond.en.md) · definition (reviewed)
 
 > continued in nodes/prop.projection-formula-cond.en.3.md

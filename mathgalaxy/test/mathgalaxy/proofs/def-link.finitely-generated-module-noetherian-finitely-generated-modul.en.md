@@ -1,4 +1,4 @@
-# def-link.finitely-generated-module-noetherian-finitely-generated-modul · definition · draft translation
+# def-link.finitely-generated-module-noetherian-finitely-generated-modul · definition · reviewed translation
 
 def.finitely-generated-module used by cor.noetherian-finitely-generated-module
 

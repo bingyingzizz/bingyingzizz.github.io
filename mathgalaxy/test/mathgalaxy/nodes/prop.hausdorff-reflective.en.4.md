@@ -2,8 +2,14 @@
 English entry · root `../`
 [in graph](../#n=prop.hausdorff-reflective)　·　[Chinese page (authoritative)](./prop.hausdorff-reflective.md)
 
-- [dep.cat-top-prop-hausdorff-reflective](../proofs/dep.cat-top-prop-hausdorff-reflective.en.md) · definition (draft)
+## Incoming relations and proofs
 
+- [imp.hausdorff-reflective](../proofs/imp.hausdorff-reflective.en.md) · implication (reviewed)
 
-Cite: `prop.hausdorff-reflective` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+- [dep.hausdorff-reflective-uses-quotient-topology](../proofs/dep.hausdorff-reflective-uses-quotient-topology.en.md) · definition (reviewed)
 
+- [dep.hausdorff-reflective-uses-continuous-map](../proofs/dep.hausdorff-reflective-uses-continuous-map.en.md) · definition (draft)
+
+- [def-link.hausrefl-top](../proofs/def-link.hausrefl-top.en.md) · definition (reviewed)
+
+> continued in nodes/prop.hausdorff-reflective.en.5.md

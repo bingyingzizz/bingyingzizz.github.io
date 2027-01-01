@@ -2,6 +2,6 @@
 
 def.prime used by prop.legendre-factorial
 
-The formula describes the prime factors of a factorial one prime at a time.
+For each prime, the formula gives its exponent in the prime factorization of the factorial.
 
 [Chinese original](./dep.legendre-factorial-prime.md)

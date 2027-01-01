@@ -1,4 +1,4 @@
-# dep.grothss-enough · definition · draft translation
+# dep.grothss-enough · definition · reviewed translation
 
 def.enough-injectives used by cor.grothendieck-spectral
 

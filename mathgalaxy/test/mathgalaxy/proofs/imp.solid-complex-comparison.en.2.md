@@ -4,7 +4,7 @@
 
 $$0\to L_S=M(S,\mathbb Z)\to M(S,\mathbb R)\to M(S,T)\to0.$$
 
-Consider two derived functors, with $U$ any profinite set,
+Consider two derived functors, taking $E$ to be projective profinite and $U$ to be any projective profinite set (the notation $B_U$ also applies to an arbitrary profinite $U$),
 
 $$A_{S,E}(X)=\operatorname{RHom}(M(S,T)\otimes P_E,X),\qquad B_U(X)=R\Gamma(U,X).$$
 

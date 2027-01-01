@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.total-order-embedding)　·　[Chinese page (authoritative)](./prop.total-order-embedding.md)
 
-- [def-link.poset-to-total-order-embedding](../proofs/def-link.poset-to-total-order-embedding.en.md) · definition (draft)
+- [def-link.poset-to-total-order-embedding](../proofs/def-link.poset-to-total-order-embedding.en.md) · definition (reviewed)
 
-- [imp.total-order-embedding](../proofs/imp.total-order-embedding.en.md) · implication (draft)
+- [imp.total-order-embedding](../proofs/imp.total-order-embedding.en.md) · implication (reviewed)
 
 - [dep.q04-total-embedding](../proofs/dep.q04-total-embedding.en.md) · definition (draft)
 

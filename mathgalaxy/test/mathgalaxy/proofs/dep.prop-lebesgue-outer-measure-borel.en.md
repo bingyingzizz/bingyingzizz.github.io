@@ -1,4 +1,4 @@
-# dep.prop-lebesgue-outer-measure-borel · definition · draft translation
+# dep.prop-lebesgue-outer-measure-borel · definition · reviewed translation
 
 def.borel used by prop.lebesgue-outer-measure
 

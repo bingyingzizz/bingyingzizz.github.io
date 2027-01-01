@@ -1,4 +1,4 @@
-# dep.r104-ring-unit-for-polynomial-over-domain · definition · draft translation
+# dep.r104-ring-unit-for-polynomial-over-domain · definition · reviewed translation
 
 def.ring-unit used by prop.polynomial-over-domain
 

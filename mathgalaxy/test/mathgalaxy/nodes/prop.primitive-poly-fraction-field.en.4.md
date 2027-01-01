@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.primitive-poly-fraction-field)　·　[Chinese page (authoritative)](./prop.primitive-poly-fraction-field.md)
 
-- [def-link.polynomial-ring-over-ring-primitive-poly-fraction-field](../proofs/def-link.polynomial-ring-over-ring-primitive-poly-fraction-field.en.md) · definition (draft)
+- [def-link.polynomial-ring-over-ring-primitive-poly-fraction-field](../proofs/def-link.polynomial-ring-over-ring-primitive-poly-fraction-field.en.md) · definition (reviewed)
 
 - [imp.primitive-poly-fraction-field](../proofs/imp.primitive-poly-fraction-field.en.md) · implication (draft)
 

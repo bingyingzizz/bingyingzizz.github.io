@@ -1,4 +1,4 @@
-# dep.semi-normed-ab-group-to-banach-ab-completion · definition · draft translation
+# dep.semi-normed-ab-group-to-banach-ab-completion · definition · reviewed translation
 
 def.semi-normed-ab-group used by prop.banach-ab-completion
 

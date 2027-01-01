@@ -1,4 +1,4 @@
-# dep.diff-max-lsc-local · definition · draft translation
+# dep.diff-max-lsc-local · definition · reviewed translation
 
 def.locally-integrable used by prop.maximal-lsc
 

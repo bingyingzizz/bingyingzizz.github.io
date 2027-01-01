@@ -7,8 +7,8 @@ Finite clopen partitions can index these quotients. When $S$ is nonempty and con
 
 ## Incoming relations and proofs
 
-- [dep.discrete-condensed-set-in-discrete-iff-constant](../proofs/dep.discrete-condensed-set-in-discrete-iff-constant.en.md) · definition (draft)
+- [dep.discrete-condensed-set-in-discrete-iff-constant](../proofs/dep.discrete-condensed-set-in-discrete-iff-constant.en.md) · definition (reviewed)
 
-- [dep.presheaf-in-discrete-iff-constant](../proofs/dep.presheaf-in-discrete-iff-constant.en.md) · definition (draft)
+- [dep.presheaf-in-discrete-iff-constant](../proofs/dep.presheaf-in-discrete-iff-constant.en.md) · definition (reviewed)
 
 > continued in nodes/prop.discrete-iff-constant.en.4.md

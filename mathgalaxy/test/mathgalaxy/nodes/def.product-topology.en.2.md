@@ -7,7 +7,7 @@ For the relationship between coordinate projections, continuity, and convergence
 
 ## Incoming relations and proofs
 
-- [dep.indexed-product-product-topology](../proofs/dep.indexed-product-product-topology.en.md) · definition (draft)
+- [dep.indexed-product-product-topology](../proofs/dep.indexed-product-product-topology.en.md) · definition (reviewed)
 
 - [def-dep.producttopo-topology](../proofs/def-dep.producttopo-topology.en.md) · definition (reviewed)
 

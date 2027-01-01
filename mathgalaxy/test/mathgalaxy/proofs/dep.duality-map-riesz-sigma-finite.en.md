@@ -1,4 +1,4 @@
-# dep.duality-map-riesz-sigma-finite · definition · draft translation
+# dep.duality-map-riesz-sigma-finite · definition · reviewed translation
 
 def.duality-map used by thm.riesz-sigma-finite
 

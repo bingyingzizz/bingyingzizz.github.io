@@ -7,7 +7,7 @@ Fix a nonempty universe $U$. The axiom of choice restricted to $U$ says that for
 
 ## Incoming relations and proofs
 
-- [dep.set-projective-uses-sets](../proofs/dep.set-projective-uses-sets.en.md) · definition (draft)
+- [dep.set-projective-uses-sets](../proofs/dep.set-projective-uses-sets.en.md) · definition (reviewed)
 
 - [dep.set-projective-uses-universe](../proofs/dep.set-projective-uses-universe.en.md) · definition (draft)
 

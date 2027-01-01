@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.integral-chain-linear)　·　[Chinese page (authoritative)](./prop.integral-chain-linear.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $c,c'$ be smooth singular cubical chains on $M$ of degree $k$, and let $\omega,\eta$ be $k$-forms. For $a,b\in\mathbb R$,
 $$\int_c(a\omega+b\eta)=a\int_c\omega+b\int_c\eta.$$
 And for $m,n\in\mathbb Z$,

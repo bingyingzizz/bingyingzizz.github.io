@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.jordan-holder)　·　[Chinese page (authoritative)](./thm.jordan-holder.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The conclusion determines only the isomorphism classes of the factors and their multiplicities. For example, choosing a subgroup of order two in each of $\mathbb Z/4\mathbb Z$ and $(\mathbb Z/2\mathbb Z)^2$ gives two factors of order two. The former has elements of order four whereas the latter has none, so the groups are not isomorphic.
 
 ## Incoming relations and proofs

@@ -1,4 +1,4 @@
-# def-link.thm.differentiate-under-integral-integrable · definition · draft translation
+# def-link.thm.differentiate-under-integral-integrable · definition · reviewed translation
 
 def.integrable used by thm.differentiate-under-integral
 

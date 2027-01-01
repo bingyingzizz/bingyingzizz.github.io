@@ -4,7 +4,7 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.limit-ordinal-to-nat-arith-laws](../proofs/dep.limit-ordinal-to-nat-arith-laws.en.md) · definition (draft)
+- [dep.limit-ordinal-to-nat-arith-laws](../proofs/dep.limit-ordinal-to-nat-arith-laws.en.md) · definition (reviewed)
 
 - [imp.nat-well-order](../proofs/imp.nat-well-order.en.md) · implication (draft)
 

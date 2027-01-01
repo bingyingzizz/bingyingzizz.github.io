@@ -7,9 +7,9 @@ The functor with a fixed source object is a basic example of `def.representable`
 
 ## Incoming relations and proofs
 
-- [dep.hom-functor-category-hom-functor](../proofs/dep.hom-functor-category-hom-functor.en.md) · definition (draft)
+- [dep.hom-functor-category-hom-functor](../proofs/dep.hom-functor-category-hom-functor.en.md) · definition (reviewed)
 
-- [dep.hom-functor-category-of-sets-hom-functor](../proofs/dep.hom-functor-category-of-sets-hom-functor.en.md) · definition (draft)
+- [dep.hom-functor-category-of-sets-hom-functor](../proofs/dep.hom-functor-category-of-sets-hom-functor.en.md) · definition (reviewed)
 
 - [dep.homfunctor-functor](../proofs/dep.homfunctor-functor.en.md) · definition (reviewed)
 

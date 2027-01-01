@@ -1,4 +1,4 @@
-# dep.power-to-elementary-derivatives · definition · draft translation
+# dep.power-to-elementary-derivatives · definition · reviewed translation
 
 def.power used by thm.elementary-derivatives
 

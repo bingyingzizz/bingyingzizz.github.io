@@ -1,4 +1,4 @@
-# dep.bd71-stone-surjective · definition · draft translation
+# dep.bd71-stone-surjective · definition · reviewed translation
 
 def.bijection used by lem.stone-cech-1-bounded
 

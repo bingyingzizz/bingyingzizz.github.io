@@ -3,7 +3,7 @@
 layer 14 · 定义 · 关系与函数 · 集合论
 [在星图里打开](../#n=def.quotient-set)　·　[节点索引](../index.md)
 
-一般概念 · [余等化子](./def.coequalizer.md)
+一般概念 · [等化子 / 余等化子](./def.equalizer.md)
 相关性质与结果 · [等价类与划分](./prop.quotient-partition.md) · [商集的泛性质](./prop.quotient-factorization.md)
 
 给定集合 $A$ 上的等价关系 $\sim$。元素 $a$ 的**等价类**是 $[a]=\{b\in A:b\sim a\}$，类中的任一元素都称为这一类的**代表元**。全体等价类组成**商集** $A/{\sim}=\{[a]:a\in A\}$。称 $q:A\to A/{\sim}$，$a\mapsto[a]$ 为自然投影。

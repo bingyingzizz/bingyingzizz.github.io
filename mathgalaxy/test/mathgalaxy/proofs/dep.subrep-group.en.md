@@ -1,4 +1,4 @@
-# dep.subrep-group · definition · draft translation
+# dep.subrep-group · definition · reviewed translation
 
 def.group-representation used by def.subrepresentation
 

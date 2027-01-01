@@ -9,6 +9,6 @@ The quotient map of a universally effective equivalence relation satisfies the c
 
 - [imp.kernel-pair-quotient-mono](../proofs/imp.kernel-pair-quotient-mono.en.md) · implication (draft)
 
-- [dep.kernel-pair-quotient-mono.fibered-product](../proofs/dep.kernel-pair-quotient-mono.fibered-product.en.md) · definition (draft)
+- [dep.kernel-pair-quotient-mono.fibered-product](../proofs/dep.kernel-pair-quotient-mono.fibered-product.en.md) · definition (reviewed)
 
 > continued in nodes/lem.kernel-pair-quotient-mono.en.4.md

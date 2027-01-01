@@ -1,5 +1,5 @@
-# imp.cech-properties · implication · draft translation
+# imp.cech-properties · implication · reviewed translation
 
-**2b. If $T$ is separated, $\widehat{H}T$ is a sheaf.** Separatedness has already been proved. Let $U\in J(X)$, and let $(\xi_f)_{f\in U}$ be a compatible family. Let $W$ be the sieve of arrows in $U$ such that $\xi_h$ comes from an actual section, written $h$. For any $f\in U$, represent $\xi_f$ by a class over some covering sieve. On every arrow $g$ in that sieve, $\xi_{fg}=\xi_f|_g$ comes from an actual section, so $f^*W$ covers. By transitivity $W$ covers.
+**2a. $\widehat{H}T$ is separated.** Suppose $[s],[t]\in\widehat{H}T(X)$ (with a common domain $R$) agree on every member of a covering sieve $U$, say $f$. Let $W$ be the sieve formed by the arrows of $R$ satisfying $s(h)=t(h)$, writing $h$ for such an arrow. For each $f\in U$ the two classes agree after restriction, i.e. they agree on some covering sieve inside $f^*R$, so $f^*W$ is covering. By the transitivity axiom, $W$ is covering, hence $[s]=[t]$.
 
 > continued in proofs/imp.cech-properties.en.4.md

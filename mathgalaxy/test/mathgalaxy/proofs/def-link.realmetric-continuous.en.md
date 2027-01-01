@@ -1,4 +1,4 @@
-# def-link.realmetric-continuous · definition · draft translation
+# def-link.realmetric-continuous · definition · reviewed translation
 
 def.real-metric-space used by def.continuous
 

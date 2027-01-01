@@ -6,11 +6,11 @@ English entry · root `../`
 
 - [dep.cg28-sequential-space-to-cg-examples](../proofs/dep.cg28-sequential-space-to-cg-examples.en.md) · definition (draft)
 
-- [dep.cg28-first-countable-to-cg-examples](../proofs/dep.cg28-first-countable-to-cg-examples.en.md) · definition (draft)
+- [dep.cg28-first-countable-to-cg-examples](../proofs/dep.cg28-first-countable-to-cg-examples.en.md) · definition (reviewed)
 
-- [dep.cg28-real-to-cg-examples](../proofs/dep.cg28-real-to-cg-examples.en.md) · definition (draft)
+- [dep.cg28-real-to-cg-examples](../proofs/dep.cg28-real-to-cg-examples.en.md) · definition (reviewed)
 
-- [dep.cg28-int-to-cg-examples](../proofs/dep.cg28-int-to-cg-examples.en.md) · definition (draft)
+- [dep.cg28-int-to-cg-examples](../proofs/dep.cg28-int-to-cg-examples.en.md) · definition (reviewed)
 
 - [imp.cg-examples](../proofs/imp.cg-examples.en.md) · implication (draft)
 

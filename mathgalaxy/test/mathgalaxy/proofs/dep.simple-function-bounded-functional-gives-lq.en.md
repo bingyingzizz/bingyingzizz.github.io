@@ -1,4 +1,4 @@
-# dep.simple-function-bounded-functional-gives-lq · definition · draft translation
+# dep.simple-function-bounded-functional-gives-lq · definition · reviewed translation
 
 def.simple-function used by prop.bounded-functional-gives-lq
 

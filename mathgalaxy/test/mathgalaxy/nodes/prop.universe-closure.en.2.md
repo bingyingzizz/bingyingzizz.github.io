@@ -9,6 +9,6 @@ If there is an infinite set $A\in U$, then the set of natural numbers $\omega$ a
 
 ## Incoming relations and proofs
 
-- [dep.universe-closure.universe](../proofs/dep.universe-closure.universe.en.md) · definition (draft)
+- [dep.universe-closure.universe](../proofs/dep.universe-closure.universe.en.md) · definition (reviewed)
 
 > continued in nodes/prop.universe-closure.en.3.md

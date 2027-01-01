@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.ac-epsilon-delta)　·　[Chinese page (authoritative)](./thm.ac-epsilon-delta.md)
 
-- [def-link.thm.ac-epsilon-delta-signed-measure](../proofs/def-link.thm.ac-epsilon-delta-signed-measure.en.md) · definition (draft)
+- [def-link.thm.ac-epsilon-delta-signed-measure](../proofs/def-link.thm.ac-epsilon-delta-signed-measure.en.md) · definition (reviewed)
 
 - [imp.ac-epsilon-delta](../proofs/imp.ac-epsilon-delta.en.md) · implication (reviewed)
 

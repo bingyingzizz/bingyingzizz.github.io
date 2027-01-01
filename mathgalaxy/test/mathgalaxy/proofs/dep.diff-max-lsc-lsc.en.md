@@ -1,4 +1,4 @@
-# dep.diff-max-lsc-lsc · definition · draft translation
+# dep.diff-max-lsc-lsc · definition · reviewed translation
 
 def.lower-semicontinuous used by prop.maximal-lsc
 

@@ -1,4 +1,4 @@
-# def-link.scalar-restriction-scalar-restriction-fg · definition · draft translation
+# def-link.scalar-restriction-scalar-restriction-fg · definition · reviewed translation
 
 def.scalar-restriction used by prop.scalar-restriction-fg
 

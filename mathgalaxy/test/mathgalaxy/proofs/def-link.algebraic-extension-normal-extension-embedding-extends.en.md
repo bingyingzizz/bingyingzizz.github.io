@@ -1,4 +1,4 @@
-# def-link.algebraic-extension-normal-extension-embedding-extends · definition · draft translation
+# def-link.algebraic-extension-normal-extension-embedding-extends · definition · reviewed translation
 
 def.algebraic-extension used by thm.normal-extension-embedding-extends
 

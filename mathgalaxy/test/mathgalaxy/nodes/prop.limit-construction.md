@@ -10,13 +10,11 @@ layer 14 · 命题 · 图与极限 · 范畴论
 
 
 ## 为什么成立（入边，证明在 proofs/）
-- [`def.product`](../nodes/def.product.md) 积 / 余积 + [`def.equalizer`](../nodes/def.equalizer.md) 等化子 + [`def.limit`](../nodes/def.limit.md) 极限/余极限：把锥的相容条件写成等化子　[proofs/imp.limit-construction.md](../proofs/imp.limit-construction.md)
+- [`def.product`](../nodes/def.product.md) 积 / 余积 + [`def.equalizer`](../nodes/def.equalizer.md) 等化子 / 余等化子 + [`def.limit`](../nodes/def.limit.md) 极限/余极限：把锥的相容条件写成等化子　[proofs/imp.limit-construction.md](../proofs/imp.limit-construction.md)
 
 - …另有入边，续页见 [第 3 页](./prop.limit-construction.3.md)
 
 ## 它能推出什么 / 谁在用它
-- ⇒ [`prop.chaus-limits`](../nodes/prop.chaus-limits.md) 紧 Hausdorff 空间的小极限
-
 - …另有出边，续页见 [第 4 页](./prop.limit-construction.4.md)
 
 refs: Bernard Le Stum, An introduction to condensed mathematics (2025), §1.3.3, Exercises 1.34, 1.37

@@ -1,4 +1,4 @@
-# dep.bound-to-limit-ordinal · definition · draft translation
+# dep.bound-to-limit-ordinal · definition · reviewed translation
 
 def.bound used by def.limit-ordinal
 

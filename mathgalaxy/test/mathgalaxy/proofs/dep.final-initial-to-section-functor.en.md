@@ -1,4 +1,4 @@
-# dep.final-initial-to-section-functor · definition · draft translation
+# dep.final-initial-to-section-functor · definition · reviewed translation
 
 def.final-initial used by def.section-functor
 

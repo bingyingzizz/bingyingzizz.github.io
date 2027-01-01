@@ -1,4 +1,4 @@
-# dep.integral41-02 · definition · draft translation
+# dep.integral41-02 · definition · reviewed translation
 
 def.measure used by prop.integrability-criteria
 

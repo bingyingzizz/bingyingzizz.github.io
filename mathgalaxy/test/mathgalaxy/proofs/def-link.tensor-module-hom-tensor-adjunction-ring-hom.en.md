@@ -1,4 +1,4 @@
-# def-link.tensor-module-hom-tensor-adjunction-ring-hom · definition · draft translation
+# def-link.tensor-module-hom-tensor-adjunction-ring-hom · definition · reviewed translation
 
 def.tensor-module used by thm.hom-tensor-adjunction-ring-hom
 

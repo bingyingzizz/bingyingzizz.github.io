@@ -1,7 +1,7 @@
-# imp.smooth-map-local-composition · implication · draft translation
+# imp.smooth-map-local-composition · implication · reviewed translation
 
-Suppose $F,G$ are smooth. For each point $p$, take charts at $p,F(p),G(F(p))$, denoted by $\varphi,\psi,\theta$. By continuity shrink the chart domains so that the image of $F$ lies in the domain of $\psi$ and the corresponding image of $G$ lies in the domain of $\theta$. Then
+Suppose $F,G$ are smooth. At any point $p$, choose charts containing $p,F(p),G(F(p))$, with coordinate maps $\varphi,\psi,\theta$. By continuity, shrink the charts' domains until the image of $F$ lies in the domain of $\psi$ and the corresponding image of $G$ lies in the domain of $\theta$. Hence
 $$\theta\circ G\circ F\circ\varphi^{-1}=(\theta\circ G\circ\psi^{-1})\circ(\psi\circ F\circ\varphi^{-1}).$$
-Both factors are smooth. Applying `thm.chain-rule-multi` at each order shows that the composition of smooth Euclidean maps is smooth, so the first assertion applies at each point. Continuity of the composition follows from `prop.continuous-composition`. The coordinate representation of the identity map in a si
+The two factors are smooth. Applying `thm.chain-rule-multi` successively to each order of differentiation shows that compositions of smooth Euclidean maps are smooth; thus the first assertion can be used point by point. Continuity of the composite is given by 
 
 > continued in proofs/imp.smooth-map-local-composition.en.4.md

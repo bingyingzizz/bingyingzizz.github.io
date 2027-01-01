@@ -9,6 +9,6 @@ $$\mu \times \nu(E) = \int_X \nu(E_x) d\mu(x) = \int_Y \mu(E^y) d\nu(y)$$
 
 ## Incoming relations and proofs
 
-- [dep.measure-space-product-measure-sections](../proofs/dep.measure-space-product-measure-sections.en.md) · definition (draft)
+- [dep.measure-space-product-measure-sections](../proofs/dep.measure-space-product-measure-sections.en.md) · definition (reviewed)
 
 > continued in nodes/thm.product-measure-sections.en.3.md

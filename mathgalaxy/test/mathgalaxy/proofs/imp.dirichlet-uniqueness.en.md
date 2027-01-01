@@ -2,7 +2,7 @@
 
 thm.harmonic-maximum + thm.evt + cor.heine-borel + prop.connected-clopen ⇒ prop.dirichlet-uniqueness
 
-Apply the maximum principle to the difference of two solutions
+Use the maximum principle for the difference between the two solutions
 
 Let $h_1,h_2$ both be solutions, and put $w=h_1-h_2$. It is continuous on $\overline\Omega$, harmonic inside $\Omega$ and zero on $\partial\Omega$. Since $\overline\Omega$ is bounded and closed, it is compact, and by the extreme value theorem $w$ attains its maximum $m$.
 

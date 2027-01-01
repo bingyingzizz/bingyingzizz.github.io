@@ -1,5 +1,5 @@
-# imp.character-dual-dimensions · implication · draft translation
+# imp.character-dual-dimensions · implication · stale translation
 
-Fix $n\ge0$. By `prop.character-cogenerator` an abelian group is zero if and only if its character dual is zero. By `prop.character-tor-ext`, for every right module $A$ and $i>n$, $\operatorname{Tor}_i^R(A,M)$ and $\operatorname{Ext}^i_{R^{\mathrm{op}}}(A,M^+)$ vanish simultaneously. Regard $M$ as a right $R^{\mathrm{op}}$-module and apply `prop.flat-dimension-tor`; $\operatorname{fd}_R M\le n$ holds exactly when, for all such $A$ and $i>n$, $\operatorname{Tor}_i^{R^{\mathrm{op}}}(M,A)=0$. By `prop.tor-opposite` this group is naturally isomorphic to $\operatorname{Tor}_i^R(A,M)$. Applying `prop.id-vanishing` on the other side gives that both dimensions are simultaneously at most $n$.
+[Chinese original] 固定 $n\ge0$。由 `prop.character-cogenerator`，阿贝尔群为零当且仅当它的特征对偶为零。由 `prop.character-tor-ext`，对所有右模 $A$ 和 $i>n$，$\operatorname{Tor}_i^R(A,M)$ 与 $\operatorname{Ext}^i_{R^{\mathrm{op}}}(A,M^+)$ 同时消失。把 $M$ 看成右 $R^{\mathrm{op}}$-模并应用 `prop.flat-dimension-tor`，$\operatorname{fd}_R M\le n$ 当且仅当对所有这样的 $A$ 和 $i>n$ 有 $\operatorname{Tor}_i^{R^{\mathrm{op}}}(M,A)=0$。由 `prop.tor-opposite`，这个群自然同构于 $\operatorname{Tor}_i^R(A,M)$。另一侧用 `prop.id-vanishing`，便知两种维数同时至多 $n$。
 
 > continued in proofs/imp.character-dual-dimensions.en.3.md

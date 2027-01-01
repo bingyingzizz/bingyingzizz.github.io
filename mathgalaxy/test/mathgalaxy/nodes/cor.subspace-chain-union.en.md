@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=cor.subspace-chain-union)　·　[Chinese page (authoritative)](./cor.subspace-chain-union.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 20 · corollary · cluster Bases of Vector Spaces (`algebra.vectorspace`) · Abstract Algebra
 
-## Statement · **draft**
+## Statement · **reviewed**
 The union of any nonempty chain of subspaces of a vector space is a subspace. Here the order is inclusion.
 
 ## Incoming relations and proofs

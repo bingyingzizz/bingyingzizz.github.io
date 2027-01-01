@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=cor.integral-is-ac-nbv)　·　[Chinese page (authoritative)](./cor.integral-is-ac-nbv.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 41 · corollary · cluster Bounded Variation and Absolute Continuity (`analysis.bv`) · Functions of a Real Variable / Mathematical Analysis
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $m$ be Lebesgue measure on the Borel sigma-algebra of the real line. We consider complex-valued integrable functions.
 
 **(1)** If $f \in L^1(m)$, then

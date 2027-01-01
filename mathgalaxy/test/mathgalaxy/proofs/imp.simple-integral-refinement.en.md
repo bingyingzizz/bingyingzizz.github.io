@@ -1,4 +1,4 @@
-# imp.simple-integral-refinement · implication · draft translation
+# imp.simple-integral-refinement · implication · reviewed translation
 
 def.integral-simple + def.measure ⇒ prop.simple-integral-props
 

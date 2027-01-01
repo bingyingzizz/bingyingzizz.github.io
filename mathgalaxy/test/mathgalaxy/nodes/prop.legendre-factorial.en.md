@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.legendre-factorial)　·　[Chinese page (authoritative)](./prop.legendre-factorial.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 22 · proposition · cluster Arithmetic Functions and Distribution of Primes (`number.functions`) · Number Theory
 names: `Formula for the exponent of a prime in a factorial` (short) · `Legendre's formula: the exponent of a prime in a factorial` (full)

@@ -1,4 +1,4 @@
-# dep.taylor-remainder-integral · definition · draft translation
+# dep.taylor-remainder-integral · definition · reviewed translation
 
 def.taylor-series-remainder used by thm.taylor-integral-remainder
 

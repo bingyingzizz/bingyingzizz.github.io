@@ -7,7 +7,7 @@ Let $M$ be an abelian group object in a Grothendieck topos (for example, $M \in 
 
 $$\cdots\to F(M)_1\to F(M)_0\to M\to0,$$
 
-whose terms are finite direct sums of objects of the form "free abelian group $\mathbb{Z} \cdot M^{s}$":
+whose terms are finite direct sums of internal free abelian group objects $\mathbb{Z} \cdot M^{s}$:
 
 $$F(M)_{n} = \bigoplus_{i=1}^{r_{n}} \mathbb{Z} \cdot M^{s_{n,i}},$$
 

@@ -2,12 +2,12 @@
 English entry · root `../`
 [in graph](../#n=prop.ricci-surface)　·　[Chinese page (authoritative)](./prop.ricci-surface.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 31 · proposition · cluster Intrinsic Geometry (`diffgeom.intrinsic`) · Differential Geometry
 names: `Two-dimensional Ricci curvature` (short) · `Ricci curvature and scalar curvature of surfaces` (full)
 
-## Statement · **draft**
+## Statement · **reviewed**
 On a two-dimensional Riemannian manifold, let $K$ denote Gauss curvature and $S$ scalar curvature. Then $\operatorname{Ric}=K g$ and $S=2K$.
 
 ## Incoming relations and proofs

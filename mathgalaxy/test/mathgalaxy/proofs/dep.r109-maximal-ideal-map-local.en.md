@@ -1,4 +1,4 @@
-# dep.r109-maximal-ideal-map-local · definition · draft translation
+# dep.r109-maximal-ideal-map-local · definition · reviewed translation
 
 def.maximal-ideal used by prop.module-map-injective-surjective-local
 

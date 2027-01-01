@@ -1,4 +1,4 @@
-# dep.cone-to-filtered-category · definition · draft translation
+# dep.cone-to-filtered-category · definition · reviewed translation
 
 def.cone used by def.filtered-category
 

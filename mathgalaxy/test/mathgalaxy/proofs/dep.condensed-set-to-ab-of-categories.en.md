@@ -1,4 +1,4 @@
-# dep.condensed-set-to-ab-of-categories · definition · draft translation
+# dep.condensed-set-to-ab-of-categories · definition · reviewed translation
 
 def.condensed-set used by ex.ab-of-categories
 

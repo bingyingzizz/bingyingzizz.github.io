@@ -1,4 +1,4 @@
-# dep.ae-lebesgue-radon-nikodym · definition · draft translation
+# dep.ae-lebesgue-radon-nikodym · definition · reviewed translation
 
 def.ae used by thm.lebesgue-radon-nikodym
 

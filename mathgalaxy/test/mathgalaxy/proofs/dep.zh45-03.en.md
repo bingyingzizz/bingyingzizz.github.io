@@ -1,4 +1,4 @@
-# dep.zh45-03 · definition · draft translation
+# dep.zh45-03 · definition · reviewed translation
 
 def.vector-space used by prop.bv-examples
 

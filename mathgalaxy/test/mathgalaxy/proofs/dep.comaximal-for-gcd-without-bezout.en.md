@@ -1,4 +1,4 @@
-# dep.comaximal-for-gcd-without-bezout · definition · draft translation
+# dep.comaximal-for-gcd-without-bezout · definition · reviewed translation
 
 def.comaximal used by ex.gcd-without-bezout
 

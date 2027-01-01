@@ -4,7 +4,7 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.complex-measure-absolute-continuity](../proofs/dep.complex-measure-absolute-continuity.en.md) · definition (draft)
+- [dep.complex-measure-absolute-continuity](../proofs/dep.complex-measure-absolute-continuity.en.md) · definition (reviewed)
 
 - [dep.positive-negative-null-absolute-continuity](../proofs/dep.positive-negative-null-absolute-continuity.en.md) · definition (draft)
 

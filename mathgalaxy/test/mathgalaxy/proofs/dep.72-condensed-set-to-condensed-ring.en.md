@@ -1,4 +1,4 @@
-# dep.72-condensed-set-to-condensed-ring · definition · draft translation
+# dep.72-condensed-set-to-condensed-ring · definition · reviewed translation
 
 def.condensed-set used by def.condensed-ring
 

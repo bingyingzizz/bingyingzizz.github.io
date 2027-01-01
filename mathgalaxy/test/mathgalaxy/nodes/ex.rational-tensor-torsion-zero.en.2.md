@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=ex.rational-tensor-torsion-zero)　·　[Chinese page (authoritative)](./ex.rational-tensor-torsion-zero.md)
 
-- [def-link.tensor-module-rational-tensor-torsion-zero](../proofs/def-link.tensor-module-rational-tensor-torsion-zero.en.md) · definition (draft)
+- [def-link.tensor-module-rational-tensor-torsion-zero](../proofs/def-link.tensor-module-rational-tensor-torsion-zero.en.md) · definition (reviewed)
 
 - [def-link.quotient-module-rational-tensor-torsion-zero](../proofs/def-link.quotient-module-rational-tensor-torsion-zero.en.md) · definition (draft)
 

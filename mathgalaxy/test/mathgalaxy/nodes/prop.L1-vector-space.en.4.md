@@ -2,11 +2,13 @@
 English entry · root `../`
 [in graph](../#n=prop.L1-vector-space)　·　[Chinese page (authoritative)](./prop.L1-vector-space.md)
 
-- [dep.integral41-35](../proofs/dep.integral41-35.en.md) · definition (draft)
+- [dep.integral41-34](../proofs/dep.integral41-34.en.md) · definition (reviewed)
 
-- [dep.integral41-36](../proofs/dep.integral41-36.en.md) · definition (draft)
+- [dep.integral41-35](../proofs/dep.integral41-35.en.md) · definition (reviewed)
 
-- [dep.integral-complex-to-L1-vector-space](../proofs/dep.integral-complex-to-L1-vector-space.en.md) · definition (draft)
+- [dep.integral41-36](../proofs/dep.integral41-36.en.md) · definition (reviewed)
+
+- [dep.integral-complex-to-L1-vector-space](../proofs/dep.integral-complex-to-L1-vector-space.en.md) · definition (reviewed)
 
 - [def-link.integrable-L1-vectorspace](../proofs/def-link.integrable-L1-vectorspace.en.md) · definition (reviewed)
 

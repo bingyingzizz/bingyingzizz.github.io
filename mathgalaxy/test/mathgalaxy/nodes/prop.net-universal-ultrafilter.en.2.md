@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.net-universal-ultrafilter)　·　[Chinese page (authoritative)](./prop.net-universal-ultrafilter.md)
 
-## Statement · **draft**
-Let $(x_\lambda)$ be a net in a set $X$. If for every $A\subseteq X$ the net eventually lies in $A$ or eventually lies in $X\setminus A$, it is called a universal net. The net is universal if and only if its tail filter is an ultrafilter. Every ultrafilter is the tail filter of some universal net.
+## Statement · **reviewed**
+A net $(x_\lambda)$ in a set $X$ is called universal if, for every $A\subseteq X$, its terms are eventually in $A$ or eventually in $X\setminus A$. A net is universal precisely when its tail filter is an ultrafilter. Moreover, any ultrafilter occurs as the tail filter of a universal net.
 
-## Notes · **draft**
-For the basic equivalence given by the tail-filter construction, see `prop.net-tail-filter-convergence`.
+## Notes · **reviewed**
+See `prop.net-tail-filter-convergence` for the basic equivalence furnished by the tail filter construction.
 
 ## Incoming relations and proofs
 

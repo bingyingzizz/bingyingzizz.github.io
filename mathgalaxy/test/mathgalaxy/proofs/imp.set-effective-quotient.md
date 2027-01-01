@@ -1,7 +1,7 @@
 # 用等价类刻画余等化子与核对
 `imp.set-effective-quotient` · 推出 · strong 边 · 根 `../`
 
-`prop.quotient-factorization` 商集的泛性质 + `def.quotient-set` 商集与等价类 + `def.kernel-pair` 态射的核对 + `def.coequalizer` 余等化子 + `def.effective-equivalence` 有效等价关系 + `def.regular-epi` 正则满态射 → `prop.set-effective-quotient` 集合的有效商与正则满射
+`prop.quotient-factorization` 商集的泛性质 + `def.quotient-set` 商集与等价类 + `def.kernel-pair` 态射的核对 + `def.equalizer` 等化子 / 余等化子 + `def.effective-equivalence` 有效等价关系 + `def.regular-epi` 正则满态射 → `prop.set-effective-quotient` 集合的有效商与正则满射
 
 给定 $R$，记两投影为 $p_1,p_2:R\to X$。对函数 $g:X\to Z$，有 $gp_1=gp_2$ 当且仅当 $x\,R\,x'$ 总能推出 $g(x)=g(x')$。由 `prop.quotient-factorization`，这恰好是 $g$ 唯一地经 $q$ 分解的条件，所以 $q$ 是余等化子。
 

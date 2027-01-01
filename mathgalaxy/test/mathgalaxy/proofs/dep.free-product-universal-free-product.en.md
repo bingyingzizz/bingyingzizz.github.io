@@ -2,6 +2,6 @@
 
 def.free-product used by prop.free-product-universal
 
-In the free product, every element is represented by a word of nonidentity letters from the two factors, alternating between them.
+Every element of the free product is represented by a word of alternating nonidentity letters from the two factors; the identity is represented by the empty word.
 
 [Chinese original](./dep.free-product-universal-free-product.md)

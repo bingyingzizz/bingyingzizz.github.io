@@ -1,16 +1,16 @@
-# imp.harmonic-maximum · implication · draft translation
+# imp.harmonic-maximum · implication · reviewed translation
 
 thm.harmonic-mean-value + prop.connected-clopen ⇒ thm.harmonic-maximum
 
-Use the mean value property to show that the set of maximum points is both open and closed
+Use the mean-value property to show that the maximum set is both open and closed
 
-**Step 1: Define the set of maximum points.** Suppose $u$ is harmonic on $\Omega$ and attains its maximum $M$ at a point. Put
+**Step 1: The set of maxima.** Suppose $u$ is harmonic on $\Omega$ and attains a maximum $M$ at some point. Set
 
 $$E := \{\, z \in \Omega : u(z) = M \,\} \ne \emptyset.$$
 
-**Step 2: $E$ is closed.** $u$ is continuous and $E$ is the preimage in $\Omega$ of the closed set $\{M\}$.
+**Step 2: Closedness of $E$.** Since $u$ is continuous, $E$ is the preimage of the closed set $\{M\}$ in $\Omega$.
 
-**Step 3: $E$ is open.** Take $a \in E$ and choose $r > 0$ such that $\overline{B(a, r)} \subset \Omega$. By the mean value property,
+**Step 3: Openness of $E$.** Choose $a \in E$ and choose $r > 0$ such that $\overline{B(a, r)} \subset \Omega$. The mean-value property gives
 
 $$M = u(a) = \frac{1}{2\pi}\int_0^{2\pi} u(a + r e^{i\theta})\,\mathrm{d}\theta.$$
 

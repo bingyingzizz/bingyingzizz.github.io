@@ -3,6 +3,6 @@
 
 `lem.connected-abelian-lie-coordinates` 连通交换 Lie 群的坐标 + `thm.tykhonov` Tychonoff 定理 + `prop.compact-basic-operations` 紧性的基本操作 + `prop.abhaus-strict-exact` Hausdorff 拓扑阿贝尔群的核与余核 + `def.locally-compact-space` 局部紧空间 + `lem.zorn` Zorn 引理 + `prop.topological-group-translations` 拓扑群的平移是同胚 → `thm.lc-structure` 局部紧阿贝尔群结构定理
 
-开子群 $G$ 的补集是开陪集的并，故它也闭。商 $D=M/G$ 离散，包含给出子空间拓扑，商映射开，故由 `prop.abhaus-strict-exact` 得到严格短正合列。反之，严格单射把首项同胚到商映射的核，而离散群中零点开，故此核开。
+求各 $A_{p_N}$ 的线性右逆 $s_N$，要求它们在各商映射对应的线性映射下相容。这是实数域上线性方程组，每个有限子系都有解：在共同细化上取右逆再向下投影。故全体有解：在未知量对应的自由向量空间中把每行系数向量映到右端常数，有限相容性保证在行张成空间上良定义，用 Zorn 引理延拓线性泛函到全空间（每次可任意指定一个新独立向量的
 
-> 外部输入为 Gleason–Yamabe 定理的开子群形式及 Lie 群的基本性质。
+> 续见 proofs/imp.lc-structure.10.md

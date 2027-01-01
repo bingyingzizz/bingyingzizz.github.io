@@ -1,7 +1,7 @@
-# dep.holomorphic-to-residue-theorem · definition · draft translation
+# dep.holomorphic-to-residue-theorem · definition · reviewed translation
 
 def.holomorphic used by thm.residue
 
-The integrand must be holomorphic on a neighborhood of the closed region except at the listed isolated singularities.
+The integrand is required to be holomorphic in a neighborhood of the closed domain except at the specified isolated singularities.
 
 [Chinese original](./dep.holomorphic-to-residue-theorem.md)

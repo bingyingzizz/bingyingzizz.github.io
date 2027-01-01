@@ -4,9 +4,9 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.continuity-subbasis-uses-topology-base](../proofs/dep.continuity-subbasis-uses-topology-base.en.md) · definition (draft)
+- [dep.continuity-subbasis-uses-topology-base](../proofs/dep.continuity-subbasis-uses-topology-base.en.md) · definition (reviewed)
 
-- [dep.continuity-subbasis-uses-continuous-map](../proofs/dep.continuity-subbasis-uses-continuous-map.en.md) · definition (draft)
+- [dep.continuity-subbasis-uses-continuous-map](../proofs/dep.continuity-subbasis-uses-continuous-map.en.md) · definition (reviewed)
 
 - [imp.continuity-subbasis](../proofs/imp.continuity-subbasis.en.md) · implication (draft)
 

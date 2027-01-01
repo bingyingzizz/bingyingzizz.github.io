@@ -8,6 +8,6 @@ Part 2 compares the given well-orders. If two sets do not have specified well-or
 
 ## Incoming relations and proofs
 
-- [dep.wellorder-to-wellorder-comparison](../proofs/dep.wellorder-to-wellorder-comparison.en.md) · definition (draft)
+- [dep.wellorder-to-wellorder-comparison](../proofs/dep.wellorder-to-wellorder-comparison.en.md) · definition (reviewed)
 
 > continued in nodes/thm.wellorder-comparison.en.4.md

@@ -1,4 +1,4 @@
-# dep.s59-cat-equivalence-generating-site-comparison · definition · draft translation
+# dep.s59-cat-equivalence-generating-site-comparison · definition · reviewed translation
 
 def.cat-equivalence used by prop.generating-site-comparison
 

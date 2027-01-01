@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.handle)　·　[Chinese page (authoritative)](./def.handle.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 See `prop.surface-surgery-sum` for the correspondence with connected sum with the torus and the change of Euler characteristic.
 
 ## Incoming relations and proofs

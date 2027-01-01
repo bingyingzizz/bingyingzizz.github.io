@@ -1,4 +1,4 @@
-# def-link.union-inter-to-preimage-operations · definition · draft translation
+# def-link.union-inter-to-preimage-operations · definition · reviewed translation
 
 def.union-inter used by prop.preimage-operations
 

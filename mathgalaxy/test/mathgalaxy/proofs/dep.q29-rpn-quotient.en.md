@@ -1,7 +1,7 @@
-# dep.q29-rpn-quotient · definition · draft translation
+# dep.q29-rpn-quotient · definition · reviewed translation
 
 def.quotient-topology used by def.real-projective-space
 
-The set of antipodal pairs carries the quotient topology from the sphere.
+Equip the set of antipodal point pairs with the quotient topology induced by the sphere.
 
 [Chinese original](./dep.q29-rpn-quotient.md)

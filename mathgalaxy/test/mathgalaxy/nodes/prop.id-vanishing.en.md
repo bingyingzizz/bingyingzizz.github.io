@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.id-vanishing)　·　[Chinese page (authoritative)](./prop.id-vanishing.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 31 · proposition · cluster Resolutions and Dimensions (`hom.resolution`) · Homological Algebra
 names: `Ext vanishing criterion for injective dimension` (short) · `Injective dimension is characterized by Ext vanishing in the second variable` (full)

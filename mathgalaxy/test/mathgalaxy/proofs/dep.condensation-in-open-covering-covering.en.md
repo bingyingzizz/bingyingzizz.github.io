@@ -1,4 +1,4 @@
-# dep.condensation-in-open-covering-covering · definition · draft translation
+# dep.condensation-in-open-covering-covering · definition · reviewed translation
 
 def.condensation used by prop.open-covering-covering
 

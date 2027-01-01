@@ -2,14 +2,13 @@
 English entry · root `../`
 [in graph](../#n=def.effective-equivalence)　·　[Chinese page (authoritative)](./def.effective-equivalence.md)
 
-- [dep.s59-hom-functor-effective-equivalence](../proofs/dep.s59-hom-functor-effective-equivalence.en.md) · definition (draft)
+Here the quotient is required to exist, and the canonical comparison morphism induced by the two projections must be an isomorphism.
 
-- [dep.s59-equivalence-relation-effective-equivalence](../proofs/dep.s59-equivalence-relation-effective-equivalence.en.md) · definition (draft)
+## Notes · **reviewed**
+Effectiveness requires that taking the quotient identifies exactly the originally related pairs of points. These "points" may be any two arrows into $X$ from an arbitrary object. For verification in sets see `prop.set-effective-quotient`.
 
-- [dep.s59-mono-effective-equivalence](../proofs/dep.s59-mono-effective-equivalence.en.md) · definition (draft)
+## Incoming relations and proofs
 
-- [dep.cat-sets-def-effective-equivalence](../proofs/dep.cat-sets-def-effective-equivalence.en.md) · definition (reviewed)
-
-- [def-dep.equalizer-effective](../proofs/def-dep.equalizer-effective.en.md) · definition (draft)
+- [dep.s59-hom-functor-effective-equivalence](../proofs/dep.s59-hom-functor-effective-equivalence.en.md) · definition (reviewed)
 
 > continued in nodes/def.effective-equivalence.en.4.md

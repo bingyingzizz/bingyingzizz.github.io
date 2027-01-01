@@ -7,6 +7,6 @@ In a topos, coproducts are disjoint and universal and epimorphisms are universal
 
 ## Incoming relations and proofs
 
-- [dep.topos-covering-epi.canonical-topology](../proofs/dep.topos-covering-epi.canonical-topology.en.md) · definition (draft)
+- [dep.topos-covering-epi.canonical-topology](../proofs/dep.topos-covering-epi.canonical-topology.en.md) · definition (reviewed)
 
 > continued in nodes/prop.topos-covering-epi.en.3.md

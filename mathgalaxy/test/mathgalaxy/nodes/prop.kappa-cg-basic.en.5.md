@@ -6,8 +6,8 @@ English entry · root `../`
 
 - [dep.k-topology-in-kappa-cg-basic](../proofs/dep.k-topology-in-kappa-cg-basic.en.md) · definition (draft)
 
-- [dep.compactly-generated-in-kappa-cg-basic](../proofs/dep.compactly-generated-in-kappa-cg-basic.en.md) · definition (draft)
+- [dep.compactly-generated-in-kappa-cg-basic](../proofs/dep.compactly-generated-in-kappa-cg-basic.en.md) · definition (reviewed)
 
-- [dep.adjoint-in-kappa-cg-basic](../proofs/dep.adjoint-in-kappa-cg-basic.en.md) · definition (draft)
+- [dep.adjoint-in-kappa-cg-basic](../proofs/dep.adjoint-in-kappa-cg-basic.en.md) · definition (reviewed)
 
 > continued in nodes/prop.kappa-cg-basic.en.6.md

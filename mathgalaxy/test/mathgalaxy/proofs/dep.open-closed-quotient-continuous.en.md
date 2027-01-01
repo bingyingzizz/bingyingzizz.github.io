@@ -1,4 +1,4 @@
-# dep.open-closed-quotient-continuous · definition · draft translation
+# dep.open-closed-quotient-continuous · definition · reviewed translation
 
 def.continuous-map used by prop.open-or-closed-surjection-quotient
 

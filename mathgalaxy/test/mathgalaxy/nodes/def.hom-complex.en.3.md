@@ -2,8 +2,8 @@
 English entry · root `../`
 [in graph](../#n=def.hom-complex)　·　[Chinese page (authoritative)](./def.hom-complex.md)
 
-## Notes · **draft**
-Products here are taken in the category of abelian groups; in the unbounded case these are not direct sums. Expanding $\partial^2$, the two square terms vanish and the cross terms have opposite coefficients, so this is a complex. Degree-zero cycles are exactly chain maps, and degree-zero boundaries are $d_Lh+hd_K$, namely null-homotopic maps. Its degree-zero cohomology is therefore the morphism group in the homotopy category. It is not automatically an internal Hom in $\mathcal A$, nor a derived Hom.
+## Notes · **reviewed**
+Here the products are formed in the category of abelian groups. For unbounded complexes they must not be replaced by direct sums. On expanding $\partial^2$, both square terms vanish and the mixed terms cancel since their coefficients are opposite, proving this is a complex. The cycles in degree zero are precisely chain maps; the boundaries in degree zero are $d_Lh+hd_K$, that is, null-homotopic maps. Thus degree-zero cohomology gives the morphism group in the homotopy category. This is not automatically an internal Hom object of $\mathcal A$, nor is it a derived Hom.
 
 ## Incoming relations and proofs
 

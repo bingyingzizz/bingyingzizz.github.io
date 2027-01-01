@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.nonnegative-integral-linearity)　·　[Chinese page (authoritative)](./prop.nonnegative-integral-linearity.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Fix a measure space $(X,\mathcal M,\mu)$. For arbitrary nonnegative measurable functions $f,g\in L^+$ and finite real scalar $c\ge0$,
 
 $$\int(f+g)\,d\mu=\int f\,d\mu+\int g\,d\mu,\qquad \int cf\,d\mu=c\int f\,d\mu.$$

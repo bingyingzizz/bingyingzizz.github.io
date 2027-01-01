@@ -1,4 +1,4 @@
-# def-link.bijection-to-total-order-embedding · definition · draft translation
+# def-link.bijection-to-total-order-embedding · definition · reviewed translation
 
 def.bijection used by prop.total-order-embedding
 

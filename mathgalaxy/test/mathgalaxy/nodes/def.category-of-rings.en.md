@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.category-of-rings)　·　[Chinese page (authoritative)](./def.category-of-rings.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 15 · definition · cluster Categories and Diagrams (`cat.basic`) · Category Theory / Abstract Algebra
 

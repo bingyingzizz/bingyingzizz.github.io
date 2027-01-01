@@ -2,12 +2,11 @@
 English entry · root `../`
 [in graph](../#n=lem.archimedean)　·　[Chinese page (authoritative)](./lem.archimedean.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement draft · notes reviewed · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 21 · lemma · cluster Arithmetic and Inequalities on the Reals (`analysis.real-calc`) · Mathematical Analysis / Set Theory
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $K$ be a **complete ordered field** (for example, $\mathbb{R}$). Then:
 
 **(i) Archimedean property:** the natural numbers are unbounded above in $K$, that is,

@@ -8,7 +8,7 @@ $$(AB)_{ij} := \sum_{k=1}^{n} a_{ik} b_{kj}$$
 
 (The number of columns of $A$ must equal the number of rows of $B$; otherwise the product is undefined.)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The product $AB$ has its column $j$ obtained by multiplying $A$ by the column of $B$ at position $j$. Over a field, this corresponds to composition of linear maps; see `thm.matrix-linear-map`.
 
 > continued in nodes/def.matrix-operations.en.3.md

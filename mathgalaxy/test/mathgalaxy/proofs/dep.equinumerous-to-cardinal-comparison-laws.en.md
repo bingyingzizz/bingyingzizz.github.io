@@ -1,4 +1,4 @@
-# dep.equinumerous-to-cardinal-comparison-laws · definition · draft translation
+# dep.equinumerous-to-cardinal-comparison-laws · definition · reviewed translation
 
 def.equinumerous used by prop.cardinal-comparison-laws
 

@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [dep.condensation-in-qcqs-chaus-equiv](../proofs/dep.condensation-in-qcqs-chaus-equiv.en.md) · definition (draft)
 
-- [dep.cat-equivalence-in-qcqs-chaus-equiv](../proofs/dep.cat-equivalence-in-qcqs-chaus-equiv.en.md) · definition (draft)
+- [dep.cat-equivalence-in-qcqs-chaus-equiv](../proofs/dep.cat-equivalence-in-qcqs-chaus-equiv.en.md) · definition (reviewed)
 
 - [def-dep.qcqs-qc](../proofs/def-dep.qcqs-qc.en.md) · definition (reviewed)
 

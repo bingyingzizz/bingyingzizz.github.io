@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.precanonical-subcanonical)　·　[Chinese page (authoritative)](./prop.precanonical-subcanonical.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 21 · proposition · cluster Toposes (`cat.topos`) · Category Theory
 names: `subcanonicity of the precanonical topology` (short) · `Representable presheaves are sheaves for the precanonical topology` (full)

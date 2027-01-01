@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.surface-connected-sum-homology)　·　[Chinese page (authoritative)](./prop.surface-connected-sum-homology.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 In particular, when both factors are nonorientable, the free rank of the first homology group is one greater than the sum of the two free ranks. Neither proof assumes the classification of surfaces.
 
 ## Incoming relations and proofs

@@ -1,4 +1,4 @@
-# dep.adjoint-to-ind-reflective · definition · draft translation
+# dep.adjoint-to-ind-reflective · definition · reviewed translation
 
 def.adjoint used by prop.ind-reflective
 

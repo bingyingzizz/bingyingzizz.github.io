@@ -7,6 +7,6 @@ Extended real values are allowed. Unlike ordinary continuity, lower semicontinui
 
 ## Incoming relations and proofs
 
-- [dep.diff-lsc-topology](../proofs/dep.diff-lsc-topology.en.md) · definition (draft)
+- [dep.diff-lsc-topology](../proofs/dep.diff-lsc-topology.en.md) · definition (reviewed)
 
 > continued in nodes/def.lower-semicontinuous.en.3.md

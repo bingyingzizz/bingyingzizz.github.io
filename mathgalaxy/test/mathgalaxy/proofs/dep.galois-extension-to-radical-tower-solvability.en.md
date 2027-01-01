@@ -1,4 +1,4 @@
-# dep.galois-extension-to-radical-tower-solvability · definition · draft translation
+# dep.galois-extension-to-radical-tower-solvability · definition · reviewed translation
 
 def.galois-extension used by thm.radical-tower-solvability
 

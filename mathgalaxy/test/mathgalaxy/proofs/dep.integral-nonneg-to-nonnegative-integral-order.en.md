@@ -1,4 +1,4 @@
-# dep.integral-nonneg-to-nonnegative-integral-order · definition · draft translation
+# dep.integral-nonneg-to-nonnegative-integral-order · definition · reviewed translation
 
 def.integral-nonneg used by prop.nonnegative-integral-order
 

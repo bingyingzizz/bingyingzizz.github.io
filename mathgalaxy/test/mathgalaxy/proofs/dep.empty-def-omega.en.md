@@ -1,4 +1,4 @@
-# dep.empty-def-omega · definition · draft translation
+# dep.empty-def-omega · definition · reviewed translation
 
 def.empty used by def.omega
 

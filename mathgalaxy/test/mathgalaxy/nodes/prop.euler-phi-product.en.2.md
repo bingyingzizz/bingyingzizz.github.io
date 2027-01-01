@@ -6,7 +6,7 @@ English entry · root `../`
 
 $$\varphi(n) = n \prod_{i=1}^{r} \left( 1 - \frac{1}{p_{i}} \right).$$
 
-## Notes · **draft**
+## Notes · **reviewed**
 The coprimality assumption cannot be removed in general: for instance, $\varphi(4)=2$, whereas $\varphi(2)=1$.
 
 ## Incoming relations and proofs

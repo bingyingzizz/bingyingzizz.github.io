@@ -7,9 +7,9 @@ Connected components are also called components. For the relationship with path 
 
 ## Incoming relations and proofs
 
-- [dep.topology-connected](../proofs/dep.topology-connected.en.md) · definition (draft)
+- [dep.topology-connected](../proofs/dep.topology-connected.en.md) · definition (reviewed)
 
-- [dep.subspace-topology-connected](../proofs/dep.subspace-topology-connected.en.md) · definition (draft)
+- [dep.subspace-topology-connected](../proofs/dep.subspace-topology-connected.en.md) · definition (reviewed)
 
 
 Cite: `def.connected` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

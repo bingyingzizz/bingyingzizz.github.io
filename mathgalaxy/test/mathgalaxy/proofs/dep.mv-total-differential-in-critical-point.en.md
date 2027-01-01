@@ -2,6 +2,6 @@
 
 def.total-differential used by def.critical-point
 
-Regularity is determined by the total differential.
+Whether a point is regular is determined by the total differential.
 
 [Chinese original](./dep.mv-total-differential-in-critical-point.md)

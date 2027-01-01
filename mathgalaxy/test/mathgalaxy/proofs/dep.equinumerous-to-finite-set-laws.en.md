@@ -1,4 +1,4 @@
-# dep.equinumerous-to-finite-set-laws · definition · draft translation
+# dep.equinumerous-to-finite-set-laws · definition · reviewed translation
 
 def.equinumerous used by prop.finite-set-laws
 

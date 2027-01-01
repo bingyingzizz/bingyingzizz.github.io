@@ -7,7 +7,7 @@ Let $A$ be a finitely generated commutative $\mathbb{Z}$-algebra, and let $A_\bl
 
 $$A_\blacksquare[S] := \varprojlim_i A[S_i] \qquad (S = \varprojlim_i S_i)$$
 
-(for test spaces within the same fixed testing bound and extremally disconnected compact Hausdorff; equivalently, $A$-valued measures $M(S,A)$). Then $A_\blacksquare$ is an analytic ring, and the forgetful functor
+where the test spaces are extremally disconnected compact Hausdorff spaces within the same fixed testing bound; these modules are the $A$-valued measures $M(S,A)$. Then $A_\blacksquare$ is an analytic ring, and the forgetful functor
 
 $$j_* : D(A_\blacksquare) \hookrightarrow D((A,\mathbb{Z})_\blacksquare)$$
 

@@ -1,4 +1,4 @@
-# dep.cond70-def-bounded-seminormed-ab-hom-to-prop-k-bounded-implies-exact · definition · draft translation
+# dep.cond70-def-bounded-seminormed-ab-hom-to-prop-k-bounded-implies-exact · definition · reviewed translation
 
 def.bounded-seminormed-ab-hom used by prop.k-bounded-implies-exact
 

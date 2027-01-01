@@ -1,7 +1,7 @@
-# dep.complex-structure.def.additive-category.def.internal-hom-complex · definition · draft translation
+# dep.complex-structure.def.additive-category.def.internal-hom-complex · definition · reviewed translation
 
 def.additive-category used by def.internal-hom-complex
 
-Biadditivity in the two variables of internal Hom relies on the additive operations.
+The internal Hom is biadditive in its two variables by virtue of the additive operations.
 
 [Chinese original](./dep.complex-structure.def.additive-category.def.internal-hom-complex.md)

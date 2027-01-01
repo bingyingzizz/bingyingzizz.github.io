@@ -2,9 +2,6 @@
 English entry · root `../`
 [in graph](../#n=def.category-of-fields)　·　[Chinese page (authoritative)](./def.category-of-fields.md)
 
-## Notes · **draft**
-For characteristic constraints, construction of equalizers and examples of nonexistence of products and coproducts see `prop.field-category-limits`.
-
 ## Incoming relations and proofs
 
 - [dep.fields-hom](../proofs/dep.fields-hom.en.md) · definition (reviewed)

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.topological-bundle-operations)　·　[Chinese page (authoritative)](./prop.topological-bundle-operations.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 26 · proposition · cluster Manifolds and Vector Bundles (`diffgeom.manifold`) · Differential Geometry
 names: `Continuous coordinate transitions for fiberwise operations` (short) · `Local trivializations and transition functions for fiberwise operations on topological vector bundles` (full)

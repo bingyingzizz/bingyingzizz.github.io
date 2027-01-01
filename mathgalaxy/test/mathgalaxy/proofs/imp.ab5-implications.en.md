@@ -4,6 +4,6 @@ thm.topos-abelian-grothendieck + prop.grothendieck-complete + def.ab-axioms + de
 
 Constructing a family of sections with no simultaneous local lift
 
-Abelian group objects in a Grothendieck topos form a Grothendieck category, so they satisfy AB5 and, by completeness, AB3*.
+Abelian group objects in a Grothendieck topos form a Grothendieck category, hence satisfy AB5, and completeness then gives AB3*.
 
 > continued in proofs/imp.ab5-implications.en.2.md

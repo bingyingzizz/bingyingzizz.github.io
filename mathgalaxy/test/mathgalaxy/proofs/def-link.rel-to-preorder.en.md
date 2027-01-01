@@ -1,4 +1,4 @@
-# def-link.rel-to-preorder · definition · draft translation
+# def-link.rel-to-preorder · definition · reviewed translation
 
 def.rel used by def.preorder
 

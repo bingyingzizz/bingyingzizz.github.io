@@ -4,6 +4,6 @@ def.ff-faithful + def.adjoint + def.additive-category + prop.abelian-category-cr
 
 Transporting addition by full faithfulness and constructing biproducts via an adjunction
 
-Suppose $F : \mathcal{C} \hookrightarrow \mathcal{D}$ is fully faithful and $\mathcal{D}$ is an additive category.
+Let $F : \mathcal{C} \hookrightarrow \mathcal{D}$ be fully faithful with $\mathcal{D}$ additive.
 
 > continued in proofs/imp-link.adjadd-subcatadd.en.2.md

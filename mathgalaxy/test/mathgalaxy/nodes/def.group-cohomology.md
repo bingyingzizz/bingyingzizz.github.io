@@ -16,7 +16,7 @@ layer 25 · 定义 · 群上同调 · 同调代数+抽象代数
 ## 它能推出什么 / 谁在用它
 - …另有出边，续页见 [第 8 页](./def.group-cohomology.8.md)
 
-## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative
+## English abstract · reviewed by Diamond independent /root/en_f_first (2026-12-30) · Chinese is authoritative
 > English abstract 续见 [第 3 页](./def.group-cohomology.3.md)
 
 refs: C. A. Weibel, An Introduction to Homological Algebra (1994), Exercise 6.1.1, pp. 160–161; Lemma 6.1.1, Definition 6.1.2 and Exercise 6.1.2, pp. 161–162（整数系数及一般交换环的练习）

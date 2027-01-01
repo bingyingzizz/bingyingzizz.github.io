@@ -1,4 +1,4 @@
-# imp.cond-topos · implication · draft translation
+# imp.cond-topos · implication · reviewed translation
 
 def.chaus-pretopos + def.precanonical-topology + thm.giraud + def.condensed-set ⇒ thm.cond-topos
 

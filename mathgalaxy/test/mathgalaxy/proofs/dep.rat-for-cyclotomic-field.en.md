@@ -1,4 +1,4 @@
-# dep.rat-for-cyclotomic-field · definition · draft translation
+# dep.rat-for-cyclotomic-field · definition · reviewed translation
 
 def.rat used by def.cyclotomic-field
 

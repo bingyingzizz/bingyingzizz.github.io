@@ -2,6 +2,6 @@
 
 def.perfect-field used by def.perfect-positive-char
 
-In the definition of a perfect field, the characteristic of the base field is restricted to be positive.
+For the case of perfect fields considered here, the base field is assumed to have positive characteristic.
 
 [Chinese original](./dep.perfect-field-for-perfect-positive-char.md)

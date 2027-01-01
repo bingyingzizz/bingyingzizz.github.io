@@ -6,11 +6,11 @@ English entry · root `../`
 
 - [dep.closure-embeds](../proofs/dep.closure-embeds.en.md) · definition (reviewed)
 
-- [dep.ring-hom-for-algebraic-closure-unique](../proofs/dep.ring-hom-for-algebraic-closure-unique.en.md) · definition (draft)
+- [dep.ring-hom-for-algebraic-closure-unique](../proofs/dep.ring-hom-for-algebraic-closure-unique.en.md) · definition (reviewed)
 
-- [imp.algebraic-closure-unique](../proofs/imp.algebraic-closure-unique.en.md) · implication (draft)
+- [imp.algebraic-closure-unique](../proofs/imp.algebraic-closure-unique.en.md) · implication (reviewed)
 
-- [dep.base-field-embedding-for-algebraic-closure-unique](../proofs/dep.base-field-embedding-for-algebraic-closure-unique.en.md) · definition (draft)
+- [dep.base-field-embedding-for-algebraic-closure-unique](../proofs/dep.base-field-embedding-for-algebraic-closure-unique.en.md) · definition (reviewed)
 
 
 Cite: `thm.algebraic-closure-unique` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

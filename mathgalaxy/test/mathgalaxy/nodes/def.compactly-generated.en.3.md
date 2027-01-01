@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.compactly-generated)　·　[Chinese page (authoritative)](./def.compactly-generated.md)
 
-- [dep.cg28-category-of-topological-spaces-to-compactly-generated](../proofs/dep.cg28-category-of-topological-spaces-to-compactly-generated.en.md) · definition (draft)
+- [dep.cg28-category-of-topological-spaces-to-compactly-generated](../proofs/dep.cg28-category-of-topological-spaces-to-compactly-generated.en.md) · definition (reviewed)
 
 - [def-dep.limit-cg](../proofs/def-dep.limit-cg.en.md) · definition (reviewed)
 

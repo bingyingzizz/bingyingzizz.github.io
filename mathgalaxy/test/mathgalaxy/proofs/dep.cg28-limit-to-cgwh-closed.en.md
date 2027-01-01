@@ -1,4 +1,4 @@
-# dep.cg28-limit-to-cgwh-closed · definition · draft translation
+# dep.cg28-limit-to-cgwh-closed · definition · reviewed translation
 
 def.limit used by prop.cgwh-closed
 

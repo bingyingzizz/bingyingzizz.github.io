@@ -1,4 +1,4 @@
-# dep.hg81.027 · definition · draft translation
+# dep.hg81.027 · definition · reviewed translation
 
 def.quotient-module used by prop.bar-resolution-exact
 

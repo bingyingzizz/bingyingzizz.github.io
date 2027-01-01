@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [def-link.abhaus-exact](../proofs/def-link.abhaus-exact.en.md) · definition (reviewed)
 
-- [imp.abhaus-strict-exact](../proofs/imp.abhaus-strict-exact.en.md) · implication (draft)
+- [imp.abhaus-strict-exact](../proofs/imp.abhaus-strict-exact.en.md) · implication (reviewed)
 
 
 Cite: `prop.abhaus-strict-exact` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

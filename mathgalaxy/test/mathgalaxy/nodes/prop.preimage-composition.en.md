@@ -12,6 +12,6 @@ $$(g\circ f)(A)=g(f(A)),\qquad (g\circ f)^{-1}(C)=f^{-1}(g^{-1}(C)).$$
 
 ## Incoming relations and proofs
 
-- [def-link.prop.preimage-composition-function](../proofs/def-link.prop.preimage-composition-function.en.md) · definition (draft)
+- [def-link.prop.preimage-composition-function](../proofs/def-link.prop.preimage-composition-function.en.md) · definition (reviewed)
 
 > continued in nodes/prop.preimage-composition.en.2.md

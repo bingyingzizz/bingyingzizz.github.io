@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.left-exact-criterion)　·　[Chinese page (authoritative)](./prop.left-exact-criterion.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement reviewed · notes draft · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 18 · proposition · cluster Additive and Abelian Categories (`hom.ab`) · Homological Algebra
 names: `Left Exact Criterion` (short) · `Criterion for Left Exactness` (full)

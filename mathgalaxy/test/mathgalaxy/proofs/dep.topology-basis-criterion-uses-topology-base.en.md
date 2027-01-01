@@ -1,4 +1,4 @@
-# dep.topology-basis-criterion-uses-topology-base · definition · draft translation
+# dep.topology-basis-criterion-uses-topology-base · definition · reviewed translation
 
 def.topology-base used by prop.topology-basis-criterion
 

@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.lem-gauss-lemma-exponential-map](../proofs/dep.lem-gauss-lemma-exponential-map.en.md) · definition (draft)
 
-- [imp.gauss-lemma](../proofs/imp.gauss-lemma.en.md) · implication (draft)
+- [imp.gauss-lemma](../proofs/imp.gauss-lemma.en.md) · implication (reviewed)
 
 
 Cite: `lem.gauss-lemma` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

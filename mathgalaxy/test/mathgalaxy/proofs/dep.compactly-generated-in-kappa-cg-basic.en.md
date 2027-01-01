@@ -1,4 +1,4 @@
-# dep.compactly-generated-in-kappa-cg-basic · definition · draft translation
+# dep.compactly-generated-in-kappa-cg-basic · definition · reviewed translation
 
 def.compactly-generated used by prop.kappa-cg-basic
 

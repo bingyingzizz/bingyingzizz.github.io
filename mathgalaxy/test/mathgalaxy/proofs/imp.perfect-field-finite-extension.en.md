@@ -1,4 +1,4 @@
-# imp.perfect-field-finite-extension · implication · draft translation
+# imp.perfect-field-finite-extension · implication · reviewed translation
 
 prop.frobenius-endomorphism + thm.steinitz + prop.perfect-positive-char-criterion ⇒ prop.perfect-field-finite-extension
 

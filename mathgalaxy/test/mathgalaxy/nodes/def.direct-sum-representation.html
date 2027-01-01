@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="给定同一代数 A 的一族表示 (Vi)i∈ I 。它们的直和表示以只有有限个非零分量的向量族 (vi)i∈ I 为底空间，逐分量加法和数乘，作用为 a(vi)i∈ I=(avi)i∈ I. 记作 ⨁i∈ IVi ，第 i 个分量嵌入 ιi 把 vi 放在第 i 个坐标，其余坐标置零。若这些 Vi 是 V 的子表示… · English: Direct Sum of Representations">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.direct-sum-representation.html">
 <link rel="alternate" type="text/markdown" href="def.direct-sum-representation.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.direct-sum-representation.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="def.direct-sum-representation.en.html">
 <link rel="alternate" hreflang="zh-CN" href="def.direct-sum-representation.html">
 <link rel="alternate" hreflang="x-default" href="def.direct-sum-representation.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.direct-sum-representation.html#concept","name":"表示的直和","alternateName":"Direct Sum of Representations","description":"给定同一代数 A 的一族表示 (Vi)i∈ I 。它们的直和表示以只有有限个非零分量的向量族 (vi)i∈ I 为底空间，逐分量加法和数乘，作用为 a(vi)i∈ I=(avi)i∈ I. 记作 ⨁i∈ IVi ，第 i 个分量嵌入 ιi 把 vi 放在第 i 个坐标，其余坐标置零。若这些 Vi 是 V 的子表示…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.direct-sum-representation.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.direct-sum-representation","keywords":"表示论, 抽象代数"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"群与代数表示","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.representation.html"},{"@type":"ListItem","position":4,"name":"表示的直和","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.direct-sum-representation.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#E08A3C">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.direct-sum-representation.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.representation.html">群与代数表示</a><span class="sep">›</span><span aria-current="page">表示的直和</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.direct-sum-representation.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>表示的直和<span class="en" lang="en">Direct Sum of Representations</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=def.direct-sum-representation">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="def.direct-sum-representation.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     
     <ul class="facts"><li>定义</li><li>依赖深度 layer 13</li><li>抽象代数</li><li>群与代数表示</li></ul>
@@ -61,7 +69,7 @@
   <section class="sec"><h2>一般概念</h2><a href="def.product.html">积 / 余积</a></section><section class="sec"><h2>相关性质与结果</h2><a href="prop.direct-sum-representation-universal.html">直和表示的泛性质</a></section>
 <section class="sec notes"><h2>说明</h2><p>记号 <span class="mx">$nV$</span> 表示 <span class="mx">$n$</span> 份 <span class="mx">$V$</span> 的直和。对<a class="pn-xlink" data-xlink="def.group-representation" href="def.group-representation.html" title="有限群表示">群表示</a>也逐分量作用。如何由各分量上的映射得到直和上的映射，见 <a class="pn-xlink" data-xlink="prop.direct-sum-representation-universal" href="prop.direct-sum-representation-universal.html" title="直和表示的泛性质">直和表示的泛性质</a>。 任意指标族的底空间是域上的<a class="pn-xlink" data-xlink="def.module-constructions" href="def.module-constructions.html" title="模的直积、直和与标量限制">模的外直和</a>；内部直和的条件要求各项为<a class="pn-xlink" data-xlink="def.subrepresentation" href="def.subrepresentation.html" title="子表示">子表示</a>。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Given a family of representations of the same <a class="pn-xlink" data-xlink="def.algebra-over-ring" href="def.algebra-over-ring.en.html" title="Algebra over ring">algebra</a> <span class="mx">$A$</span>, denoted <span class="mx">$(V_i)_{i\in I}$</span>, their <strong>direct sum representation</strong> has as underlying space the families of vectors <span class="mx">$(v_i)_{i\in I}$</span> with only finitely many nonzero components, with componentwise addition and scalar multiplication, and action</p><div class="mx mx-d">$$a(v_i)_{i\in I}=(av_i)_{i\in I}.$$</div><p>Write it as <span class="mx">$\bigoplus_{i\in I}V_i$</span>; the component inclusion for index <span class="mx">$i$</span>, denoted <span class="mx">$\iota_i$</span>, places <span class="mx">$v_i$</span> in coordinate <span class="mx">$i$</span>, leaving the other coordinates zero. If these <span class="mx">$V_i$</span> are <a class="pn-xlink" data-xlink="def.subrepresentation" href="def.subrepresentation.en.html" title="Subrepresentation">subrepresentations</a> of <span class="mx">$V$</span> and every vector of <span class="mx">$V$</span> is uniquely a finite sum of vectors in those summands, then <span class="mx">$V$</span> is also called their internal direct sum.</p><h3>Notes <span class="abs-state">draft</span></h3><p>The notation <span class="mx">$nV$</span> denotes the direct sum of <span class="mx">$n$</span> copies of <span class="mx">$V$</span>. For <a class="pn-xlink" data-xlink="def.group-representation" href="def.group-representation.en.html" title="Group rep">group representations</a> the action is likewise componentwise. For constructing a map on the direct sum from the component maps see <a class="pn-xlink" data-xlink="prop.direct-sum-representation-universal" href="prop.direct-sum-representation-universal.en.html" title="Universal property of direct sums of representations">Universal property of direct sums of representations</a>. For any index set, the underlying space is the <a class="pn-xlink" data-xlink="def.module-constructions" href="def.module-constructions.en.html" title="Products, direct sums, and restriction of scalars">external direct sum</a> of modules over a field; internal direct sums require the summands to be <a class="pn-xlink" data-xlink="def.subrepresentation" href="def.subrepresentation.en.html" title="Subrepresentation">subrepresentations</a>.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Given a family of representations of the same <a class="pn-xlink" data-xlink="def.algebra-over-ring" href="def.algebra-over-ring.en.html" title="Algebra over ring">algebra</a> <span class="mx">$A$</span>, denoted <span class="mx">$(V_i)_{i\in I}$</span>, their <strong>direct sum representation</strong> has as underlying space the families of vectors <span class="mx">$(v_i)_{i\in I}$</span> with only finitely many nonzero components, with componentwise addition and scalar multiplication, and action</p><div class="mx mx-d">$$a(v_i)_{i\in I}=(av_i)_{i\in I}.$$</div><p>Write it as <span class="mx">$\bigoplus_{i\in I}V_i$</span>; the component inclusion for index <span class="mx">$i$</span>, denoted <span class="mx">$\iota_i$</span>, places <span class="mx">$v_i$</span> in coordinate <span class="mx">$i$</span>, leaving the other coordinates zero. If these <span class="mx">$V_i$</span> are <a class="pn-xlink" data-xlink="def.subrepresentation" href="def.subrepresentation.en.html" title="Subrepresentation">subrepresentations</a> of <span class="mx">$V$</span> and every vector of <span class="mx">$V$</span> is uniquely a finite sum of vectors in those summands, then <span class="mx">$V$</span> is also called their internal direct sum.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>The notation <span class="mx">$nV$</span> denotes the direct sum of <span class="mx">$n$</span> copies of <span class="mx">$V$</span>. For <a class="pn-xlink" data-xlink="def.group-representation" href="def.group-representation.en.html" title="Group rep">group representations</a> the action is likewise componentwise. For constructing a map on the direct sum from the component maps see <a class="pn-xlink" data-xlink="prop.direct-sum-representation-universal" href="prop.direct-sum-representation-universal.en.html" title="Universal property of direct sums of representations">Universal property of direct sums of representations</a>. For any index set, the underlying space is the <a class="pn-xlink" data-xlink="def.module-constructions" href="def.module-constructions.en.html" title="Products, direct sums, and restriction of scalars">external direct sum</a> of modules over a field; internal direct sums require the summands to be <a class="pn-xlink" data-xlink="def.subrepresentation" href="def.subrepresentation.en.html" title="Subrepresentation">subrepresentations</a>.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">7</span></h3>
 <ul class="edges"><li class="edge" data-kind="implication" id="e-imp.direct-sum-representation-universal">
@@ -241,14 +249,14 @@
       <a href="../browse/algebra.representation.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="def.direct-sum-representation.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="def.direct-sum-representation.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>def.direct-sum-representation</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

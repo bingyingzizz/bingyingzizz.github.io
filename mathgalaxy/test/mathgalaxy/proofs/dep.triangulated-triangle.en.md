@@ -1,4 +1,4 @@
-# dep.triangulated-triangle · definition · draft translation
+# dep.triangulated-triangle · definition · reviewed translation
 
 def.triangle-in-shift-category used by def.triangulated-category
 

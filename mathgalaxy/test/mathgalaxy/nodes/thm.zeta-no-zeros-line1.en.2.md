@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.zeta-no-zeros-line1)　·　[Chinese page (authoritative)](./thm.zeta-no-zeros-line1.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The proof takes logarithms of the Euler product and then forms a weighted sum using the coefficients of the nonnegative trigonometric polynomial $3+4\cos\theta+\cos2\theta=2(1+\cos\theta)^{2}$. At $t=0$ there is a pole, not a zero.
 
 ## Incoming relations and proofs

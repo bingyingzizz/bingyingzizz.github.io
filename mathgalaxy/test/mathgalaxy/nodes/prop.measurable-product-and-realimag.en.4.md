@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.measurable-product-and-realimag)　·　[Chinese page (authoritative)](./prop.measurable-product-and-realimag.md)
 
-- [dep.borel-measurable-product-and-realimag](../proofs/dep.borel-measurable-product-and-realimag.en.md) · definition (draft)
+- [dep.borel-measurable-product-and-realimag](../proofs/dep.borel-measurable-product-and-realimag.en.md) · definition (reviewed)
 
 - [def-link.product-sigma-measurable](../proofs/def-link.product-sigma-measurable.en.md) · definition (reviewed)
 

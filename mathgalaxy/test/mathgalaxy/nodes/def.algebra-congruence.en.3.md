@@ -2,6 +2,9 @@
 English entry · root `../`
 [in graph](../#n=def.algebra-congruence)　·　[Chinese page (authoritative)](./def.algebra-congruence.md)
 
+## Notes · **draft**
+Algebraic congruence is a general notion; congruence modulo an integer is a special example. A congruence allows the quotient set to inherit all the operations (see `prop.algebra-congruence-quotient`).
+
 ## Incoming relations and proofs
 
 - [atlas.dep.equivalence-equational](../proofs/atlas.dep.equivalence-equational.en.md) · definition (draft)

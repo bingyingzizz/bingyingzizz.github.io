@@ -1,4 +1,4 @@
-# def-link.irreducible-element-gauss-content · definition · draft translation
+# def-link.irreducible-element-gauss-content · definition · reviewed translation
 
 def.associate-elements used by lem.gauss-content
 

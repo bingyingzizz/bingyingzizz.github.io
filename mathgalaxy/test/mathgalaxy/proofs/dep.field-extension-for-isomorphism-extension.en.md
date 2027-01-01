@@ -1,4 +1,4 @@
-# dep.field-extension-for-isomorphism-extension · definition · draft translation
+# dep.field-extension-for-isomorphism-extension · definition · reviewed translation
 
 def.field-extension used by lem.isomorphism-extension
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.free-solid-group)　·　[Chinese page (authoritative)](./def.free-solid-group.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 This construction is functorial in continuous maps of profinite sets. That the free solid group is itself solid is proved in `prop.free-solid-solid`; its representation as a product of groups of integers is given by `cor.free-solid-product`.
 
 ## Incoming relations and proofs

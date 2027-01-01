@@ -1,4 +1,4 @@
-# dep.preimage-quotient-topology · definition · draft translation
+# dep.preimage-quotient-topology · definition · reviewed translation
 
 def.preimage used by def.quotient-topology
 

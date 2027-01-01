@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.arctan-half-line-integral)　·　[Chinese page (authoritative)](./prop.arctan-half-line-integral.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The principal branch of arctangent takes values in $(-\pi/2,\pi/2)$. The tangent limit at the right endpoint follows from the endpoint values in `prop.trig-period`; see `prop.trig-quotient-rules` for the tangent derivative.
 
 ## Incoming relations and proofs

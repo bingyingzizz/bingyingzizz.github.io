@@ -1,4 +1,4 @@
-# def-link.prop.fundamental-class-ring-set-ring · definition · draft translation
+# def-link.prop.fundamental-class-ring-set-ring · definition · reviewed translation
 
 def.set-ring used by prop.fundamental-class-ring
 

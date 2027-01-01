@@ -1,4 +1,4 @@
-# dep.derivative-to-mvt · definition · draft translation
+# dep.derivative-to-mvt · definition · reviewed translation
 
 def.derivative used by thm.mvt
 

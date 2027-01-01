@@ -1,4 +1,4 @@
-# dep.prime-for-prime-radical-step · definition · draft translation
+# dep.prime-for-prime-radical-step · definition · reviewed translation
 
 def.prime used by lem.prime-radical-step
 

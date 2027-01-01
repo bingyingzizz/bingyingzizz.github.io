@@ -1,4 +1,4 @@
-# dep.72-ring-to-condensed-ring · definition · draft translation
+# dep.72-ring-to-condensed-ring · definition · reviewed translation
 
 def.ring used by def.condensed-ring
 

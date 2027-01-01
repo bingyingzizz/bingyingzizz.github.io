@@ -1,4 +1,4 @@
-# dep.topology-hausdorff · definition · draft translation
+# dep.topology-hausdorff · definition · reviewed translation
 
 def.topology used by def.hausdorff
 

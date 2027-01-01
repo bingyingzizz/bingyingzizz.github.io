@@ -1,4 +1,4 @@
-# imp.measure-limit-unique · implication · draft translation
+# imp.measure-limit-unique · implication · reviewed translation
 
 def.convergence-in-measure + def.cauchy-in-measure + thm.cauchy-in-measure + prop.measure-basic ⇒ prop.measure-limit-unique
 

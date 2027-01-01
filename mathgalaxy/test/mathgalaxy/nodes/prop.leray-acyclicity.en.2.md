@@ -2,12 +2,12 @@
 English entry · root `../`
 [in graph](../#n=prop.leray-acyclicity)　·　[Chinese page (authoritative)](./prop.leray-acyclicity.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Each term is required to be acyclic for the functor; the complex itself may have nonzero cohomology. For computation using resolutions of objects, see `prop.acyclic-resolution-computation`.
 
 ## Incoming relations and proofs
 
-- [dep.leray-bounded](../proofs/dep.leray-bounded.en.md) · definition (draft)
+- [dep.leray-bounded](../proofs/dep.leray-bounded.en.md) · definition (reviewed)
 
 - [imp.leray-acyclicity](../proofs/imp.leray-acyclicity.en.md) · implication (draft)
 

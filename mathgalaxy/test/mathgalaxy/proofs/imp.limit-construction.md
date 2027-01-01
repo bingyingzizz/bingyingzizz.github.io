@@ -1,7 +1,7 @@
 # 把锥的相容条件写成等化子
 `imp.limit-construction` · 推出 · strong 边 · 根 `../`
 
-`def.product` 积 / 余积 + `def.equalizer` 等化子 + `def.limit` 极限/余极限 → `prop.limit-construction` 极限的构造
+`def.product` 积 / 余积 + `def.equalizer` 等化子 / 余等化子 + `def.limit` 极限/余极限 → `prop.limit-construction` 极限的构造
 
 由积的泛性质，一族 $g_i:Y\to D(i)$ 唯一对应于 $g:Y\to P$。两张到 $Q$ 的映射相等当且仅当所有分量相等，故
 $$pg=qg\quad\iff\quad g_j=D(\alpha)g_i\quad(\alpha:i\to j).$$

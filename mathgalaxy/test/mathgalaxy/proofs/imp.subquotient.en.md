@@ -1,4 +1,4 @@
-# imp.subquotient · implication · draft translation
+# imp.subquotient · implication · reviewed translation
 
 def.semisimple-representation + prop.quotient-representation-construction + lem.zorn + def.subrepresentation + def.irreducible-representation + def.direct-sum-representation ⇒ prop.semisimple-subquotient
 

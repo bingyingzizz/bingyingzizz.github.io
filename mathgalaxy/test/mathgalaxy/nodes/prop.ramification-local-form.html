@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 p:Y→ X 是紧连通 Riemann 面之间的分支覆盖， q∈ Y 。 分歧指数 eq 有定义，且与局部坐标的选择无关。 任取 X 上以 p(q) 为原点的局部坐标 w ，都存在 Y 上以 q 为原点的局部坐标 z ，使 p 在 q 附近写成 w=z^eq 。 q 是分歧点，当且仅当 eq1 。此外 q 有… · English: The ramification index is independent of coordinates and the map is locally a power map">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.ramification-local-form.html">
 <link rel="alternate" type="text/markdown" href="prop.ramification-local-form.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.ramification-local-form.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="prop.ramification-local-form.en.html">
 <link rel="alternate" hreflang="zh-CN" href="prop.ramification-local-form.html">
 <link rel="alternate" hreflang="x-default" href="prop.ramification-local-form.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.ramification-local-form.html#concept","name":"分歧指数的局部标准形","alternateName":"The ramification index is independent of coordinates and the map is locally a power map","description":"设 p:Y→ X 是紧连通 Riemann 面之间的分支覆盖， q∈ Y 。 分歧指数 eq 有定义，且与局部坐标的选择无关。 任取 X 上以 p(q) 为原点的局部坐标 w ，都存在 Y 上以 q 为原点的局部坐标 z ，使 p 在 q 附近写成 w=z^eq 。 q 是分歧点，当且仅当 eq1 。此外 q 有…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.ramification-local-form.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"分支覆盖, Riemann 曲面, 分歧指数"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"拓扑学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology"},{"@type":"ListItem","position":3,"name":"曲面的地形","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.surfaces.html"},{"@type":"ListItem","position":4,"name":"分歧指数的局部标准形","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.ramification-local-form.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#D9649F">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.ramification-local-form.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology">拓扑学</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.surfaces.html">曲面的地形</a><span class="sep">›</span><span aria-current="page">分歧指数的局部标准形</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.ramification-local-form.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>分歧指数的局部标准形<span class="en" lang="en">The ramification index is independent of coordinates and the map is locally a power map</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=prop.ramification-local-form">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="prop.ramification-local-form.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">分歧指数与坐标无关，映射在局部是幂映射</p>
     <ul class="facts"><li>命题</li><li>依赖深度 layer 44</li><li>拓扑学</li><li>复变函数</li><li>曲面的地形</li></ul>
@@ -58,10 +66,10 @@
     <p>设 <span class="mx">$p:Y\to X$</span> 是紧连通 Riemann 面之间的<a class="pn-xlink" data-xlink="def.branched-cover" href="def.branched-cover.html" title="分支覆盖">分支覆盖</a>，<span class="mx">$q\in Y$</span>。</p><ol><li value="1"><a class="pn-xlink" data-xlink="def.ramification-index" href="def.ramification-index.html" title="分歧指数">分歧指数</a> <span class="mx">$e_q$</span> 有定义，且与局部坐标的选择无关。</li><li value="2">任取 <span class="mx">$X$</span> 上以 <span class="mx">$p(q)$</span> 为原点的局部坐标 <span class="mx">$w$</span>，都存在 <span class="mx">$Y$</span> 上以 <span class="mx">$q$</span> 为原点的局部坐标 <span class="mx">$z$</span>，使 <span class="mx">$p$</span> 在 <span class="mx">$q$</span> 附近写成 <span class="mx">$w=z^{e_q}$</span>。</li><li value="3"><span class="mx">$q$</span> 是分歧点，当且仅当 <span class="mx">$e_q&gt;1$</span>。此外 <span class="mx">$q$</span> 有一个邻域，其中除 <span class="mx">$q$</span> 外没有分歧点。</li></ol>
   </section>
 
-  <section class="sec"><h2>所属主题</h2><a href="def.ramification-index.html">分歧指数</a></section>
+<figure data-mg-figure="F-N032" data-v5-figure="prop.ramification-local-form" style="margin:1em auto;max-width:440px;overflow-wrap:anywhere"><img loading="lazy" decoding="async" width="400" height="246" style="display:block;background:#f8fbfd;border-radius:10px;width:100%;height:auto" src="../../assets/mg-old06-fn032-v1.svg" alt="左圆盘分成三个相等扇形，各有一个黑点。右圆盘的正实半径标红，像点位于正虚轴上。"><figcaption style="margin-top:.55em;line-height:1.6;font-size:.94em"><span lang="zh-CN">在局部坐标中取 w=z³。源圆盘沿三条射线分成三个开扇形，各自一一映到沿正实轴剪开的目标圆盘。三个黑点的模都是 4/5，辐角依次相差 2π/3，像都等于 64i/125。中心的分歧指数为 3。</span><small style="display:block;margin-top:.5em">MathGalaxy · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></small></figcaption></figure>  <section class="sec"><h2>所属主题</h2><a href="def.ramification-index.html">分歧指数</a></section>
 <section class="sec notes"><h2>说明</h2><p>这三条只描述 <span class="mx">$p$</span> 在一点附近的行为。论证用到 <span class="mx">$Y$</span> 连通和 <span class="mx">$p$</span> 不恒定，没有用到紧性。整条纤维上的计数见 <a class="pn-xlink" data-xlink="prop.branched-cover-degree" href="prop.branched-cover-degree.html" title="分支覆盖的次数与纤维重数">分支覆盖的次数与纤维重数</a>。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$p:Y\to X$</span> be a <a class="pn-xlink" data-xlink="def.branched-cover" href="def.branched-cover.en.html" title="branched cover of Riemann surfaces">branched covering</a> between compact connected Riemann surfaces and let <span class="mx">$q\in Y$</span>.</p><ol><li value="1">The <a class="pn-xlink" data-xlink="def.ramification-index" href="def.ramification-index.en.html" title="ramification index">ramification index</a> <span class="mx">$e_q$</span> is well-defined and independent of the choice of local coordinates.</li><li value="2">For any local coordinate on <span class="mx">$X$</span> centered at <span class="mx">$p(q)$</span>, denoted by <span class="mx">$w$</span>, there exists a local coordinate on <span class="mx">$Y$</span> centered at <span class="mx">$q$</span>, denoted by <span class="mx">$z$</span>, such that <span class="mx">$p$</span> is expressed near <span class="mx">$q$</span> as <span class="mx">$w=z^{e_q}$</span>.</li><li value="3">The point <span class="mx">$q$</span> is a ramification point if and only if <span class="mx">$e_q&gt;1$</span>. Moreover <span class="mx">$q$</span> has a neighborhood containing no ramification point other than <span class="mx">$q$</span>.</li></ol><h3>Notes <span class="abs-state">draft</span></h3><p>These three assertions describe only the behavior of <span class="mx">$p$</span> near one point. The argument uses connectedness of <span class="mx">$Y$</span> and nonconstancy of <span class="mx">$p$</span>, but not compactness. Counting along an entire fiber is discussed in <a class="pn-xlink" data-xlink="prop.branched-cover-degree" href="prop.branched-cover-degree.en.html" title="Degree and fiber multiplicities of branched coverings">Degree and fiber multiplicities of branched coverings</a>.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$p:Y\to X$</span> be a <a class="pn-xlink" data-xlink="def.branched-cover" href="def.branched-cover.en.html" title="branched cover of Riemann surfaces">branched covering</a> between compact connected Riemann surfaces and let <span class="mx">$q\in Y$</span>.</p><ol><li value="1">The <a class="pn-xlink" data-xlink="def.ramification-index" href="def.ramification-index.en.html" title="ramification index">ramification index</a> <span class="mx">$e_q$</span> is well-defined and independent of the choice of local coordinates.</li><li value="2">For any local coordinate on <span class="mx">$X$</span> centered at <span class="mx">$p(q)$</span>, denoted by <span class="mx">$w$</span>, there exists a local coordinate on <span class="mx">$Y$</span> centered at <span class="mx">$q$</span>, denoted by <span class="mx">$z$</span>, such that <span class="mx">$p$</span> is expressed near <span class="mx">$q$</span> as <span class="mx">$w=z^{e_q}$</span>.</li><li value="3">The point <span class="mx">$q$</span> is a ramification point if and only if <span class="mx">$e_q&gt;1$</span>. Moreover <span class="mx">$q$</span> has a neighborhood containing no ramification point other than <span class="mx">$q$</span>.</li></ol><h3>Notes <span class="abs-state">reviewed</span></h3><p>All three assertions concern only the local behavior of <span class="mx">$p$</span> at a single point. Connectedness of <span class="mx">$Y$</span> and the nonconstancy of <span class="mx">$p$</span> enter the proof; compactness does not. For counting over the whole fiber, see <a class="pn-xlink" data-xlink="prop.branched-cover-degree" href="prop.branched-cover-degree.en.html" title="Degree and fiber multiplicities of branched coverings">Degree and fiber multiplicities of branched coverings</a>.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
 <ul class="edges"><li class="edge" data-kind="implication" id="e-imp.branched-cover-degree">
@@ -106,14 +114,14 @@
       <a href="../browse/topology.surfaces.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="prop.ramification-local-form.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="prop.ramification-local-form.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>prop.ramification-local-form</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

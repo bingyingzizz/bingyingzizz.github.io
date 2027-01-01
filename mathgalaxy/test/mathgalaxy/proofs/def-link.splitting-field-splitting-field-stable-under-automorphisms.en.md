@@ -1,4 +1,4 @@
-# def-link.splitting-field-splitting-field-stable-under-automorphisms · definition · draft translation
+# def-link.splitting-field-splitting-field-stable-under-automorphisms · definition · reviewed translation
 
 def.splitting-field used by lem.splitting-field-stable-under-automorphisms
 

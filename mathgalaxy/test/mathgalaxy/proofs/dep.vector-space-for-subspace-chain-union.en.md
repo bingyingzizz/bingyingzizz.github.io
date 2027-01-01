@@ -1,4 +1,4 @@
-# dep.vector-space-for-subspace-chain-union · definition · draft translation
+# dep.vector-space-for-subspace-chain-union · definition · reviewed translation
 
 def.vector-space used by cor.subspace-chain-union
 

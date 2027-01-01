@@ -1,4 +1,4 @@
-# dep.real-interval · definition · draft translation
+# dep.real-interval · definition · reviewed translation
 
 def.real used by def.interval
 

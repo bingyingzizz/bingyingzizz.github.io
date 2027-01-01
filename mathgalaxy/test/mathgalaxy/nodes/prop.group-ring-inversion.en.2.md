@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.group-ring-inversion)　·　[Chinese page (authoritative)](./prop.group-ring-inversion.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $R$ be a commutative unital ring and $G$ a group. Extending $g\mapsto g^{-1}$ linearly gives $R[G]\cong R[G]^{\mathrm{op}}$. Consequently any left $R[G]$-module can be converted, on the same underlying $R$-module, into a right $R[G]$-module via $m\cdot g=g^{-1}m$.
 
 ## Incoming relations and proofs

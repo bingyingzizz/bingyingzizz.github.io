@@ -1,7 +1,5 @@
 # eq.wo-zorn · equivalence · draft translation
 
-Therefore $u$ is a maximal element of $P$ with respect to $\preceq$. ∎
-
 Zorn's lemma ⇒ well-ordering theorem
 
 Let $X$ be a set. Denote by $\mathcal W$ the set of all ordered pairs $(W,\preceq_W)$, where $W\subseteq X$ and $\preceq_W$ is a well-order on $W$. Obtain all such pairs from $\mathcal P(X)\times\mathcal P(X\times X)$ by separation using `ax.sep`.

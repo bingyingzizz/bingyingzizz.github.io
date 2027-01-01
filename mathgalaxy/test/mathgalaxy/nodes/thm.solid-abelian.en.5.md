@@ -9,6 +9,6 @@ Compactness and projectivity are relative to $\mathbf{Solid}$. For an extremally
 
 - [dep.solid73-free-solid-group-to-solid-abelian](../proofs/dep.solid73-free-solid-group-to-solid-abelian.en.md) · definition (draft)
 
-- [imp.solid-abelian](../proofs/imp.solid-abelian.en.md) · implication (draft)
+- [imp.solid-abelian](../proofs/imp.solid-abelian.en.md) · implication (reviewed)
 
 > continued in nodes/thm.solid-abelian.en.6.md

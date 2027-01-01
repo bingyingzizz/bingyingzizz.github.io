@@ -1,4 +1,4 @@
-# dep.representation-morphism-for-algebra-character-laws · definition · draft translation
+# dep.representation-morphism-for-algebra-character-laws · definition · reviewed translation
 
 def.representation-morphism used by prop.algebra-character-laws
 

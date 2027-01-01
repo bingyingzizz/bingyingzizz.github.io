@@ -1,4 +1,4 @@
-# dep.small-complete-preorder-product · definition · draft translation
+# dep.small-complete-preorder-product · definition · reviewed translation
 
 def.product used by prop.small-complete-preorder
 

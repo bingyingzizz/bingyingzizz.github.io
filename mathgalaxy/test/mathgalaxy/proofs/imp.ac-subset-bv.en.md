@@ -1,4 +1,4 @@
-# imp.ac-subset-bv · implication · draft translation
+# imp.ac-subset-bv · implication · reviewed translation
 
 def.ac-function + def.bounded-variation ⇒ lem.ac-subset-bv
 

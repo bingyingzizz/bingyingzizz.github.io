@@ -1,4 +1,4 @@
-# dep.cg28-hausdorff-to-k-product · definition · draft translation
+# dep.cg28-hausdorff-to-k-product · definition · reviewed translation
 
 def.hausdorff used by prop.k-product
 

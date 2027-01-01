@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.semisimple-module)　·　[Chinese page (authoritative)](./def.semisimple-module.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 11 · definition · cluster Tensor Products and Scalar Restriction (`hom.module`) · Homological Algebra
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $R$ be a unital ring and $M$ a unital left module over it. If $M$ is the sum of all its simple submodules, then $M$ is called semisimple (the zero module is allowed).
 
 ## Incoming relations and proofs

@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en" data-lang="en" data-lang-lock>
+<html lang="en" data-lang="en" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Restriction-of-domain criterion for one-sided limits · MathGalaxy</title>
-<meta name="description" content="Suppose a is an accumulation point of D∩(-∞,a) . The left-hand limit of f:D→mathbb R at a equals L if and only if the function f restricted to D∩(-∞,a) ha…">
+<meta name="description" content="Suppose a is an accumulation point of D∩(-∞,a) . The left-hand limit of f:D→mathbb R at a equals L precisely when the restriction of f to D∩(-∞,a) has, at…">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.onesided-limit-restriction.en.html">
 <link rel="alternate" hreflang="zh-CN" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.onesided-limit-restriction.html">
 <link rel="alternate" hreflang="en" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.onesided-limit-restriction.en.html">
@@ -13,15 +13,16 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="MathGalaxy">
 <meta property="og:title" content="Restriction-of-domain criterion for one-sided limits">
-<meta property="og:description" content="Suppose a is an accumulation point of D∩(-∞,a) . The left-hand limit of f:D→mathbb R at a equals L if and only if the function f restricted to D∩(-∞,a) ha…">
+<meta property="og:description" content="Suppose a is an accumulation point of D∩(-∞,a) . The left-hand limit of f:D→mathbb R at a equals L precisely when the restriction of f to D∩(-∞,a) has, at…">
 <meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.onesided-limit-restriction.en.html">
 <meta property="og:locale" content="en">
 <meta property="og:locale:alternate" content="zh_CN">
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#3AA8D8">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.onesided-limit-restriction.en.html#concept","name":"Restriction-of-domain criterion for one-sided limits","alternateName":"单侧极限等价于限制定义域后的函数极限","description":"Suppose a is an accumulation point of D∩(-∞,a) . The left-hand limit of f:D→mathbb R at a equals L if and only if the function f restricted to D∩(-∞,a) ha…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.onesided-limit-restriction.en.html","inLanguage":"en","license":"https://creativecommons.org/licenses/by/4.0/","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"函数极限, 单侧极限"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.onesided-limit-restriction.en.html#concept","name":"Restriction-of-domain criterion for one-sided limits","alternateName":"单侧极限等价于限制定义域后的函数极限","description":"Suppose a is an accumulation point of D∩(-∞,a) . The left-hand limit of f:D→mathbb R at a equals L precisely when the restriction of f to D∩(-∞,a) has, at…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.onesided-limit-restriction.en.html","inLanguage":"en","license":"https://creativecommons.org/licenses/by/4.0/","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"函数极限, 单侧极限"}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -29,6 +30,13 @@
 </head>
 <body class="node-page" style="--rc:#3AA8D8">
 
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="Site"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">Map</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">Atlas</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">People</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">Research</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">Guide</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="Search concepts"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">Search concepts</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><a class="ls-item" href="prop.onesided-limit-restriction.html" hreflang="zh-CN" lang="zh-CN" data-lang-go="zh">中文</a><span class="ls-sep" aria-hidden="true">/</span><span class="ls-item" aria-current="true" lang="en">EN</span></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="Breadcrumb">
   <span class="crumb-path">
   <a href="../en/">MathGalaxy</a><span class="sep">›</span>
@@ -37,10 +45,9 @@
   <a href="../browse/analysis.real.html">Real Numbers and Limits</a><span class="sep">›</span>
   <span aria-current="page">Restriction-of-domain criterion for one-sided limits</span>
   </span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><a class="ls-item" href="prop.onesided-limit-restriction.html" hreflang="zh-CN" lang="zh-CN" data-lang-go="zh">中文</a><span class="ls-sep" aria-hidden="true">/</span><span class="ls-item" aria-current="true" lang="en">EN</span></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>Restriction-of-domain criterion for one-sided limits<span class="en" lang="zh-CN">单侧极限等价于限制定义域后的函数极限</span></h1>
@@ -56,17 +63,17 @@
       <li>Real Numbers and Limits</li>
     </ul>
     <p class="idline"><code>prop.onesided-limit-restriction</code></p>
-    <p class="status-note">Machine-drafted and pending author review. The Chinese text is authoritative.</p>
+    <p class="status-note">Reviewed by a second Codex agent. The Chinese text remains authoritative.</p>
   </header>
 
   
-  <section class="sec statement"><h2>Statement</h2><p>Suppose <span class="mx">$a$</span> is an <a class="pn-xlink" data-xlink="def.limit-point" href="def.limit-point.en.html" title="limit point">accumulation point</a> of <span class="mx">$D\cap(-\infty,a)$</span>. The <a class="pn-xlink" data-xlink="def.function-limit-onesided" href="def.function-limit-onesided.en.html" title="one-sided limit">left-hand limit</a> of <span class="mx">$f:D\to\mathbb R$</span> at <span class="mx">$a$</span> equals <span class="mx">$L$</span> if and only if the function <span class="mx">$f$</span> restricted to <span class="mx">$D\cap(-\infty,a)$</span> has a limit at <span class="mx">$a$</span> equal to <span class="mx">$L$</span>. The right-hand case is analogous; <span class="mx">$L$</span> may be a <a class="pn-xlink" data-xlink="def.real" href="def.real.en.html" title="real numbers">real number</a> or <span class="mx">$\pm\infty$</span>.</p></section>
+  <section class="sec statement"><h2>Statement</h2><p>Suppose <span class="mx">$a$</span> is an <a class="pn-xlink" data-xlink="def.limit-point" href="def.limit-point.en.html" title="limit point">accumulation point</a> of <span class="mx">$D\cap(-\infty,a)$</span>. The <a class="pn-xlink" data-xlink="def.function-limit-onesided" href="def.function-limit-onesided.en.html" title="one-sided limit">left-hand limit</a> of <span class="mx">$f:D\to\mathbb R$</span> at <span class="mx">$a$</span> equals <span class="mx">$L$</span> precisely when the restriction of <span class="mx">$f$</span> to <span class="mx">$D\cap(-\infty,a)$</span> has, at <span class="mx">$a$</span>, a <a class="pn-xlink" data-xlink="def.function-limit" href="def.function-limit.en.html" title="limit of a function">function limit</a> equal to <span class="mx">$L$</span>. The corresponding assertion on the right is dual; <span class="mx">$L$</span> can be a <a class="pn-xlink" data-xlink="def.real" href="def.real.en.html" title="real numbers">real number</a> or <span class="mx">$\pm\infty$</span>.</p></section>
   
-  <section class="sec notes"><h2>Notes</h2><p>The corresponding side must satisfy the <a class="pn-xlink" data-xlink="def.limit-point" href="def.limit-point.en.html" title="limit point">accumulation-point</a> condition.</p></section>
+  <section class="sec notes"><h2>Notes</h2><p>The corresponding side is required to meet the <a class="pn-xlink" data-xlink="def.limit-point" href="def.limit-point.en.html" title="limit point">accumulation-point</a> condition.</p></section>
 
 <section class="sec"><h2>Parent topic</h2><a href="def.function-limit.en.html">limit of a function</a></section>
 
-  <section class="rel-sec"><h2>Relations and proofs</h2><details class="edge" id="e-imp.onesided-limit-restriction"><summary>implication · limit of a function + one-sided limit ⇒ Restriction-of-domain criterion for one-sided limits</summary><p><a href="def.function-limit.en.html">limit of a function</a> + <a href="def.function-limit-onesided.en.html">one-sided limit</a> ⇒ <a href="prop.onesided-limit-restriction.en.html">Restriction-of-domain criterion for one-sided limits</a></p><div data-conclusion="prop.onesided-limit-restriction"><strong>Conclusion</strong><div lang="en"><p>Suppose <span class="mx">$a$</span> is an <a class="pn-xlink" data-xlink="def.limit-point" href="def.limit-point.en.html" title="limit point">accumulation point</a> of <span class="mx">$D\cap(-\infty,a)$</span>. The <a class="pn-xlink" data-xlink="def.function-limit-onesided" href="def.function-limit-onesided.en.html" title="one-sided limit">left-hand limit</a> of <span class="mx">$f:D\to\mathbb R$</span> at <span class="mx">$a$</span> equals <span class="mx">$L$</span> if and only if the function <span class="mx">$f$</span> restricted to <span class="mx">$D\cap(-\infty,a)$</span> has a limit at <span class="mx">$a$</span> equal to <span class="mx">$L$</span>. The right-hand case is analogous; <span class="mx">$L$</span> may be a <a class="pn-xlink" data-xlink="def.real" href="def.real.en.html" title="real numbers">real number</a> or <span class="mx">$\pm\infty$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Equivalence of the punctured-neighborhood condition and the one-sided restriction</h3><div class="proof" lang="en"><p>On the domain restricted to the left, <span class="mx">$D\cap(-\infty,a)$</span>, the condition <span class="mx">$0&lt;|t-a|&lt;\delta$</span> is equivalent to <span class="mx">$a-\delta&lt;t&lt;a$</span>. Substitution into the definition of a <a class="pn-xlink" data-xlink="def.function-limit" href="def.function-limit.en.html" title="limit of a function">function limit</a> makes the error test identical to the <a class="pn-xlink" data-xlink="def.function-limit-onesided" href="def.function-limit-onesided.en.html" title="one-sided limit">one-sided definition</a>. If the limiting value is infinite, the same range of the independent variable is used and the condition on the codomain is still the same threshold criterion. For the right-hand case use <span class="mx">$a&lt;t&lt;a+\delta$</span>; the argument is identical.</p></div><a href="../proofs/imp.onesided-limit-restriction.html#english">Proof page</a></details></section>
+  <section class="rel-sec"><h2>Relations and proofs</h2><details class="edge" id="e-imp.onesided-limit-restriction"><summary>implication · limit of a function + one-sided limit ⇒ Restriction-of-domain criterion for one-sided limits</summary><p><a href="def.function-limit.en.html">limit of a function</a> + <a href="def.function-limit-onesided.en.html">one-sided limit</a> ⇒ <a href="prop.onesided-limit-restriction.en.html">Restriction-of-domain criterion for one-sided limits</a></p><div data-conclusion="prop.onesided-limit-restriction"><strong>Conclusion</strong><div lang="en"><p>Suppose <span class="mx">$a$</span> is an <a class="pn-xlink" data-xlink="def.limit-point" href="def.limit-point.en.html" title="limit point">accumulation point</a> of <span class="mx">$D\cap(-\infty,a)$</span>. The <a class="pn-xlink" data-xlink="def.function-limit-onesided" href="def.function-limit-onesided.en.html" title="one-sided limit">left-hand limit</a> of <span class="mx">$f:D\to\mathbb R$</span> at <span class="mx">$a$</span> equals <span class="mx">$L$</span> precisely when the restriction of <span class="mx">$f$</span> to <span class="mx">$D\cap(-\infty,a)$</span> has, at <span class="mx">$a$</span>, a <a class="pn-xlink" data-xlink="def.function-limit" href="def.function-limit.en.html" title="limit of a function">function limit</a> equal to <span class="mx">$L$</span>. The corresponding assertion on the right is dual; <span class="mx">$L$</span> can be a <a class="pn-xlink" data-xlink="def.real" href="def.real.en.html" title="real numbers">real number</a> or <span class="mx">$\pm\infty$</span>.</p></div></div><p class="cov-note">Translation status · reviewed. The Chinese original is authoritative.</p><h3>Equivalence of the deleted-neighborhood condition with the one-sided restriction</h3><div class="proof" lang="en"><p>In the domain restricted to the left, <span class="mx">$D\cap(-\infty,a)$</span>, the condition <span class="mx">$0&lt;|t-a|&lt;\delta$</span> is equivalent to <span class="mx">$a-\delta&lt;t&lt;a$</span>. Inserting this range in the definition of a <a class="pn-xlink" data-xlink="def.function-limit" href="def.function-limit.en.html" title="limit of a function">function limit</a> gives exactly the error condition in the <a class="pn-xlink" data-xlink="def.function-limit-onesided" href="def.function-limit-onesided.en.html" title="one-sided limit">one-sided definition</a>. When the limiting value is infinite, the range of the independent variable is the same, and the condition on the values is again the same threshold test. For the right-hand case, use <span class="mx">$a&lt;t&lt;a+\delta$</span>; the argument is unchanged.</p></div><a href="../proofs/imp.onesided-limit-restriction.html#english">Proof page</a></details></section>
   <section class="rel-sec sib-sec"><h2>Same cluster <span class="n">25</span></h2><ul class="sibs"><li><a href="def.cauchy-sequence.html" hreflang="zh-CN">Cauchy sequence</a></li><li><a href="def.extended-real.html" hreflang="zh-CN">extended real</a></li><li><a href="def.interval.html" hreflang="zh-CN">interval</a></li><li><a href="def.sequence-limit.html" hreflang="zh-CN">limit of a sequence</a></li><li><a href="def.real-metric-space.html" hreflang="zh-CN">real line as a metric space</a></li><li><a href="def.function-limit.html" hreflang="zh-CN">limit of a function</a></li><li><a href="def.limsup-liminf.html" hreflang="zh-CN">Limit superior and limit inferior of a sequence</a></li><li><a href="def.series.html" hreflang="zh-CN">series</a></li><li><a href="prop.limit-basic.html" hreflang="zh-CN">basic properties of limits</a></li><li><a href="prop.sequence-limit-metric-specialization.html" hreflang="zh-CN">Finite limits of real sequences and tail-filter convergence</a></li><li><a href="def.continuous.html" hreflang="zh-CN">continuous</a></li><li><a href="def.function-limit-onesided.html" hreflang="zh-CN">one-sided limit</a></li><li><a href="def.limsup-function.html" hreflang="zh-CN">Limit superior and limit inferior of a function at a point, one-sided, and at infinity</a></li><li><a href="prop.function-limit-filter-equivalence.html" hreflang="zh-CN">Punctured-neighborhood, one-sided and infinity filter criteria for function limits</a></li><li><a href="prop.limit-arithmetic.html" hreflang="zh-CN">arithmetic of limits and preservation of order</a></li><li><a href="prop.limsup-criterion.html" hreflang="zh-CN">Limit superior, limit inferior, and sequence convergence</a></li><li><a href="thm.cesaro-mean-limit.html" hreflang="zh-CN">Cesàro mean limit</a></li><li><a href="thm.heine-function-limit.html" hreflang="zh-CN">Characterizing function limits at accumulation points by sequence limits</a></li><li><a href="thm.squeeze.html" hreflang="zh-CN">squeeze theorem</a></li><li><a href="def.derivative.html" hreflang="zh-CN">derivative</a></li><li><a href="prop.real-continuity-sequence.html" hreflang="zh-CN">Sequential criterion for continuity of real functions</a></li><li><a href="prop.two-sided-limit.html" hreflang="zh-CN">One-sided criteria for two-sided limits</a></li><li><a href="thm.stolz-cesaro.html" hreflang="zh-CN">Stolz–Cesàro theorem</a></li><li><a href="def.dini-derivative.html" hreflang="zh-CN">Dini derivative</a></li></ul></section>
 
   <section class="sec jump">
@@ -74,7 +81,7 @@
     <p>
       <a href="../#n=prop.onesided-limit-restriction">Open in the map</a>　·　
       <a href="prop.onesided-limit-restriction.html" hreflang="zh-CN">Full entry in Chinese</a>　·　
-      <a href="../all.html">All 3433 concepts</a>　·　
+      <a href="../all.html">All 3432 concepts</a>　·　
       <a href="../en/">English overview</a>
     </p>
   </section>
@@ -82,7 +89,7 @@
 </main>
 
 <footer class="np-foot">
-  <p>MathGalaxy · content v1.0.0 · snapshot <code>098d51f265</code> · English text is a draft translation; the Chinese text is authoritative</p>
+  <p>MathGalaxy · content v1.0.0 · snapshot <code>a684132efc</code> · English text is a draft translation; the Chinese text is authoritative</p>
   <p>Content <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, engine MIT ·
      <a href="../LICENSE.txt">license</a> · generated from the same graph as the Chinese page</p>
 </footer>

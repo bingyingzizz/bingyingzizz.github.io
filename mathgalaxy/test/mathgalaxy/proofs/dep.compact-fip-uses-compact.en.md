@@ -1,4 +1,4 @@
-# dep.compact-fip-uses-compact · definition · draft translation
+# dep.compact-fip-uses-compact · definition · reviewed translation
 
 def.compact used by prop.compact-fip
 

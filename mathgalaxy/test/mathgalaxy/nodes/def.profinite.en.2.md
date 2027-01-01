@@ -11,6 +11,6 @@ By `prop.product-continuity` and `prop.subspace-continuity`, a map into $\varpro
 
 - [dep.profinite-uses-product-topology](../proofs/dep.profinite-uses-product-topology.en.md) · definition (draft)
 
-- [dep.profinite-uses-subspace-topology](../proofs/dep.profinite-uses-subspace-topology.en.md) · definition (draft)
+- [dep.profinite-uses-subspace-topology](../proofs/dep.profinite-uses-subspace-topology.en.md) · definition (reviewed)
 
 > continued in nodes/def.profinite.en.3.md

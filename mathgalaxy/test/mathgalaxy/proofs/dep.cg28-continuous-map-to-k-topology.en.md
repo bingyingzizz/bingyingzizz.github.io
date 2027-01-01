@@ -1,4 +1,4 @@
-# dep.cg28-continuous-map-to-k-topology · definition · draft translation
+# dep.cg28-continuous-map-to-k-topology · definition · reviewed translation
 
 def.continuous-map used by def.k-topology
 

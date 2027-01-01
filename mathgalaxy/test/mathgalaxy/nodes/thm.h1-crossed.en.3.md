@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.h1-crossed)　·　[Chinese page (authoritative)](./thm.h1-crossed.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 If $G$ is finite while $M$ is torsion-free as an abelian group and has trivial action, this Hom group is zero. In the general action the product formula for crossed homomorphisms cannot omit the action of the first group element on the second term. For the definition see `def.crossed-homomorphism`.
 
 ## Incoming relations and proofs

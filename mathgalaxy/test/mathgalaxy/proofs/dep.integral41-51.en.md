@@ -1,4 +1,4 @@
-# dep.integral41-51 · definition · draft translation
+# dep.integral41-51 · definition · reviewed translation
 
 def.integral-over-set used by prop.nonnegative-integral-order
 

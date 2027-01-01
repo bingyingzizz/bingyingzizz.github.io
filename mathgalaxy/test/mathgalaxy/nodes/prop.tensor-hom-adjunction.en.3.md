@@ -2,8 +2,6 @@
 English entry · root `../`
 [in graph](../#n=prop.tensor-hom-adjunction)　·　[Chinese page (authoritative)](./prop.tensor-hom-adjunction.md)
 
-- [dep.hom-functor-to-tensor-hom-adjunction](../proofs/dep.hom-functor-to-tensor-hom-adjunction.en.md) · definition (draft)
-
 - [dep.adjoint-to-tensor-hom-adjunction](../proofs/dep.adjoint-to-tensor-hom-adjunction.en.md) · definition (draft)
 
 - [dep.vector-space-to-tensor-hom-adjunction](../proofs/dep.vector-space-to-tensor-hom-adjunction.en.md) · definition (draft)

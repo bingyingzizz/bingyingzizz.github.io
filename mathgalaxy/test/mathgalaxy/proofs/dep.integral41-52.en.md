@@ -1,4 +1,4 @@
-# dep.integral41-52 · definition · draft translation
+# dep.integral41-52 · definition · reviewed translation
 
 def.complex used by prop.integrability-criteria
 

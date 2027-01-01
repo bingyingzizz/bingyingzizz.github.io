@@ -6,7 +6,7 @@ $$\operatorname{Ext}^{n}_{\mathcal{A}}(P,\ M) = 0 \qquad (n > 0), \qquad \operat
 
 Note that this does **not** require $\mathcal{A}$ to have enough projectives — $P$ being projective itself gives a projective resolution of $P$ of length $0$.
 
-## Notes · **draft**
+## Notes · **reviewed**
 For the dual computation with an injective target, see `prop.ext-injective-vanishes`.
 
 ## Incoming relations and proofs

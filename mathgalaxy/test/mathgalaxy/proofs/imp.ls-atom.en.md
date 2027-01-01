@@ -1,4 +1,4 @@
-# imp.ls-atom · implication · draft translation
+# imp.ls-atom · implication · reviewed translation
 
 def.lebesgue-stieltjes + thm.ls-exists + prop.measure-basic ⇒ prop.ls-atom
 

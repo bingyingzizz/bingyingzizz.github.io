@@ -1,4 +1,4 @@
-# dep.internal-hom-representation-free-abelian-sheaf · definition · draft translation
+# dep.internal-hom-representation-free-abelian-sheaf · definition · reviewed translation
 
 def.free-abelian-sheaf used by prop.internal-hom-representation
 

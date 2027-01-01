@@ -1,4 +1,4 @@
-# dep.convergence-modes-cauchy-in-measure · definition · draft translation
+# dep.convergence-modes-cauchy-in-measure · definition · reviewed translation
 
 def.convergence-in-measure used by thm.cauchy-in-measure
 

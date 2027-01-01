@@ -1,4 +1,4 @@
-# dep.set-ring-finitely-additive · definition · draft translation
+# dep.set-ring-finitely-additive · definition · reviewed translation
 
 def.set-ring used by def.finitely-additive
 

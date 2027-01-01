@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [dep.jordan-subspace](../proofs/dep.jordan-subspace.en.md) · definition (reviewed)
 
-- [dep.sym-complex-def-jordan-curve](../proofs/dep.sym-complex-def-jordan-curve.en.md) · definition (draft)
+- [dep.sym-complex-def-jordan-curve](../proofs/dep.sym-complex-def-jordan-curve.en.md) · definition (reviewed)
 
 
 Cite: `def.jordan-curve` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

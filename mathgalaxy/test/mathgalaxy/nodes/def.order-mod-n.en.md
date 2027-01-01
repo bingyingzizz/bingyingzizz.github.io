@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=def.order-mod-n)　·　[Chinese page (authoritative)](./def.order-mod-n.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement draft · notes reviewed · name derived
 
 layer 19 · definition · cluster Quadratic Residues and Primitive Roots (`number.quadratic`) · Number Theory
 

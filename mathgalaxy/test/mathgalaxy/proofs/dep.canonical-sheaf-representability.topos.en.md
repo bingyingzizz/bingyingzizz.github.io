@@ -1,4 +1,4 @@
-# dep.canonical-sheaf-representability.topos · definition · draft translation
+# dep.canonical-sheaf-representability.topos · definition · reviewed translation
 
 def.topos used by prop.canonical-sheaf-representability
 

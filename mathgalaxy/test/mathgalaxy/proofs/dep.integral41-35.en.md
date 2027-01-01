@@ -1,4 +1,4 @@
-# dep.integral41-35 · definition · draft translation
+# dep.integral41-35 · definition · reviewed translation
 
 def.complex used by prop.L1-vector-space
 

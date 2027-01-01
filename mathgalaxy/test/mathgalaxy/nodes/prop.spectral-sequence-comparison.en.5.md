@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.spectral-sequence-comparison)　·　[Chinese page (authoritative)](./prop.spectral-sequence-comparison.md)
 
-- [dep.q1516.spectral-sequence-convergence.prop.spectral-sequence-comparison](../proofs/dep.q1516.spectral-sequence-convergence.prop.spectral-sequence-comparison.en.md) · definition (draft)
+- [dep.q1516.spectral-sequence-convergence.prop.spectral-sequence-comparison](../proofs/dep.q1516.spectral-sequence-convergence.prop.spectral-sequence-comparison.en.md) · definition (reviewed)
 
 - [imp.spectral-sequence-comparison](../proofs/imp.spectral-sequence-comparison.en.md) · implication (draft)
 

@@ -1,4 +1,4 @@
-# dep.formal-derivative-for-multiple-root-gcd · definition · draft translation
+# dep.formal-derivative-for-multiple-root-gcd · definition · reviewed translation
 
 def.formal-derivative used by thm.multiple-root-gcd
 

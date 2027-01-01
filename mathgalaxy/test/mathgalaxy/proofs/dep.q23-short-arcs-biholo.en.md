@@ -1,7 +1,7 @@
-# dep.q23-short-arcs-biholo · definition · draft translation
+# dep.q23-short-arcs-biholo · definition · reviewed translation
 
 def.biholomorphic used by prop.conformal-short-image-arcs
 
-A biholomorphic parametrization by the disk is a hypothesis.
+The hypothesis is a biholomorphic parametrization from the disk.
 
 [Chinese original](./dep.q23-short-arcs-biholo.md)

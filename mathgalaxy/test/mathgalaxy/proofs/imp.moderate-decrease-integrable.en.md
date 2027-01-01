@@ -1,4 +1,4 @@
-# imp.moderate-decrease-integrable · implication · draft translation
+# imp.moderate-decrease-integrable · implication · reviewed translation
 
 prop.integrable-examples + prop.improper-comparison + thm.ftc-riemann-part2 ⇒ prop.moderate-decrease-integrable
 

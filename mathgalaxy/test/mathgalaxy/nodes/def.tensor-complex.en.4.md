@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.tensor-complex)　·　[Chinese page (authoritative)](./def.tensor-complex.md)
 
-## Notes · **draft**
-The sign convention comes from `def.total-complex`; the two directional differentials commute and square to zero, so the cross terms cancel and $D^2=0$. For unbounded complexes a diagonal can contain infinitely many terms; take the coproduct, not the product. If only finitely many components in each degree are nonzero, the two totalizations agree naturally; in general, for unbounded complexes, the direct sum cannot be replaced by a product. No quasi-isomorphic replacement has yet been made, so this is not derived tensor product.
+## Notes · **reviewed**
+The sign convention is that of `def.total-complex`. The two directional differentials commute and each squares to zero, making the cross terms cancel, so $D^2=0$. In an unbounded complex a degree diagonal may contain infinitely many terms: we still take the coproduct rather than the product. When only finitely many components in a degree are nonzero, the two totalizations agree naturally. In general, for unbounded complexes, one cannot substitute products for direct sums. No quasi-isomorphic replacement has been taken at this stage, so this is not the derived tensor product.
 
 > continued in nodes/def.tensor-complex.en.5.md

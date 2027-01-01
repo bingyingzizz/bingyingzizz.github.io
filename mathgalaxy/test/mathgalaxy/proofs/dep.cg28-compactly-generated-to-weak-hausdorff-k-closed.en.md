@@ -1,4 +1,4 @@
-# dep.cg28-compactly-generated-to-weak-hausdorff-k-closed · definition · draft translation
+# dep.cg28-compactly-generated-to-weak-hausdorff-k-closed · definition · reviewed translation
 
 def.compactly-generated used by prop.weak-hausdorff-k-closed
 

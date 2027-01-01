@@ -1,4 +1,4 @@
-# dep.union-inter-to-ordinal-successor-limit · definition · draft translation
+# dep.union-inter-to-ordinal-successor-limit · definition · reviewed translation
 
 def.union-inter used by prop.ordinal-successor-limit
 

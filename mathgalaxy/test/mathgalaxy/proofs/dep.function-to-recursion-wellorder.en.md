@@ -1,4 +1,4 @@
-# dep.function-to-recursion-wellorder · definition · draft translation
+# dep.function-to-recursion-wellorder · definition · reviewed translation
 
 def.function used by thm.recursion-wellorder
 

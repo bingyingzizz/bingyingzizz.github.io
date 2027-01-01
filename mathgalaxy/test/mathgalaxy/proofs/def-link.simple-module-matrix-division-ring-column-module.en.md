@@ -1,4 +1,4 @@
-# def-link.simple-module-matrix-division-ring-column-module · definition · draft translation
+# def-link.simple-module-matrix-division-ring-column-module · definition · reviewed translation
 
 def.simple-module used by prop.matrix-division-ring-column-module
 

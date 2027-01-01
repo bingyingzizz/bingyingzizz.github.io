@@ -1,4 +1,4 @@
-# def-link.scalar-extension-fg-module-base-change · definition · draft translation
+# def-link.scalar-extension-fg-module-base-change · definition · reviewed translation
 
 def.scalar-extension used by prop.fg-module-base-change
 

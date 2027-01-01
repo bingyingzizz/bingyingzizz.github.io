@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.real-banach-chaus-acyclic)　·　[Chinese page (authoritative)](./thm.real-banach-chaus-acyclic.md)
 
-- [dep.real-banach-chaus-acyclic-uses-sheaf-cohomology](../proofs/dep.real-banach-chaus-acyclic-uses-sheaf-cohomology.en.md) · definition (draft)
+- [dep.real-banach-chaus-acyclic-uses-sheaf-cohomology](../proofs/dep.real-banach-chaus-acyclic-uses-sheaf-cohomology.en.md) · definition (reviewed)
 
 - [dep.banach-realchaus-acyclic](../proofs/dep.banach-realchaus-acyclic.en.md) · definition (reviewed)
 

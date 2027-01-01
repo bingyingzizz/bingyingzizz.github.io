@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.group-homology)　·　[Chinese page (authoritative)](./def.group-homology.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 24 · definition · cluster Group Cohomology (`hom.group`) · Homological Algebra / Abstract Algebra
 names: `group homology` (short) · `Group homology $H_n(G,M)$` (full)

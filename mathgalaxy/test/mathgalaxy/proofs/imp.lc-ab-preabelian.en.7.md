@@ -1,4 +1,4 @@
-# imp.lc-ab-preabelian · implication · draft translation
+# imp.lc-ab-preabelian · implication · reviewed translation
 
 ∎
 

@@ -2,9 +2,11 @@
 English entry · root `../`
 [in graph](../#n=thm.riesz-sigma-finite)　·　[Chinese page (authoritative)](./thm.riesz-sigma-finite.md)
 
-- [dep.dual-banach-riesz-sigma-finite](../proofs/dep.dual-banach-riesz-sigma-finite.en.md) · definition (draft)
+- [dep.measure-space-riesz-sigma-finite](../proofs/dep.measure-space-riesz-sigma-finite.en.md) · definition (reviewed)
 
-- [dep.conjugate-exponents-riesz-sigma-finite](../proofs/dep.conjugate-exponents-riesz-sigma-finite.en.md) · definition (draft)
+- [dep.dual-banach-riesz-sigma-finite](../proofs/dep.dual-banach-riesz-sigma-finite.en.md) · definition (reviewed)
+
+- [dep.conjugate-exponents-riesz-sigma-finite](../proofs/dep.conjugate-exponents-riesz-sigma-finite.en.md) · definition (reviewed)
 
 - [imp.riesz-sigma-finite](../proofs/imp.riesz-sigma-finite.en.md) · implication (draft)
 

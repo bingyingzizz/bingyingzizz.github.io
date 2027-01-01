@@ -1,4 +1,4 @@
-# dep.cg28-fibered-product-to-cg-colimits-not-universal · definition · draft translation
+# dep.cg28-fibered-product-to-cg-colimits-not-universal · definition · reviewed translation
 
 def.fibered-product used by ex.cg-colimits-not-universal
 

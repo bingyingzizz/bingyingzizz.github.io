@@ -1,4 +1,4 @@
-# dep.integral41-20 · definition · draft translation
+# dep.integral41-20 · definition · reviewed translation
 
 def.measure used by thm.termwise-L1
 

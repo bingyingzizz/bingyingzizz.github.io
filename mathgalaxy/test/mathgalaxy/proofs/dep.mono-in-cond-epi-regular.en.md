@@ -1,4 +1,4 @@
-# dep.mono-in-cond-epi-regular · definition · draft translation
+# dep.mono-in-cond-epi-regular · definition · reviewed translation
 
 def.mono used by prop.cond-epi-regular
 

@@ -4,7 +4,7 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [def-link.noetherian-module-noetherian-module-short-exact](../proofs/def-link.noetherian-module-noetherian-module-short-exact.en.md) · definition (draft)
+- [def-link.noetherian-module-noetherian-module-short-exact](../proofs/def-link.noetherian-module-noetherian-module-short-exact.en.md) · definition (reviewed)
 
 - [def-link.exact-sequence-noetherian-module-short-exact](../proofs/def-link.exact-sequence-noetherian-module-short-exact.en.md) · definition (draft)
 

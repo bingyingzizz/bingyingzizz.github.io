@@ -1,4 +1,4 @@
-# imp.artin-fixed-field-degree · implication · draft translation
+# imp.artin-fixed-field-degree · implication · reviewed translation
 
 **Independence of automorphisms.** Restricting distinct field automorphisms to $K^\times$ gives pairwise distinct homomorphisms of multiplicative groups. By Dedekind’s independence theorem they are linearly independent on $K^\times$ and hence on all of $K$.
 

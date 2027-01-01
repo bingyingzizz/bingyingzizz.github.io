@@ -1,4 +1,4 @@
-# imp.continuous-composition · implication · draft translation
+# imp.continuous-composition · implication · reviewed translation
 
 def.continuous-map + prop.preimage-composition ⇒ prop.continuous-composition
 

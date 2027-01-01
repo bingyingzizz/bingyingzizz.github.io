@@ -1,4 +1,4 @@
-# dep.sheaf66-derived-topos · definition · draft translation
+# dep.sheaf66-derived-topos · definition · reviewed translation
 
 def.topos used by prop.derived-abelian-sheaf-tensor-hom-adjunction
 

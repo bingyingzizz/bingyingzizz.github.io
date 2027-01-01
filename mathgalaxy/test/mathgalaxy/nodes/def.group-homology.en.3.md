@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.group-homology)　·　[Chinese page (authoritative)](./def.group-homology.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Zeroth group homology is naturally isomorphic to $M_G$, and negative degrees are zero by convention. For the computation using the bar resolution and the identification of $H_1(G,\mathbb Z)$, see `prop.group-homology-bar`. This is algebraic group homology of discrete groups, with no additional topological or continuity conditions.
 
 ## Incoming relations and proofs

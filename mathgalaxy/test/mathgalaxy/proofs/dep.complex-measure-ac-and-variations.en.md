@@ -1,4 +1,4 @@
-# dep.complex-measure-ac-and-variations · definition · draft translation
+# dep.complex-measure-ac-and-variations · definition · reviewed translation
 
 def.complex-measure used by prop.ac-and-variations
 

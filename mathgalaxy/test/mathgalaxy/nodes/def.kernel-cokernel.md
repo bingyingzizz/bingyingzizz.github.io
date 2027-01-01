@@ -8,7 +8,7 @@ layer 14 · 定义 · 加法与阿贝尔范畴 · 同调代数+范畴论
 设范畴 $\mathcal C$ 有零态射（见 `def.zero-morphism`），且 $u:M\to N$ 是态射。若相应的等化子、余等化子存在，则 $u$ 的**核**是 $u$ 与 $0_{M,N}$ 的等化子，**余核**是它们的余等化子。
 
 ## 为什么成立（入边，证明在 proofs/）
-- [`def.equalizer`](../nodes/def.equalizer.md) 等化子：用到了定义 等化子　[proofs/def-link.kernel-eq.md](../proofs/def-link.kernel-eq.md)
+- [`def.equalizer`](../nodes/def.equalizer.md) 等化子 / 余等化子：用到了定义 等化子 / 余等化子　[proofs/def-link.kernel-eq.md](../proofs/def-link.kernel-eq.md)
 
 - …另有入边，续页见 [第 2 页](./def.kernel-cokernel.2.md)
 

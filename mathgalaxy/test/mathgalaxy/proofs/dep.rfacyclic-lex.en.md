@@ -1,4 +1,4 @@
-# dep.rfacyclic-lex · definition · draft translation
+# dep.rfacyclic-lex · definition · reviewed translation
 
 def.exact-functor used by def.f-acyclic
 

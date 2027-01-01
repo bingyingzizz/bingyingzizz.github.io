@@ -2,6 +2,6 @@
 
 def.natural-transformation used by lem.breen-deligne-scalar-homotopy
 
-Each homotopy component is a natural transformation with respect to morphisms of group objects.
+Each component of the homotopy is natural with respect to morphisms of group objects.
 
 [Chinese original](./dep.bd71-scalar-naturality.md)

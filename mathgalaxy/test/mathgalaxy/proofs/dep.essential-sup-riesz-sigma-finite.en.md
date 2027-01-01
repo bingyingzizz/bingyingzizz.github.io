@@ -1,4 +1,4 @@
-# dep.essential-sup-riesz-sigma-finite · definition · draft translation
+# dep.essential-sup-riesz-sigma-finite · definition · reviewed translation
 
 def.essential-sup used by thm.riesz-sigma-finite
 

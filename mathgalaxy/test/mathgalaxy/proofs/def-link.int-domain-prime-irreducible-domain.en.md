@@ -1,4 +1,4 @@
-# def-link.int-domain-prime-irreducible-domain · definition · draft translation
+# def-link.int-domain-prime-irreducible-domain · definition · reviewed translation
 
 def.int-domain used by prop.prime-irreducible-domain
 

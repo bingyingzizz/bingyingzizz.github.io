@@ -1,4 +1,4 @@
-# dep.mono-in-cond-filtered-colimit · definition · draft translation
+# dep.mono-in-cond-filtered-colimit · definition · reviewed translation
 
 def.mono used by prop.cond-filtered-colimit
 

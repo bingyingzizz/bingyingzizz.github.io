@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [dep.compact-uniform-compact](../proofs/dep.compact-uniform-compact.en.md) · definition (draft)
 
-- [dep.compact-uniform-metric](../proofs/dep.compact-uniform-metric.en.md) · definition (draft)
+- [dep.compact-uniform-metric](../proofs/dep.compact-uniform-metric.en.md) · definition (reviewed)
 
 
 Cite: `def.compact-uniform-convergence` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

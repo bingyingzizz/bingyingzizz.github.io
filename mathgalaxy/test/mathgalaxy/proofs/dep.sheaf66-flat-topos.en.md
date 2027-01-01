@@ -1,4 +1,4 @@
-# dep.sheaf66-flat-topos · definition · draft translation
+# dep.sheaf66-flat-topos · definition · reviewed translation
 
 def.topos used by def.flat-abelian-sheaf
 

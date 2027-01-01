@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.mobius-group)　·　[Chinese page (authoritative)](./prop.mobius-group.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Studying holomorphy in local coordinates on the sphere further gives `thm.sphere-automorphisms`.
 
 ## Incoming relations and proofs
@@ -11,7 +11,7 @@ Studying holomorphy in local coordinates on the sphere further gives `thm.sphere
 
 - [dep.sphere-mobius-group](../proofs/dep.sphere-mobius-group.en.md) · definition (draft)
 
-- [dep.quotient-mobius](../proofs/dep.quotient-mobius.en.md) · definition (draft)
+- [dep.quotient-mobius](../proofs/dep.quotient-mobius.en.md) · definition (reviewed)
 
 - [dep.mobius-group](../proofs/dep.mobius-group.en.md) · definition (draft)
 

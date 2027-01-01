@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="固定测试界 κ 。函子 AbTop→CondAb 把 M 送到 underline M:S↦ C(S,M) ，把连续同态送到后合成。它忠实并保持所有小极限。在满足 kκ M=M 的拓扑阿贝尔群组成的满子范畴上，它全忠实。 · English: topological abelian groups embed into condensed ones">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.abtop-to-abcond.html">
 <link rel="alternate" type="text/markdown" href="prop.abtop-to-abcond.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.abtop-to-abcond.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="prop.abtop-to-abcond.en.html">
 <link rel="alternate" hreflang="zh-CN" href="prop.abtop-to-abcond.html">
 <link rel="alternate" hreflang="x-default" href="prop.abtop-to-abcond.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.abtop-to-abcond.html#concept","name":"拓扑阿贝尔群的凝聚态化","alternateName":"topological abelian groups embed into condensed ones","description":"固定测试界 κ 。函子 AbTop→CondAb 把 M 送到 underline M:S↦ C(S,M) ，把连续同态送到后合成。它忠实并保持所有小极限。在满足 kκ M=M 的拓扑阿贝尔群组成的满子范畴上，它全忠实。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.abtop-to-abcond.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"凝聚态, 拓扑阿贝尔群, 忠实函子, 保极限"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"凝聚态数学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#condensed"},{"@type":"ListItem","position":3,"name":"拓扑阿贝尔群","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/cond.topo.html"},{"@type":"ListItem","position":4,"name":"拓扑阿贝尔群的凝聚态化","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.abtop-to-abcond.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#1F8A70">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.abtop-to-abcond.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#condensed">凝聚态数学</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/cond.topo.html">拓扑阿贝尔群</a><span class="sep">›</span><span aria-current="page">拓扑阿贝尔群的凝聚态化</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.abtop-to-abcond.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>拓扑阿贝尔群的凝聚态化<span class="en" lang="en">topological abelian groups embed into condensed ones</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=prop.abtop-to-abcond">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="prop.abtop-to-abcond.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">拓扑阿贝尔群的凝聚态化忠实且保持小极限</p>
     <ul class="facts"><li>命题</li><li>依赖深度 layer 34</li><li>凝聚态数学</li><li>拓扑阿贝尔群</li></ul>
@@ -61,7 +69,7 @@
   
 <section class="sec notes"><h2>说明</h2><p>这里 <a class="pn-xlink" data-xlink="def.kappa-compactly-generated" href="def.kappa-compactly-generated.html" title="界内紧生成空间"><span class="mx">$k_\kappa M$</span></a> 是<a class="pn-xlink" data-xlink="def.kappa-compactly-generated" href="def.kappa-compactly-generated.html" title="界内紧生成空间">界内紧生成化</a>，其拓扑由基数小于 <a class="pn-xlink" data-xlink="def.condensed-set" href="def.condensed-set.html" title="凝聚态集"><span class="mx">$\kappa$</span></a> 的<a class="pn-xlink" data-xlink="def.chaus" href="def.chaus.html" title="紧 Hausdorff 空间范畴">紧 Hausdorff 空间</a>到 <span class="mx">$M$</span> 的<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>检验。忠实性只比较固定对象之间的态射，不能据此断定两个像同构的对象必同构。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement reviewed · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Fix the test bound <a class="pn-xlink" data-xlink="def.condensed-set" href="def.condensed-set.en.html" title="condensed set"><span class="mx">$\kappa$</span></a>. The <a class="pn-xlink" data-xlink="def.functor" href="def.functor.en.html" title="functor">functor</a> <span class="mx" data-mg-linked-tex="\href{def.topo-ab-group.en.html}{\mathbf{AbTop}}\to\href{def.condensed-abelian-group-category.en.html}{\mathrm{CondAb}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.topo-ab-group.en.html&quot;,&quot;target&quot;:&quot;def.topo-ab-group&quot;},{&quot;href&quot;:&quot;def.condensed-abelian-group-category.en.html&quot;,&quot;target&quot;:&quot;def.condensed-abelian-group-category&quot;}]">$\mathbf{AbTop}\to\mathrm{CondAb}$</span> sends <span class="mx">$M$</span> to <span class="mx">$\underline M:S\mapsto C(S,M)$</span> and continuous homomorphisms to postcomposition. It is faithful and preserves all small limits. It is fully faithful on the full subcategory of topological abelian groups satisfying <a class="pn-xlink" data-xlink="def.kappa-compactly-generated" href="def.kappa-compactly-generated.en.html" title="compact generation relative to a cardinal bound"><span class="mx">$k_\kappa M=M$</span></a>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>Here <a class="pn-xlink" data-xlink="def.kappa-compactly-generated" href="def.kappa-compactly-generated.en.html" title="compact generation relative to a cardinal bound"><span class="mx">$k_\kappa M$</span></a> denotes <a class="pn-xlink" data-xlink="def.kappa-compactly-generated" href="def.kappa-compactly-generated.en.html" title="compact generation relative to a cardinal bound">compact generation within the bound</a>, whose topology is tested by <a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.en.html" title="continuous map">continuous maps</a> from <a class="pn-xlink" data-xlink="def.chaus" href="def.chaus.en.html" title="compact Hausdorff">compact Hausdorff spaces</a> of cardinality less than <a class="pn-xlink" data-xlink="def.condensed-set" href="def.condensed-set.en.html" title="condensed set"><span class="mx">$\kappa$</span></a> to <span class="mx">$M$</span>. Faithfulness compares only morphisms between fixed objects; it does not imply that objects with isomorphic images must themselves be isomorphic.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Fix the test bound <a class="pn-xlink" data-xlink="def.condensed-set" href="def.condensed-set.en.html" title="condensed set"><span class="mx">$\kappa$</span></a>. The <a class="pn-xlink" data-xlink="def.functor" href="def.functor.en.html" title="functor">functor</a> <span class="mx" data-mg-linked-tex="\href{def.topo-ab-group.en.html}{\mathbf{AbTop}}\to\href{def.condensed-abelian-group-category.en.html}{\mathrm{CondAb}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.topo-ab-group.en.html&quot;,&quot;target&quot;:&quot;def.topo-ab-group&quot;},{&quot;href&quot;:&quot;def.condensed-abelian-group-category.en.html&quot;,&quot;target&quot;:&quot;def.condensed-abelian-group-category&quot;}]">$\mathbf{AbTop}\to\mathrm{CondAb}$</span> sends <span class="mx">$M$</span> to <span class="mx">$\underline M:S\mapsto C(S,M)$</span> and continuous homomorphisms to postcomposition. It is faithful and preserves all small limits. It is fully faithful on the full subcategory of topological abelian groups satisfying <a class="pn-xlink" data-xlink="def.kappa-compactly-generated" href="def.kappa-compactly-generated.en.html" title="compact generation relative to a cardinal bound"><span class="mx">$k_\kappa M=M$</span></a>.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>Here <a class="pn-xlink" data-xlink="def.kappa-compactly-generated" href="def.kappa-compactly-generated.en.html" title="compact generation relative to a cardinal bound"><span class="mx">$k_\kappa M$</span></a> denotes <a class="pn-xlink" data-xlink="def.kappa-compactly-generated" href="def.kappa-compactly-generated.en.html" title="compact generation relative to a cardinal bound">compact generation within the bound</a>, whose topology is tested by <a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.en.html" title="continuous map">continuous maps</a> from <a class="pn-xlink" data-xlink="def.chaus" href="def.chaus.en.html" title="compact Hausdorff">compact Hausdorff spaces</a> of cardinality less than <a class="pn-xlink" data-xlink="def.condensed-set" href="def.condensed-set.en.html" title="condensed set"><span class="mx">$\kappa$</span></a> to <span class="mx">$M$</span>. Faithfulness compares only morphisms between fixed objects; it does not imply that objects with isomorphic images must themselves be isomorphic.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">3</span></h3>
 <ul class="edges"><li class="edge" data-kind="derived" id="e-imp.abtop-exact-free">
@@ -156,14 +164,14 @@
       <a href="../browse/cond.topo.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="prop.abtop-to-abcond.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="prop.abtop-to-abcond.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>prop.abtop-to-abcond</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

@@ -6,6 +6,6 @@ Compared with `thm.taylor`, we also require $f^{(n+1)}$ to be continuous on the 
 
 ## Incoming relations and proofs
 
-- [dep.higher-derivative-to-taylor-integral-remainder](../proofs/dep.higher-derivative-to-taylor-integral-remainder.en.md) · definition (draft)
+- [dep.higher-derivative-to-taylor-integral-remainder](../proofs/dep.higher-derivative-to-taylor-integral-remainder.en.md) · definition (reviewed)
 
 > continued in nodes/thm.taylor-integral-remainder.en.4.md

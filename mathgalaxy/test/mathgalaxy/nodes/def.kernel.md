@@ -3,7 +3,7 @@
 layer 14 · 定义 · 加法与阿贝尔范畴 · 同调代数+范畴论
 [在星图里打开](../#n=def.kernel)　·　[节点索引](../index.md)
 
-一般概念 · [等化子](./def.equalizer.md)
+一般概念 · [等化子 / 余等化子](./def.equalizer.md)
 特例 · [群同态的核](./def.group-kernel.md) · [模同态的核](./def.module-kernel.md)
 进一步的特例 · [线性映射的核](./def.kernel-image-vs.md)
 

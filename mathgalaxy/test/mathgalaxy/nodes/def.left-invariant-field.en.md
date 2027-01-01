@@ -2,12 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.left-invariant-field)　·　[Chinese page (authoritative)](./def.left-invariant-field.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement draft · notes reviewed · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 28 · definition · cluster Lie Groups (`diffgeom.lieg`) · Differential Geometry
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $G$ be a Lie group and $L_g$ left translation. A vector field $X\in\mathfrak X(G)$ is called **left-invariant** if for all $g,h\in G$,
 
 $$\mathrm d(L_g)_h(X_h)=X_{gh}.$$

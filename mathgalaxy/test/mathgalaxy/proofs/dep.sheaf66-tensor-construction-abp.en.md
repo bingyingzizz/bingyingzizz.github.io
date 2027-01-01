@@ -1,4 +1,4 @@
-# dep.sheaf66-tensor-construction-abp · definition · draft translation
+# dep.sheaf66-tensor-construction-abp · definition · reviewed translation
 
 def.abelian-presheaf used by prop.abelian-sheaf-tensor-construction
 

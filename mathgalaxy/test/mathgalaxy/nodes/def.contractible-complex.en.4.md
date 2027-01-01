@@ -8,7 +8,7 @@ The definition uses only the structure of an additive category. When the base ca
 
 - [dep.contractible-cochain](../proofs/dep.contractible-cochain.en.md) · definition (draft)
 
-- [dep.contractible-homotopy](../proofs/dep.contractible-homotopy.en.md) · definition (draft)
+- [dep.contractible-homotopy](../proofs/dep.contractible-homotopy.en.md) · definition (reviewed)
 
 
 Cite: `def.contractible-complex` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

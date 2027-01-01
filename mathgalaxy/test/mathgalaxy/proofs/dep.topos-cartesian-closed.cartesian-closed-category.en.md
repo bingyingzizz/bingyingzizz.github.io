@@ -1,4 +1,4 @@
-# dep.topos-cartesian-closed.cartesian-closed-category · definition · draft translation
+# dep.topos-cartesian-closed.cartesian-closed-category · definition · reviewed translation
 
 def.cartesian-closed-category used by prop.topos-cartesian-closed
 

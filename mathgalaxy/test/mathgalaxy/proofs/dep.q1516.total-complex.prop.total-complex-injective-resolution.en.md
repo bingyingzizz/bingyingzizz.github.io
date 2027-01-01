@@ -1,7 +1,7 @@
-# dep.q1516.total-complex.prop.total-complex-injective-resolution · definition · draft translation
+# dep.q1516.total-complex.prop.total-complex-injective-resolution · definition · reviewed translation
 
 def.total-complex used by prop.total-complex-injective-resolution
 
-Take direct sums along diagonals and use the sign given by the first index in the second directional differential.
+Totalize by direct sums along the diagonals, giving the differential in the second direction the sign determined by the first index.
 
 [Chinese original](./dep.q1516.total-complex.prop.total-complex-injective-resolution.md)

@@ -1,7 +1,7 @@
-# dep.q26-r2-operations-exterior · definition · draft translation
+# dep.q26-r2-operations-exterior · definition · reviewed translation
 
 def.exterior-power used by def.topological-bundle-operations
 
-The exterior power is taken in the specified degree fiber by fiber.
+In each fiber, take the exterior power of the specified degree.
 
 [Chinese original](./dep.q26-r2-operations-exterior.md)

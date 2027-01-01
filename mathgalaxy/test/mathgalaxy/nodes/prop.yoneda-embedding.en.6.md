@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.yoneda-embedding)　·　[Chinese page (authoritative)](./prop.yoneda-embedding.md)
 
-- [dep.preserves-limit-to-yoneda-embedding](../proofs/dep.preserves-limit-to-yoneda-embedding.en.md) · definition (draft)
+- [dep.preserves-limit-to-yoneda-embedding](../proofs/dep.preserves-limit-to-yoneda-embedding.en.md) · definition (reviewed)
 
 - [dep.presheaf-cat-yoneda-embedding](../proofs/dep.presheaf-cat-yoneda-embedding.en.md) · definition (reviewed)
 

@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.compact-open-discrete)　·　[Chinese page (authoritative)](./prop.compact-open-discrete.md)
 
-- [dep.cg28-topology-to-compact-open-discrete](../proofs/dep.cg28-topology-to-compact-open-discrete.en.md) · definition (draft)
+- [dep.cg28-topology-to-compact-open-discrete](../proofs/dep.cg28-topology-to-compact-open-discrete.en.md) · definition (reviewed)
 
-- [dep.cg28-product-topology-to-compact-open-discrete](../proofs/dep.cg28-product-topology-to-compact-open-discrete.en.md) · definition (draft)
+- [dep.cg28-product-topology-to-compact-open-discrete](../proofs/dep.cg28-product-topology-to-compact-open-discrete.en.md) · definition (reviewed)
 
 - [imp.compact-open-discrete](../proofs/imp.compact-open-discrete.en.md) · implication (draft)
 

@@ -2,8 +2,8 @@
 English entry · root `../`
 [in graph](../#n=prop.schwartz-pointwise-algebra)　·　[Chinese page (authoritative)](./prop.schwartz-pointwise-algebra.md)
 
-## Statement · **draft**
-If $f,g\in\mathcal S(\mathbb R)$, $a,b\in\mathbb C$, then $af+bg$, the pointwise product $fg$ and the conjugate function $\bar f$ all belong to $\mathcal S(\mathbb R)$.
+## Statement · **reviewed**
+For $f,g\in\mathcal S(\mathbb R)$ and $a,b\in\mathbb C$, the linear combination $af+bg$, the pointwise product $fg$, and the conjugate function $\bar f$ all lie in $\mathcal S(\mathbb R)$.
 
 ## Incoming relations and proofs
 

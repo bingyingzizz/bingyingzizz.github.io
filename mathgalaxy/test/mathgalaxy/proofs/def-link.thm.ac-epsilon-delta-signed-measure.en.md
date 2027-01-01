@@ -1,4 +1,4 @@
-# def-link.thm.ac-epsilon-delta-signed-measure · definition · draft translation
+# def-link.thm.ac-epsilon-delta-signed-measure · definition · reviewed translation
 
 def.signed-measure used by thm.ac-epsilon-delta
 

@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=thm.comparison-theorem)　·　[Chinese page (authoritative)](./thm.comparison-theorem.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: abstract draft · statement draft · notes reviewed · name derived
 
 layer 22 · theorem · cluster Resolutions and Dimensions (`hom.resolution`) · Homological Algebra
 

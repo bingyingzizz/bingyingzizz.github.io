@@ -1,5 +1,5 @@
-# imp.homotopy-equivalence-criterion · implication · draft translation
+# imp.homotopy-equivalence-criterion · implication · reviewed translation
 
-**Homotopical triviality.** There is a unique morphism of complexes from the zero complex to any complex and in the reverse direction; this remains true upon taking homotopy classes, so the zero complex is a zero object of the homotopy category. The composite of the unique arrows in the two directions on the zero complex is automatically the identity, while the composite on $K$ is the class of the zero morphism. Thus they are mutually inverse precisely when $1_{K} \sim 0_{K}$.
+**Homotopically trivial.** There is exactly one morphism of complexes from the zero complex to any cochain complex, and exactly one in the reverse direction, and this remains true after taking homotopy classes, so the zero complex is a zero object of the homotopy category. The composite of the unique arrows in the two directions is automatically the identity on the zero complex, while on $K$ it is the homotopy class of the zero morphism. Hence they are mutually inverse if and only if $1_{K} \sim 0_{K}$.
 
 [Chinese original](./imp.homotopy-equivalence-criterion.md)

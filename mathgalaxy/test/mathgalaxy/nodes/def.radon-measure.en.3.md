@@ -8,10 +8,10 @@ On $\mathbb R^n$ a Borel measure finite on compact sets automatically satisfies 
 
 ## Incoming relations and proofs
 
-- [dep.radon-measure-bound](../proofs/dep.radon-measure-bound.en.md) · definition (draft)
+- [dep.radon-measure-bound](../proofs/dep.radon-measure-bound.en.md) · definition (reviewed)
 
-- [dep.radon-measure-neighborhood](../proofs/dep.radon-measure-neighborhood.en.md) · definition (draft)
+- [dep.radon-measure-neighborhood](../proofs/dep.radon-measure-neighborhood.en.md) · definition (reviewed)
 
-- [def-link.fa-radon-borel](../proofs/def-link.fa-radon-borel.en.md) · definition (draft)
+- [def-link.fa-radon-borel](../proofs/def-link.fa-radon-borel.en.md) · definition (reviewed)
 
 > continued in nodes/def.radon-measure.en.4.md

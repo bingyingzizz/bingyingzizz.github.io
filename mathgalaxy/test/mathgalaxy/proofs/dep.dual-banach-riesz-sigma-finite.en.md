@@ -1,4 +1,4 @@
-# dep.dual-banach-riesz-sigma-finite · definition · draft translation
+# dep.dual-banach-riesz-sigma-finite · definition · reviewed translation
 
 def.dual-banach used by thm.riesz-sigma-finite
 

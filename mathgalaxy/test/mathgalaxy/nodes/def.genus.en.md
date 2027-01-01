@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.genus)　·　[Chinese page (authoritative)](./def.genus.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 25 · definition · cluster Surfaces: connected sum and genus (`topology.surfaces`) · Topology
 
-## Abstract · **draft**
+## Abstract · **reviewed**
 Let $M$ be a **closed** (compact, connected, and without boundary) **orientable** surface. Its **genus** is defined by
 
 $$g(M) := \tfrac{1}{2} \operatorname{rank}_{\mathbb{Z}} H_{1}(M; \mathbb{Z}).$$

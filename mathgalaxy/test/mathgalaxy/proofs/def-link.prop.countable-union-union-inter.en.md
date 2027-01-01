@@ -1,4 +1,4 @@
-# def-link.prop.countable-union-union-inter · definition · draft translation
+# def-link.prop.countable-union-union-inter · definition · reviewed translation
 
 def.union-inter used by prop.countable-union
 

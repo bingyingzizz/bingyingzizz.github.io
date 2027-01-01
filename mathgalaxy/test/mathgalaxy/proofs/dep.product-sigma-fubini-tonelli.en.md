@@ -1,4 +1,4 @@
-# dep.product-sigma-fubini-tonelli · definition · draft translation
+# dep.product-sigma-fubini-tonelli · definition · reviewed translation
 
 def.product-sigma used by thm.fubini-tonelli
 

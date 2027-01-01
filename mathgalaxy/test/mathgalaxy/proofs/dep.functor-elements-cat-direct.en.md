@@ -1,4 +1,4 @@
-# dep.functor-elements-cat-direct · definition · draft translation
+# dep.functor-elements-cat-direct · definition · reviewed translation
 
 def.functor used by def.elements-category
 

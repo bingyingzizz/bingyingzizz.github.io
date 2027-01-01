@@ -1,4 +1,4 @@
-# dep.abelian-category-to-exact-functor-short-exact · definition · draft translation
+# dep.abelian-category-to-exact-functor-short-exact · definition · reviewed translation
 
 def.abelian-category used by prop.exact-functor-short-exact
 

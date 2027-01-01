@@ -1,4 +1,4 @@
-# dep.21-05 · definition · draft translation
+# dep.21-05 · definition · reviewed translation
 
 def.subrepresentation used by prop.quotient-representation-construction
 

@@ -1,4 +1,4 @@
-# imp.ordered-pair-equality · implication · draft translation
+# imp.ordered-pair-equality · implication · reviewed translation
 
 def.pair + ax.pair + ax.ext ⇒ prop.ordered-pair-equality
 

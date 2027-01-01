@@ -2,13 +2,13 @@
 English entry · root `../`
 [in graph](../#n=prop.analytic-continuation-homotopy)　·　[Chinese page (authoritative)](./prop.analytic-continuation-homotopy.md)
 
-## Notes · **draft**
-If continuation along the same fixed path exists, the terminal germ is unique; see the proof below. There is no assertion that every initial germ admits continuation along every path.
+## Notes · **reviewed**
+Whenever continuation along one fixed path exists, its terminal germ is unique; the proof is below. This does not assert that every initial germ can be continued along every path.
 
 ## Incoming relations and proofs
 
 - [imp.q22-continuation-homotopy](../proofs/imp.q22-continuation-homotopy.en.md) · implication (draft)
 
-- [dep.q22q23-homotopy-cont](../proofs/dep.q22q23-homotopy-cont.en.md) · definition (draft)
+- [dep.q22q23-homotopy-cont](../proofs/dep.q22q23-homotopy-cont.en.md) · definition (reviewed)
 
 > continued in nodes/prop.analytic-continuation-homotopy.en.4.md

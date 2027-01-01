@@ -6,7 +6,7 @@ See `prop.normal-shrink` for the open-neighborhood shrinking criterion for close
 
 ## Incoming relations and proofs
 
-- [dep.normal-space-uses-topology](../proofs/dep.normal-space-uses-topology.en.md) · definition (draft)
+- [dep.normal-space-uses-topology](../proofs/dep.normal-space-uses-topology.en.md) · definition (reviewed)
 
 - [dep.t1-space-normal-space](../proofs/dep.t1-space-normal-space.en.md) · definition (reviewed)
 

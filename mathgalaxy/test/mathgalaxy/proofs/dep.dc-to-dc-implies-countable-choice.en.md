@@ -1,4 +1,4 @@
-# dep.dc-to-dc-implies-countable-choice · definition · draft translation
+# dep.dc-to-dc-implies-countable-choice · definition · reviewed translation
 
 def.dependent-choice used by prop.dependent-choice-implies-countable-choice
 

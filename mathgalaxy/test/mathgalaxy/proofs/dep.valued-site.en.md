@@ -1,4 +1,4 @@
-# dep.valued-site · definition · draft translation
+# dep.valued-site · definition · reviewed translation
 
 def.grothendieck-topology used by def.presheaf-valued
 

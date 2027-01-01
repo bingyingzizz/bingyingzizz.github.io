@@ -1,6 +1,6 @@
 # 数学星图 · 缺口清单（提到了，但没节点 / 没边）
 
-规模：3433 节点 / 14232 连线。本文件由 `tools/build.mjs` 生成，**警告级**，不是硬门。
+规模：3432 节点 / 14230 连线。本文件由 `tools/build.mjs` 生成，**警告级**，不是硬门。
 
 怎么读：
 - **第一节**：`src/data/gaps.js` 里的候选词，正文提到了 N 次，却没有任何节点的名字/别名对得上 ⇒ 这是个洞。
@@ -41,7 +41,7 @@
 ### 图论　出现 1 次
 `def.graph`
 
-## 二、陈述用到更深的定义却没有边（134 处）
+## 二、陈述用到更深的定义却没有边（131 处）
 
 - `def.lie-algebra`（Lie 代数 · L10）用到 `def.left-invariant-field`（左不变向量场 · L28）　落差 18
 - `def.lie-algebra`（Lie 代数 · L10）用到 `def.vector-field`（向量场 · L27）　落差 17
@@ -60,8 +60,6 @@
 - `prop.bernoulli-identities`（Bernoulli 数的生成函数与多项式恒等式 · L15）用到 `def.power-series`（幂级数 · L22）　落差 7
 - `prop.relative-homotopy-equivalence`（相对同伦是等价关系 · L8）用到 `def.path-homotopy`（道路同伦 · L15）　落差 7
 - `def.subspace-topology`（子空间拓扑 · L3）用到 `def.subspace`（子空间 · L9）　落差 6
-- `def.category-of-topological-spaces`（拓扑空间范畴 Top · L7）用到 `def.equalizer`（等化子 · L13）　落差 6
-- `def.category-of-topological-spaces`（拓扑空间范畴 Top · L7）用到 `def.coequalizer`（余等化子 · L13）　落差 6
 - `def.sequential-space`（序列空间 · L8）用到 `def.column-space`（列空间 · L13）　落差 5
 - `def.connected`（连通与连通分量 · L4）用到 `def.subspace`（子空间 · L9）　落差 5
 - `def.triangulated-category`（三角范畴 · L17）用到 `def.distinguished-triangle`（导出三角 · L22）　落差 5
@@ -136,7 +134,6 @@
 - `prop.connected-components`（连通分量的极大性与划分 · L5）用到 `def.connected-component`（连通分量 · L5）
 - `prop.hausdorff-compact-closed`（Hausdorff 空间的紧子集闭 · L9）用到 `def.subspace`（子空间 · L9）
 - `def.forgetful-functor`（遗忘函子 · L9）用到 `def.concrete-category`（具体范畴 · L9）
-- `def.coequalizer`（余等化子 · L13）用到 `def.equalizer`（等化子 · L13）
 - `def.regular-monomorphism`（正则单态射 · L15）用到 `def.additive-category`（加法范畴 · L15）
 - `def.object-coslice-category`（余切片范畴 · L6）用到 `def.object-slice-category`（切片范畴 · L6）
 - `prop.pre-abelian-finite-limits`（预阿贝尔范畴的有限极限判据 · L17）用到 `def.abelian-category`（阿贝尔范畴 · L17）

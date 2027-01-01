@@ -7,7 +7,7 @@ Weak Hausdorffness does not require compact generation of the space itself. For 
 
 ## Incoming relations and proofs
 
-- [dep.cg28-chaus-to-weak-hausdorff-basic](../proofs/dep.cg28-chaus-to-weak-hausdorff-basic.en.md) · definition (draft)
+- [dep.cg28-chaus-to-weak-hausdorff-basic](../proofs/dep.cg28-chaus-to-weak-hausdorff-basic.en.md) · definition (reviewed)
 
 - [dep.cg28-subspace-topology-to-weak-hausdorff-basic](../proofs/dep.cg28-subspace-topology-to-weak-hausdorff-basic.en.md) · definition (draft)
 

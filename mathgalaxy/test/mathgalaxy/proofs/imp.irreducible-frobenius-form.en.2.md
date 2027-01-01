@@ -1,4 +1,4 @@
-# imp.irreducible-frobenius-form · implication · draft translation
+# imp.irreducible-frobenius-form · implication · reviewed translation
 
 **Uniqueness.** Suppose $g\bigl(x^{p^{e}}\bigr)=h\bigl(x^{p^{d}}\bigr)=f(x)$ and both derivatives $g',h'$ are nonzero. We may assume $d\le e$. Comparing coefficients gives $h(y)=g\bigl(y^{p^{e-d}}\bigr)$. If $d<e$, the right side has zero derivative, contradicting $h'\ne0$. Thus $d=e$ and hence $g=h$.
 

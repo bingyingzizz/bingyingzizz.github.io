@@ -1,4 +1,4 @@
-# def-link.module-localization-module-zero-is-local · definition · draft translation
+# def-link.module-localization-module-zero-is-local · definition · reviewed translation
 
 def.module-localization used by prop.module-zero-is-local
 

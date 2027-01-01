@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=def.tensor-field)　·　[Chinese page (authoritative)](./def.tensor-field.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: abstract draft · statement reviewed · notes draft · name derived
 
 layer 29 · definition · cluster Vector Fields and Lie Structures (`diffgeom.vector`) · Differential Geometry
 

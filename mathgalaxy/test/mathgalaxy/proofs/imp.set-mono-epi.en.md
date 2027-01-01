@@ -1,4 +1,4 @@
-# imp.set-mono-epi · implication · draft translation
+# imp.set-mono-epi · implication · reviewed translation
 
 def.mono + def.category-of-sets + def.bijection ⇒ prop.set-mono-epi
 

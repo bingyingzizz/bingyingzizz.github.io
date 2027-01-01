@@ -1,4 +1,4 @@
-# def-link.ring-opposite-ring · definition · draft translation
+# def-link.ring-opposite-ring · definition · reviewed translation
 
 def.ring used by def.opposite-ring
 

@@ -1,4 +1,4 @@
-# dep.subspace-transitive-uses-subspace-topology · definition · draft translation
+# dep.subspace-transitive-uses-subspace-topology · definition · reviewed translation
 
 def.subspace-topology used by prop.subspace-transitive
 

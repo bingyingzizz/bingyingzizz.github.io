@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.q1516.derived-internal-hom.prop.rhom-discrete-circle](../proofs/dep.q1516.derived-internal-hom.prop.rhom-discrete-circle.en.md) · definition (draft)
 
-- [dep.72-pontryagin-dual-to-rhom-discrete-circle](../proofs/dep.72-pontryagin-dual-to-rhom-discrete-circle.en.md) · definition (draft)
+- [dep.72-pontryagin-dual-to-rhom-discrete-circle](../proofs/dep.72-pontryagin-dual-to-rhom-discrete-circle.en.md) · definition (reviewed)
 
 - [dep.72-condensed-abelian-group-to-rhom-discrete-circle](../proofs/dep.72-condensed-abelian-group-to-rhom-discrete-circle.en.md) · definition (draft)
 

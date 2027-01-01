@@ -1,4 +1,4 @@
-# def-link.solvable-group-radical-tower-solvability · definition · draft translation
+# def-link.solvable-group-radical-tower-solvability · definition · reviewed translation
 
 def.solvable-group used by thm.radical-tower-solvability
 

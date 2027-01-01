@@ -1,4 +1,4 @@
-# imp.eisenstein-integers-euclidean · implication · draft translation
+# imp.eisenstein-integers-euclidean · implication · reviewed translation
 
 def.euclidean-domain + prop.complex-field ⇒ prop.eisenstein-integers-euclidean
 

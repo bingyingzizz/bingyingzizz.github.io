@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.basis-unique-expansion-vs](../proofs/dep.basis-unique-expansion-vs.en.md) · definition (draft)
 
-- [dep.basis-unique-expansion-vector-space](../proofs/dep.basis-unique-expansion-vector-space.en.md) · definition (draft)
+- [dep.basis-unique-expansion-vector-space](../proofs/dep.basis-unique-expansion-vector-space.en.md) · definition (reviewed)
 
 - [imp.basis-unique-expansion](../proofs/imp.basis-unique-expansion.en.md) · implication (draft)
 

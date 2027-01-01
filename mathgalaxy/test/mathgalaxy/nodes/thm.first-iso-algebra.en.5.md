@@ -10,7 +10,7 @@ English entry · root `../`
 
 - [def-link.first-iso-equivalence-relation](../proofs/def-link.first-iso-equivalence-relation.en.md) · definition (draft)
 
-- [imp.first-iso-algebra](../proofs/imp.first-iso-algebra.en.md) · implication (draft)
+- [imp.first-iso-algebra](../proofs/imp.first-iso-algebra.en.md) · implication (reviewed)
 
 - [dep.q12-first-iso-congruence](../proofs/dep.q12-first-iso-congruence.en.md) · definition (draft)
 

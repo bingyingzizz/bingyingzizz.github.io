@@ -1,4 +1,4 @@
-# dep.compact-open-topology-in-cond-internal-hom · definition · draft translation
+# dep.compact-open-topology-in-cond-internal-hom · definition · reviewed translation
 
 def.compact-open-topology used by prop.cond-internal-hom
 

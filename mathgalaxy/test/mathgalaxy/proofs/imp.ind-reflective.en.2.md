@@ -1,5 +1,7 @@
-# imp.ind-reflective · implication · draft translation
+# imp.ind-reflective · implication · reviewed translation
 
-**Universal arrow to the subcategory.** Let $Y=\text{“}\varinjlim_{j\in J}Y_j\text{”}$. By hypothesis, the small filtered diagram formed by $Y_j$ has a colimit $L_Y$ in $\mathcal C$, with structure morphisms $\lambda_j:Y_j\to L_Y$. They are compatible with the diagram arrows and determine a morphism $\eta_Y=(\lambda_j)_j:Y\to i(L_Y)$ in the Ind-category.
+**Embedding.** Let $i:\mathcal C\to\operatorname{Ind}(\mathcal C)$ send $X$ to the diagram indexed by the terminal category $\mathbf 1$. When both index categories are $\mathbf 1$, the formula of `def.ind-object` gives
+$$\operatorname{Hom}_{\operatorname{Ind}(\mathcal C)}(iX,iX')=\operatorname{Hom}_{\mathcal C}(X,X').$$
+By `prop.ind-composition`, composition and identities in the Ind category are the composition and identities of $\mathcal C$. Hence $i$ is a fully faithful functor; it is injective on objects and identifies $\mathcal C$ with a full subcategory.
 
 > continued in proofs/imp.ind-reflective.en.3.md

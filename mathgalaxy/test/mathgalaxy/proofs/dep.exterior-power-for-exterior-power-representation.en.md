@@ -1,4 +1,4 @@
-# dep.exterior-power-for-exterior-power-representation · definition · draft translation
+# dep.exterior-power-for-exterior-power-representation · definition · reviewed translation
 
 def.exterior-power used by def.exterior-power-representation
 

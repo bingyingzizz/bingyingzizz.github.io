@@ -1,4 +1,4 @@
-# dep.base-field-embedding-for-normal-extension-embedding-extends · definition · draft translation
+# dep.base-field-embedding-for-normal-extension-embedding-extends · definition · reviewed translation
 
 def.base-field-embedding used by thm.normal-extension-embedding-extends
 

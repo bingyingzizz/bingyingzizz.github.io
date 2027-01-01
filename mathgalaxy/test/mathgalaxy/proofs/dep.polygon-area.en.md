@@ -1,4 +1,4 @@
-# dep.polygon-area · definition · draft translation
+# dep.polygon-area · definition · reviewed translation
 
 def.jordan-curve used by thm.jordan-polygon
 

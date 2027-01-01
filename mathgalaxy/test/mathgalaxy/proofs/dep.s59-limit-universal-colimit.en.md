@@ -1,4 +1,4 @@
-# dep.s59-limit-universal-colimit · definition · draft translation
+# dep.s59-limit-universal-colimit · definition · reviewed translation
 
 def.limit used by def.universal-colimit
 

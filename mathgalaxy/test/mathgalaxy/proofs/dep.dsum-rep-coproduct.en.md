@@ -1,4 +1,4 @@
-# dep.dsum-rep-coproduct · definition · draft translation
+# dep.dsum-rep-coproduct · definition · reviewed translation
 
 def.product used by prop.direct-sum-representation-universal
 

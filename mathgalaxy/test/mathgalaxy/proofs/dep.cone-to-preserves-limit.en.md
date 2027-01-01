@@ -1,4 +1,4 @@
-# dep.cone-to-preserves-limit · definition · draft translation
+# dep.cone-to-preserves-limit · definition · reviewed translation
 
 def.cone used by def.preserves-limit
 

@@ -4,9 +4,9 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.convex-function-to-secant-slopes](../proofs/dep.convex-function-to-secant-slopes.en.md) · definition (draft)
+- [dep.convex-function-to-secant-slopes](../proofs/dep.convex-function-to-secant-slopes.en.md) · definition (reviewed)
 
-- [dep.interval-to-convex-secant-slopes](../proofs/dep.interval-to-convex-secant-slopes.en.md) · definition (draft)
+- [dep.interval-to-convex-secant-slopes](../proofs/dep.interval-to-convex-secant-slopes.en.md) · definition (reviewed)
 
 - [imp.convex-secant-slopes](../proofs/imp.convex-secant-slopes.en.md) · implication (draft)
 

@@ -4,7 +4,7 @@ English entry · root `../`
 
 $$\int_M(u\Delta_g v-v\Delta_g u)\,\mathrm dV=\int_{\partial M}(u\,\partial_N v-v\,\partial_N u)\,\mathrm dA.$$
 
-## Notes · **draft**
+## Notes · **reviewed**
 If the boundary is empty, or if both functions vanish on the boundary, the right-hand side is zero. The Laplace–Beltrami operator can then be moved from one function to the other under the integral.
 
 ## Incoming relations and proofs

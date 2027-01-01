@@ -7,8 +7,8 @@ Choose a countable dense subset $D$ of $\mathbb C$, for instance $\mathbb Q+i\ma
 
 ## Incoming relations and proofs
 
-- [dep.diff-lebesgue-set-full-local](../proofs/dep.diff-lebesgue-set-full-local.en.md) · definition (draft)
+- [dep.diff-lebesgue-set-full-local](../proofs/dep.diff-lebesgue-set-full-local.en.md) · definition (reviewed)
 
-- [dep.diff-lebesgue-set-full-null](../proofs/dep.diff-lebesgue-set-full-null.en.md) · definition (draft)
+- [dep.diff-lebesgue-set-full-null](../proofs/dep.diff-lebesgue-set-full-null.en.md) · definition (reviewed)
 
 > continued in nodes/thm.lebesgue-set-full.en.3.md

@@ -1,4 +1,4 @@
-# imp.hamilton-flow · implication · draft translation
+# imp.hamilton-flow · implication · reviewed translation
 
 def.hamiltonian-vector-field + thm.darboux + prop.symplectic-volume + prop.pullback-form-manifold + thm.cartan-formula + lem.poincare-lemma + prop.flow-lie-derivative + prop.exterior-derivative-manifold ⇒ prop.hamilton-flow
 

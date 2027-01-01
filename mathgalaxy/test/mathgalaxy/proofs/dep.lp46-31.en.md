@@ -1,4 +1,4 @@
-# dep.lp46-31 · definition · draft translation
+# dep.lp46-31 · definition · reviewed translation
 
 def.integrable used by prop.bounded-functional-gives-lq
 

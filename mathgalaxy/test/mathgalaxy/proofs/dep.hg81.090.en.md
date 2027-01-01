@@ -1,4 +1,4 @@
-# dep.hg81.090 · definition · draft translation
+# dep.hg81.090 · definition · reviewed translation
 
 def.module used by prop.group-homology-bar
 

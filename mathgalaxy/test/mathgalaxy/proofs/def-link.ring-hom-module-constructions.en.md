@@ -1,4 +1,4 @@
-# def-link.ring-hom-module-constructions · definition · draft translation
+# def-link.ring-hom-module-constructions · definition · reviewed translation
 
 def.ring-hom used by def.module-constructions
 

@@ -1,7 +1,7 @@
-# dep.complex-structure.def.bicomplex.def.tensor-complex · definition · draft translation
+# dep.complex-structure.def.bicomplex.def.tensor-complex · definition · reviewed translation
 
 def.bicomplex used by def.tensor-complex
 
-The termwise tensor products form a commuting bicomplex, whose direct-sum total complex is taken.
+Tensoring the terms produces a commuting bicomplex; totalize it by direct sums.
 
 [Chinese original](./dep.complex-structure.def.bicomplex.def.tensor-complex.md)

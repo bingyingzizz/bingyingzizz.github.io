@@ -1,4 +1,4 @@
-# dep.mvt33-higher-interval · definition · draft translation
+# dep.mvt33-higher-interval · definition · reviewed translation
 
 def.interval used by def.higher-derivative
 

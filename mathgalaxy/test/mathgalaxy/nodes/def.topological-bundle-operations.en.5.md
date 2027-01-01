@@ -2,13 +2,13 @@
 English entry · root `../`
 [in graph](../#n=def.topological-bundle-operations)　·　[Chinese page (authoritative)](./def.topological-bundle-operations.md)
 
-## Notes · **draft**
-These coordinates indeed define topological vector bundles; see `prop.topological-bundle-operations`. For the corresponding operations in the smooth setting, see `def.bundle-operations`.
+## Notes · **reviewed**
+The fact that these coordinates define topological vector bundles is proved in `prop.topological-bundle-operations`. The analogous operations for smooth bundles are described in `def.bundle-operations`.
 
 ## Incoming relations and proofs
 
-- [dep.q26-r2-operations-bundle](../proofs/dep.q26-r2-operations-bundle.en.md) · definition (draft)
+- [dep.q26-r2-operations-bundle](../proofs/dep.q26-r2-operations-bundle.en.md) · definition (reviewed)
 
-- [dep.q26-r2-operations-triv](../proofs/dep.q26-r2-operations-triv.en.md) · definition (draft)
+- [dep.q26-r2-operations-triv](../proofs/dep.q26-r2-operations-triv.en.md) · definition (reviewed)
 
 > continued in nodes/def.topological-bundle-operations.en.6.md

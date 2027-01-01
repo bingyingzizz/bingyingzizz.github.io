@@ -7,6 +7,6 @@ This comparison from a tensor product to an iterated internal Hom need not be an
 
 ## Incoming relations and proofs
 
-- [dep.q1516.derived-sheaf-tensor.prop.tensor-rhom-natural-map](../proofs/dep.q1516.derived-sheaf-tensor.prop.tensor-rhom-natural-map.en.md) · definition (draft)
+- [dep.q1516.derived-sheaf-tensor.prop.tensor-rhom-natural-map](../proofs/dep.q1516.derived-sheaf-tensor.prop.tensor-rhom-natural-map.en.md) · definition (reviewed)
 
 > continued in nodes/prop.tensor-rhom-natural-map.en.4.md

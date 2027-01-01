@@ -1,4 +1,4 @@
-# dep.semifinite-measure-measure · definition · draft translation
+# dep.semifinite-measure-measure · definition · reviewed translation
 
 def.measure used by def.semifinite-measure
 

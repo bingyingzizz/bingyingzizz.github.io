@@ -1,4 +1,4 @@
-# dep.preserves-limit-to-filtered-exact · definition · draft translation
+# dep.preserves-limit-to-filtered-exact · definition · reviewed translation
 
 def.preserves-limit used by prop.filtered-exact
 

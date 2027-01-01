@@ -13,6 +13,6 @@ Every field $K$ has an `def.algebraic-closure`.
 
 - [dep.closure-exists](../proofs/dep.closure-exists.en.md) · definition (reviewed)
 
-- [dep.field-for-algebraic-closure-exists](../proofs/dep.field-for-algebraic-closure-exists.en.md) · definition (draft)
+- [dep.field-for-algebraic-closure-exists](../proofs/dep.field-for-algebraic-closure-exists.en.md) · definition (reviewed)
 
 > continued in nodes/thm.algebraic-closure-exists.en.2.md

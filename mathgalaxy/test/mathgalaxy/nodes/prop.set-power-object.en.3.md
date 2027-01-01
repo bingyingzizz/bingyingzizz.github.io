@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.set-power-object)　·　[Chinese page (authoritative)](./prop.set-power-object.md)
 
-- [dep.set-power-object.subobject-power](../proofs/dep.set-power-object.subobject-power.en.md) · definition (draft)
+- [dep.set-power-object.subobject-power](../proofs/dep.set-power-object.subobject-power.en.md) · definition (reviewed)
 
 - [dep.set-power-object.power-set](../proofs/dep.set-power-object.power-set.en.md) · definition (draft)
 
-- [dep.set-power-object.limit](../proofs/dep.set-power-object.limit.en.md) · definition (draft)
+- [dep.set-power-object.limit](../proofs/dep.set-power-object.limit.en.md) · definition (reviewed)
 
 - [dep.set-power-object.exponential](../proofs/dep.set-power-object.exponential.en.md) · definition (draft)
 

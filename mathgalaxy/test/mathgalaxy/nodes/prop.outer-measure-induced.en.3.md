@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.outer-measure-induced)　·　[Chinese page (authoritative)](./prop.outer-measure-induced.md)
 
-- [dep.outer-measure-induced-bound](../proofs/dep.outer-measure-induced-bound.en.md) · definition (draft)
+- [dep.outer-measure-induced-bound](../proofs/dep.outer-measure-induced-bound.en.md) · definition (reviewed)
 
 - [imp.premeasure-to-outer](../proofs/imp.premeasure-to-outer.en.md) · implication (reviewed)
 

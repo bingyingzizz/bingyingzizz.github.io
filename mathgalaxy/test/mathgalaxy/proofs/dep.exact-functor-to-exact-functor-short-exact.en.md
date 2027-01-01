@@ -1,4 +1,4 @@
-# dep.exact-functor-to-exact-functor-short-exact · definition · draft translation
+# dep.exact-functor-to-exact-functor-short-exact · definition · reviewed translation
 
 def.exact-functor used by prop.exact-functor-short-exact
 

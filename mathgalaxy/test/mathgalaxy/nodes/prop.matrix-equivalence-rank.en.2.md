@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.matrix-equivalence-rank)　·　[Chinese page (authoritative)](./prop.matrix-equivalence-rank.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Two matrices of the same size over a field are equivalent if and only if they have the same rank, and equivalently if and only if they can be transformed into one another by finitely many elementary row and column operations. Every matrix of rank $r$ and size $m\times n$ is equivalent to a matrix of the same size with $I_r$ in the upper-left corner and zeros elsewhere.
 
 ## Incoming relations and proofs

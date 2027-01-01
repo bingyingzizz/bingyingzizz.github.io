@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.cardinal-for-infinite-cardinal-square](../proofs/dep.cardinal-for-infinite-cardinal-square.en.md) · definition (draft)
 
-- [dep.finite-set-to-infinite-cardinal-square](../proofs/dep.finite-set-to-infinite-cardinal-square.en.md) · definition (draft)
+- [dep.finite-set-to-infinite-cardinal-square](../proofs/dep.finite-set-to-infinite-cardinal-square.en.md) · definition (reviewed)
 
 - [dep.cartesian-product-to-infinite-cardinal-square](../proofs/dep.cartesian-product-to-infinite-cardinal-square.en.md) · definition (draft)
 

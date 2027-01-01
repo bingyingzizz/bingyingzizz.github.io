@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=cor.noetherian-finitely-generated-module)　·　[Chinese page (authoritative)](./cor.noetherian-finitely-generated-module.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 21 · corollary · cluster Integral Domains and Factorisation (`algebra.rings`) · Abstract Algebra
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $R$ be a commutative Noetherian ring. Every finitely generated $R$-module is a Noetherian module.
 
 ## Incoming relations and proofs

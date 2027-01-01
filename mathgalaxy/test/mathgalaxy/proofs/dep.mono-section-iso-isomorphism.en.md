@@ -1,4 +1,4 @@
-# dep.mono-section-iso-isomorphism · definition · draft translation
+# dep.mono-section-iso-isomorphism · definition · reviewed translation
 
 def.isomorphism used by prop.mono-section-iso
 

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 f : X → Y 连续， f(x0) = y0 。定义 f : π1(X, x0) ⟶ π1(Y, y0), f([α]) := [f ∘ α]. 则： 良定义： α ≃p β ⟹ f ∘ α ≃p f ∘ β ； 同态： f([α][β]) = f([α]) f([β]) ； 函子性： (1X) = id… · English: induced homomorphism">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.induced-homomorphism.html">
 <link rel="alternate" type="text/markdown" href="prop.induced-homomorphism.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.induced-homomorphism.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="prop.induced-homomorphism.en.html">
 <link rel="alternate" hreflang="zh-CN" href="prop.induced-homomorphism.html">
 <link rel="alternate" hreflang="x-default" href="prop.induced-homomorphism.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.induced-homomorphism.html#concept","name":"诱导同态","alternateName":"induced homomorphism","description":"设 f : X → Y 连续， f(x0) = y0 。定义 f : π1(X, x0) ⟶ π1(Y, y0), f([α]) := [f ∘ α]. 则： 良定义： α ≃p β ⟹ f ∘ α ≃p f ∘ β ； 同态： f([α][β]) = f([α]) f([β]) ； 函子性： (1X) = id…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.induced-homomorphism.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"代数拓扑, 基本群, 函子性, 同伦不变"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"拓扑学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology"},{"@type":"ListItem","position":3,"name":"基本群","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.fg.html"},{"@type":"ListItem","position":4,"name":"诱导同态","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.induced-homomorphism.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#D9649F">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.induced-homomorphism.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology">拓扑学</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.fg.html">基本群</a><span class="sep">›</span><span aria-current="page">诱导同态</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.induced-homomorphism.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>诱导同态<span class="en" lang="en">induced homomorphism</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=prop.induced-homomorphism">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="prop.induced-homomorphism.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">连续映射诱导 <span class="mx">$\pi_{1}$</span> 的同态；<span class="mx">$\pi_{1}$</span> 是同伦不变函子</p>
     <ul class="facts"><li>命题</li><li>依赖深度 layer 19</li><li>拓扑学</li><li>基本群</li></ul>
@@ -59,9 +67,9 @@
   </section>
 
   <section class="sec"><h2>所属主题</h2><a href="def.fundamental-group.html">基本群</a></section>
-<section class="sec notes"><h2>说明</h2><p>第 4 条要求<a class="pn-xlink" data-xlink="def.homotopy-maps" href="def.homotopy-maps.html" title="映射同伦">同伦</a>固定基点。若同伦让基点移动，两个诱导同态的目标群取在不同的基点处，相差一个<a class="pn-xlink" data-xlink="prop.pi1-basepoint" href="prop.pi1-basepoint.html" title="基点变换">换基点同构</a>，见 <a class="pn-xlink" data-xlink="prop.pi1-free-homotopy" href="prop.pi1-free-homotopy.html" title="基本群的同伦不变性">基本群的同伦不变性</a>。</p></section>
+<section class="sec notes"><h2>说明</h2><p>第 4 条要求<a class="pn-xlink" data-xlink="def.homotopy-maps" href="def.homotopy-maps.html" title="映射同伦">同伦</a>固定基点。若同伦让基点移动，两个诱导同态的目标群分别取在同伦的起始和终止基点处（两者可以相同），后一<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">同态</a>等于前一同态再复合沿基点移动道路的<a class="pn-xlink" data-xlink="prop.pi1-basepoint" href="prop.pi1-basepoint.html" title="基点变换">换基点同构</a>。若起止基点相同，这个同构就是由该闭道路类的逆元作共轭得到的内自同构（先拼接基点道路的反向道路，再拼接原闭道路，最后拼接基点道路），见 <a class="pn-xlink" data-xlink="prop.pi1-free-homotopy" href="prop.pi1-free-homotopy.html" title="基本群的同伦不变性">基本群的同伦不变性</a>。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement reviewed · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$f : X \to Y$</span> be continuous with <span class="mx">$f(x_{0}) = y_{0}$</span>. Define</p><a class="pn-xlink" data-xlink="def.fundamental-group" href="def.fundamental-group.en.html" title="fundamental group"><div class="mx mx-d">$$f_{*} : \pi_{1}(X, x_{0}) \longrightarrow \pi_{1}(Y, y_{0}),$$</div></a><div class="mx mx-d">$$f_{*}([\alpha]) := [f \circ \alpha].$$</div><p>Then:</p><ol><li value="1"><strong>Well defined</strong>: <span class="mx">$\alpha \simeq_{p} \beta \implies f \circ \alpha \simeq_{p} f \circ \beta$</span>;</li><li value="2"><strong>Homomorphism</strong>: <span class="mx">$f_{*}([\alpha][\beta]) = f_{*}([\alpha])\,f_{*}([\beta])$</span>;</li><li value="3"><strong>Functoriality</strong>: <span class="mx">$(1_{X})_{*} = \operatorname{id}$</span>, and <span class="mx">$(g \circ f)_{*} = g_{*} \circ f_{*}$</span>;</li><li value="4"><strong>Homotopy invariance</strong>: if <a class="pn-xlink" data-xlink="def.homotopy-maps" href="def.homotopy-maps.en.html" title="homotopy of maps"><span class="mx">$f \simeq g \; (\operatorname{rel} \{x_{0}\})$</span></a>, then <span class="mx">$f_{*} = g_{*}$</span>.</li></ol><p>Therefore <a class="pn-xlink" data-xlink="def.fundamental-group" href="def.fundamental-group.en.html" title="fundamental group"><span class="mx">$\pi_{1}$</span></a> is a <strong><a class="pn-xlink" data-xlink="def.functor" href="def.functor.en.html" title="functor">functor</a></strong> from &quot;based topological spaces&quot; to &quot;groups&quot;.</p><h3>Notes <span class="abs-state">draft</span></h3><p>Part 4 requires the homotopy to fix the basepoint. If the homotopy allows the basepoint to move, the target groups of the two induced homomorphisms are taken at different basepoints, and the homomorphisms differ by a change-of-basepoint isomorphism; see <a class="pn-xlink" data-xlink="prop.pi1-free-homotopy" href="prop.pi1-free-homotopy.en.html" title="Homotopy invariance of the fundamental group">Homotopy invariance of the fundamental group</a>.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$f : X \to Y$</span> be continuous with <span class="mx">$f(x_{0}) = y_{0}$</span>. Define</p><a class="pn-xlink" data-xlink="def.fundamental-group" href="def.fundamental-group.en.html" title="fundamental group"><div class="mx mx-d">$$f_{*} : \pi_{1}(X, x_{0}) \longrightarrow \pi_{1}(Y, y_{0}),$$</div></a><div class="mx mx-d">$$f_{*}([\alpha]) := [f \circ \alpha].$$</div><p>Then:</p><ol><li value="1"><strong>Well defined</strong>: <span class="mx">$\alpha \simeq_{p} \beta \implies f \circ \alpha \simeq_{p} f \circ \beta$</span>;</li><li value="2"><strong>Homomorphism</strong>: <span class="mx">$f_{*}([\alpha][\beta]) = f_{*}([\alpha])\,f_{*}([\beta])$</span>;</li><li value="3"><strong>Functoriality</strong>: <span class="mx">$(1_{X})_{*} = \operatorname{id}$</span>, and <span class="mx">$(g \circ f)_{*} = g_{*} \circ f_{*}$</span>;</li><li value="4"><strong>Homotopy invariance</strong>: if <a class="pn-xlink" data-xlink="def.homotopy-maps" href="def.homotopy-maps.en.html" title="homotopy of maps"><span class="mx">$f \simeq g \; (\operatorname{rel} \{x_{0}\})$</span></a>, then <span class="mx">$f_{*} = g_{*}$</span>.</li></ol><p>Therefore <a class="pn-xlink" data-xlink="def.fundamental-group" href="def.fundamental-group.en.html" title="fundamental group"><span class="mx">$\pi_{1}$</span></a> is a <strong><a class="pn-xlink" data-xlink="def.functor" href="def.functor.en.html" title="functor">functor</a></strong> from &quot;based topological spaces&quot; to &quot;groups&quot;.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>Part 4 requires the <a class="pn-xlink" data-xlink="def.homotopy-maps" href="def.homotopy-maps.en.html" title="homotopy of maps">homotopy</a> to fix the basepoint. If the homotopy allows the basepoint to move, the target groups of the two induced homomorphisms are taken at the initial and terminal basepoints of the homotopy (which may coincide), and the <a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.en.html" title="group homomorphism">latter homomorphism</a> is the former followed by the <a class="pn-xlink" data-xlink="prop.pi1-basepoint" href="prop.pi1-basepoint.en.html" title="change of basepoint">change-of-basepoint isomorphism</a> along the basepoint path. If the initial and terminal basepoints coincide, this isomorphism is the <a class="pn-xlink" data-xlink="def.inner-automorphism" href="def.inner-automorphism.en.html" title="Inner automorph">inner automorphism</a> given by conjugation by the inverse of the basepoint loop class (concatenate the reversed basepoint path, the original loop, and then the basepoint path in that order); see <a class="pn-xlink" data-xlink="prop.pi1-free-homotopy" href="prop.pi1-free-homotopy.en.html" title="Homotopy invariance of the fundamental group">Homotopy invariance of the fundamental group</a>.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">5</span></h3>
 <ul class="edges"><li class="edge" data-kind="implication" id="e-imp.pi1-free-homotopy">
@@ -146,14 +154,14 @@
       <a href="../browse/topology.fg.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="prop.induced-homomorphism.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="prop.induced-homomorphism.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>prop.induced-homomorphism</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

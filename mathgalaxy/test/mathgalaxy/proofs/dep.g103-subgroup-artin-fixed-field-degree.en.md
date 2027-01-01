@@ -1,4 +1,4 @@
-# dep.g103-subgroup-artin-fixed-field-degree · definition · draft translation
+# dep.g103-subgroup-artin-fixed-field-degree · definition · reviewed translation
 
 def.subgroup used by thm.artin-fixed-field-degree
 

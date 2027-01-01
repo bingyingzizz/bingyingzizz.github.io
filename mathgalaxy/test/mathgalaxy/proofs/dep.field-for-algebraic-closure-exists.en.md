@@ -1,4 +1,4 @@
-# dep.field-for-algebraic-closure-exists · definition · draft translation
+# dep.field-for-algebraic-closure-exists · definition · reviewed translation
 
 def.field used by thm.algebraic-closure-exists
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=cor.regular-character-decomposition)　·　[Chinese page (authoritative)](./cor.regular-character-decomposition.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $G$ be a finite group, $F$ an algebraically closed field, and suppose $|G|\cdot1_F\ne0$. Let $V_i$ run through pairwise nonisomorphic irreducible representations, with $d_i=\dim_F V_i$. Then
 $$F[G]\cong\bigoplus_i V_i^{\oplus d_i},\qquad |G|=\sum_i d_i^2.$$
 The regular character satisfies

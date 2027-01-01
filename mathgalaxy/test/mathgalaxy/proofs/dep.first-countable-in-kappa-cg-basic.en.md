@@ -1,4 +1,4 @@
-# dep.first-countable-in-kappa-cg-basic · definition · draft translation
+# dep.first-countable-in-kappa-cg-basic · definition · reviewed translation
 
 def.first-countable used by prop.kappa-cg-basic
 

@@ -1,4 +1,4 @@
-# dep.ordinal-in-ordinal-not-kappa-cg · definition · draft translation
+# dep.ordinal-in-ordinal-not-kappa-cg · definition · reviewed translation
 
 def.ordinal used by ex.ordinal-not-kappa-cg
 

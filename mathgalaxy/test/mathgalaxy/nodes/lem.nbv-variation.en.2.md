@@ -7,11 +7,11 @@ Even when the original function has a nonzero limit at negative infinity, its to
 
 ## Incoming relations and proofs
 
-- [def-link.lem.nbv-variation-bounded-variation](../proofs/def-link.lem.nbv-variation-bounded-variation.en.md) · definition (draft)
+- [def-link.lem.nbv-variation-bounded-variation](../proofs/def-link.lem.nbv-variation-bounded-variation.en.md) · definition (reviewed)
 
 - [imp.nbv-variation-tail](../proofs/imp.nbv-variation-tail.en.md) · implication (reviewed)
 
-- [def-link.nbv-lemma](../proofs/def-link.nbv-lemma.en.md) · definition (draft)
+- [def-link.nbv-lemma](../proofs/def-link.nbv-lemma.en.md) · definition (reviewed)
 
 
 Cite: `lem.nbv-variation` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

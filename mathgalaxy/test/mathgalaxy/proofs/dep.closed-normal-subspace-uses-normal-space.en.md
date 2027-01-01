@@ -1,4 +1,4 @@
-# dep.closed-normal-subspace-uses-normal-space · definition · draft translation
+# dep.closed-normal-subspace-uses-normal-space · definition · reviewed translation
 
 def.normal-space used by prop.closed-normal-subspace
 

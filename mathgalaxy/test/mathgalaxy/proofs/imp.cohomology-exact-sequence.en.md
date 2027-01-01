@@ -2,6 +2,6 @@
 
 prop.cycle-boundary-sequences + prop.image-kernel-cokernel ⇒ prop.cohomology-exact-sequence
 
-Concatenate short exact sequences of cocycles and coboundaries
+Splice the short exact sequences of cycles and boundaries
 
 > continued in proofs/imp.cohomology-exact-sequence.en.2.md

@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.zmodn)　·　[Chinese page (authoritative)](./def.zmodn.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement reviewed · notes draft · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 18 · definition · cluster Divisibility and Congruences (`number.basic`) · Number Theory
 

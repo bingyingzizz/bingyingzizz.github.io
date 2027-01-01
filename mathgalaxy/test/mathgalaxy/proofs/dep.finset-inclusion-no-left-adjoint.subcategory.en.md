@@ -1,4 +1,4 @@
-# dep.finset-inclusion-no-left-adjoint.subcategory · definition · draft translation
+# dep.finset-inclusion-no-left-adjoint.subcategory · definition · reviewed translation
 
 def.subcategory used by ex.finset-inclusion-no-left-adjoint
 

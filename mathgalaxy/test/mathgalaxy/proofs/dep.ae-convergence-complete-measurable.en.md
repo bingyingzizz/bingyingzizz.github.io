@@ -1,4 +1,4 @@
-# dep.ae-convergence-complete-measurable · definition · draft translation
+# dep.ae-convergence-complete-measurable · definition · reviewed translation
 
 def.ae-convergence used by prop.complete-measurable
 

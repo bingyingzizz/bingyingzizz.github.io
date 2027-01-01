@@ -1,4 +1,4 @@
-# dep.diff-euclidean-lebesgue-ham · definition · draft translation
+# dep.diff-euclidean-lebesgue-ham · definition · reviewed translation
 
 def.lebesgue-measure-euclidean used by thm.ham-sandwich
 

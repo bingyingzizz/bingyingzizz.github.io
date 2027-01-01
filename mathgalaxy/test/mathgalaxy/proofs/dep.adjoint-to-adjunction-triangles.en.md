@@ -1,4 +1,4 @@
-# dep.adjoint-to-adjunction-triangles · definition · draft translation
+# dep.adjoint-to-adjunction-triangles · definition · reviewed translation
 
 def.adjoint used by prop.adjunction-triangles
 

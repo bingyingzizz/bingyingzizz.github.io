@@ -1,4 +1,4 @@
-# dep.72-complex-shift-to-rhom-compact-circle · definition · draft translation
+# dep.72-complex-shift-to-rhom-compact-circle · definition · reviewed translation
 
 def.complex-shift used by prop.rhom-compact-circle
 

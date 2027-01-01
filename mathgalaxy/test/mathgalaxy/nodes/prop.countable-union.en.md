@@ -8,6 +8,6 @@ layer 15 · proposition · cluster Cardinals and Equinumerosity (`set.cardinal`)
 names: `Countable union of at most countable sets` (short) · `Countable unions of at most countable sets` (full)
 
 ## Statement · **draft**
-Assume the axiom of countable choice. A union of at most countably many at most countable sets is at most countable. If at least one of the sets is infinite, the union is countable.
+Assume the axiom of countable choice. A union of at most countably many at most countable sets is at most countable. If at least one of the sets is infinite, the union is countably infinite.
 
 > continued in nodes/prop.countable-union.en.2.md

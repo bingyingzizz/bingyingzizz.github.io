@@ -1,4 +1,4 @@
-# imp.fourier-multiplication-formula · implication · draft translation
+# imp.fourier-multiplication-formula · implication · reviewed translation
 
 prop.fourier-transform-well-defined + lem.schwartz-integrable-bounded + thm.tonelli + thm.fubini-tonelli + cor.continuous-measurable + def.exp-function + prop.exp-properties ⇒ prop.fourier-multiplication-formula
 

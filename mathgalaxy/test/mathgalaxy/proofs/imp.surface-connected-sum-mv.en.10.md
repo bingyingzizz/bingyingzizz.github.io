@@ -1,7 +1,7 @@
 # imp.surface-connected-sum-mv · implication (derived) · draft translation
 
-The two components of $d(1)$ are the boundary circle classes on the two sides, up to sign. If both factors are orientable, $d=0$; otherwise at least one component has infinite order, so $d$ is injective. Hence $H_2(X)$ is $\mathbb Z$ in the first case and zero in the second. Applying the top-dimensional homology criterion for triangulated surfaces to $X$ gives $u_X=\max(u_M,u_N)$. Thus the rank of $\operatorname{im}d$ is precisely $u_X$. The rank of a finite direct sum is the sum of the ranks of its summands. Subtracting the rank of the image gives
+Thicken the two sides along the annulus to form an open cover. Each deformation retracts onto the corresponding surface with an open disk removed and the intersection deformation retracts onto a circle. Zeroth homology has path components as a basis, and the map from the intersection to the two sides sends its unique generator to the difference of the corresponding generators on the two sides, so it is injective. By `thm.mv-homology`,
 
-$$r_X=(r_M+u_M)+(r_N+u_N)-u_X.$$
+$$0\to H_2(X)\to\mathbb Z\xrightarrow{d}H_1(M^\circ)\oplus H_1(N^\circ)\to H_1(X)\to0.$$
 
-[Chinese original](./imp.surface-connected-sum-mv.md)
+> continued in proofs/imp.surface-connected-sum-mv.en.11.md

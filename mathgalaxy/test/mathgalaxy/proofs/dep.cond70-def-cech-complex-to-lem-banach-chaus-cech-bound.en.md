@@ -1,4 +1,4 @@
-# dep.cond70-def-cech-complex-to-lem-banach-chaus-cech-bound · definition · draft translation
+# dep.cond70-def-cech-complex-to-lem-banach-chaus-cech-bound · definition · reviewed translation
 
 def.cech-complex used by lem.banach-chaus-cech-bound
 

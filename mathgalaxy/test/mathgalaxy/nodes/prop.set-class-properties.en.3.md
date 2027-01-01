@@ -6,10 +6,10 @@ The nonemptiness hypothesis in (2) cannot be omitted, since the empty family is 
 
 ## Incoming relations and proofs
 
-- [def-link.prop.set-class-properties-sigma-algebra](../proofs/def-link.prop.set-class-properties-sigma-algebra.en.md) · definition (draft)
+- [def-link.prop.set-class-properties-sigma-algebra](../proofs/def-link.prop.set-class-properties-sigma-algebra.en.md) · definition (reviewed)
 
 - [def-link.ring-props](../proofs/def-link.ring-props.en.md) · definition (reviewed)
 
-- [def-link.sigmaring-props](../proofs/def-link.sigmaring-props.en.md) · definition (draft)
+- [def-link.sigmaring-props](../proofs/def-link.sigmaring-props.en.md) · definition (reviewed)
 
 > continued in nodes/prop.set-class-properties.en.4.md

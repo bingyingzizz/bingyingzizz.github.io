@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.right-derived-construction)　·　[Chinese page (authoritative)](./prop.right-derived-construction.md)
 
-- [dep.derconstruct-bounded](../proofs/dep.derconstruct-bounded.en.md) · definition (draft)
+- [dep.derconstruct-bounded](../proofs/dep.derconstruct-bounded.en.md) · definition (reviewed)
 
-- [dep.derconstruct-enough](../proofs/dep.derconstruct-enough.en.md) · definition (draft)
+- [dep.derconstruct-enough](../proofs/dep.derconstruct-enough.en.md) · definition (reviewed)
 
-- [dep.derconstruct-right](../proofs/dep.derconstruct-right.en.md) · definition (draft)
+- [dep.derconstruct-right](../proofs/dep.derconstruct-right.en.md) · definition (reviewed)
 
 - [imp.right-derived-construction](../proofs/imp.right-derived-construction.en.md) · implication (draft)
 

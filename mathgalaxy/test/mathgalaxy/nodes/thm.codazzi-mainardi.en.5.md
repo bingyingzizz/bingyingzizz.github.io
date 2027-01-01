@@ -2,13 +2,16 @@
 English entry · root `../`
 [in graph](../#n=thm.codazzi-mainardi)　·　[Chinese page (authoritative)](./thm.codazzi-mainardi.md)
 
-## Notes · **reviewed**
-For Euclidean submanifolds of higher codimension the second fundamental form takes values in the normal bundle. Its covariant derivative uses the normal connection to differentiate the normal components. Codazzi symmetry still holds. The frame equations acquire normal connection forms, while curvature of the normal bundle appears in the Ricci equation.
+- [dep.surface-codazzi-connection](../proofs/dep.surface-codazzi-connection.en.md) · definition (draft)
 
-## Incoming relations and proofs
+- [dep.surface-codazzi-gamma](../proofs/dep.surface-codazzi-gamma.en.md) · definition (draft)
 
-- [dep.dg-ext-codazzi](../proofs/dep.dg-ext-codazzi.en.md) · definition (draft)
+- [dep.dg-II-codazzi](../proofs/dep.dg-II-codazzi.en.md) · definition (reviewed)
 
-- [dep.adapted-codazzi](../proofs/dep.adapted-codazzi.en.md) · definition (draft)
+- [imp.dg-codazzi](../proofs/imp.dg-codazzi.en.md) · implication (reviewed)
 
-> continued in nodes/thm.codazzi-mainardi.en.6.md
+- [ana.cod-gauss](../proofs/ana.cod-gauss.en.md) · analogy (reviewed)
+
+
+Cite: `thm.codazzi-mainardi` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+

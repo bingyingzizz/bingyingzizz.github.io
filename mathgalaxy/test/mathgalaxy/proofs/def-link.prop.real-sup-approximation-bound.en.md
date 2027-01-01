@@ -1,4 +1,4 @@
-# def-link.prop.real-sup-approximation-bound · definition · draft translation
+# def-link.prop.real-sup-approximation-bound · definition · reviewed translation
 
 def.bound used by prop.real-sup-approximation
 

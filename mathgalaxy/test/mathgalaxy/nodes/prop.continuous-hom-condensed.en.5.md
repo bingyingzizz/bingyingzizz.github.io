@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.gap-continuous-hom-condensed-condensed-abelian-group](../proofs/dep.gap-continuous-hom-condensed-condensed-abelian-group.en.md) · definition (reviewed)
 
-- [imp.continuous-hom-condensed](../proofs/imp.continuous-hom-condensed.en.md) · implication (draft)
+- [imp.continuous-hom-condensed](../proofs/imp.continuous-hom-condensed.en.md) · implication (reviewed)
 
 - [def-dep.conthom-topoab](../proofs/def-dep.conthom-topoab.en.md) · definition (reviewed)
 

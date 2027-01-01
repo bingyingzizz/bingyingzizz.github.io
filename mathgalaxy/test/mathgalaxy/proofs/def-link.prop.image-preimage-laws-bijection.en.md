@@ -1,4 +1,4 @@
-# def-link.prop.image-preimage-laws-bijection · definition · draft translation
+# def-link.prop.image-preimage-laws-bijection · definition · reviewed translation
 
 def.bijection used by prop.image-preimage-laws
 

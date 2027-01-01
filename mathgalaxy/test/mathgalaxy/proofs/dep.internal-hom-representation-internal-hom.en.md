@@ -1,4 +1,4 @@
-# dep.internal-hom-representation-internal-hom · definition · draft translation
+# dep.internal-hom-representation-internal-hom · definition · reviewed translation
 
 def.internal-hom used by prop.internal-hom-representation
 

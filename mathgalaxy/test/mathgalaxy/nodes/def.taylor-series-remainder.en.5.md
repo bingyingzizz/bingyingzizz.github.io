@@ -8,6 +8,6 @@ A common bound for all derivatives suffices. See `thm.taylor-series-bounded-deri
 
 ## Incoming relations and proofs
 
-- [dep.mvt33-taylor-polynomial](../proofs/dep.mvt33-taylor-polynomial.en.md) · definition (draft)
+- [dep.mvt33-taylor-polynomial](../proofs/dep.mvt33-taylor-polynomial.en.md) · definition (reviewed)
 
 > continued in nodes/def.taylor-series-remainder.en.6.md

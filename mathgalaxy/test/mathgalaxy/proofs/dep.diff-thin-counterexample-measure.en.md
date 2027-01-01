@@ -1,4 +1,4 @@
-# dep.diff-thin-counterexample-measure · definition · draft translation
+# dep.diff-thin-counterexample-measure · definition · reviewed translation
 
 def.lebesgue-measure-euclidean used by ex.shrinking-without-volume-bound
 

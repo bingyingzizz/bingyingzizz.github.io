@@ -1,4 +1,4 @@
-# dep.21-08 · definition · draft translation
+# dep.21-08 · definition · reviewed translation
 
 def.subrepresentation used by prop.algebra-character-laws
 

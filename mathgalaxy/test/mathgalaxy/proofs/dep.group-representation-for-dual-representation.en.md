@@ -1,4 +1,4 @@
-# dep.group-representation-for-dual-representation · definition · draft translation
+# dep.group-representation-for-dual-representation · definition · reviewed translation
 
 def.group-representation used by def.dual-representation
 

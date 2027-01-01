@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=lem.acyclic-to-injective-null)　·　[Chinese page (authoritative)](./lem.acyclic-to-injective-null.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 In an abelian category, if the cochain complex $A$ is acyclic and $J$ is bounded below and degreewise injective, then every cochain map $A\to J$ is null-homotopic. No boundedness of $A$ is required.
 
 ## Incoming relations and proofs

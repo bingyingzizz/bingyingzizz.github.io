@@ -1,5 +1,5 @@
-# imp.enough-projectives · implication · draft translation
+# imp.enough-projectives · implication · reviewed translation
 
-ceding surjection, composing with inclusion of the kernel to define the differential. Recursion ensures the image at each step equals the kernel of the preceding differential, giving a free resolution.
+ of the previous surjection, and compose with the inclusion of the kernel to get the differential. The recursive construction makes each image exactly the kernel of the previous differential, giving a free resolution.
 
 [Chinese original](./imp.enough-projectives.md)

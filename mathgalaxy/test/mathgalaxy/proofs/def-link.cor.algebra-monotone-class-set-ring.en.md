@@ -1,4 +1,4 @@
-# def-link.cor.algebra-monotone-class-set-ring · definition · draft translation
+# def-link.cor.algebra-monotone-class-set-ring · definition · reviewed translation
 
 def.set-ring used by cor.algebra-monotone-class
 

@@ -1,4 +1,4 @@
-# dep.ff-faithful-to-forgetful-functor · definition · draft translation
+# dep.ff-faithful-to-forgetful-functor · definition · reviewed translation
 
 def.ff-faithful used by def.forgetful-functor
 

@@ -9,6 +9,6 @@ After completion, even previously nonmeasurable subsets of null sets become meas
 
 - [dep.complete-measure-product-incomplete](../proofs/dep.complete-measure-product-incomplete.en.md) · definition (draft)
 
-- [dep.null-set-product-incomplete](../proofs/dep.null-set-product-incomplete.en.md) · definition (draft)
+- [dep.null-set-product-incomplete](../proofs/dep.null-set-product-incomplete.en.md) · definition (reviewed)
 
 > continued in nodes/prop.product-incomplete.en.3.md

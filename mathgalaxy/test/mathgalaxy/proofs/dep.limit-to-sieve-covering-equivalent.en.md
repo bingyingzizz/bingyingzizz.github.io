@@ -1,4 +1,4 @@
-# dep.limit-to-sieve-covering-equivalent · definition · draft translation
+# dep.limit-to-sieve-covering-equivalent · definition · reviewed translation
 
 def.limit used by prop.sieve-covering-equivalent
 

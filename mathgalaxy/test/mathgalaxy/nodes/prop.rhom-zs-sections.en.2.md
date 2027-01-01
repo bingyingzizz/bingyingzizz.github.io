@@ -2,8 +2,6 @@
 English entry · root `../`
 [in graph](../#n=prop.rhom-zs-sections)　·　[Chinese page (authoritative)](./prop.rhom-zs-sections.md)
 
-$\operatorname{RHom}^{\mathrm{ord}}_{\mathrm{CondAb}}(\mathbb{Z}[S],N)\simeq N(S)[0].$
-
 The result belongs to $D(\mathrm{Ab})$; it is not an internal derived Hom object in $D(\mathrm{CondAb})$.
 
 ## Notes · **reviewed**

@@ -1,4 +1,4 @@
-# dep.21-11 · definition · draft translation
+# dep.21-11 · definition · reviewed translation
 
 def.direct-sum-representation used by thm.semisimple-characterizations
 

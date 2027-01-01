@@ -1,4 +1,4 @@
-# dep.coordinate-for-coordinate-isomorphism · definition · draft translation
+# dep.coordinate-for-coordinate-isomorphism · definition · reviewed translation
 
 def.coordinate used by prop.coordinate-isomorphism
 

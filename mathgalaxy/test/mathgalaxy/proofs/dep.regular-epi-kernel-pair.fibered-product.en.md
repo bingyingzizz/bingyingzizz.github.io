@@ -1,4 +1,4 @@
-# dep.regular-epi-kernel-pair.fibered-product · definition · draft translation
+# dep.regular-epi-kernel-pair.fibered-product · definition · reviewed translation
 
 def.fibered-product used by prop.regular-epi-kernel-pair
 

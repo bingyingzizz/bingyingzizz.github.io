@@ -11,6 +11,6 @@ If a condensed set $X$ is quasi-separated, then its underlying space $X(\bullet)
 
 ## Incoming relations and proofs
 
-- [dep.underlying-topological-space-in-qseparated-underlying-weak-hausdorff](../proofs/dep.underlying-topological-space-in-qseparated-underlying-weak-hausdorff.en.md) · definition (draft)
+- [dep.underlying-topological-space-in-qseparated-underlying-weak-hausdorff](../proofs/dep.underlying-topological-space-in-qseparated-underlying-weak-hausdorff.en.md) · definition (reviewed)
 
 > continued in nodes/lem.qseparated-underlying-weak-hausdorff.en.2.md

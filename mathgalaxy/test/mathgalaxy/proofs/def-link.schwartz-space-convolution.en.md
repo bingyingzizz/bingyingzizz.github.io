@@ -1,7 +1,7 @@
-# def-link.schwartz-space-convolution · definition · draft translation
+# def-link.schwartz-space-convolution · definition · reviewed translation
 
 def.schwartz-space used by def.convolution
 
-Both factors belong to Schwartz space; a bound on one factor and integrability of the other control the integral.
+Because both factors belong to the Schwartz space, bound the integral using boundedness of one and integrability of the other.
 
 [Chinese original](./def-link.schwartz-space-convolution.md)

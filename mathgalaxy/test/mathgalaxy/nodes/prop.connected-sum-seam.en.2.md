@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.connected-sum-seam)　·　[Chinese page (authoritative)](./prop.connected-sum-seam.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 In the connected sum $M\#_h N$, the gluing sphere has an open neighborhood homeomorphic to $S^{n-1}\times(-1,1)$, with the gluing sphere corresponding to $S^{n-1}\times\{0\}$, where the product topology is used.
 
 ## Incoming relations and proofs

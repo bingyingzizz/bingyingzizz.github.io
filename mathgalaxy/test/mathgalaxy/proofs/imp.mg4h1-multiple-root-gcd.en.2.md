@@ -1,4 +1,4 @@
-# imp.mg4h1-multiple-root-gcd · implication · draft translation
+# imp.mg4h1-multiple-root-gcd · implication · reviewed translation
 
 Conversely, if the monic greatest common divisor $d$ is nonconstant, then $d\mid f$. By unique factorization in $L[X]$, the polynomial $d$ is also a product of linear factors and hence has a root. This root makes both $f$ and $f'$ vanish. A nonzero constant has no roots and the greatest common divisor is $1$, in agreement with the assertion.
 

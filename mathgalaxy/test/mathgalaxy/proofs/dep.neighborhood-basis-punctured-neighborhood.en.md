@@ -1,7 +1,7 @@
-# dep.neighborhood-basis-punctured-neighborhood · definition · draft translation
+# dep.neighborhood-basis-punctured-neighborhood · definition · reviewed translation
 
 def.neighborhood-basis used by def.punctured-neighborhood
 
-First choose a neighborhood containing the point in question. The neighborhood itself need not be an open set.
+The chosen neighborhood must contain the center point but need not itself be an open set.
 
 [Chinese original](./dep.neighborhood-basis-punctured-neighborhood.md)

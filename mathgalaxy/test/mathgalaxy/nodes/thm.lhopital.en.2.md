@@ -11,6 +11,6 @@ If the ratio of the derivatives has no limit, the rule does not apply, yet the o
 
 ## Incoming relations and proofs
 
-- [dep.onesided-lhopital](../proofs/dep.onesided-lhopital.en.md) · definition (draft)
+- [dep.onesided-lhopital](../proofs/dep.onesided-lhopital.en.md) · definition (reviewed)
 
 > continued in nodes/thm.lhopital.en.3.md

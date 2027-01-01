@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.cond-quotient-topological)　·　[Chinese page (authoritative)](./prop.cond-quotient-topological.md)
 
-## Statement · **reviewed**
-Let $M$ be a locally compact Hausdorff abelian group and $N\subseteq M$ a closed subgroup with the subspace topology. The topological quotient map induces a canonical isomorphism $\underline M/\underline N\xrightarrow{\sim}\underline{M/N}$ of condensed abelian groups, where $M/N$ has the quotient topology.
+## Notes · **reviewed**
+The quotient group has the quotient topology. Closedness of the subgroup ensures the quotient is Hausdorff, and local compactness ensures a compact set in the quotient is covered by the image of some compact set. A sheaf epimorphism allows lifting locally on a cover of a test space. Here $N$ must carry the subspace topology. In contrast, the identity homomorphism from the discrete group of real numbers to the group of real numbers with its usual topology is not a topological embedding; its condensed cokernel is nonzero, see 
 
 > continued in nodes/prop.cond-quotient-topological.en.3.md

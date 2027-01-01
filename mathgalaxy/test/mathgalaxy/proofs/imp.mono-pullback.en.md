@@ -1,4 +1,4 @@
-# imp.mono-pullback · implication · draft translation
+# imp.mono-pullback · implication · reviewed translation
 
 def.mono + def.fibered-product + def.isomorphism ⇒ prop.mono-pullback
 

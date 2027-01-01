@@ -2,6 +2,6 @@
 
 def.cross-product used by prop.surface-area-change
 
-Normalizing the cross product gives the transformation rules for the area factor and the normal under a change of charts.
+The norm of the cross product gives the area density, and its normalization gives the unit normal; their transformations yield the chart-change formulas.
 
 [Chinese original](./dep.surface-area-change-cross.md)

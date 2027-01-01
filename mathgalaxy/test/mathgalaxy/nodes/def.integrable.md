@@ -16,7 +16,7 @@ layer 24 · 定义 · 积分 · 实变函数+数学分析
 ## 它能推出什么 / 谁在用它
 - …另有出边，续页见 [第 8 页](./def.integrable.8.md)
 
-## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative
+## English abstract · reviewed by Diamond historical independent reviewer /root/en_f_second (2026-12-30) · Chinese is authoritative
 > English abstract 续见 [第 3 页](./def.integrable.3.md)
 
 refs: Rudi Weikard, Real Analysis, MA 645/646 (2024), §§1.2.3, 1.4.6, pp. 5, 8；Folland, Real Analysis, §2.3

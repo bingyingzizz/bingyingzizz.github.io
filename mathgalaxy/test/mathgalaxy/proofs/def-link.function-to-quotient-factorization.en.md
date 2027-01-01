@@ -1,4 +1,4 @@
-# def-link.function-to-quotient-factorization · definition · draft translation
+# def-link.function-to-quotient-factorization · definition · reviewed translation
 
 def.function used by prop.quotient-factorization
 

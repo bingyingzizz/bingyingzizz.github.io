@@ -1,4 +1,4 @@
-# imp.solid-product-tensor · implication · draft translation
+# imp.solid-product-tensor · implication · reviewed translation
 
 prop.free-abelian-sheaf-flat + prop.free-sheaf-tensor + thm.solid-tensor + cor.solid-compact-generators + cor.free-solid-product + def.free-solid-group + def.one-point-compactification + thm.stone-profinite ⇒ prop.solid-product-tensor
 

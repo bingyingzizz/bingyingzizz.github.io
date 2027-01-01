@@ -1,5 +1,5 @@
 # imp-link.opencov-hompresheaf · implication · draft translation
 
-ap to $\underline X$ because compatibility holds after precomposition with the epimorphism $q$. Thus sections glue uniquely.
+s compatible with the structure map to $\underline X$ because compatibility holds after precomposing with the epimorphism $q$. This is the required existence and uniqueness of gluing.
 
 [Chinese original](./imp-link.opencov-hompresheaf.md)

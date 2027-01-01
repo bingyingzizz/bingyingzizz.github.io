@@ -1,4 +1,4 @@
-# dep.r109-direct-sum-column-module · definition · draft translation
+# dep.r109-direct-sum-column-module · definition · reviewed translation
 
 def.module-constructions used by prop.matrix-division-ring-column-module
 

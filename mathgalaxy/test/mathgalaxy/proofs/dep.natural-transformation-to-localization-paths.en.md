@@ -1,4 +1,4 @@
-# dep.natural-transformation-to-localization-paths · definition · draft translation
+# dep.natural-transformation-to-localization-paths · definition · reviewed translation
 
 def.natural-transformation used by prop.localization-paths
 

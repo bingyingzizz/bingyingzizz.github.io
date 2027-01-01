@@ -2,10 +2,10 @@
 English entry · root `../`
 [in graph](../#n=def.tensor-complex)　·　[Chinese page (authoritative)](./def.tensor-complex.md)
 
-## Statement · **draft**
-Let $\mathcal A$ be an additive category with countable coproducts, equipped with a biadditive tensor bifunctor $\otimes:\mathcal A\times\mathcal A\to\mathcal A$. Given two cochain complexes $K^\bullet,L^\bullet$, their termwise tensor products $K^p\otimes L^q$ form a commuting bicomplex. The **tensor product of complexes** is its direct-sum total complex, denoted by convention as $K^\bullet\otimes L^\bullet$:
+## Statement · **reviewed**
+Let $\mathcal A$ be an additive category admitting countable coproducts and equipped with a biadditive tensor bifunctor $\otimes:\mathcal A\times\mathcal A\to\mathcal A$. For two cochain complexes $K^\bullet,L^\bullet$, their termwise tensor products $K^p\otimes L^q$ constitute a commuting bicomplex. The **tensor product of complexes** means its direct-sum total complex, by convention denoted $K^\bullet\otimes L^\bullet$:
 $$(K^\bullet\otimes L^\bullet)^n=\bigoplus_{p+q=n}(K^p\otimes L^q).$$
-Its differential is given on each direct-sum component by
+On each direct-sum component, the differential is specified by
 
 
 > continued in nodes/def.tensor-complex.en.3.md

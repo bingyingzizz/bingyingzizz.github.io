@@ -1,4 +1,4 @@
-# dep.complete-subspace-uses-closed-set · definition · draft translation
+# dep.complete-subspace-uses-closed-set · definition · reviewed translation
 
 def.closed-set used by prop.complete-subspace
 

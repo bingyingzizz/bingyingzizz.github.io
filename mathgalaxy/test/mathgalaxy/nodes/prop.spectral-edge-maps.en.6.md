@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.spectral-edge-maps)　·　[Chinese page (authoritative)](./prop.spectral-edge-maps.md)
 
-- [dep.q1516.first-quadrant-spectral-sequence.prop.spectral-edge-maps](../proofs/dep.q1516.first-quadrant-spectral-sequence.prop.spectral-edge-maps.en.md) · definition (draft)
+- [dep.q1516.first-quadrant-spectral-sequence.prop.spectral-edge-maps](../proofs/dep.q1516.first-quadrant-spectral-sequence.prop.spectral-edge-maps.en.md) · definition (reviewed)
 
-- [dep.q1516.spectral-sequence-convergence.prop.spectral-edge-maps](../proofs/dep.q1516.spectral-sequence-convergence.prop.spectral-edge-maps.en.md) · definition (draft)
+- [dep.q1516.spectral-sequence-convergence.prop.spectral-edge-maps](../proofs/dep.q1516.spectral-sequence-convergence.prop.spectral-edge-maps.en.md) · definition (reviewed)
 
 - [imp.spectral-edge-maps](../proofs/imp.spectral-edge-maps.en.md) · implication (draft)
 

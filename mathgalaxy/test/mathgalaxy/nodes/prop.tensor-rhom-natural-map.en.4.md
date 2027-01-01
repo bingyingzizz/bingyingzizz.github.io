@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.tensor-rhom-natural-map)　·　[Chinese page (authoritative)](./prop.tensor-rhom-natural-map.md)
 
-- [dep.q1516.derived-internal-hom.prop.tensor-rhom-natural-map](../proofs/dep.q1516.derived-internal-hom.prop.tensor-rhom-natural-map.en.md) · definition (draft)
+- [dep.q1516.derived-internal-hom.prop.tensor-rhom-natural-map](../proofs/dep.q1516.derived-internal-hom.prop.tensor-rhom-natural-map.en.md) · definition (reviewed)
 
 - [def-link.tensor-rhom-derived](../proofs/def-link.tensor-rhom-derived.en.md) · definition (reviewed)
 

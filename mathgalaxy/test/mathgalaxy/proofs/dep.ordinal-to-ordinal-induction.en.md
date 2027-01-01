@@ -1,4 +1,4 @@
-# dep.ordinal-to-ordinal-induction · definition · draft translation
+# dep.ordinal-to-ordinal-induction · definition · reviewed translation
 
 def.ordinal used by thm.ordinal-induction
 

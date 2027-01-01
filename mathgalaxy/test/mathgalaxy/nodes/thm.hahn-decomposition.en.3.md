@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.hahn-decomposition)　·　[Chinese page (authoritative)](./thm.hahn-decomposition.md)
 
-- [def-link.thm.hahn-decomposition-signed-measure](../proofs/def-link.thm.hahn-decomposition-signed-measure.en.md) · definition (draft)
+- [def-link.thm.hahn-decomposition-signed-measure](../proofs/def-link.thm.hahn-decomposition-signed-measure.en.md) · definition (reviewed)
 
 - [imp.hahn](../proofs/imp.hahn.en.md) · implication (draft)
 

@@ -1,4 +1,4 @@
-# dep.direct-sum-representation-for-regular-character-decomposition · definition · draft translation
+# dep.direct-sum-representation-for-regular-character-decomposition · definition · reviewed translation
 
 def.direct-sum-representation used by cor.regular-character-decomposition
 

@@ -1,4 +1,4 @@
-# dep.integral41-39 · definition · draft translation
+# dep.integral41-39 · definition · reviewed translation
 
 def.integral-real used by def.integrable
 

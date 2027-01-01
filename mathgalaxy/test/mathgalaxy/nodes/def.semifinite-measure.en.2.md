@@ -9,7 +9,7 @@ From a general measure one can construct `def.semifinite-part`; for testing semi
 
 ## Incoming relations and proofs
 
-- [dep.semifinite-measure-measure](../proofs/dep.semifinite-measure-measure.en.md) · definition (draft)
+- [dep.semifinite-measure-measure](../proofs/dep.semifinite-measure-measure.en.md) · definition (reviewed)
 
 
 Cite: `def.semifinite-measure` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

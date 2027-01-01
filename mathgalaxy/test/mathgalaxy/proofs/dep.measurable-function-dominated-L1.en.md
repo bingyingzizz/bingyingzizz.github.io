@@ -1,4 +1,4 @@
-# dep.measurable-function-dominated-L1 · definition · draft translation
+# dep.measurable-function-dominated-L1 · definition · reviewed translation
 
 def.measurable-function used by cor.dominated-L1-convergence
 

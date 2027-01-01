@@ -1,4 +1,4 @@
-# dep.preabcrit-base · definition · draft translation
+# dep.preabcrit-base · definition · reviewed translation
 
 def.pre-additive-category used by prop.pre-abelian-finite-limits
 

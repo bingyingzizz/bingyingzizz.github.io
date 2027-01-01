@@ -1,4 +1,4 @@
-# def-link.fa-variation-additive · definition · draft translation
+# def-link.fa-variation-additive · definition · reviewed translation
 
 def.bounded-variation used by prop.variation-additive
 

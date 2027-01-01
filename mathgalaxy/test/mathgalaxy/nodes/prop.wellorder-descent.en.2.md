@@ -7,6 +7,6 @@ The two directions have different choice requirements. To rule out an infinite s
 
 ## Incoming relations and proofs
 
-- [dep.dc-order](../proofs/dep.dc-order.en.md) · definition (draft)
+- [dep.dc-order](../proofs/dep.dc-order.en.md) · definition (reviewed)
 
 > continued in nodes/prop.wellorder-descent.en.3.md

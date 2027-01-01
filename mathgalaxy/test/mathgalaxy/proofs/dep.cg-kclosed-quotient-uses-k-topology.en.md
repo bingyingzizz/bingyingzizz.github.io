@@ -1,4 +1,4 @@
-# dep.cg-kclosed-quotient-uses-k-topology · definition · draft translation
+# dep.cg-kclosed-quotient-uses-k-topology · definition · reviewed translation
 
 def.k-topology used by prop.cg-kclosed-quotient
 

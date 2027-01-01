@@ -1,4 +1,4 @@
-# dep.sym-complex-def-ac-function · definition · draft translation
+# dep.sym-complex-def-ac-function · definition · reviewed translation
 
 def.complex used by def.ac-function
 

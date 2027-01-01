@@ -1,4 +1,4 @@
-# dep.signed-measure-signed-finiteness · definition · draft translation
+# dep.signed-measure-signed-finiteness · definition · reviewed translation
 
 def.signed-measure used by prop.signed-finiteness
 

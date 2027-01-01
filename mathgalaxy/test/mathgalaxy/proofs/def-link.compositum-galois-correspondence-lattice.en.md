@@ -1,4 +1,4 @@
-# def-link.compositum-galois-correspondence-lattice · definition · draft translation
+# def-link.compositum-galois-correspondence-lattice · definition · reviewed translation
 
 def.compositum used by prop.galois-correspondence-lattice
 

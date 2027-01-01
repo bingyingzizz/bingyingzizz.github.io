@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 V 是实向量空间， S ⊆ V 。称 S 为星形集，若存在 x0 ∈ S ，使对每个 x ∈ S 与 t ∈ [0,1] ， (1-t)x0 + t x ∈ S. 这样的 x0 叫 S 的一个星点（star center）。 · English: star-shaped set">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.star-shaped.html">
 <link rel="alternate" type="text/markdown" href="def.star-shaped.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.star-shaped.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="def.star-shaped.en.html">
 <link rel="alternate" hreflang="zh-CN" href="def.star-shaped.html">
 <link rel="alternate" hreflang="x-default" href="def.star-shaped.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.star-shaped.html#concept","name":"星形集","alternateName":"star-shaped set","description":"设 V 是实向量空间， S ⊆ V 。称 S 为星形集，若存在 x0 ∈ S ，使对每个 x ∈ S 与 t ∈ [0,1] ， (1-t)x0 + t x ∈ S. 这样的 x0 叫 S 的一个星点（star center）。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.star-shaped.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.star-shaped","keywords":"泛函分析, 凸集, 星形"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"泛函分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#functional-analysis"},{"@type":"ListItem","position":3,"name":"Hilbert 空间","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/fa.hilbert.html"},{"@type":"ListItem","position":4,"name":"星形集","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.star-shaped.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#2C7FA8">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.star-shaped.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#functional-analysis">泛函分析</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/fa.hilbert.html">Hilbert 空间</a><span class="sep">›</span><span aria-current="page">星形集</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.star-shaped.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>星形集<span class="en" lang="en">star-shaped set</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=def.star-shaped">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="def.star-shaped.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">星形集：存在一个能看见全集合的点</p>
     <ul class="facts"><li>定义</li><li>依赖深度 layer 10</li><li>泛函分析</li><li>Hilbert 空间</li></ul>
@@ -58,10 +66,10 @@
     <p>设 <span class="mx">$V$</span> 是实<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>，<span class="mx">$S \subseteq V$</span>。称 <span class="mx">$S$</span> 为<strong>星形集</strong>，若存在 <span class="mx">$x_{0} \in S$</span>，使对每个 <span class="mx">$x \in S$</span> 与 <span class="mx">$t \in [0,1]$</span>，</p><div class="mx mx-d">$$(1-t)x_{0} + t x \in S.$$</div><p>这样的 <span class="mx">$x_{0}$</span> 叫 <span class="mx">$S$</span> 的一个<strong>星点</strong>（star center）。</p>
   </section>
 
-  
+<figure data-mg-figure="F-N048" data-v5-figure="def.star-shaped" style="margin:1em auto;max-width:440px;overflow-wrap:anywhere"><img loading="lazy" decoding="async" width="400" height="270" style="display:block;background:#f8fbfd;border-radius:10px;width:100%;height:auto" src="../../assets/mg-old07-fn048-v1.svg" alt="绿色线段从交叠方块中的星点 x₀ 分别通向 a 和 b。红色线段 ab 穿过右上方的缺口，中点 m 在区域外。"><figcaption style="margin-top:.55em;line-height:1.6;font-size:.94em"><span lang="zh-CN">把一个横矩形和一个竖矩形并成 L 形区域 S。取交叠方块内的 x₀。任意一点与 x₀ 同在至少一个矩形内，所以连线留在 S 中。两臂上的 a 和 b 却有一个落在 S 外的中点 m，故 S 星形而不凸。</span><small style="display:block;margin-top:.5em">MathGalaxy · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></small></figcaption></figure>  
 <section class="sec notes"><h2>说明</h2><p>平面里的十字形关于中心星形，却不凸。一个集合也可有多个星点，见 <a class="pn-xlink" data-xlink="thm.convex-star-shaped-every-point" href="thm.convex-star-shaped-every-point.html" title="凸集在每一点处星形">凸集在每一点处星形</a>。<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>没有星点。</p><p>欧氏空间中的星形<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>可沿各条线段向星点收缩。这里的直线同伦是光滑的，因而可用于微分形式的同伦公式。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement reviewed · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$V$</span> be a real <a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.en.html" title="vector space">vector space</a> and <span class="mx">$S \subseteq V$</span>. One calls <span class="mx">$S$</span> a <strong>star-shaped set</strong> if there exists <span class="mx">$x_{0} \in S$</span> such that for every <span class="mx">$x \in S$</span> and <span class="mx">$t \in [0,1]$</span>,</p><div class="mx mx-d">$$(1-t)x_{0} + t x \in S.$$</div><p>Such an <span class="mx">$x_{0}$</span> is called a <strong>star centre</strong> of <span class="mx">$S$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>A cross in the plane is star-shaped about its center but is not convex. A set may also have multiple star centers; see <a class="pn-xlink" data-xlink="thm.convex-star-shaped-every-point" href="thm.convex-star-shaped-every-point.en.html" title="convex sets are star-shaped at every point">convex sets are star-shaped at every point</a>. The <a class="pn-xlink" data-xlink="def.empty" href="def.empty.en.html" title="empty set">empty set</a> has no star center.</p><p>Star-shaped <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">open sets</a> in Euclidean spaces can be contracted towards a star center along line segments. This linear homotopy is smooth, so it can be used in the homotopy formula for differential forms.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$V$</span> be a real <a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.en.html" title="vector space">vector space</a> and <span class="mx">$S \subseteq V$</span>. One calls <span class="mx">$S$</span> a <strong>star-shaped set</strong> if there exists <span class="mx">$x_{0} \in S$</span> such that for every <span class="mx">$x \in S$</span> and <span class="mx">$t \in [0,1]$</span>,</p><div class="mx mx-d">$$(1-t)x_{0} + t x \in S.$$</div><p>Such an <span class="mx">$x_{0}$</span> is called a <strong>star centre</strong> of <span class="mx">$S$</span>.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>A cross in the plane is star-shaped about its center but is not convex. A set may also have multiple star centers; see <a class="pn-xlink" data-xlink="thm.convex-star-shaped-every-point" href="thm.convex-star-shaped-every-point.en.html" title="convex sets are star-shaped at every point">convex sets are star-shaped at every point</a>. The <a class="pn-xlink" data-xlink="def.empty" href="def.empty.en.html" title="empty set">empty set</a> has no star center.</p><p>Star-shaped <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">open sets</a> in Euclidean spaces can be contracted towards a star center along line segments. This linear homotopy is smooth, so it can be used in the homotopy formula for differential forms.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
 <ul class="edges"><li class="edge" data-kind="implication" id="e-imp.mf-poincare">
@@ -112,14 +120,14 @@
       <a href="../browse/fa.hilbert.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="def.star-shaped.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="def.star-shaped.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>def.star-shaped</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

@@ -2,7 +2,7 @@
 
 lem.unique-readability + def.satisfaction ⇒ prop.satisfaction-well-defined
 
-Rewrite truth conditions as recursion on sets of assignments
+Rewriting the truth conditions as a recursion on sets of assignments
 
 Denote by $E$ the set of all assignments from the variable set to $A$.
 

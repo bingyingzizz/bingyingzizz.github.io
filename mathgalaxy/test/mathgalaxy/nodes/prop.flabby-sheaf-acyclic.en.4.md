@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.flabby-sheaf-acyclic)　·　[Chinese page (authoritative)](./prop.flabby-sheaf-acyclic.md)
 
-- [imp.flabby-sheaf-acyclic](../proofs/imp.flabby-sheaf-acyclic.en.md) · implication (draft)
+- [imp.flabby-sheaf-acyclic](../proofs/imp.flabby-sheaf-acyclic.en.md) · implication (reviewed)
 
 - [def-link.flabby-acyclic-flabby](../proofs/def-link.flabby-acyclic-flabby.en.md) · definition (draft)
 

@@ -1,4 +1,4 @@
-# def-link.lem.fatou-lplus · definition · draft translation
+# def-link.lem.fatou-lplus · definition · reviewed translation
 
 def.lplus used by lem.fatou
 

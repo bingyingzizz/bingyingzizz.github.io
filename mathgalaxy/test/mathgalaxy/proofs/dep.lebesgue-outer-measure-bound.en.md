@@ -1,4 +1,4 @@
-# dep.lebesgue-outer-measure-bound · definition · draft translation
+# dep.lebesgue-outer-measure-bound · definition · reviewed translation
 
 def.bound used by def.lebesgue-outer-measure
 

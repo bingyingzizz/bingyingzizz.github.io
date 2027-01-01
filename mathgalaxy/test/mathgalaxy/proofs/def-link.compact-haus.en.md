@@ -1,7 +1,7 @@
-# def-link.compact-haus · definition · draft translation
+# def-link.compact-haus · definition · reviewed translation
 
 def.hausdorff used by prop.compact-hausdorff-normal
 
-The Hausdorff condition requires distinct points to have disjoint open neighborhoods.
+The hypothesis is that distinct points admit disjoint open neighborhoods.
 
 [Chinese original](./def-link.compact-haus.md)

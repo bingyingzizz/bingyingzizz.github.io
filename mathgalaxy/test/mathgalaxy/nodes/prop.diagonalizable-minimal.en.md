@@ -7,7 +7,7 @@ English entry · root `../`
 layer 30 · proposition · cluster Eigenvalues and Jordan Form (`algebra.spectral`) · Abstract Algebra
 
 ## Statement · **draft**
-A finite-dimensional operator $T$ over a field $K$ is diagonalizable, i.e. has a basis of eigenvectors, if and only if its minimal polynomial $\mu_T$ splits into distinct monic linear factors over $K[x]$. In dimension zero the empty product is $1$.
+An operator $T$ on a finite-dimensional vector space over a field $K$ is diagonalizable, i.e. has a basis of eigenvectors, if and only if its minimal polynomial $\mu_T$ splits in $K[x]$ as a product of distinct monic linear factors. In dimension zero the empty product is $1$.
 
 ## Incoming relations and proofs
 

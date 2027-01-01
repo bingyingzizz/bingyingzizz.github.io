@@ -8,9 +8,9 @@ English entry · root `../`
 
 - [dep.slice-topos.topos-morphism](../proofs/dep.slice-topos.topos-morphism.en.md) · definition (draft)
 
-- [dep.slice-topos.induced-topology](../proofs/dep.slice-topos.induced-topology.en.md) · definition (draft)
+- [dep.slice-topos.induced-topology](../proofs/dep.slice-topos.induced-topology.en.md) · definition (reviewed)
 
-- [dep.slice-topos.sheaf](../proofs/dep.slice-topos.sheaf.en.md) · definition (draft)
+- [dep.slice-topos.sheaf](../proofs/dep.slice-topos.sheaf.en.md) · definition (reviewed)
 
 - [def-link.slicetopos-slice](../proofs/def-link.slicetopos-slice.en.md) · definition (reviewed)
 

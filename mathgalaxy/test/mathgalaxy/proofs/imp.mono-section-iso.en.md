@@ -1,4 +1,4 @@
-# imp.mono-section-iso · implication · draft translation
+# imp.mono-section-iso · implication · reviewed translation
 
 def.mono + def.section-retraction + def.isomorphism ⇒ prop.mono-section-iso
 

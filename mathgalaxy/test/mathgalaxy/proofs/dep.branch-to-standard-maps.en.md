@@ -2,6 +2,6 @@
 
 def.logarithm-branch used by prop.standard-maps
 
-The power on a sector and the square root and logarithm on slit planes require specified logarithm branches.
+The power function on a sector, and the square root and logarithm on slit planes, each require a choice of branch.
 
 [Chinese original](./dep.branch-to-standard-maps.md)

@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=def.directed-poset)　·　[Chinese page (authoritative)](./def.directed-poset.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement draft · notes reviewed · name derived
 
 layer 6 · definition · cluster Order Structures (`order.structure`) · Order Theory
 

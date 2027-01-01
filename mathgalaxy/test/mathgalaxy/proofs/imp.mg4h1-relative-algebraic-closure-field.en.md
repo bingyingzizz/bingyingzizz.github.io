@@ -1,4 +1,4 @@
-# imp.mg4h1-relative-algebraic-closure-field · implication · draft translation
+# imp.mg4h1-relative-algebraic-closure-field · implication · reviewed translation
 
 cor.algebraic-elements-closed ⇒ prop.relative-algebraic-closure-field
 

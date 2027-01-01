@@ -6,7 +6,7 @@ $$\operatorname{rank}_{\text{row}} A = \operatorname{rank}_{\text{col}} A = \ope
 
 where $\operatorname{rank} A$ is the rank of the linear map $x \mapsto Ax$.
 
-## Notes · **draft**
+## Notes · **reviewed**
 The row vectors lie in $K^n$, while the column vectors lie in $K^m$. What is equal is the dimension of the space spanned by each family.
 
 ## Incoming relations and proofs

@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.simple-integral-props)　·　[Chinese page (authoritative)](./prop.simple-integral-props.md)
 
-- [dep.integral41-48](../proofs/dep.integral41-48.en.md) · definition (draft)
+- [dep.integral41-48](../proofs/dep.integral41-48.en.md) · definition (reviewed)
 
-- [imp.simple-integral-refinement](../proofs/imp.simple-integral-refinement.en.md) · implication (draft)
+- [imp.simple-integral-refinement](../proofs/imp.simple-integral-refinement.en.md) · implication (reviewed)
 
 - [def-link.integral-simple-props](../proofs/def-link.integral-simple-props.en.md) · definition (reviewed)
 

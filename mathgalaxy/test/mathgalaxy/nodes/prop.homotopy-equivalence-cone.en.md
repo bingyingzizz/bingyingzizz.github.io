@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.homotopy-equivalence-cone)　·　[Chinese page (authoritative)](./prop.homotopy-equivalence-cone.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 26 · proposition · cluster Complexes and Distinguished Triangles (`hom.complex`) · Homological Algebra
 names: `Mapping cone criterion for homotopy equivalences` (short) · `A cochain map is a homotopy equivalence if and only if its mapping cone is contractible` (full)

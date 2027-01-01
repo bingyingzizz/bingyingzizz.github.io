@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.integer-divisibility-laws)　·　[Chinese page (authoritative)](./prop.integer-divisibility-laws.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $a,b,c$ be integers. Then $a \mid b \implies a \mid bc$; $a \mid b$ and $b \mid c$ $\implies$ $a \mid c$; $a \mid b$ and $a \mid c$ $\implies$ $a \mid (mb + nc)$ for all $m, n \in \mathbb{Z}$;
 
 if $a, b \ne 0$, then $a \mid b$ and $b \mid a$ $\iff$ $a = \pm b$.

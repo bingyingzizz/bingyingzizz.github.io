@@ -2,6 +2,8 @@
 English entry · root `../`
 [in graph](../#n=def.condensed-set)　·　[Chinese page (authoritative)](./def.condensed-set.md)
 
+- [dep.condensed-set-uses-precanonical-topology](../proofs/dep.condensed-set-uses-precanonical-topology.en.md) · definition (reviewed)
+
 - [def-dep.chaus-condensed](../proofs/def-dep.chaus-condensed.en.md) · definition (reviewed)
 
 - [def-dep.sheaf-condensed](../proofs/def-dep.sheaf-condensed.en.md) · definition (draft)

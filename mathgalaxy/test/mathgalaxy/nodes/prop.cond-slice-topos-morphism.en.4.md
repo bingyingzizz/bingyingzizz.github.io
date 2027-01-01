@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.cond-slice-topos-morphism-uses-slice-category](../proofs/dep.cond-slice-topos-morphism-uses-slice-category.en.md) · definition (draft)
 
-- [imp.cond-slice-topos-morphism](../proofs/imp.cond-slice-topos-morphism.en.md) · implication (draft)
+- [imp.cond-slice-topos-morphism](../proofs/imp.cond-slice-topos-morphism.en.md) · implication (reviewed)
 
 - [def-dep.condslice-topmorph](../proofs/def-dep.condslice-topmorph.en.md) · definition (reviewed)
 

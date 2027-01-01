@@ -1,4 +1,4 @@
-# dep.compact-vs-sequential-uses-product-topology · definition · draft translation
+# dep.compact-vs-sequential-uses-product-topology · definition · reviewed translation
 
 def.product-topology used by prop.compact-vs-sequential
 

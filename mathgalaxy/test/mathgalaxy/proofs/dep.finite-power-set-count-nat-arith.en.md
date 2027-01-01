@@ -1,4 +1,4 @@
-# dep.finite-power-set-count-nat-arith · definition · draft translation
+# dep.finite-power-set-count-nat-arith · definition · reviewed translation
 
 def.nat-arith used by cor.finite-power-set-count
 

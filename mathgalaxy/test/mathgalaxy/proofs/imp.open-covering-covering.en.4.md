@@ -1,5 +1,5 @@
-# imp.open-covering-covering · implication · draft translation
+# imp.open-covering-covering · implication · reviewed translation
 
-Specifically, if two morphisms out of the condensed set agree when restricted to each open set, their values on any test section agree on the cover above and hence on the whole test space by separatedness of sheaves. Thus $\coprod_i\underline{X_i}\to\underline X$ is epic. By `thm.cond-topos` condensed sets form a topos, so by `prop.topos-covering-epi`, $(X_{i} \to X)_{i}$ is a cover.
+Explicitly, suppose two morphisms from the condensed set agree after restriction to every open set. Their images of any test section then agree on the above covering. Sheaf separatedness makes them agree on the whole test space. Therefore $\coprod_i\underline{X_i}\to\underline X$ is an epimorphism. By `thm.cond-topos`, the category of condensed sets is a topos, and `prop.topos-covering-epi` shows that $(X_{i} \to X)_{i}$ is a covering.
 
 [Chinese original](./imp.open-covering-covering.md)

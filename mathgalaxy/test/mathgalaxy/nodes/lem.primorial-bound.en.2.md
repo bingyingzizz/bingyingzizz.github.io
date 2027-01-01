@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=lem.primorial-bound)　·　[Chinese page (authoritative)](./lem.primorial-bound.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 This upper bound does not give the asymptotic main term of $\theta(x)$, but it suffices to show that $\theta(x)=O(x)$. It gives the upper bound in `thm.chebyshev-estimate` and controls the contribution of the larger prime factors in `thm.bertrand`.
 
 ## Incoming relations and proofs

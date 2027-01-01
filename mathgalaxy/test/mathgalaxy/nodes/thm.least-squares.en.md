@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.least-squares)　·　[Chinese page (authoritative)](./thm.least-squares.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 29 · theorem · cluster Matrix Factorizations and Least Squares (`algebra.numeric`) · Abstract Algebra
 

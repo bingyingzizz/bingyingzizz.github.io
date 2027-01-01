@@ -1,4 +1,4 @@
-# dep.s59-constant-presheaf-constant-sheaf · definition · draft translation
+# dep.s59-constant-presheaf-constant-sheaf · definition · reviewed translation
 
 def.constant-presheaf used by def.constant-sheaf
 

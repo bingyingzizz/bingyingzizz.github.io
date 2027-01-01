@@ -1,4 +1,4 @@
-# dep.cg28-chaus-to-cg-equivalent-conditions · definition · draft translation
+# dep.cg28-chaus-to-cg-equivalent-conditions · definition · reviewed translation
 
 def.chaus used by prop.cg-equivalent-conditions
 

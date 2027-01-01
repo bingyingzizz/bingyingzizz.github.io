@@ -1,4 +1,4 @@
-# dep.mono-to-mono-base-change · definition · draft translation
+# dep.mono-to-mono-base-change · definition · reviewed translation
 
 def.mono used by prop.mono-base-change
 

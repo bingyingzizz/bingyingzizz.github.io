@@ -2,8 +2,10 @@
 English entry · root `../`
 [in graph](../#n=def.form-on-manifold)　·　[Chinese page (authoritative)](./def.form-on-manifold.md)
 
-On an overlap of charts, the two sets of coefficients transform into each other via the order-$k$ minors of the Jacobian matrix. Since these minors are smooth, coefficient smoothness is independent of the chart. This is the key step in the definition: it makes local formulas into a global object.
+Denote the space of all forms on $M$ of degree $k$ by $\Omega^{k}(M)$.
 
-**Conventions:** $\Omega^{0}(M) := C^{\infty}(M)$; $\Omega^{1}(M)$ is the space of 1-forms; when $k > n$, $\Omega^{k}(M) = 0$ (on a space of dimension $n$, there is no nonzero alternating $k$-linear form).
+**Smoothness is equivalent to smoothness of coordinate coefficients:** on $(U,x)$, $\omega$ is uniquely expressible as
+$$\omega\big|_{U} = \sum_{I}a_{I}\,\mathrm{d}x^{I},\qquad \mathrm{d}x^{I} := \mathrm{d}x^{i_{1}}\wedge\cdots\wedge\mathrm{d}x^{i_{k}},$$
+where $I$ ranges over all $i_{1}<\cdots<i_{k}$ and the coefficients are given by $a_{I} := \omega\bigl(\partial_{i_{1}},\ldots,\partial_{i_{k}}\bigr)$.
 
 > continued in nodes/def.form-on-manifold.en.5.md

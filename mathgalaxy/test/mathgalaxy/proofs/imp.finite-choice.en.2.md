@@ -1,7 +1,7 @@
-# imp.finite-choice · implication · draft translation
+# imp.finite-choice · implication · reviewed translation
 
-When $n=0$, $I$ is empty; take the empty function. Suppose the conclusion holds for $n$, and let there be a bijection $h:n+1\to I$. Put $j=h(n)$. The restriction of $h$ to $n$ is a bijection onto $I\setminus\{j\}$, so the induction hypothesis gives a choice function on the remaining indices, denoted $g$. Since $A_j$ is nonempty, there exists $a\in A_j$. Then $g\cup\{(j,a)\}$ is the desired function, because $j$ is not in the domain of $g$.
+For $n=0$ the set $I$ is empty, so take the empty function. Suppose the conclusion holds for $n$ and there is a bijection $h:n+1\to I$. Define $j=h(n)$. The restriction of $h$ to $n$ is a bijection onto $I\setminus\{j\}$. The inductive hypothesis therefore supplies a choice function $g$ on those remaining indices. Since $A_j$ is nonempty, there exists $a\in A_j$. The desired function is $g\cup\{(j,a)\}$, because $j$ does not belong to the domain of $g$.
 
-The induction step selects just one element from one nonempty set; it does not make infinitely many choices simultaneously. ∎
+The induction step selects one element from one nonempty set, rather than infinitely many elements simultaneously. ∎
 
 [Chinese original](./imp.finite-choice.md)

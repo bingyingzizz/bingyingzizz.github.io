@@ -2,6 +2,6 @@
 
 def.determinant used by ex.determinant-natural
 
-The component of the natural transformation at the ring $A$ is the determinant of the invertible square matrices of size $n$ over $A$.
+The component of the natural transformation at the ring $A$ is the determinant homomorphism $\operatorname{GL}_n(A)\to A^\times$.
 
 [Chinese original](./dep.determinant-to-determinant-natural.md)

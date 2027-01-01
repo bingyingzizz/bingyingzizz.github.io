@@ -1,4 +1,4 @@
-# dep.integral41-open-box-product · definition · draft translation
+# dep.integral41-open-box-product · definition · reviewed translation
 
 def.cartesian-product used by thm.approximation-L1
 

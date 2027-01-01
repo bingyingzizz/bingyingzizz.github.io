@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-reading-shell data-lang="zh" data-lang-ui-only>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -10,16 +10,27 @@
 <meta name="theme-color" content="#0b0e14">
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><script>(function(){function norm(v){v=String(v==null?"":v).trim().toLowerCase();return v==="en"||v==="zh"?v:null}var q=null,s=null;try{q=norm(new URLSearchParams(location.search).get("lang"))}catch(e){}try{s=norm(localStorage.getItem("mathgalaxy.read.lang"))}catch(e){}var b=String(navigator.language||navigator.userLanguage||"").toLowerCase().indexOf("en")===0?"en":"zh";document.documentElement.dataset.lang=q||s||b})();</script><link rel="stylesheet" href="../../assets/site.css"><script defer src="../../assets/lang.js"></script><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
 </head>
 <body class="atlas-page">
+<a class="skip bi" href="#main"><span class="zh" lang="zh-CN">跳到正文</span><span class="en" lang="en">Skip to content</span></a>
+<header class="bar bi" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航" data-label-zh="站内导航" data-label-en="Site"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t"><span class="zh" lang="zh-CN">星图</span><span class="en" lang="en">Map</span></span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t"><span class="zh" lang="zh-CN">目录</span><span class="en" lang="en">Atlas</span></span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t"><span class="zh" lang="zh-CN">人物</span><span class="en" lang="en">People</span></span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t"><span class="zh" lang="zh-CN">研究</span><span class="en" lang="en">Research</span></span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t"><span class="zh" lang="zh-CN">读图</span><span class="en" lang="en">Guide</span></span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念" data-label-zh="搜索概念" data-label-en="Search concepts"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t"><span class="zh" lang="zh-CN">搜索概念</span><span class="en" lang="en">Search concepts</span></span><kbd>/</kbd></a>
+  <nav class="lang-switch" aria-label="界面语言 / Interface language">
+    <button type="button" class="ls-item" data-lang-set="zh" aria-pressed="true" lang="zh-CN">中文</button>
+    <button type="button" class="ls-item" data-lang-set="en" aria-pressed="false" lang="en">EN</button>
+  </nav>
+</div></header>
 <nav class="crumb crumb-top" aria-label="Breadcrumb">
   <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.integral.html#proofs">积分</a><span class="sep">›</span><span aria-current="page">imp.termwise</span></span>
   <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
 </nav>
-<main class="wrap">
+<main id="main" class="wrap">
 <header class="at-head pf-head" data-kind="implication">
   <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.termwise</code></p>
   <h1>MCT <span class="mx">$\implies$</span> 逐项积分</h1>
@@ -33,7 +44,7 @@
 <section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.termwise-integration.html">逐项积分</a> <span class="an-en" lang="en">Term-by-term integration</span> <code>thm.termwise-integration</code>
   <div class="an-stm"><div data-conclusion="thm.termwise-integration"><div lang="zh-CN"><p>固定测度空间 <a class="pn-xlink" data-xlink="def.measure" href="../nodes/def.measure.html" title="测度"><span class="mx">$(X,\mathcal M,\mu)$</span></a>。设 <a class="pn-xlink" data-xlink="def.lplus" href="../nodes/def.lplus.html" title="非负可测函数类"><span class="mx">$\{f_n\} \subseteq L^+$</span></a>，则</p><div class="mx mx-d">$$\int \sum_{n=1}^{\infty} f_n = \sum_{n=1}^{\infty} \int f_n$$</div></div></div></div></li></ul></section>
 <section class="sec statement" lang="en" id="english"><h2>English</h2>
-<div data-conclusion="thm.termwise-integration"><strong>Conclusion</strong><div lang="en"><p>Fix a measure space <a class="pn-xlink" data-xlink="def.measure" href="../nodes/def.measure.en.html" title="measure"><span class="mx">$(X,\mathcal M,\mu)$</span></a>. If <a class="pn-xlink" data-xlink="def.lplus" href="../nodes/def.lplus.en.html" title="the class of non-negative measurable functions"><span class="mx">$\{f_n\} \subseteq L^+$</span></a>, then</p><div class="mx mx-d">$$\int \sum_{n=1}^{\infty} f_n = \sum_{n=1}^{\infty} \int f_n$$</div></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>MCT <span class="mx">$\implies$</span> termwise integration</h3><div class="proof" lang="en"><p>By <a class="pn-xlink" data-xlink="prop.nonnegative-integral-linearity" href="../nodes/prop.nonnegative-integral-linearity.en.html" title="Additivity and homogeneity of nonnegative integrals">Additivity and homogeneity of nonnegative integrals</a>, induction on the number of terms gives</p><div class="mx mx-d">$$\int\sum_{n=1}^{N} f_n=\sum_{n=1}^{N}\int f_n.$$</div><p>The partial sums are nonnegative and increase pointwise to the <a class="pn-xlink" data-xlink="def.measurable-function" href="../nodes/def.measurable-function.en.html" title="measurable function">measurable function</a> <span class="mx">$\sum_{n=1}^\infty f_n$</span>. By <a class="pn-xlink" data-xlink="thm.mct" href="../nodes/thm.mct.en.html" title="monotone convergence theorem">monotone convergence</a>,</p><div class="mx mx-d">$$\int\sum_{n=1}^{\infty} f_n=\lim_{N\to\infty}\int\sum_{n=1}^{N} f_n=\lim_{N\to\infty}\sum_{n=1}^{N}\int f_n=\sum_{n=1}^{\infty}\int f_n.$$</div><p>Both sides may be positive infinity.</p></div></section>
+<div data-conclusion="thm.termwise-integration"><strong>Conclusion</strong><div lang="en"><p>Fix a measure space <a class="pn-xlink" data-xlink="def.measure" href="../nodes/def.measure.en.html" title="measure"><span class="mx">$(X,\mathcal M,\mu)$</span></a>. If <a class="pn-xlink" data-xlink="def.lplus" href="../nodes/def.lplus.en.html" title="the class of non-negative measurable functions"><span class="mx">$\{f_n\} \subseteq L^+$</span></a>, then</p><div class="mx mx-d">$$\int \sum_{n=1}^{\infty} f_n = \sum_{n=1}^{\infty} \int f_n$$</div></div></div><p class="cov-note">Translation status · reviewed. The Chinese original is authoritative.</p><h3>MCT <span class="mx">$\implies$</span> termwise integration</h3><div class="proof" lang="en"><p>By <a class="pn-xlink" data-xlink="prop.nonnegative-integral-linearity" href="../nodes/prop.nonnegative-integral-linearity.en.html" title="Additivity and homogeneity of nonnegative integrals">Additivity and homogeneity of nonnegative integrals</a>, induction on the number of terms gives</p><div class="mx mx-d">$$\int\sum_{n=1}^{N} f_n=\sum_{n=1}^{N}\int f_n.$$</div><p>The partial sums are nonnegative and increase pointwise to the <a class="pn-xlink" data-xlink="def.measurable-function" href="../nodes/def.measurable-function.en.html" title="measurable function">measurable function</a> <span class="mx">$\sum_{n=1}^\infty f_n$</span>. By <a class="pn-xlink" data-xlink="thm.mct" href="../nodes/thm.mct.en.html" title="monotone convergence theorem">monotone convergence</a>,</p><div class="mx mx-d">$$\int\sum_{n=1}^{\infty} f_n=\lim_{N\to\infty}\int\sum_{n=1}^{N} f_n=\lim_{N\to\infty}\sum_{n=1}^{N}\int f_n=\sum_{n=1}^{\infty}\int f_n.$$</div><p>Both sides may be positive infinity.</p></div></section>
 <section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由 <a class="pn-xlink" data-xlink="prop.nonnegative-integral-linearity" href="../nodes/prop.nonnegative-integral-linearity.html" title="非负积分的可加性与齐次性">非负积分的可加性与齐次性</a> 对有限项归纳，得</p><div class="mx mx-d">$$\int\sum_{n=1}^{N} f_n=\sum_{n=1}^{N}\int f_n.$$</div><p>部分和非负且逐点递增，极限是<a class="pn-xlink" data-xlink="def.measurable-function" href="../nodes/def.measurable-function.html" title="可测函数">可测函数</a> <span class="mx">$\sum_{n=1}^\infty f_n$</span>；由<a class="pn-xlink" data-xlink="thm.mct" href="../nodes/thm.mct.html" title="单调收敛定理">单调收敛定理</a>，</p><div class="mx mx-d">$$\int\sum_{n=1}^{\infty} f_n=\lim_{N\to\infty}\int\sum_{n=1}^{N} f_n=\lim_{N\to\infty}\sum_{n=1}^{N}\int f_n=\sum_{n=1}^{\infty}\int f_n.$$</div><p>两边可同时为正无穷。</p></div></section>
 
 <section class="sec jump"><h2>继续 · Continue</h2><p>
@@ -43,8 +54,8 @@
   <a href="imp.termwise.md">Markdown</a></p></section>
 </main>
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>098d51f265</code> ·
-     3433 nodes / 14232 edges ·
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>a684132efc</code> ·
+     3432 nodes / 14230 edges ·
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
   <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
      <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·

@@ -1,4 +1,4 @@
-# dep.convex-criterion · definition · draft translation
+# dep.convex-criterion · definition · reviewed translation
 
 def.convex-function used by thm.convex-criterion
 

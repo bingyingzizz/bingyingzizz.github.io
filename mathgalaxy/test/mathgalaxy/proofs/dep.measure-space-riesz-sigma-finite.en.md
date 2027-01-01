@@ -1,4 +1,4 @@
-# dep.measure-space-riesz-sigma-finite · definition · draft translation
+# dep.measure-space-riesz-sigma-finite · definition · reviewed translation
 
 def.sigma-finite-measure used by thm.riesz-sigma-finite
 

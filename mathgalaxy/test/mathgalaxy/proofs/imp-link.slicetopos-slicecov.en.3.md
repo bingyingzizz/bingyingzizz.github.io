@@ -1,5 +1,5 @@
-# imp-link.slicetopos-slicecov · implication · draft translation
+# imp-link.slicetopos-slicecov · implication · reviewed translation
 
- of sheafification, the canonical morphism $S^\sharp\to h_X^\sharp$ induces bijections of morphism sets into every sheaf, and hence is an isomorphism: test with its source and target to obtain a left inverse and then a right inverse by injectivity. By `prop.sieve-covering-equivalent`, $S$ covers. Thus this topology is the finest satisfying the condition, hence the induced topology by `def.induced-topology`. ∎
+e universal property of sheafification, the canonical morphism $S^\sharp\to h_X^\sharp$ induces bijections of Hom sets into every sheaf and is therefore an isomorphism: testing with its source and with its target gives first a left inverse and then, by injectivity, a right inverse. By `prop.sieve-covering-equivalent`, $S$ is covering. Hence the topology above is the finest topology satisfying the condition, which by `def.induced-topology` is the induced topology. ∎
 
 [Chinese original](./imp-link.slicetopos-slicecov.md)

@@ -7,7 +7,7 @@ Approximate cocycles in $M^n$ and subtract coboundaries in $M^{n-1}$ to control 
 
 ## Incoming relations and proofs
 
-- [dep.cond70-def-bounded-seminormed-ab-hom-to-prop-k-bounded-implies-exact](../proofs/dep.cond70-def-bounded-seminormed-ab-hom-to-prop-k-bounded-implies-exact.en.md) · definition (draft)
+- [dep.cond70-def-bounded-seminormed-ab-hom-to-prop-k-bounded-implies-exact](../proofs/dep.cond70-def-bounded-seminormed-ab-hom-to-prop-k-bounded-implies-exact.en.md) · definition (reviewed)
 
 - [imp.k-bounded-implies-exact](../proofs/imp.k-bounded-implies-exact.en.md) · implication (draft)
 

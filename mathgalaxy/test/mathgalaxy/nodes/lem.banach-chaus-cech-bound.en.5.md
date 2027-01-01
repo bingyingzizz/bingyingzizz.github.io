@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=lem.banach-chaus-cech-bound)　·　[Chinese page (authoritative)](./lem.banach-chaus-cech-bound.md)
 
-- [dep.cond70-def-banach-space-to-lem-banach-chaus-cech-bound](../proofs/dep.cond70-def-banach-space-to-lem-banach-chaus-cech-bound.en.md) · definition (draft)
+- [dep.cond70-def-banach-space-to-lem-banach-chaus-cech-bound](../proofs/dep.cond70-def-banach-space-to-lem-banach-chaus-cech-bound.en.md) · definition (reviewed)
 
-- [dep.cond70-def-k-bounded-exact-to-lem-banach-chaus-cech-bound](../proofs/dep.cond70-def-k-bounded-exact-to-lem-banach-chaus-cech-bound.en.md) · definition (draft)
+- [dep.cond70-def-k-bounded-exact-to-lem-banach-chaus-cech-bound](../proofs/dep.cond70-def-k-bounded-exact-to-lem-banach-chaus-cech-bound.en.md) · definition (reviewed)
 
 - [imp.banach-chaus-cech-bound](../proofs/imp.banach-chaus-cech-bound.en.md) · implication (draft)
 

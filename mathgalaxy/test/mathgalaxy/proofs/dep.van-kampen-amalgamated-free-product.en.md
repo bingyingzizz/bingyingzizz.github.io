@@ -1,4 +1,4 @@
-# dep.van-kampen-amalgamated-free-product · definition · draft translation
+# dep.van-kampen-amalgamated-free-product · definition · reviewed translation
 
 def.amalgamated-free-product used by thm.van-kampen
 

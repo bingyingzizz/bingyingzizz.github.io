@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.k-flat-complex)　·　[Chinese page (authoritative)](./def.k-flat-complex.md)
 
-## Notes · **draft**
-The test complexes may be unbounded. The test concerns the entire direct-sum total complex, not termwise flatness. A K-flat replacement is a quasi-isomorphism from a K-flat complex to the given complex; its existence requires theorems for the category in question and is not guaranteed by the definition.
+## Notes · **reviewed**
+Unbounded test complexes are allowed; the criterion tests the entire direct-sum total complex, rather than termwise flatness. A K-flat replacement is a quasi-isomorphism from a K-flat complex to the given complex; existence requires the appropriate theorem for the category in question and is not automatic from the definition.
 
 ## Incoming relations and proofs
 
-- [dep.complex-structure.def.abelian-category.def.k-flat-complex](../proofs/dep.complex-structure.def.abelian-category.def.k-flat-complex.en.md) · definition (draft)
+- [dep.complex-structure.def.abelian-category.def.k-flat-complex](../proofs/dep.complex-structure.def.abelian-category.def.k-flat-complex.en.md) · definition (reviewed)
 
 > continued in nodes/def.k-flat-complex.en.3.md

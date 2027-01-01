@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
 <head>
 <meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
 <meta charset="utf-8">
@@ -8,6 +8,7 @@
 <meta name="description" content="设 f 在复平面开集的点 a 处复可微。把 f 看成 mathbb R^2 值的实映射，则它在 a 实可微，且 det Dmathbb Rf(a)=|f'(a)|^2≥0. 若 f'(a)≠0 ，实微分是保向的线性同构。 · English: The real Jacobian determinant at a point of complex differentiability equals the squared modulus of the complex derivative">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.holomorphic-real-jacobian.html">
 <link rel="alternate" type="text/markdown" href="prop.holomorphic-real-jacobian.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.holomorphic-real-jacobian.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="prop.holomorphic-real-jacobian.en.html">
 <link rel="alternate" hreflang="zh-CN" href="prop.holomorphic-real-jacobian.html">
 <link rel="alternate" hreflang="x-default" href="prop.holomorphic-real-jacobian.html">
@@ -23,6 +24,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.holomorphic-real-jacobian.html#concept","name":"复可微映射的实 Jacobi 行列式","alternateName":"The real Jacobian determinant at a point of complex differentiability equals the squared modulus of the complex derivative","description":"设 f 在复平面开集的点 a 处复可微。把 f 看成 mathbb R^2 值的实映射，则它在 a 实可微，且 det Dmathbb Rf(a)=|f'(a)|^2≥0. 若 f'(a)≠0 ，实微分是保向的线性同构。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.holomorphic-real-jacobian.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"复变函数, 复可微映射的实 Jacobi 行列式"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"复变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#complex"},{"@type":"ListItem","position":3,"name":"复变函数基础","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.complex.html"},{"@type":"ListItem","position":4,"name":"复可微映射的实 Jacobi 行列式","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.holomorphic-real-jacobian.html"}]}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
 <link rel="stylesheet" href="../../assets/reading-node.css">
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
@@ -30,19 +32,25 @@
 </head>
 <body class="node-page" style="--rc:#3E7FB8">
 
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.holomorphic-real-jacobian.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
 <nav class="crumb crumb-top" aria-label="面包屑">
   <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#complex">复变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.complex.html">复变函数基础</a><span class="sep">›</span><span aria-current="page">复可微映射的实 Jacobi 行列式</span></span>
-  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.holomorphic-real-jacobian.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
 
   <header class="np-head">
     <h1>复可微映射的实 Jacobi 行列式<span class="en" lang="en">The real Jacobian determinant at a point of complex differentiability equals the squared modulus of the complex derivative</span></h1>
     <p class="np-cta">
       <a class="np-open" href="../#n=prop.holomorphic-real-jacobian">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="prop.holomorphic-real-jacobian.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
     </p>
     <p class="full">复可微映射的实微分行列式等于复导数模的平方</p>
     <ul class="facts"><li>命题</li><li>依赖深度 layer 29</li><li>复变函数</li><li>复变函数基础</li></ul>
@@ -61,7 +69,7 @@
   <section class="sec"><h2>所属主题</h2><a href="def.holomorphic.html">全纯函数</a></section>
 <section class="sec notes"><h2>说明</h2><p>由 <a class="pn-xlink" data-xlink="prop.univalent-inverse" href="prop.univalent-inverse.html" title="全纯单射到像上双全纯">全纯单射到像上双全纯</a>，双全纯映射每点的导数均非零，故作为微分同胚的实 Jacobi 行列式处处为正。这里陈述的是<a class="pn-xlink" data-xlink="def.total-differential" href="def.total-differential.html" title="可微与全微分">实微分</a>的定向；局部<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>同调意义下的保向另见 <a class="pn-xlink" data-xlink="lem.biholomorphic-orientation" href="lem.biholomorphic-orientation.html" title="双全纯换图保持局部定向">双全纯换图保持局部定向</a>。</p></section>
 
-  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Suppose <span class="mx">$f$</span> is <a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.en.html" title="Holomorphic Function">complex differentiable</a> at a point <span class="mx">$a$</span> of an open <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subset</a> of the complex plane. Regarding <span class="mx">$f$</span> as a real map with values in <span class="mx">$\mathbb R^2$</span>, it is real differentiable at <span class="mx">$a$</span> and</p><div class="mx mx-d">$$\det D_{\mathbb R}f(a)=|f'(a)|^2\ge0.$$</div><p>If <span class="mx">$f'(a)\ne0$</span>, the <a class="pn-xlink" data-xlink="def.total-differential" href="def.total-differential.en.html" title="Total Differential">real differential</a> is an orientation-preserving linear isomorphism.</p><h3>Notes <span class="abs-state">draft</span></h3><p>By <a class="pn-xlink" data-xlink="prop.univalent-inverse" href="prop.univalent-inverse.en.html" title="Biholomorphicity onto the image">Biholomorphicity onto the image</a>, a biholomorphic map has nonzero derivative at every point, so its real Jacobian determinant as a diffeomorphism is positive everywhere. The assertion here concerns the orientation of the <a class="pn-xlink" data-xlink="def.total-differential" href="def.total-differential.en.html" title="Total Differential">real differential</a>; for orientation preservation in local integral homology see <a class="pn-xlink" data-xlink="lem.biholomorphic-orientation" href="lem.biholomorphic-orientation.en.html" title="Biholomorphic charts preserve local orientation">Biholomorphic charts preserve local orientation</a>.</p></section>
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$f$</span> be <a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.en.html" title="Holomorphic Function">complex differentiable</a> at a point <span class="mx">$a$</span> in an open <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subset</a> of the complex plane. Viewing <span class="mx">$f$</span> on this <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">open set</a> as a real map taking values in <span class="mx">$\mathbb R^2$</span>, we obtain a map that is real differentiable at <span class="mx">$a$</span> and</p><div class="mx mx-d">$$\det D_{\mathbb R}f(a)=|f'(a)|^2\ge0.$$</div><p>If <span class="mx">$f'(a)\ne0$</span>, its <a class="pn-xlink" data-xlink="def.total-differential" href="def.total-differential.en.html" title="Total Differential">real differential</a> is an orientation-preserving linear isomorphism.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>By <a class="pn-xlink" data-xlink="prop.univalent-inverse" href="prop.univalent-inverse.en.html" title="Biholomorphicity onto the image">Biholomorphicity onto the image</a>, the derivative of a biholomorphic map is nonzero at every point. Viewed as a real diffeomorphism, its real Jacobian determinant is therefore positive everywhere. Here the claim is about orientation of the <a class="pn-xlink" data-xlink="def.total-differential" href="def.total-differential.en.html" title="Total Differential">real differential</a>; preservation of orientation defined via local homology with <a class="pn-xlink" data-xlink="def.int" href="def.int.en.html" title="integers">integer coefficients</a> is dealt with separately in <a class="pn-xlink" data-xlink="lem.biholomorphic-orientation" href="lem.biholomorphic-orientation.en.html" title="Biholomorphic charts preserve local orientation">Biholomorphic charts preserve local orientation</a>.</p></section>
 
   <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
 <ul class="edges"><li class="edge" data-kind="implication" id="e-imp.q23-conformal-short-image-arcs">
@@ -106,14 +114,14 @@
       <a href="../browse/analysis.complex.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="prop.holomorphic-real-jacobian.md">Markdown 原文</a>　·　
-      <a href="../../read.html">读图指南与记号表</a>
+      <a href="prop.holomorphic-real-jacobian.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>prop.holomorphic-real-jacobian</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

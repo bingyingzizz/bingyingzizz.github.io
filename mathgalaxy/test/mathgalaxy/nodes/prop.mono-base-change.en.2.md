@@ -9,6 +9,6 @@ Let $i:Y\to X$ be a monomorphism, let $f:Z\to X$ be arbitrary, and suppose the p
 
 - [imp.mono-base-change](../proofs/imp.mono-base-change.en.md) · implication (draft)
 
-- [dep.mono-to-mono-base-change](../proofs/dep.mono-to-mono-base-change.en.md) · definition (draft)
+- [dep.mono-to-mono-base-change](../proofs/dep.mono-to-mono-base-change.en.md) · definition (reviewed)
 
 > continued in nodes/prop.mono-base-change.en.3.md

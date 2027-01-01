@@ -1,4 +1,4 @@
-# dep.integral41-47 · definition · draft translation
+# dep.integral41-47 · definition · reviewed translation
 
 def.null-set used by thm.differentiate-under-integral
 

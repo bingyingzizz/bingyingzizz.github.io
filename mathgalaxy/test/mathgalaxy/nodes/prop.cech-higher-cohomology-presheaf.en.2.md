@@ -11,6 +11,4 @@ The outer operation takes degree-zero Čech cohomology, while the inner operatio
 
 - [def-link.cechhigher-cech](../proofs/def-link.cechhigher-cech.en.md) · definition (reviewed)
 
-- [imp-link.higherpresheaf0-cechhigher](../proofs/imp-link.higherpresheaf0-cechhigher.en.md) · implication (draft)
-
 > continued in nodes/prop.cech-higher-cohomology-presheaf.en.3.md

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.real-sup-approximation)　·　[Chinese page (authoritative)](./prop.real-sup-approximation.md)
 
-- [def-link.prop.real-sup-approximation-bound](../proofs/def-link.prop.real-sup-approximation-bound.en.md) · definition (draft)
+- [def-link.prop.real-sup-approximation-bound](../proofs/def-link.prop.real-sup-approximation-bound.en.md) · definition (reviewed)
 
 - [imp.real-sup-approximation](../proofs/imp.real-sup-approximation.en.md) · implication (draft)
 

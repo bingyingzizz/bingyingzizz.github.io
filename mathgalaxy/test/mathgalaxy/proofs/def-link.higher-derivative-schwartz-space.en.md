@@ -1,7 +1,7 @@
-# def-link.higher-derivative-schwartz-space · definition · draft translation
+# def-link.higher-derivative-schwartz-space · definition · reviewed translation
 
 def.higher-derivative used by def.schwartz-space
 
-Require existence of all derivatives and impose rapid decay at each order.
+All derivative orders must exist, and rapid decay is imposed at each order.
 
 [Chinese original](./def-link.higher-derivative-schwartz-space.md)

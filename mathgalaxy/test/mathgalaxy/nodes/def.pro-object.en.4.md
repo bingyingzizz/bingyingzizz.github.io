@@ -8,6 +8,6 @@ Distinguish this from the existence of limits: $\operatorname{Pro}(\mathcal{C})$
 
 ## Incoming relations and proofs
 
-- [dep.limit-to-pro-object](../proofs/dep.limit-to-pro-object.en.md) · definition (draft)
+- [dep.limit-to-pro-object](../proofs/dep.limit-to-pro-object.en.md) · definition (reviewed)
 
 > continued in nodes/def.pro-object.en.5.md

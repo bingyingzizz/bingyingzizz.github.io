@@ -1,4 +1,4 @@
-# def-link.scalar-restriction-hom-tensor-adjunction-ring-hom · definition · draft translation
+# def-link.scalar-restriction-hom-tensor-adjunction-ring-hom · definition · reviewed translation
 
 def.scalar-restriction used by thm.hom-tensor-adjunction-ring-hom
 

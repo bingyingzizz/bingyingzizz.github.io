@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=cor.finite-power-set-count)　·　[Chinese page (authoritative)](./cor.finite-power-set-count.md)
 
-- [dep.finite-power-set-count-nat-arith](../proofs/dep.finite-power-set-count-nat-arith.en.md) · definition (draft)
+- [dep.finite-power-set-count-nat-arith](../proofs/dep.finite-power-set-count-nat-arith.en.md) · definition (reviewed)
 
 - [imp.finite-power-set-count](../proofs/imp.finite-power-set-count.en.md) · implication (draft)
 

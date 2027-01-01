@@ -2,6 +2,6 @@
 English entry · root `../`
 [in graph](../#n=prop.branched-cover-triangulation)　·　[Chinese page (authoritative)](./prop.branched-cover-triangulation.md)
 
-nal simplex; these lifts may share vertices above branch values.
+iginal simplex; these lifts may share vertices above branch values.
 
 > continued in nodes/prop.branched-cover-triangulation.en.4.md

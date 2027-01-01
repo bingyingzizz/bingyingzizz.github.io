@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.legendre-symbol)　·　[Chinese page (authoritative)](./def.legendre-symbol.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The symbol depends only on the integer's residue class modulo $p$. For complete multiplicativity and the kernel on the unit group see `prop.legendre-multiplicativity`. When the denominator is an odd prime, the Jacobi symbol is exactly the Legendre symbol.
 
 ## Incoming relations and proofs

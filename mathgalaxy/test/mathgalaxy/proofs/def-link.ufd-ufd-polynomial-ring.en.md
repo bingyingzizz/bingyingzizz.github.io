@@ -1,4 +1,4 @@
-# def-link.ufd-ufd-polynomial-ring · definition · draft translation
+# def-link.ufd-ufd-polynomial-ring · definition · reviewed translation
 
 def.ufd used by thm.ufd-polynomial-ring
 

@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=lem.path-product)　·　[Chinese page (authoritative)](./lem.path-product.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement draft · notes reviewed · name derived
 
 layer 17 · lemma · cluster The Fundamental Group (`topology.fg`) · Topology
 

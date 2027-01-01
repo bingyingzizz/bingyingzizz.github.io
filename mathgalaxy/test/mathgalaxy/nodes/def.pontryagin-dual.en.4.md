@@ -6,7 +6,7 @@ Do not confuse this construction with `def.character-module`: the latter takes v
 
 ## Incoming relations and proofs
 
-- [dep.pontryagin-dual-compact-open-topology](../proofs/dep.pontryagin-dual-compact-open-topology.en.md) · definition (draft)
+- [dep.pontryagin-dual-compact-open-topology](../proofs/dep.pontryagin-dual-compact-open-topology.en.md) · definition (reviewed)
 
 - [dep.cond69-circle-group-to-pontryagin-dual](../proofs/dep.cond69-circle-group-to-pontryagin-dual.en.md) · definition (draft)
 

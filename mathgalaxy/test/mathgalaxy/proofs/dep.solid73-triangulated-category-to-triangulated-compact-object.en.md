@@ -1,4 +1,4 @@
-# dep.solid73-triangulated-category-to-triangulated-compact-object · definition · draft translation
+# dep.solid73-triangulated-category-to-triangulated-compact-object · definition · reviewed translation
 
 def.triangulated-category used by def.triangulated-compact-object
 

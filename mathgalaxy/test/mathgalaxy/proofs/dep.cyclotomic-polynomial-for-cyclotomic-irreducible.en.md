@@ -1,4 +1,4 @@
-# dep.cyclotomic-polynomial-for-cyclotomic-irreducible · definition · draft translation
+# dep.cyclotomic-polynomial-for-cyclotomic-irreducible · definition · reviewed translation
 
 def.cyclotomic-polynomial used by thm.cyclotomic-irreducible
 

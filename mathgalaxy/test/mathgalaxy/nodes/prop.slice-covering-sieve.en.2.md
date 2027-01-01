@@ -7,10 +7,10 @@ For any $f:Y\to X$, a lift ending at $(X,s)$ has only one possible source $(Y,T(
 
 ## Incoming relations and proofs
 
-- [dep.slice-covering-sieve.induced-topology](../proofs/dep.slice-covering-sieve.induced-topology.en.md) · definition (draft)
+- [dep.slice-covering-sieve.induced-topology](../proofs/dep.slice-covering-sieve.induced-topology.en.md) · definition (reviewed)
 
 - [dep.presheaf-to-slice-covering-sieve](../proofs/dep.presheaf-to-slice-covering-sieve.en.md) · definition (reviewed)
 
-- [imp-link.slicetopos-slicecov](../proofs/imp-link.slicetopos-slicecov.en.md) · implication (draft)
+- [imp-link.slicetopos-slicecov](../proofs/imp-link.slicetopos-slicecov.en.md) · implication (reviewed)
 
 > continued in nodes/prop.slice-covering-sieve.en.3.md

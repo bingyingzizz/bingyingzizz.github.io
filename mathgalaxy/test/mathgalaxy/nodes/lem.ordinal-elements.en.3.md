@@ -6,9 +6,9 @@ Transitivity in part 2 cannot be omitted. For example, $\{1\}$ is a subset of th
 
 ## Incoming relations and proofs
 
-- [dep.ordinal-to-ordinal-elements](../proofs/dep.ordinal-to-ordinal-elements.en.md) · definition (draft)
+- [dep.ordinal-to-ordinal-elements](../proofs/dep.ordinal-to-ordinal-elements.en.md) · definition (reviewed)
 
-- [dep.subset-to-ordinal-elements](../proofs/dep.subset-to-ordinal-elements.en.md) · definition (draft)
+- [dep.subset-to-ordinal-elements](../proofs/dep.subset-to-ordinal-elements.en.md) · definition (reviewed)
 
 - [imp.ordinal-elements](../proofs/imp.ordinal-elements.en.md) · implication (draft)
 

@@ -1,7 +1,7 @@
-# dep.q20-prufer-group-divisible-groups · definition · draft translation
+# dep.q20-prufer-group-divisible-groups · definition · reviewed translation
 
 def.prufer-group used by ex.divisible-groups
 
-The Prüfer group underlying the third standard example.
+The group underlying the third standard example is the Prüfer group.
 
 [Chinese original](./dep.q20-prufer-group-divisible-groups.md)

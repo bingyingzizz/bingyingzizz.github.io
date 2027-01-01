@@ -1,4 +1,4 @@
-# dep.exacttri-exact · definition · draft translation
+# dep.exacttri-exact · definition · reviewed translation
 
 def.exact-sequence used by prop.exact-to-triangle
 

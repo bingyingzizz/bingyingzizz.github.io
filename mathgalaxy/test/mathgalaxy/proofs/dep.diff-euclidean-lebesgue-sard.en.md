@@ -1,4 +1,4 @@
-# dep.diff-euclidean-lebesgue-sard · definition · draft translation
+# dep.diff-euclidean-lebesgue-sard · definition · reviewed translation
 
 def.lebesgue-measure-euclidean used by thm.sard
 

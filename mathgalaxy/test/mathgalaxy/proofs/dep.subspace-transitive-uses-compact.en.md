@@ -1,4 +1,4 @@
-# dep.subspace-transitive-uses-compact · definition · draft translation
+# dep.subspace-transitive-uses-compact · definition · reviewed translation
 
 def.compact used by prop.subspace-transitive
 

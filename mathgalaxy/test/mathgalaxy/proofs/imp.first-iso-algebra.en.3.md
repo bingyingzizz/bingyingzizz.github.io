@@ -1,5 +1,5 @@
-# imp.first-iso-algebra · implication · draft translation
+# imp.first-iso-algebra · implication · reviewed translation
 
-Restrict the codomain of $f$ to its image; the resulting surjection takes the same value on each equivalence class. By the universal property of the quotient set it factors uniquely through the canonical projection, inducing the surjection $[a]\mapsto f(a)$. The images of two representatives agree precisely when they belong to the same class, so this map is also injective. The displayed identity shows that it preserves operations. The inverse map sends each image point to the class of its fibre. For any tuple of image points, choose preimages; the same identity shows that the inverse map also preserves operations.
+Restricting the codomain of $f$ to the image, the resulting surjection takes the same value on each equivalence class. By the universal property of the quotient set, it factors uniquely through the natural projection, inducing the surjection $[a]\mapsto f(a)$. Two representatives have equal images exactly when they are in the same class, so this map is also injective. The equation above shows that it preserves the operations. The inverse map sends each point of the image to the class corresponding to its fibre; choosing preimages for any tuple of image points and using the same equation again shows that the inverse map also preserves the operations.
 
 [Chinese original](./imp.first-iso-algebra.md)

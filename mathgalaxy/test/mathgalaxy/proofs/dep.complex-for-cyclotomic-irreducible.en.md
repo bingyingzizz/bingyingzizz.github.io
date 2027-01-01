@@ -1,4 +1,4 @@
-# dep.complex-for-cyclotomic-irreducible · definition · draft translation
+# dep.complex-for-cyclotomic-irreducible · definition · reviewed translation
 
 def.complex used by thm.cyclotomic-irreducible
 

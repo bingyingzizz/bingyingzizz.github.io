@@ -1,4 +1,4 @@
-# def-link.ac-measure-ift · definition · draft translation
+# def-link.ac-measure-ift · definition · reviewed translation
 
 def.absolute-continuity used by prop.ac-iff-measure-ac
 

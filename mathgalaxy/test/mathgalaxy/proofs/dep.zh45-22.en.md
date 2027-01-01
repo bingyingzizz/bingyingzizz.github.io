@@ -1,4 +1,4 @@
-# dep.zh45-22 · definition · draft translation
+# dep.zh45-22 · definition · reviewed translation
 
 def.interval used by def.bounded-variation
 

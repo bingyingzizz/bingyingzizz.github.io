@@ -1,4 +1,4 @@
-# def-link.equivalence-relation-to-quotient-partition · definition · draft translation
+# def-link.equivalence-relation-to-quotient-partition · definition · reviewed translation
 
 def.equivalence-relation used by prop.quotient-partition
 

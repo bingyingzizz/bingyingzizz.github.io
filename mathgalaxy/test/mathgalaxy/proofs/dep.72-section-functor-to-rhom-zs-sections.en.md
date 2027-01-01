@@ -1,4 +1,4 @@
-# dep.72-section-functor-to-rhom-zs-sections · definition · draft translation
+# dep.72-section-functor-to-rhom-zs-sections · definition · reviewed translation
 
 def.section-functor used by prop.rhom-zs-sections
 

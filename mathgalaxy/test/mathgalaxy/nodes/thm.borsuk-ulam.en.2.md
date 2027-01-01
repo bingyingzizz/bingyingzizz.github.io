@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.borsuk-ulam)　·　[Chinese page (authoritative)](./thm.borsuk-ulam.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 If the Earth's surface is modeled by a sphere, and temperature and air pressure are both continuous functions of position, then some pair of antipodal points have the same temperature and the same air pressure. The target cannot be replaced by three-dimensional space: the inclusion of the unit sphere $S^2\subset\mathbb R^3$ has no antipodal points with equal images.
 
 ## Incoming relations and proofs

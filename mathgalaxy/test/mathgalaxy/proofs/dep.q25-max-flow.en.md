@@ -1,7 +1,7 @@
-# dep.q25-max-flow · definition · draft translation
+# dep.q25-max-flow · definition · reviewed translation
 
 def.flow used by def.maximal-flow
 
-Maximality requires the time interval for each initial value of the flow to be maximal.
+Maximality requires that, for every initial value of the flow, the maximal time interval has been taken.
 
 [Chinese original](./dep.q25-max-flow.md)

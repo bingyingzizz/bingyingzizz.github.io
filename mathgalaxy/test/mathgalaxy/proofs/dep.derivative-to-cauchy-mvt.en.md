@@ -1,4 +1,4 @@
-# dep.derivative-to-cauchy-mvt · definition · draft translation
+# dep.derivative-to-cauchy-mvt · definition · reviewed translation
 
 def.derivative used by thm.cauchy-mvt
 

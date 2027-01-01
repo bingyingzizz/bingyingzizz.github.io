@@ -1,4 +1,4 @@
-# dep.compact-vs-sequential-uses-ordinal · definition · draft translation
+# dep.compact-vs-sequential-uses-ordinal · definition · reviewed translation
 
 def.ordinal used by prop.compact-vs-sequential
 

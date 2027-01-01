@@ -2,6 +2,6 @@
 
 def.lp-norm used by prop.trigonometric-polynomial-l2-density
 
-Measure the approximation error of the trigonometric polynomial by the L² norm, the square root of the integral of its squared modulus with respect to normalized measure.
+Measure the approximation error by the $L^2$ norm of the difference between the target function and the trigonometric polynomial, namely the square root of the integral of the squared modulus of that difference with respect to normalized measure.
 
 [Chinese original](./dep.lp-norm-to-trigonometric-polynomial-l2-density.md)

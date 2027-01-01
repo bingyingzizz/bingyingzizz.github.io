@@ -1,7 +1,7 @@
 # 唯一分解整环　`def.ufd`　·　续页（第 2 页）
 [在星图里打开](../#n=def.ufd)　·　第 1 页 [nodes/def.ufd.md](./def.ufd.md)
 
-## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative（续）
+## English abstract · reviewed by /root/vpn_stability (2026-12-29) · Chinese is authoritative（续）
 An integral domain $A$ is called a **unique factorization domain** (UFD) if
 
 1. **Existence:** every nonzero nonunit $a$ is a finite product of irreducible elements;

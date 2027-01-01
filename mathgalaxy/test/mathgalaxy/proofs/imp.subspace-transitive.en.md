@@ -1,4 +1,4 @@
-# imp.subspace-transitive · implication · draft translation
+# imp.subspace-transitive · implication · reviewed translation
 
 def.subspace-topology + def.compact ⇒ prop.subspace-transitive
 

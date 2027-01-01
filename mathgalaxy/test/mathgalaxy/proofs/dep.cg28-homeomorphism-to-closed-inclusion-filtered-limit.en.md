@@ -1,4 +1,4 @@
-# dep.cg28-homeomorphism-to-closed-inclusion-filtered-limit · definition · draft translation
+# dep.cg28-homeomorphism-to-closed-inclusion-filtered-limit · definition · reviewed translation
 
 def.homeomorphism used by prop.closed-inclusion-filtered-limit
 

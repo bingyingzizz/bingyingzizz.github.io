@@ -1,4 +1,4 @@
-# dep.complete-uses-metric-convergence · definition · draft translation
+# dep.complete-uses-metric-convergence · definition · reviewed translation
 
 def.metric-convergence used by def.complete
 

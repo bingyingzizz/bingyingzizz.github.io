@@ -1,4 +1,4 @@
-# dep.free-chaus-universal-uses-closure · definition · draft translation
+# dep.free-chaus-universal-uses-closure · definition · reviewed translation
 
 def.closed-set used by prop.free-chaus-universal
 

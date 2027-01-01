@@ -6,7 +6,7 @@ Applying functors to chosen resolutions and then taking cohomology gives the lon
 
 ## Incoming relations and proofs
 
-- [dep.longexact-complex](../proofs/dep.longexact-complex.en.md) · definition (draft)
+- [dep.longexact-complex](../proofs/dep.longexact-complex.en.md) · definition (reviewed)
 
 - [dep.longexact-exact](../proofs/dep.longexact-exact.en.md) · definition (draft)
 

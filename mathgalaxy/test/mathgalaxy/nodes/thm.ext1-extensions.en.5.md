@@ -10,7 +10,7 @@ English entry · root `../`
 
 - [def-link.ext1-ext](../proofs/def-link.ext1-ext.en.md) · definition (reviewed)
 
-- [imp-link.dimshift-ext1](../proofs/imp-link.dimshift-ext1.en.md) · implication (draft)
+- [imp-link.dimshift-ext1](../proofs/imp-link.dimshift-ext1.en.md) · implication (reviewed)
 
 
 Cite: `thm.ext1-extensions` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

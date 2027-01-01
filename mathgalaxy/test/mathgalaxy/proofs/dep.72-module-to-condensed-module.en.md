@@ -1,4 +1,4 @@
-# dep.72-module-to-condensed-module · definition · draft translation
+# dep.72-module-to-condensed-module · definition · reviewed translation
 
 def.module used by def.condensed-module
 

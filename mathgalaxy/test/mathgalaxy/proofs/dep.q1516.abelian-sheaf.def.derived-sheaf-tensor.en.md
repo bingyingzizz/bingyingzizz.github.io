@@ -1,7 +1,7 @@
-# dep.q1516.abelian-sheaf.def.derived-sheaf-tensor · definition · draft translation
+# dep.q1516.abelian-sheaf.def.derived-sheaf-tensor · definition · reviewed translation
 
 def.abelian-sheaf used by def.derived-sheaf-tensor
 
-The objects lie in the category of sheaves of abelian groups.
+Take the objects in the category of abelian sheaves.
 
 [Chinese original](./dep.q1516.abelian-sheaf.def.derived-sheaf-tensor.md)

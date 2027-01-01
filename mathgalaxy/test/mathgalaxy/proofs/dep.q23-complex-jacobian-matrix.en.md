@@ -1,7 +1,7 @@
-# dep.q23-complex-jacobian-matrix · definition · draft translation
+# dep.q23-complex-jacobian-matrix · definition · reviewed translation
 
 def.jacobian used by prop.holomorphic-real-jacobian
 
-The determinant of the real differential.
+Take the determinant of the real differential.
 
 [Chinese original](./dep.q23-complex-jacobian-matrix.md)

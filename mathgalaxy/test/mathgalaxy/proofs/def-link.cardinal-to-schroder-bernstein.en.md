@@ -1,4 +1,4 @@
-# def-link.cardinal-to-schroder-bernstein · definition · draft translation
+# def-link.cardinal-to-schroder-bernstein · definition · reviewed translation
 
 def.cardinal used by thm.schroder-bernstein
 

@@ -1,4 +1,4 @@
-# dep.topos-covering-epi.canonical-topology · definition · draft translation
+# dep.topos-covering-epi.canonical-topology · definition · reviewed translation
 
 def.canonical-topology used by prop.topos-covering-epi
 

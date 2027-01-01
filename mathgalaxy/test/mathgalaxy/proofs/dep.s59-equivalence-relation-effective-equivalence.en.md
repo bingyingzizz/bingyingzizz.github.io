@@ -1,4 +1,4 @@
-# dep.s59-equivalence-relation-effective-equivalence · definition · draft translation
+# dep.s59-equivalence-relation-effective-equivalence · definition · reviewed translation
 
 def.equivalence-relation used by def.effective-equivalence
 

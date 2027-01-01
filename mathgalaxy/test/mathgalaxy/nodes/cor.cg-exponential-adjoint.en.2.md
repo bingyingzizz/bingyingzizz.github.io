@@ -7,6 +7,6 @@ Left adjoints preserve colimits, so categorical product with a fixed compactly g
 
 ## Incoming relations and proofs
 
-- [dep.cg28-compactly-generated-to-cg-exponential-adjoint](../proofs/dep.cg28-compactly-generated-to-cg-exponential-adjoint.en.md) · definition (draft)
+- [dep.cg28-compactly-generated-to-cg-exponential-adjoint](../proofs/dep.cg28-compactly-generated-to-cg-exponential-adjoint.en.md) · definition (reviewed)
 
 > continued in nodes/cor.cg-exponential-adjoint.en.3.md

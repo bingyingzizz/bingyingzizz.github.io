@@ -1,4 +1,4 @@
-# dep.complex-measure-lebesgue-decomposition · definition · draft translation
+# dep.complex-measure-lebesgue-decomposition · definition · reviewed translation
 
 def.complex-measure used by def.lebesgue-decomposition
 

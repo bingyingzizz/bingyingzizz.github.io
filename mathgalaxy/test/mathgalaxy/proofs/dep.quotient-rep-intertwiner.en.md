@@ -1,4 +1,4 @@
-# dep.quotient-rep-intertwiner · definition · draft translation
+# dep.quotient-rep-intertwiner · definition · reviewed translation
 
 def.representation-morphism used by prop.quotient-representation-construction
 

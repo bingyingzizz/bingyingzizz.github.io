@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [def-link.prop.finite-character-union-finchar](../proofs/def-link.prop.finite-character-union-finchar.en.md) · definition (draft)
 
-- [imp.finite-character-union](../proofs/imp.finite-character-union.en.md) · implication (draft)
+- [imp.finite-character-union](../proofs/imp.finite-character-union.en.md) · implication (reviewed)
 
 
 Cite: `prop.finite-character-union` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

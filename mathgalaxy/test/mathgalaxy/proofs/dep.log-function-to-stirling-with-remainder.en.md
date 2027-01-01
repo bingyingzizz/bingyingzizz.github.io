@@ -1,4 +1,4 @@
-# dep.log-function-to-stirling-with-remainder · definition · draft translation
+# dep.log-function-to-stirling-with-remainder · definition · reviewed translation
 
 def.log-function used by thm.stirling-with-remainder
 

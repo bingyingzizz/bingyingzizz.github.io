@@ -1,4 +1,4 @@
-# dep.baladj-tensor-module · definition · draft translation
+# dep.baladj-tensor-module · definition · reviewed translation
 
 def.tensor-module used by thm.balanced-hom-tensor-adjunction
 

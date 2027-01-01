@@ -1,5 +1,5 @@
-# imp.harmonic-maximum · implication · draft translation
+# imp.harmonic-maximum · implication · reviewed translation
 
-**Step 5: Minimum.** $-u$ is harmonic as well, and the minimum points of $u$ are the maximum points of $-u$. Applying the first four steps to $-u$ shows $u$ is constant.
+**Step 5: Minima.** The function $-u$ is harmonic, and a minimum point of $u$ is a maximum point of $-u$. Applying the preceding four steps to $-u$ proves that $u$ is constant.
 
 [Chinese original](./imp.harmonic-maximum.md)

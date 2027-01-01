@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.pasting-closed-cover)　·　[Chinese page (authoritative)](./prop.pasting-closed-cover.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 6 · proposition · cluster Topological Spaces and Basic Constructions (`topology.general`) · Topology
 names: `Pasting lemma for finite closed covers` (short) · `Mutually compatible maps that are continuous on finitely many closed sets paste to a continuous map` (full)

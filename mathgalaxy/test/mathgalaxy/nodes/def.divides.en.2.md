@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.divides)　·　[Chinese page (authoritative)](./def.divides.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 For the laws of integer divisibility, see `prop.integer-divisibility-laws`. Mutual divisibility of positive integers implies equality, whereas for arbitrary integers it determines the integers only up to sign, as with $2$ and $-2$. By definition, $0$ divides only $0$.
 
 ## Incoming relations and proofs

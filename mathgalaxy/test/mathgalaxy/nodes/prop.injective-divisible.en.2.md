@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.injective-divisible)　·　[Chinese page (authoritative)](./prop.injective-divisible.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Only extension from principal ideals is used here. For a principal ideal domain these are all ideals, yielding the equivalence criterion `thm.pid-injective-divisible`.
 
 ## Incoming relations and proofs

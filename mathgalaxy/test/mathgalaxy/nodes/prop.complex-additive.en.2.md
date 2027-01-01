@@ -6,9 +6,9 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.complex-additive-additive-category](../proofs/dep.complex-additive-additive-category.en.md) · definition (draft)
+- [dep.complex-additive-additive-category](../proofs/dep.complex-additive-additive-category.en.md) · definition (reviewed)
 
-- [dep.complex-additive-sequence-of-morphisms](../proofs/dep.complex-additive-sequence-of-morphisms.en.md) · definition (draft)
+- [dep.complex-additive-sequence-of-morphisms](../proofs/dep.complex-additive-sequence-of-morphisms.en.md) · definition (reviewed)
 
 - [imp.complex-additive](../proofs/imp.complex-additive.en.md) · implication (draft)
 

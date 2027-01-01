@@ -1,8 +1,6 @@
 # 别名 → 节点 · 范畴论
 根 `../../`　·　索引 `../../alias.md`　·　问法在 `../category.md`
 
-- elementary topos | Lawvere–Tierney topos → def.elementary-topos
-
 - 拓扑斯的子对象分类子 | 闭筛 | closed sieve | subobject classifier of a Grothendieck topos → prop.topos-subobject-classifier
 
 - 层逆像的 Kan 延拓公式 | 连续函子的逆像 | inverse image along a continuous functor → prop.continuous-functor-adjoint
@@ -18,5 +16,7 @@
 - 严格态射 | strict morphism | 严格 | Exercise 1.33 → def.strict-morphism
 
 - 保积与核 | Exercise 1.43 → prop.preserves-products-kernels
+
+- 保拉回保单态射 | Exercise 1.46 → prop.preserves-fibered-products-mono
 
 > 续见 alias/aka/category.11.md

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.banach-stone-acyclic)　·　[Chinese page (authoritative)](./prop.banach-stone-acyclic.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 36 · proposition · cluster Condensed Derived Functors (`cond.cohomology`) · Condensed Mathematics / Homological Algebra
 names: `Banach on Stone` (short) · `Banach Groups Are Acyclic on Stone Spaces` (full)

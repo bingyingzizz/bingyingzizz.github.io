@@ -1,4 +1,4 @@
-# dep.cone-chainmap · definition · draft translation
+# dep.cone-chainmap · definition · reviewed translation
 
 def.category-of-complexes used by def.mapping-cone
 

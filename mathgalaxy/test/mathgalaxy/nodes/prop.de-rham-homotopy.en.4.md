@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.de-rham-homotopy)　·　[Chinese page (authoritative)](./prop.de-rham-homotopy.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 A smooth homotopy must be jointly smooth in both space and parameter variables up to the endpoints; an arbitrary continuous homotopy cannot be substituted directly into formulas for differential forms. The de Rham theorem supplies a bridge to continuous homotopies.
 
 ## Incoming relations and proofs

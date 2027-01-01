@@ -1,4 +1,4 @@
-# dep.fibered-product-to-mono-base-change · definition · draft translation
+# dep.fibered-product-to-mono-base-change · definition · reviewed translation
 
 def.fibered-product used by prop.mono-base-change
 

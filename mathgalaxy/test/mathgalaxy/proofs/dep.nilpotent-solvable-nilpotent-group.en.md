@@ -1,4 +1,4 @@
-# dep.nilpotent-solvable-nilpotent-group · definition · draft translation
+# dep.nilpotent-solvable-nilpotent-group · definition · reviewed translation
 
 def.nilpotent-group used by prop.nilpotent-solvable
 

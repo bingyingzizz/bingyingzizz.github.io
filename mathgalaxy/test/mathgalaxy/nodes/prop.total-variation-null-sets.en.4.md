@@ -4,9 +4,9 @@ English entry · root `../`
 
 - [dep.mutually-singular-tv-null-sets](../proofs/dep.mutually-singular-tv-null-sets.en.md) · definition (draft)
 
-- [dep.signed-measure-tv-null-sets](../proofs/dep.signed-measure-tv-null-sets.en.md) · definition (draft)
+- [dep.signed-measure-tv-null-sets](../proofs/dep.signed-measure-tv-null-sets.en.md) · definition (reviewed)
 
-- [dep.complex-measure-tv-null-sets](../proofs/dep.complex-measure-tv-null-sets.en.md) · definition (draft)
+- [dep.complex-measure-tv-null-sets](../proofs/dep.complex-measure-tv-null-sets.en.md) · definition (reviewed)
 
 
 Cite: `prop.total-variation-null-sets` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

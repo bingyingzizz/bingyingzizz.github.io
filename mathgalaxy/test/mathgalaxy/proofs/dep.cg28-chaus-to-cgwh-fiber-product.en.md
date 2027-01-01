@@ -1,4 +1,4 @@
-# dep.cg28-chaus-to-cgwh-fiber-product · definition · draft translation
+# dep.cg28-chaus-to-cgwh-fiber-product · definition · reviewed translation
 
 def.chaus used by prop.cgwh-fiber-product
 

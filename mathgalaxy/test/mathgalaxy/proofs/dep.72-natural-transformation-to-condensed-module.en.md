@@ -1,4 +1,4 @@
-# dep.72-natural-transformation-to-condensed-module · definition · draft translation
+# dep.72-natural-transformation-to-condensed-module · definition · reviewed translation
 
 def.natural-transformation used by def.condensed-module
 

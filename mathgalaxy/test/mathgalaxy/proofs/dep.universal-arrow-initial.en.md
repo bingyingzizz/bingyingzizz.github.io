@@ -1,4 +1,4 @@
-# dep.universal-arrow-initial · definition · draft translation
+# dep.universal-arrow-initial · definition · reviewed translation
 
 def.final-initial used by def.universal-arrow
 

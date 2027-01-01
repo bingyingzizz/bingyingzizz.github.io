@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.bv-regularity)　·　[Chinese page (authoritative)](./prop.bv-regularity.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 41 · proposition · cluster Bounded Variation and Absolute Continuity (`analysis.bv`) · Functions of a Real Variable / Mathematical Analysis
 
-## Statement · **draft**
+## Statement · **reviewed**
 Suppose $F\in BV$. Then:
 
 **(a)** The real part and the imaginary part each have finite left and right limits at every point and finite limits at both ends $F(\pm\infty)$.

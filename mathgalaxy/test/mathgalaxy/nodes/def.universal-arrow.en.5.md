@@ -6,6 +6,6 @@ For example, the limit cone of a diagram $D$ is a universal arrow from the const
 
 ## Incoming relations and proofs
 
-- [dep.universal-arrow-functor](../proofs/dep.universal-arrow-functor.en.md) · definition (draft)
+- [dep.universal-arrow-functor](../proofs/dep.universal-arrow-functor.en.md) · definition (reviewed)
 
 > continued in nodes/def.universal-arrow.en.6.md

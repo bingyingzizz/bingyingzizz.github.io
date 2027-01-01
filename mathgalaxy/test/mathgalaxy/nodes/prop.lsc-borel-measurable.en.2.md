@@ -7,7 +7,7 @@ Let $X$ be a topological space and let $h:X\to\overline{\mathbb R}$ be lower sem
 
 ## Incoming relations and proofs
 
-- [dep.diff-lsc-borel-order](../proofs/dep.diff-lsc-borel-order.en.md) · definition (draft)
+- [dep.diff-lsc-borel-order](../proofs/dep.diff-lsc-borel-order.en.md) · definition (reviewed)
 
 - [imp.lsc-borel-measurable](../proofs/imp.lsc-borel-measurable.en.md) · implication (draft)
 

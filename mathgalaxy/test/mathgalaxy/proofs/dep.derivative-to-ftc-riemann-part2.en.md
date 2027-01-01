@@ -2,6 +2,6 @@
 
 def.derivative used by thm.ftc-riemann-part2
 
-The increment on each subinterval is the interior derivative times the subinterval length.
+The function increment over each subinterval equals the derivative evaluated at an interior point times the length of the subinterval.
 
 [Chinese original](./dep.derivative-to-ftc-riemann-part2.md)

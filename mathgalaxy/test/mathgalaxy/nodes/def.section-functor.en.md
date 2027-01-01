@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.section-functor)　·　[Chinese page (authoritative)](./def.section-functor.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 14 · definition · cluster Sheaves and Topologies (`cat.sheaf`) · Category Theory
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $\mathcal{C}$ be a small site, $X \in \mathcal{C}$, and $\widetilde{\mathcal{C}}$ the category of set-valued sheaves. The **section functor at $X$** is
 
 $$\Gamma(X, -) : \widetilde{\mathcal{C}} \longrightarrow \mathbf{Set}, \qquad F \longmapsto \Gamma(X, F) := F(X).$$

@@ -9,6 +9,6 @@ Right continuity goes with intervals $(a,b]$. If increments on $[a,b)$ are used 
 
 ## Incoming relations and proofs
 
-- [dep.measure-ls-exists](../proofs/dep.measure-ls-exists.en.md) · definition (draft)
+- [dep.measure-ls-exists](../proofs/dep.measure-ls-exists.en.md) · definition (reviewed)
 
 > continued in nodes/thm.ls-exists.en.3.md

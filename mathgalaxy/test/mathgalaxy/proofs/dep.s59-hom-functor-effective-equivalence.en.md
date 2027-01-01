@@ -1,4 +1,4 @@
-# dep.s59-hom-functor-effective-equivalence · definition · draft translation
+# dep.s59-hom-functor-effective-equivalence · definition · reviewed translation
 
 def.hom-functor used by def.effective-equivalence
 

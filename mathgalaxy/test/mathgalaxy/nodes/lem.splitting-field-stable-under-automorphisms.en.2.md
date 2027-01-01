@@ -4,8 +4,8 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [def-link.splitting-field-splitting-field-stable-under-automorphisms](../proofs/def-link.splitting-field-splitting-field-stable-under-automorphisms.en.md) · definition (draft)
+- [def-link.splitting-field-splitting-field-stable-under-automorphisms](../proofs/def-link.splitting-field-splitting-field-stable-under-automorphisms.en.md) · definition (reviewed)
 
-- [def-link.galois-group-splitting-field-stable-under-automorphisms](../proofs/def-link.galois-group-splitting-field-stable-under-automorphisms.en.md) · definition (draft)
+- [def-link.galois-group-splitting-field-stable-under-automorphisms](../proofs/def-link.galois-group-splitting-field-stable-under-automorphisms.en.md) · definition (reviewed)
 
 > continued in nodes/lem.splitting-field-stable-under-automorphisms.en.3.md

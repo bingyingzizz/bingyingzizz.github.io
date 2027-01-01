@@ -1,4 +1,4 @@
-# dep.s59-constant-presheaf-constant-sheaf-preserves-limits · definition · draft translation
+# dep.s59-constant-presheaf-constant-sheaf-preserves-limits · definition · reviewed translation
 
 def.constant-presheaf used by prop.constant-sheaf-preserves-limits
 

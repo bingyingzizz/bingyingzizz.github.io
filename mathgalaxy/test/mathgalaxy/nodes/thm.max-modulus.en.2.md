@@ -6,7 +6,7 @@ Let $\Omega$ be a planar domain (a connected open set) and let $f$ be holomorphi
 
 $$|f(z)| < \|f\|_{\Omega} := \sup_{\zeta \in \Omega} |f(\zeta)|, \qquad \forall z \in \Omega.$$
 
-## Notes · **draft**
+## Notes · **reviewed**
 If the function has a zero, the minimum modulus may be attained in the interior, as for $f(z)=z$ on the unit disk.
 
 ## Incoming relations and proofs

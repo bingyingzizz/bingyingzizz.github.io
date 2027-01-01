@@ -1,4 +1,4 @@
-# dep.subrepresentation-for-semisimple-subquotient · definition · draft translation
+# dep.subrepresentation-for-semisimple-subquotient · definition · reviewed translation
 
 def.subrepresentation used by prop.semisimple-subquotient
 

@@ -2,11 +2,12 @@
 [在星图里打开](../#n=def.abelian-category)　·　第 1 页 [nodes/def.abelian-category.md](./def.abelian-category.md)　·　上一页 [nodes/def.abelian-category.12.md](./def.abelian-category.12.md)
 
 ## 它能推出什么 / 谁在用它（续）
-- 被 [`prop.right-adjoint-injective`](../nodes/prop.right-adjoint-injective.md) 右伴随保持内射对象 用
-- 被 [`prop.additive-preserves-split`](../nodes/prop.additive-preserves-split.md) 加法函子保分裂列 用
-- 被 [`prop.exact-sequence-subcategory`](../nodes/prop.exact-sequence-subcategory.md) 正合列构成子范畴 用
-- 被 [`prop.complexes-abelian`](../nodes/prop.complexes-abelian.md) 复形范畴是阿贝尔范畴 用
-- 被 [`prop.cohomology-exact-sequence`](../nodes/prop.cohomology-exact-sequence.md) 相邻上同调的正合列 用
-- ⇒ [`prop.right-adjoint-injective`](../nodes/prop.right-adjoint-injective.md) 右伴随保持内射对象
+- ⇒ [`prop.ab5-dual-zero`](../nodes/prop.ab5-dual-zero.md) AB5 与其对偶同时成立的情形
+- ⇒ [`prop.grothendieck-enough-injectives`](../nodes/prop.grothendieck-enough-injectives.md) Grothendieck 范畴有足够多内射
+- 被 [`def.exact-sequence`](../nodes/def.exact-sequence.md) 一般正合列 用
+- ⇒ [`prop.abelian-epi-pullback`](../nodes/prop.abelian-epi-pullback.md) 满态射的拉回与单态射的推出
+- 被 [`prop.abelian-epi-pullback`](../nodes/prop.abelian-epi-pullback.md) 满态射的拉回与单态射的推出 用
+- 被 [`prop.abelian-exact-local-lift`](../nodes/prop.abelian-exact-local-lift.md) 正合的泛元提升判据 用
+- 被 [`prop.split-exact-biproduct`](../nodes/prop.split-exact-biproduct.md) 分裂引理 用
 
 > 续见 [nodes/def.abelian-category.14.md](./def.abelian-category.14.md)

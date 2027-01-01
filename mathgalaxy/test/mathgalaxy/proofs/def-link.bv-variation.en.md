@@ -1,4 +1,4 @@
-# def-link.bv-variation · definition · draft translation
+# def-link.bv-variation · definition · reviewed translation
 
 def.bounded-variation used by prop.bv-examples
 

@@ -1,4 +1,4 @@
-# dep.cond-slice-topos-morphism-uses-sheaf · definition · draft translation
+# dep.cond-slice-topos-morphism-uses-sheaf · definition · reviewed translation
 
 def.sheaf used by prop.cond-slice-topos-morphism
 

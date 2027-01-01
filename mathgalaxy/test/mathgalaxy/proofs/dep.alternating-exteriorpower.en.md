@@ -1,7 +1,7 @@
-# dep.alternating-exteriorpower · definition · draft translation
+# dep.alternating-exteriorpower · definition · reviewed translation
 
 def.alternating-map used by def.exterior-power
 
-The alternating relations in an exterior power make any pure wedge with repeated inputs vanish; the values need not lie in the scalar field.
+Alternation in exterior powers forces a pure wedge with equal arguments to be zero; its values are not required to belong to the field of scalars.
 
 [Chinese original](./dep.alternating-exteriorpower.md)
