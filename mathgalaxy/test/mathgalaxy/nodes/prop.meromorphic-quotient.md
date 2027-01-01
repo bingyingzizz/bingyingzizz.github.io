@@ -3,7 +3,7 @@
 layer 45 · 命题 · Cauchy 理论 · 复变函数
 [在星图里打开](../#n=prop.meromorphic-quotient)　·　[节点索引](../index.md)
 
-所属主题 · [整函数与亚纯函数](./def.entire-meromorphic.md)
+所属主题 · [亚纯函数](./def.entire-meromorphic.md)
 
 区域上的函数亚纯，当且仅当每一点都有连通邻域，在其上可写成全纯函数的商 $p/q$，其中 $q\not\equiv0$。先约去公共的零点因子，可去处取延拓值，极点处取 $\infty$。
 

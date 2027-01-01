@@ -5,6 +5,7 @@
 - ⇒ [`thm.fubini-tonelli`](../nodes/thm.fubini-tonelli.md) Fubini 定理
 - ⇒ [`thm.fubini-complete`](../nodes/thm.fubini-complete.md) 完备化上的 Fubini–Tonelli 定理
 - ⇒ [`prop.rn-chain-rule`](../nodes/prop.rn-chain-rule.md) Radon–Nikodym 导数的链式法则
+- ⇒ [`prop.rn-change-of-measure`](../nodes/prop.rn-change-of-measure.md) RN 导数换测度公式
 - 被 [`thm.riesz-markov`](../nodes/thm.riesz-markov.md) Riesz–Markov 表示 用
 - ⇒ [`prop.L1-vector-space`](../nodes/prop.L1-vector-space.md) L¹ 是向量空间
 - ⇒ [`prop.total-variation-basics`](../nodes/prop.total-variation-basics.md) 全变差的基本性质

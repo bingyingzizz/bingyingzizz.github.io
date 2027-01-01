@@ -2,9 +2,12 @@
 [在星图里打开](../#n=def.locally-finite-family)　·　第 1 页 [nodes/def.locally-finite-family.md](./def.locally-finite-family.md)　·　上一页 [nodes/def.locally-finite-family.4.md](./def.locally-finite-family.4.md)
 
 ## 它能推出什么 / 谁在用它（续）
-- ⇒ [`thm.michael-paracompact`](../nodes/thm.michael-paracompact.md) Michael 仿紧判别法
-- 被 [`def.partition-of-unity`](../nodes/def.partition-of-unity.md) 单位分解 用
-- ⇒ [`prop.paracompact-closed-refinement`](../nodes/prop.paracompact-closed-refinement.md) 闭加细
-- 被 [`def.smooth-partition-unity`](../nodes/def.smooth-partition-unity.md) 光滑单位分解的从属条件 用
-- 被 [`thm.smooth-partition-unity`](../nodes/thm.smooth-partition-unity.md) 光滑单位分解 用
-- ⇒ [`lem.shrink`](../nodes/lem.shrink.md) 收缩引理
+- ⇒ [`prop.locally-finite-closure`](../nodes/prop.locally-finite-closure.md) 局部有限族的闭包公式
+- ⇒ [`prop.partition-weighted-sum`](../nodes/prop.partition-weighted-sum.md) 单位分解的加权和
+- ⇒ [`def.point-finite-family`](../nodes/def.point-finite-family.md) 点有限族
+- 被 [`thm.michael-paracompact`](../nodes/thm.michael-paracompact.md) Michael 仿紧判别法 用
+- 被 [`def.paracompact`](../nodes/def.paracompact.md) 仿紧空间 用
+- 被 [`def.sigma-locally-finite`](../nodes/def.sigma-locally-finite.md) 可数并的局部有限族 用
+- 被 [`lem.shrink`](../nodes/lem.shrink.md) 收缩引理 用
+
+> 续见 [nodes/def.locally-finite-family.6.md](./def.locally-finite-family.6.md)

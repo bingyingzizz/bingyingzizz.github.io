@@ -2,14 +2,14 @@
 [在星图里打开](../#n=def.prime)　·　第 1 页 [nodes/def.prime.md](./def.prime.md)　·　上一页 [nodes/def.prime.6.md](./def.prime.6.md)
 
 ## 它能推出什么 / 谁在用它（续）
-- 被 [`thm.ostrowski`](../nodes/thm.ostrowski.md) Ostrowski 定理 用
-- 被 [`thm.bertrand`](../nodes/thm.bertrand.md) Bertrand 假设 用
-- 被 [`thm.divisor-formula`](../nodes/thm.divisor-formula.md) τ 与 σ 的乘积公式 用
-- 被 [`def.mobius-function`](../nodes/def.mobius-function.md) Möbius 函数 用
-- 被 [`def.von-mangoldt`](../nodes/def.von-mangoldt.md) von Mangoldt 函数 用
-- 被 [`prop.multiplicative-prime-powers`](../nodes/prop.multiplicative-prime-powers.md) 积性函数的素数幂取值 用
-- 被 [`def.prime-counting`](../nodes/def.prime-counting.md) 素数计数函数 用
-- 被 [`prop.legendre-factorial`](../nodes/prop.legendre-factorial.md) 阶乘的素因子指数公式 用
-- 被 [`lem.central-binomial-valuation`](../nodes/lem.central-binomial-valuation.md) 中央二项式系数的素因子 用
+- 被 [`lem.primorial-bound`](../nodes/lem.primorial-bound.md) 素数乘积的上界 用
+- 被 [`def.quadratic-residue`](../nodes/def.quadratic-residue.md) 二次剩余 用
+- 被 [`def.legendre-symbol`](../nodes/def.legendre-symbol.md) Legendre 符号 用
+- 被 [`def.jacobi-symbol`](../nodes/def.jacobi-symbol.md) Jacobi 符号 用
+- 被 [`thm.primitive-root-exists`](../nodes/thm.primitive-root-exists.md) 模素数有原根 用
+- 被 [`thm.euler-criterion`](../nodes/thm.euler-criterion.md) Euler 判别法 用
+- 被 [`lem.gauss-qr`](../nodes/lem.gauss-qr.md) Gauss 引理（二次剩余） 用
+- 被 [`thm.quadratic-reciprocity`](../nodes/thm.quadratic-reciprocity.md) 二次互反律 用
+- 被 [`prop.quadratic-residue-count`](../nodes/prop.quadratic-residue-count.md) 模奇素数的二次剩余计数 用
 
 > 续见 [nodes/def.prime.8.md](./def.prime.8.md)

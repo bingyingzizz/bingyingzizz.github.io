@@ -1,6 +1,6 @@
 # 交错级数的 Leibniz 判别法　`thm.leibniz-alternating-series`
 项单调趋于零的交错级数收敛，且余项不超过首个舍去项
-layer 32 · 定理 · 数项级数的敛散性 · 数学分析
+layer 31 · 定理 · 数项级数的敛散性 · 数学分析
 [在星图里打开](../#n=thm.leibniz-alternating-series)　·　[节点索引](../index.md)
 
 设实数列 $(b_n)_{n\ge1}$ 单调不增且 $b_n\to0$。则交错级数 $\sum_{n=1}^{\infty}(-1)^{n-1}b_n$ 收敛。记其和为 $S$，部分和为 $S_N$，则对每个 $N\ge1$ 有

@@ -5,6 +5,7 @@
 - 被 [`prop.flat-equivalences`](../nodes/prop.flat-equivalences.md) 平坦的等价说法 用
 - 被 [`prop.tensor-right-exact`](../nodes/prop.tensor-right-exact.md) 张量函子右正合 用
 - ⇒ [`prop.tensor-right-exact`](../nodes/prop.tensor-right-exact.md) 张量函子右正合
+- ⇒ [`prop.tensor-right-exact`](../nodes/prop.tensor-right-exact.md) 张量函子右正合
 - 被 [`lem.horseshoe`](../nodes/lem.horseshoe.md) 马蹄引理 用
 - 被 [`lem.schanuel`](../nodes/lem.schanuel.md) 合冲比较引理 用
 - 被 [`prop.dimension-shift`](../nodes/prop.dimension-shift.md) 维数转移 用

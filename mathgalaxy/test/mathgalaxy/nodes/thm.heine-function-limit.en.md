@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 
-layer 22 · theorem · cluster Real Numbers and Limits (`analysis.real`) · Mathematical Analysis
+layer 23 · theorem · cluster Real Numbers and Limits (`analysis.real`) · Mathematical Analysis
 names: `Heine criterion for limits of functions` (short) · `Characterizing function limits at accumulation points by sequence limits` (full)
 
 > continued in nodes/thm.heine-function-limit.en.2.md

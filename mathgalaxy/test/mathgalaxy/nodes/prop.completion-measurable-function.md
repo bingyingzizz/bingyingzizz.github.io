@@ -1,6 +1,6 @@
 # 完备化后可改在零集上　`prop.completion-measurable-function`
 完备化空间上的可测函数，几乎处处等于一个原空间可测函数
-layer 25 · 命题 · 可测函数与收敛 · 实变函数+数学分析
+layer 26 · 命题 · 可测函数与收敛 · 实变函数+数学分析
 [在星图里打开](../#n=prop.completion-measurable-function)　·　[节点索引](../index.md)
 
 所属主题 · [测度完备化定理](./thm.completion.md)

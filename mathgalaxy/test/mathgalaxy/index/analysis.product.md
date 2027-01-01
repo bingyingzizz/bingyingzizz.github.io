@@ -9,7 +9,7 @@
 - prop.product-sigma-generated　可数积的生成集　layer 7
 - prop.section-measurable　截口可测　layer 8
 - prop.product-countable-support　积可测集只依赖至多可数个坐标　layer 16
-- cor.borel-product　可数积的 Borel 代数　layer 21
+- cor.borel-product　可数积的 Borel 代数　layer 20
 - def.product-measure　乘积测度　layer 21
 - prop.product-incomplete　乘积测度未必完备　layer 23
 - thm.product-measure-construction　乘积测度的构造与唯一性　layer 30

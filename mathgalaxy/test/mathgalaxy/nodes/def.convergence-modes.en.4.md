@@ -1,14 +1,17 @@
-# modes of convergence　`def.convergence-modes`
+# L¹ convergence and convergence modes　`def.convergence-modes`
 English entry · root `../`
 [in graph](../#n=def.convergence-modes)　·　[Chinese page (authoritative)](./def.convergence-modes.md)
 
-## Notes · **reviewed**
-See `prop.almost-uniform-convergence` for relations between uniform convergence, almost uniform convergence, and almost-everywhere convergence. Integral estimates are given in `prop.L1-implies-measure` and `cor.dominated-L1-convergence`; counterexamples to the converse implications are given in `prop.convergence-counterexamples`.
+- [dep.ae-convergence-modes](../proofs/dep.ae-convergence-modes.en.md) · definition (reviewed)
 
-## Incoming relations and proofs
+- [dep.uniform-convergence-convergence-modes](../proofs/dep.uniform-convergence-convergence-modes.en.md) · definition (reviewed)
 
-- [dep.almost-uniform-convergence-modes](../proofs/dep.almost-uniform-convergence-modes.en.md) · definition (reviewed)
+- [def-dep.measurable-fn-convergence](../proofs/def-dep.measurable-fn-convergence.en.md) · definition (reviewed)
 
-- [dep.in-measure-convergence-modes](../proofs/dep.in-measure-convergence-modes.en.md) · definition (reviewed)
+- [def-dep.measure-convergence](../proofs/def-dep.measure-convergence.en.md) · definition (reviewed)
 
-> continued in nodes/def.convergence-modes.en.5.md
+- [def-dep.integrable-convergence](../proofs/def-dep.integrable-convergence.en.md) · definition (reviewed)
+
+
+Cite: `def.convergence-modes` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+

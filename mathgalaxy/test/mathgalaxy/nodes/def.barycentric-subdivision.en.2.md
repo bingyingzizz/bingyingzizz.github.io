@@ -6,8 +6,8 @@ $$\sigma_{0} \subset \sigma_{1} \subset \cdots \subset \sigma_{p}$$
 
 is a strict chain in $K$.
 
-## Notes · **reviewed**
-Original vertices remain vertices in the subdivision. For realizations of subdivided finite complexes and mesh estimates see `lem.subdivision-mesh`.
+## Notes · **draft**
+Original vertices remain vertices in the subdivision. For the realization homeomorphism of subdivided finite complexes see `lem.subdivision-realization`; for mesh estimates see `lem.subdivision-mesh`.
 
 ## Incoming relations and proofs
 

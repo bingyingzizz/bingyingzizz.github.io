@@ -5,7 +5,7 @@
 - ⇒ [`prop.finitely-presented-module-criterion`](../nodes/prop.finitely-presented-module-criterion.md) 有限可表示模的有限自由表示判据
 - ⇒ [`prop.fp-module-abelian-hom-equivalence`](../nodes/prop.fp-module-abelian-hom-equivalence.md) 左模范畴的有限可表示条件与阿贝尔条件等价
 - ⇒ [`prop.ab-axioms-examples`](../nodes/prop.ab-axioms-examples.md) AB 公理的例子表
+- ⇒ [`prop.injective-splitting`](../nodes/prop.injective-splitting.md) 内射的单射可裂
 - ⇒ [`prop.resolution-homotopy`](../nodes/prop.resolution-homotopy.md) 消解的同伦唯一性
-- ⇒ [`thm.long-exact-pair`](../nodes/thm.long-exact-pair.md) 对的长正合列
 
 > 续见 [nodes/prop.module-category-properties.12.md](./prop.module-category-properties.12.md)

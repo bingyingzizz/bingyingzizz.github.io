@@ -50,7 +50,7 @@
     <p class="np-cta">
       <a class="np-open" href="../#n=def.group-hom">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="def.group-hom.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3432 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3483 个概念</a>
     </p>
     
     <ul class="facts"><li>定义</li><li>依赖深度 layer 6</li><li>抽象代数</li><li>代数结构</li></ul>
@@ -170,7 +170,7 @@
   <div class="proof"><p>由<a class="pn-xlink" data-xlink="prop.matrix-invertibility" href="prop.matrix-invertibility.html" title="方阵可逆的秩与核判据">方阵可逆判据</a>，<span class="mx">$A$</span> 可逆当且仅当 <span class="mx">$Ax=b$</span> 对每个右端有唯一解。若<a class="pn-xlink" data-xlink="def.triangular-matrix" href="def.triangular-matrix.html" title="三角矩阵">上三角矩阵</a> <span class="mx">$A$</span> 有对角元为零，取最大的此类下标 <span class="mx">$j$</span>。若 <span class="mx">$Ax=e_j$</span>，由最后一行向上回代，先得 <span class="mx">$x_k=0$</span> 对一切 <span class="mx">$k&gt;j$</span> 成立，再由第 <span class="mx">$j$</span> 行得 <span class="mx">$0=1$</span>，矛盾。若对角元都非零，则回代对每个右端给出唯一解。对右端 <span class="mx">$e_j$</span> 有 <span class="mx">$x_k=0$</span> 对 <span class="mx">$k&gt;j$</span> 成立，而该解正是逆矩阵的第 <span class="mx">$j$</span> 列，故逆矩阵仍为上三角矩阵。</p><p>对两个上三角矩阵，由<a class="pn-xlink" data-xlink="def.matrix-operations" href="def.matrix-operations.html" title="矩阵的加法与乘法">矩阵乘法公式</a>，<span class="mx">$(AB)_{ij}=\sum_k A_{ik}B_{kj}$</span> 中的非零项要求 <span class="mx">$i\le k\le j$</span>。故乘积仍为上三角矩阵，且 <span class="mx">$(AB)_{ii}=A_{ii}B_{ii}$</span>。由 <a class="pn-xlink" data-xlink="prop.matrix-inverse-laws" href="prop.matrix-inverse-laws.html" title="逆矩阵的唯一性与乘积求逆">逆矩阵的唯一性与乘积求逆</a>，<a class="pn-xlink" data-xlink="def.invertible-matrix" href="def.invertible-matrix.html" title="可逆矩阵">可逆矩阵</a>在乘法下构成<a class="pn-xlink" data-xlink="def.invertible-matrix" href="def.invertible-matrix.html" title="可逆矩阵">一般线性群</a> <span class="mx">$\operatorname{GL}_n(\mathbb R)$</span>。其中 <span class="mx">$B_n$</span> 含单位矩阵，又对乘法和取逆封闭，故是<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。</p><p>对角元的乘法公式说明 <span class="mx">$A\mapsto(A_{11},\ldots,A_{nn})$</span> 是到 <span class="mx">$(\mathbb R^\times)^n$</span> 的<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。任一元组由相应的对角矩阵给出，故它是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>。对角元组是单位元恰好表示所有对角元为一，故<a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核">核</a>恰为 <span class="mx">$U_n$</span>，由<a class="pn-xlink" data-xlink="lem.group-hom-kernel-normal" href="lem.group-hom-kernel-normal.html" title="群同态的核是正规子群">核的正规性</a>知 <span class="mx">$U_n\trianglelefteq B_n$</span>。由<a class="pn-xlink" data-xlink="thm.first-iso" href="thm.first-iso.html" title="群的第一同构定理">群的第一同构定理</a>，<span class="mx">$A U_n\mapsto(A_{11},\ldots,A_{nn})$</span> 给出所述同构。</p></div>
   
 </li></ul>
-<h3 class="kind-h">定义引用 <span class="n">73</span></h3>
+<h3 class="kind-h">定义引用 <span class="n">74</span></h3>
 <ul class="edges"><li class="edge" data-kind="definition" id="e-dep.ab-hom-arrows">
   <div class="edge-line"><span class="edge-head"><a href="def.category-of-abelian-groups.html">阿贝尔群范畴 Ab</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
   
@@ -447,6 +447,12 @@
   
   <div class="edge-note"><p>结论给出的 <span class="mx">$F$</span> 是<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>，而不仅是单位元附近的局部映射。</p></div>
 </li>
+<li class="edge" data-kind="definition" id="e-dep.lie-cover-hom">
+  <div class="edge-line"><span class="edge-head"><a href="prop.lie-local-diffeomorphism-covering.html">局部微分同胚的 Lie 群同态是覆叠</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>覆叠构造使用<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>与左平移的相容性。 见 <a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。</p></div>
+</li>
 <li class="edge" data-kind="definition" id="e-e40.definition">
   <div class="edge-line"><span class="edge-head"><a href="prop.induced-homomorphism.html">诱导同态</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
   
@@ -649,7 +655,7 @@
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>a684132efc</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>e5912d7a46</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>def.group-hom</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

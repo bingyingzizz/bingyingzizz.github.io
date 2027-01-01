@@ -13,7 +13,7 @@ $$f(b) - f(a) = f'(\xi)\,(b - a)$$
 等价地 $f'(\xi) = \dfrac{f(b) - f(a)}{b - a}$：**平均变化率必在某点被瞬时变化率取到**。
 
 ## 它能推出什么 / 谁在用它
-- ⇒ [`thm.differentiate-under-integral`](../nodes/thm.differentiate-under-integral.md) 交换极限/导数与积分
+- ⇒ [`thm.differentiate-under-integral`](../nodes/thm.differentiate-under-integral.md) 积分号下求导
 
 - …另有出边，续页见 [第 4 页](./thm.mvt.4.md)
 

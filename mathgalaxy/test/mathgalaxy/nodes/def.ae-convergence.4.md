@@ -2,7 +2,7 @@
 [在星图里打开](../#n=def.ae-convergence)　·　第 1 页 [nodes/def.ae-convergence.md](./def.ae-convergence.md)　·　上一页 [nodes/def.ae-convergence.3.md](./def.ae-convergence.3.md)
 
 ## 它能推出什么 / 谁在用它（续）
-- 被 [`def.convergence-modes`](../nodes/def.convergence-modes.md) 五种收敛 用
+- 被 [`def.convergence-modes`](../nodes/def.convergence-modes.md) L¹ 收敛 用
 - ⇒ [`prop.almost-uniform-convergence`](../nodes/prop.almost-uniform-convergence.md) 近一致收敛与其他收敛方式
 - ⇒ [`cor.dominated-L1-convergence`](../nodes/cor.dominated-L1-convergence.md) 可积控制下的几乎处处收敛蕴含 L¹ 收敛
 - 被 [`thm.egorov`](../nodes/thm.egorov.md) Егоров 定理 用

@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.simplicial-homology)　·　[Chinese page (authoritative)](./def.simplicial-homology.md)
 
-For finite complexes every integral chain group is free abelian of finite rank, and homology groups are finitely generated abelian groups. Write
-$$H_p(K)\cong\mathbb Z^{\beta_p}\oplus T_p,$$
-where $\beta_p$ is the $p$th Betti number and $T_p$ is a finite torsion subgroup. By `prop.abelian-group-rank-sum` this Betti number is exactly the rank of the homology group. Real coefficients do not detect the torsion.
+## Notes · **draft**
+Whether a cycle is a boundary depends on which higher-dimensional simplices are included. For instance, the oriented boundary of a triangle gives a nonzero one-dimensional homology class in the complex consisting of three edges and three vertices. Adding the filled two-simplex makes the same cycle represent zero.
 
 > continued in nodes/def.simplicial-homology.en.9.md

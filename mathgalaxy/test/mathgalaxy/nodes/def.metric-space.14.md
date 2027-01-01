@@ -2,13 +2,13 @@
 [在星图里打开](../#n=def.metric-space)　·　第 1 页 [nodes/def.metric-space.md](./def.metric-space.md)　·　上一页 [nodes/def.metric-space.13.md](./def.metric-space.13.md)
 
 ## 它能推出什么 / 谁在用它（续）
-- ⇒ [`def.perfectly-normal-space`](../nodes/def.perfectly-normal-space.md) 完美正规空间
-- ⇒ [`thm.metric-paracompact`](../nodes/thm.metric-paracompact.md) Stone 定理
-- ⇒ [`lem.lebesgue-number`](../nodes/lem.lebesgue-number.md) Lebesgue 数引理
-- 被 [`def.lebesgue-number`](../nodes/def.lebesgue-number.md) Lebesgue 数 用
-- 被 [`prop.separable-metric-subspace`](../nodes/prop.separable-metric-subspace.md) 可分度量空间的子空间可分 用
-- ⇒ [`prop.separable-metric-subspace`](../nodes/prop.separable-metric-subspace.md) 可分度量空间的子空间可分
-- 被 [`def.f-space`](../nodes/def.f-space.md) F 空间与 Fréchet 空间 用
-- ⇒ [`thm.open-mapping-f-space`](../nodes/thm.open-mapping-f-space.md) F 空间开映射定理
+- ⇒ [`prop.metric-countability`](../nodes/prop.metric-countability.md) 度量空间的三种可数性
+- 被 [`def.metrizable`](../nodes/def.metrizable.md) 可度量化空间 用
+- ⇒ [`def.metrizable`](../nodes/def.metrizable.md) 可度量化空间
+- ⇒ [`prop.metric-sigma-discrete-refinement`](../nodes/prop.metric-sigma-discrete-refinement.md) 度量空间开覆盖的可数层离散加细
+- 被 [`thm.metric-paracompact`](../nodes/thm.metric-paracompact.md) Stone 定理 用
+- 被 [`thm.arzela-ascoli`](../nodes/thm.arzela-ascoli.md) Arzelà–Ascoli 定理 用
+- 被 [`def.standard-simplex`](../nodes/def.standard-simplex.md) 标准单纯形 用
+- 被 [`def.compact-uniform-convergence`](../nodes/def.compact-uniform-convergence.md) 紧子集上的一致收敛 用
 
 > 续见 [nodes/def.metric-space.15.md](./def.metric-space.15.md)

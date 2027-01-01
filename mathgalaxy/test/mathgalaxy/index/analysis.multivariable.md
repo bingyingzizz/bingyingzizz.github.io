@@ -11,6 +11,6 @@
 - def.directional-derivative　方向导数　layer 25
 - def.total-differential　可微与全微分　layer 25
 - def.hessian　Hessian 矩阵　layer 25
-- thm.banach-fixed-point　压缩映射原理　layer 25
+- prop.differential-directions　全微分决定方向导数　layer 26
 
 > 续见 `index/analysis.multivariable.2.md`

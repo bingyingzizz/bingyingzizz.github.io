@@ -6,7 +6,7 @@
 - prop.adjoint-laws　伴随算子的运算律　layer 27
 - prop.finite-isometry　有限维线性等距的判据　layer 27
 - prop.unitary-matrix-criteria　酉矩阵与正交矩阵的判据　layer 28
-- prop.cross-product-laws　叉积的运算律　layer 29
+- prop.cross-product-laws　叉积的运算律　layer 30
 - thm.schur-triangularization　Schur 三角化　layer 38
 - thm.spectral-theorem　谱定理（实对称）　layer 39
 - thm.spectral-matrix-real　实对称矩阵谱定理　layer 39

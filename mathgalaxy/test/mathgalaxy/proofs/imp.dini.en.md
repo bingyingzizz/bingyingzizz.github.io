@@ -1,6 +1,6 @@
 # imp.dini · implication · draft translation
 
-def.uniform-convergence + def.pointwise-convergence + def.metric-continuity + def.compact + prop.limit-arithmetic + thm.triangle ⇒ thm.dini
+def.uniform-convergence + def.pointwise-convergence + def.metric-continuity + def.compact + prop.limit-order-preservation + thm.triangle ⇒ thm.dini
 
 Extracting a finite subcover from local error estimates
 

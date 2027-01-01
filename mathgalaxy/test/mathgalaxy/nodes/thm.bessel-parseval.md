@@ -3,21 +3,20 @@ Bessel 不等式与 Parseval 等式
 layer 25 · 定理 · Hilbert 空间 · 泛函分析
 [在星图里打开](../#n=thm.bessel-parseval)　·　[节点索引](../index.md)
 
-设 $H$ 为实或复内积空间（不要求完备），$\{e_i\}_{i \in I}$ 是其中的标准正交族。则对每个 $x \in H$，
+特例 · [圆周 L² 的 Fourier 均方收敛与 Parseval 等式](./thm.fourier-parseval-l2-circle.md)
+进一步的特例 · [Riemann 可积函数的 Parseval 等式](./cor.fourier-parseval-riemann.md)
 
-**Bessel**：$\displaystyle \|x\|^2 \ge \sum_{i \in I} |\langle x, e_i\rangle|^2$；
 
-且下列等价：
+> 陈述续见 [第 2 页](./thm.bessel-parseval.2.md)
 
-1. $\{e_i\}$ 是正交基；
-2. 对每个 $x$ 取等号（**Parseval**）：$\|x\|^2 = \sum_i |\langle x, e_i\rangle|^2$；
-3. 对每个 $x$：$x = \sum_{i \in I} \langle x, e_i\rangle\, e_i$（按范数收敛）。
-
-## 为什么成立（入边，证明在 proofs/）
-- …另有入边，续页见 [第 2 页](./thm.bessel-parseval.2.md)
 
 ## 它能推出什么 / 谁在用它
-- …另有出边，续页见 [第 5 页](./thm.bessel-parseval.5.md)
+- ⇒ [`thm.separable-hilbert-is-l2`](../nodes/thm.separable-hilbert-is-l2.md) Hilbert 空间的正交基坐标
+
+- …另有出边，续页见 [第 6 页](./thm.bessel-parseval.6.md)
+
+## 为什么成立（入边，证明在 proofs/）
+- …另有入边，续页见 [第 3 页](./thm.bessel-parseval.3.md)
 
 refs: W. Rudin, Real and Complex Analysis, §§4.14–4.18（有限正交和、任意指标集上的 Bessel 不等式与 Parseval 等式）
 

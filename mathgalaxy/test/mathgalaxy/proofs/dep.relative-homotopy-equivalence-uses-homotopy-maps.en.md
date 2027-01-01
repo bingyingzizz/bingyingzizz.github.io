@@ -1,6 +1,6 @@
 # dep.relative-homotopy-equivalence-uses-homotopy-maps · definition · draft translation
 
-def.homotopy-maps used by prop.relative-homotopy-equivalence
+def.relative-homotopy-maps used by prop.relative-homotopy-equivalence
 
 Fixing the values on a subset defines relative homotopy.
 

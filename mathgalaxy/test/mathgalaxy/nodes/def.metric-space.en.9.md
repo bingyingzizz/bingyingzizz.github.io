@@ -2,11 +2,6 @@
 English entry · root `../`
 [in graph](../#n=def.metric-space)　·　[Chinese page (authoritative)](./def.metric-space.md)
 
-- [def-dep.function-metric-space](../proofs/def-dep.function-metric-space.en.md) · definition (reviewed)
+For separation and countability properties, see `prop.metrizable-normal`. Compactness and closedness depend only on the topology, while completeness and total boundedness also depend on the metric. For example, $\mathbb R$ and $(0,1)$ are homeomorphic, but in the usual metric the former is complete but not totally bounded and the latter totally bounded but not complete.
 
-## Elsewhere
-Wikipedia: https://en.wikipedia.org/wiki/Metric_space · nLab: https://ncatlab.org/nlab/show/metric+space · Mathlib: https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/MetricSpace/Basic.html
-
-
-Cite: `def.metric-space` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/def.metric-space.en.10.md

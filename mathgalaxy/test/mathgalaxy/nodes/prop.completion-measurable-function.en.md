@@ -4,6 +4,6 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 25 · proposition · cluster Measurable Functions and Convergence (`analysis.measurable`) · Functions of a Real Variable / Mathematical Analysis
+layer 26 · proposition · cluster Measurable Functions and Convergence (`analysis.measurable`) · Functions of a Real Variable / Mathematical Analysis
 
 > continued in nodes/prop.completion-measurable-function.en.2.md

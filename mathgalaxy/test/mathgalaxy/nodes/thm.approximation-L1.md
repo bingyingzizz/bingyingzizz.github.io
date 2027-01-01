@@ -1,6 +1,6 @@
 # L¹ 里的逼近　`thm.approximation-L1`
 $L^{1}$ 中可用简单函数 / 连续函数逼近
-layer 33 · 定理 · 积分 · 实变函数+数学分析
+layer 35 · 定理 · 积分 · 实变函数+数学分析
 [在星图里打开](../#n=thm.approximation-L1)　·　[节点索引](../index.md)
 
 固定测度空间 $(X,\mathcal M,\mu)$。设 $f \in L^1(\mu)$。则对任意 $\varepsilon > 0$，存在简单函数 $\varphi = \sum_j a_j \chi_{E_j}$ 使
@@ -15,7 +15,7 @@ $$\int |f - g| d\mu < \varepsilon$$
 - …另有入边，续页见 [第 2 页](./thm.approximation-L1.2.md)
 
 ## 它能推出什么 / 谁在用它
-- …另有出边，续页见 [第 6 页](./thm.approximation-L1.6.md)
+- …另有出边，续页见 [第 5 页](./thm.approximation-L1.5.md)
 
 refs: Folland, Real Analysis, §§2.3, 7.2
 

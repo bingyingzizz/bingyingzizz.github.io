@@ -2,14 +2,12 @@
 [在星图里打开](../#n=def.cyclic-group)　·　第 1 页 [nodes/def.cyclic-group.md](./def.cyclic-group.md)　·　上一页 [nodes/def.cyclic-group.3.md](./def.cyclic-group.3.md)
 
 ## 它能推出什么 / 谁在用它（续）
-- 被 [`cor.prime-order-cyclic`](../nodes/cor.prime-order-cyclic.md) 素数阶群的非单位元都是生成元 用
-- 被 [`prop.order-of-power`](../nodes/prop.order-of-power.md) 幂的阶与循环群的生成元 用
-- 被 [`prop.cyclic-subgroups`](../nodes/prop.cyclic-subgroups.md) 循环群的子群 用
-- 被 [`prop.cyclic-model`](../nodes/prop.cyclic-model.md) 循环子群与元素的阶 用
-- 被 [`def.lens-space`](../nodes/def.lens-space.md) 透镜空间 用
-- 被 [`def.primitive-root`](../nodes/def.primitive-root.md) 原根 用
-- 被 [`thm.primitive-root-exists`](../nodes/thm.primitive-root-exists.md) 模素数有原根 用
-- 被 [`prop.roots-of-unity-cyclic`](../nodes/prop.roots-of-unity-cyclic.md) 单位根群的阶与本原根 用
-- 被 [`ex.finite-field`](../nodes/ex.finite-field.md) 四元域 用
+- 被 [`prop.grp-obstructions`](../nodes/prop.grp-obstructions.md) 群范畴既非加法范畴也非笛卡尔闭范畴 用
+- 被 [`prop.dihedral-normal-form`](../nodes/prop.dihedral-normal-form.md) 二面体群的正规形 用
+- 被 [`prop.finite-abelian-unit-quotient`](../nodes/prop.finite-abelian-unit-quotient.md) 有限阿贝尔群是剩余类环单位群的商 用
+- 被 [`prop.cyclic-automorphisms`](../nodes/prop.cyclic-automorphisms.md) 有限循环群的自同构群 用
+- 被 [`prop.finite-solvable-composition-factors`](../nodes/prop.finite-solvable-composition-factors.md) 有限可解群的合成因子 用
+- 被 [`prop.simple-solvable`](../nodes/prop.simple-solvable.md) 可解单群恰为素数阶循环群 用
+- 被 [`cor.pq-cyclic`](../nodes/cor.pq-cyclic.md) 两素数乘积阶群的循环性判据 用
 
 > 续见 [nodes/def.cyclic-group.5.md](./def.cyclic-group.5.md)

@@ -8,8 +8,8 @@
 - ⇒ [`thm.dimension`](../nodes/thm.dimension.md) 维数良定义
 - ⇒ [`thm.pid-free-submodule`](../nodes/thm.pid-free-submodule.md) 主理想整环上自由模的子模自由
 - ⇒ [`thm.csz-free`](../nodes/thm.csz-free.md) 整值连续函数群的自由性
+- ⇒ [`prop.metric-sigma-discrete-refinement`](../nodes/prop.metric-sigma-discrete-refinement.md) 度量空间开覆盖的可数层离散加细
 - ⇒ [`thm.de-rham`](../nodes/thm.de-rham.md) de Rham 定理
 - ⇒ [`lem.shrink`](../nodes/lem.shrink.md) 收缩引理
-- ⇒ [`prop.metric-discrete-base`](../nodes/prop.metric-discrete-base.md) 度量空间的分层离散基
 
 > 续见 [nodes/thm.wellordering.6.md](./thm.wellordering.6.md)

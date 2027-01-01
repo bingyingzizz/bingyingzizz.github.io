@@ -3,8 +3,8 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - ⇒ [`prop.holomorphic-harmonic`](../nodes/prop.holomorphic-harmonic.md) 全纯函数的实部与虚部调和
-- ⇒ [`thm.weierstrass-convergence`](../nodes/thm.weierstrass-convergence.md) Weierstrass 收敛性定理
 - ⇒ [`thm.argument-principle`](../nodes/thm.argument-principle.md) 辐角原理
 - ⇒ [`prop.holomorphic-log-criterion`](../nodes/prop.holomorphic-log-criterion.md) 全纯对数存在判据
+- ⇒ [`thm.holomorphic-derivative-convergence`](../nodes/thm.holomorphic-derivative-convergence.md) 全纯函数列的导数收敛
 - ⇒ [`thm.montel-omitted-values`](../nodes/thm.montel-omitted-values.md) Montel 漏值判据
 - ⇒ [`prop.conformal-short-image-arcs`](../nodes/prop.conformal-short-image-arcs.md) 共形映射下的短像弧

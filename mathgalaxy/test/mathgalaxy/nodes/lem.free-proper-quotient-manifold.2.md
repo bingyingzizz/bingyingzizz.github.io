@@ -1,4 +1,4 @@
-# 自由真不连续作用的光滑商　`lem.free-proper-quotient-manifold`　·　续页（第 2 页）
+# 有限群自由光滑作用的商流形　`lem.free-proper-quotient-manifold`　·　续页（第 2 页）
 [在星图里打开](../#n=lem.free-proper-quotient-manifold)　·　第 1 页 [nodes/lem.free-proper-quotient-manifold.md](./lem.free-proper-quotient-manifold.md)
 
 ## 陈述（续）

@@ -10,8 +10,7 @@ $$\forall \varepsilon > 0,\ \exists N,\ \forall n > m \ge N :\ \Bigl| \sum_{k=m+
 **必要条件**：$\sum a_n$ 收敛 $\implies$ $a_n \to 0$。
 
 ## 它能推出什么 / 谁在用它
-- ⇒ [`thm.absolute-implies-convergent`](../nodes/thm.absolute-implies-convergent.md) 绝对收敛 ⟹ 收敛
-- ⇒ [`lem.abel-summation`](../nodes/lem.abel-summation.md) Abel 求和（分部求和）
+- ⇒ [`thm.abel-dirichlet-series`](../nodes/thm.abel-dirichlet-series.md) Abel–Dirichlet 判别法
 
 - …另有出边，续页见 [第 3 页](./thm.cauchy-criterion-series.3.md)
 

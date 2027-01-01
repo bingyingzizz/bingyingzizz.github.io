@@ -2,9 +2,13 @@
 [在星图里打开](../#n=def.set-ring)　·　第 1 页 [nodes/def.set-ring.md](./def.set-ring.md)　·　上一页 [nodes/def.set-ring.2.md](./def.set-ring.2.md)
 
 ## 它能推出什么 / 谁在用它（续）
-- 被 [`thm.caratheodory-uniqueness`](../nodes/thm.caratheodory-uniqueness.md) Carathéodory 扩张的唯一性 用
-- 被 [`prop.ls-premeasure`](../nodes/prop.ls-premeasure.md) 半开区间增量给出的预测度 用
-- 被 [`prop.caratheodory-extension`](../nodes/prop.caratheodory-extension.md) Carathéodory 扩张定理 用
-- 被 [`thm.product-measure-construction`](../nodes/thm.product-measure-construction.md) 乘积测度的构造与唯一性 用
-- ⇒ [`prop.set-class-properties`](../nodes/prop.set-class-properties.md) σ-代数的封闭性与判据
-- 被 [`def.premeasure`](../nodes/def.premeasure.md) 预测度 用
+- ⇒ [`cor.algebra-monotone-class`](../nodes/cor.algebra-monotone-class.md) 集合代数生成的单调类
+- 被 [`cor.algebra-monotone-class`](../nodes/cor.algebra-monotone-class.md) 集合代数生成的单调类 用
+- 被 [`prop.fundamental-class-ring`](../nodes/prop.fundamental-class-ring.md) 基本类生成的集合环 用
+- ⇒ [`prop.fundamental-class-ring`](../nodes/prop.fundamental-class-ring.md) 基本类生成的集合环
+- ⇒ [`thm.ring-monotone-sigma`](../nodes/thm.ring-monotone-sigma.md) 环 → σ-环 的判据
+- 被 [`prop.set-class-properties`](../nodes/prop.set-class-properties.md) σ-代数的封闭性与判据 用
+- 被 [`thm.ring-monotone-sigma`](../nodes/thm.ring-monotone-sigma.md) 环 → σ-环 的判据 用
+- 被 [`def.sigma-ring`](../nodes/def.sigma-ring.md) σ-环 用
+
+> 续见 [nodes/def.set-ring.4.md](./def.set-ring.4.md)

@@ -1,6 +1,6 @@
 # Fermat 小定理　`thm.fermat-little`
 Fermat 小定理：模素数时幂同余于一
-layer 21 · 定理 · 整除与同余 · 数论
+layer 22 · 定理 · 整除与同余 · 数论
 [在星图里打开](../#n=thm.fermat-little)　·　[节点索引](../index.md)
 
 一般结论 · [Euler 定理](./thm.euler-theorem.md)

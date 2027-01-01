@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Liouville 典范一形式（Tautological one-form on a cotangent bundle） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 π:T^Q→ Q 为无边界光滑流形的余切丛。在 ξ∈ Tq^Q 处令 λξ(v)=ξ(mathrm dπξ v) ，其中 v∈ Tξ(T^Q) ，称 λ 为余切丛的典范一形式（Liouville 一形式）。 · English: Tautological one-form on a cotangent bundle">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.cotangent-tautological-one-form.html">
+<link rel="alternate" type="text/markdown" href="def.cotangent-tautological-one-form.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" hreflang="en" href="def.cotangent-tautological-one-form.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.cotangent-tautological-one-form.html">
+<link rel="alternate" hreflang="x-default" href="def.cotangent-tautological-one-form.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="Liouville 典范一形式（Tautological one-form on a cotangent bundle） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 π:T^Q→ Q 为无边界光滑流形的余切丛。在 ξ∈ Tq^Q 处令 λξ(v)=ξ(mathrm dπξ v) ，其中 v∈ Tξ(T^Q) ，称 λ 为余切丛的典范一形式（Liouville 一形式）。 · English: Tautological one-form on a cotangent bundle">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.cotangent-tautological-one-form.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C2703F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.cotangent-tautological-one-form.html#concept","name":"余切丛的典范一形式","alternateName":"Tautological one-form on a cotangent bundle","description":"设 π:T^Q→ Q 为无边界光滑流形的余切丛。在 ξ∈ Tq^Q 处令 λξ(v)=ξ(mathrm dπξ v) ，其中 v∈ Tξ(T^Q) ，称 λ 为余切丛的典范一形式（Liouville 一形式）。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.cotangent-tautological-one-form.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.cotangent-tautological-one-form","keywords":"余切丛, 典范一形式, Liouville 一形式"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"辛流形与 Hamilton 力学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.symplectic.html"},{"@type":"ListItem","position":4,"name":"余切丛的典范一形式","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.cotangent-tautological-one-form.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#C2703F">
+
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.cotangent-tautological-one-form.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.symplectic.html">辛流形与 Hamilton 力学</a><span class="sep">›</span><span aria-current="page">余切丛的典范一形式</span></span>
+</nav>
+
+<main id="main" class="wrap">
+
+  <header class="np-head">
+    <h1>余切丛的典范一形式<span class="en" lang="en">Tautological one-form on a cotangent bundle</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.cotangent-tautological-one-form">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.cotangent-tautological-one-form.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3483 个概念</a>
+    </p>
+    <p class="full">Liouville 典范一形式</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 30</li><li>微分几何</li><li>辛流形与 Hamilton 力学</li></ul>
+    <p class="idline"><code>def.cotangent-tautological-one-form</code> · 余切丛 · 典范一形式 · Liouville 一形式</p>
+    <p class="aka"><span class="aka-k">又称</span>余切丛的典范一形式<span class="aka-s">·</span>Liouville 典范一形式<span class="aka-s">·</span>Liouville one-form<span class="aka-s">·</span>canonical one-form<span class="aka-s">·</span>tautological one-form</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$\pi:T^*Q\to Q$</span> 为<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">无边界光滑流形</a>的<a class="pn-xlink" data-xlink="def.cotangent-bundle" href="def.cotangent-bundle.html" title="余切丛">余切丛</a>。在 <span class="mx">$\xi\in T_q^*Q$</span> 处令 <span class="mx">$\lambda_\xi(v)=\xi(\mathrm d\pi_\xi v)$</span>，其中 <span class="mx">$v\in T_\xi(T^*Q)$</span>，称 <span class="mx">$\lambda$</span> 为余切丛的典范一形式（Liouville 一形式）。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.cotangent-bundle.html">余切丛</a></section><section class="sec"><h2>相关性质与结果</h2><a href="prop.cotangent-tautological-properties.html">典范一形式的局部表示与拉回</a></section>
+<section class="sec notes"><h2>说明</h2><p>光滑性、局部坐标与截面拉回恒等式见 <a class="pn-xlink" data-xlink="prop.cotangent-tautological-properties" href="prop.cotangent-tautological-properties.html" title="典范一形式的局部表示与拉回">典范一形式的局部表示与拉回</a>；它的负外微分给出 <a class="pn-xlink" data-xlink="prop.cotangent-symplectic" href="prop.cotangent-symplectic.html" title="余切丛的典范辛形式">余切丛的典范辛形式</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$\pi:T^*Q\to Q$</span> be the <a class="pn-xlink" data-xlink="def.cotangent-bundle" href="def.cotangent-bundle.en.html" title="Cotangent Bundle">cotangent bundle</a> of a <a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.en.html" title="Smooth Manifold">smooth manifold</a> without boundary. At <span class="mx">$\xi\in T_q^*Q$</span>, set <span class="mx">$\lambda_\xi(v)=\xi(\mathrm d\pi_\xi v)$</span>, where <span class="mx">$v\in T_\xi(T^*Q)$</span>. We call <span class="mx">$\lambda$</span> the tautological one-form (Liouville one-form) on the cotangent bundle.</p><h3>Notes <span class="abs-state">draft</span></h3><p>For smoothness, local coordinates and the identity for the pullback by a section, see <a class="pn-xlink" data-xlink="prop.cotangent-tautological-properties" href="prop.cotangent-tautological-properties.en.html" title="Tautological one-form properties">Tautological one-form properties</a>; its negative exterior derivative gives <a class="pn-xlink" data-xlink="prop.cotangent-symplectic" href="prop.cotangent-symplectic.en.html" title="Canonical symplectic form on the cotangent bundle">Canonical symplectic form on the cotangent bundle</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.sm-canonical">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.cotangent-tautological-properties.html">典范一形式的局部表示与拉回</a> <span class="plus">+</span> <a href="prop.exterior-derivative-manifold.html">外微分的良定性与运算律</a> <span class="plus">+</span> <a href="def.symplectic-manifold.html">辛流形</a> <span class="plus">+</span> <a href="def.interior-product.html">内乘</a> <span class="arrow">⟹</span> <a href="prop.cotangent-symplectic.html">余切丛的典范辛形式</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.sm-canonical.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用典范一形式的负外微分验证闭性和非退化性</div>
+<div data-conclusion="prop.cotangent-symplectic"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\pi:T^*Q\to Q$</span> 为无边界<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>的余切丛，<span class="mx">$\lambda$</span> 为 <a class="pn-xlink" data-xlink="def.cotangent-tautological-one-form" href="def.cotangent-tautological-one-form.html" title="余切丛的典范一形式">余切丛的典范一形式</a>。则 <a class="pn-xlink" data-xlink="def.exterior-derivative-manifold" href="def.exterior-derivative-manifold.html" title="流形上的外微分"><span class="mx">$\omega_{\rm can}=-\mathrm d\lambda$</span></a> 是<a class="pn-xlink" data-xlink="def.symplectic-manifold" href="def.symplectic-manifold.html" title="辛流形">辛形式</a>。若 <span class="mx">$\xi=\sum_i p_i\,\mathrm dq_i$</span>，则</p><div class="mx mx-d">$$\omega_{\rm can}=\sum_i\mathrm dq_i\wedge\mathrm dp_i.$$</div></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="prop.cotangent-tautological-properties" href="prop.cotangent-tautological-properties.html" title="典范一形式的局部表示与拉回">典范一形式的局部表示与拉回</a> 的光滑性与坐标表达式，<a class="pn-xlink" data-xlink="def.cotangent-tautological-one-form" href="def.cotangent-tautological-one-form.html" title="余切丛的典范一形式">典范一形式</a>具有所需局部表示。用<a class="pn-xlink" data-xlink="prop.exterior-derivative-manifold" href="prop.exterior-derivative-manifold.html" title="外微分的良定性与运算律">外微分乘积律</a>得所列二形式，由 <span class="mx">$\mathrm d^2=0$</span> 知其闭。与分量为 <span class="mx">$(a,b)$</span> 的切向量<a class="pn-xlink" data-xlink="def.interior-product" href="def.interior-product.html" title="内乘">内乘</a>得 <span class="mx">$\sum_i(a_i\,\mathrm dp_i-b_i\,\mathrm dq_i)$</span>，仅当 <span class="mx">$a=b=0$</span> 时为零，故<a class="pn-xlink" data-xlink="def.nondegenerate-form" href="def.nondegenerate-form.html" title="双线性型的非退化性">非退化</a>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.cotangent-tautological-properties">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.cotangent-bundle-smooth.html">余切丛的换卡公式</a> <span class="plus">+</span> <a href="prop.differential-chain-rule.html">切映射的链式法则</a> <span class="plus">+</span> <a href="def.pullback-form-manifold.html">流形上微分形式的拉回</a> <span class="arrow">⟹</span> <a href="prop.cotangent-tautological-properties.html">典范一形式的局部表示与拉回</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.cotangent-tautological-properties.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">将投影的微分代入余向量并沿截面拉回</div>
+<div data-conclusion="prop.cotangent-tautological-properties"><strong>结论</strong><div lang="zh-CN"><p>在无边界光滑流形的<a class="pn-xlink" data-xlink="def.cotangent-bundle" href="def.cotangent-bundle.html" title="余切丛">余切丛</a> <span class="mx">$T^*Q$</span> 上，<a class="pn-xlink" data-xlink="def.cotangent-tautological-one-form" href="def.cotangent-tautological-one-form.html" title="余切丛的典范一形式">余切丛的典范一形式</a> 是<a class="pn-xlink" data-xlink="def.form-on-manifold" href="def.form-on-manifold.html" title="微分形式">光滑一形式</a>。若 <span class="mx">$\xi=\sum_i p_i\,\mathrm dq_i$</span>，则</p><div class="mx mx-d">$$\lambda=\sum_i p_i\,\mathrm dq_i.$$</div><p>任一光滑一形式 <span class="mx">$\alpha:Q\to T^*Q$</span> 都满足 <span class="mx">$\alpha^*\lambda=\alpha$</span>。</p></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="prop.cotangent-bundle-smooth" href="prop.cotangent-bundle-smooth.html" title="余切丛的换卡公式">余切丛的换卡公式</a>，底坐标 <span class="mx">$q_i$</span> 与余向量分量 <span class="mx">$p_i$</span> 合成余切丛的光滑坐标，<a class="pn-xlink" data-xlink="def.form-on-manifold" href="def.form-on-manifold.html" title="微分形式">光滑一形式</a>恰为<a class="pn-xlink" data-xlink="def.bundle-section" href="def.bundle-section.html" title="丛的截面">光滑截面</a>。投影的微分保留底坐标分量，故 <span class="mx">$\lambda_\xi(v)=\sum_i p_i\,\mathrm dq_i(v)$</span>，这也证明光滑性。又 <span class="mx">$\pi\circ\alpha=\mathrm{id}_Q$</span>，由<a class="pn-xlink" data-xlink="def.pullback-form-manifold" href="def.pullback-form-manifold.html" title="流形上微分形式的拉回">拉回的定义</a>和<a class="pn-xlink" data-xlink="prop.differential-chain-rule" href="prop.differential-chain-rule.html" title="切映射的链式法则">链式法则</a>，<span class="mx">$(\alpha^*\lambda)_q(u)=\alpha_q(\mathrm d\pi_{\alpha_q}\mathrm d\alpha_q u)=\alpha_q(u)$</span>，式中 <span class="mx">$\mathrm d\alpha_q$</span> 表示截面的<a class="pn-xlink" data-xlink="def.differential-map" href="def.differential-map.html" title="切映射">切映射</a>。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.tautological-properties-form">
+  <div class="edge-line"><span class="edge-head"><a href="prop.cotangent-tautological-properties.html">典范一形式的局部表示与拉回</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>研究典范一形式的光滑性、坐标与截面拉回。 见 <a class="pn-xlink" data-xlink="def.cotangent-tautological-one-form" href="def.cotangent-tautological-one-form.html" title="余切丛的典范一形式">余切丛的典范一形式</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cotangent-symplectic-tautological">
+  <div class="edge-line"><span class="edge-head"><a href="prop.cotangent-symplectic.html">余切丛的典范辛形式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>典范<a class="pn-xlink" data-xlink="def.symplectic-form" href="def.symplectic-form.html" title="辛形式">辛形式</a>是典范一形式的负外微分。 见 <a class="pn-xlink" data-xlink="def.cotangent-tautological-one-form" href="def.cotangent-tautological-one-form.html" title="余切丛的典范一形式">余切丛的典范一形式</a>。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.sm-canonical-differential">
+  <div class="edge-line"><span class="edge-head"><a href="def.differential-map.html">切映射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>典范一形式先用投影的<a class="pn-xlink" data-xlink="def.differential-map" href="def.differential-map.html" title="切映射">切映射</a>把切向量送到底空间，再由余向量取值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.sm-cotb">
+  <div class="edge-line"><span class="edge-head"><a href="def.cotangent-bundle.html">余切丛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>典范一形式使用<a class="pn-xlink" data-xlink="def.cotangent-bundle" href="def.cotangent-bundle.html" title="余切丛">余切丛</a>投影。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.tautological-form-1-form">
+  <div class="edge-line"><span class="edge-head"><a href="def.form-on-manifold.html">微分形式</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>典范一形式的值在<a class="pn-xlink" data-xlink="def.cotangent-bundle" href="def.cotangent-bundle.html" title="余切丛">余切丛</a>的切向量上，故是一形式。 见 <a class="pn-xlink" data-xlink="def.form-on-manifold" href="def.form-on-manifold.html" title="微分形式">微分形式</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Ana Cannas da Silva, Lectures on Symplectic Geometry, §§2.2–2.3, Proposition 3.4</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">16 个</span></h2><ul class="sibs"><li><a href="def.symplectic-manifold.html">辛流形</a><span class="lay">layer 33</span></li><li><a href="def.hamiltonian-vector-field.html">Hamilton 向量场</a><span class="lay">layer 34</span></li><li><a href="def.lagrange-bracket.html">Lagrange 括号</a><span class="lay">layer 34</span></li><li><a href="def.lagrangian-submanifold.html">Lagrange 子流形</a><span class="lay">layer 34</span></li><li><a href="def.poisson-bracket.html">Poisson 括号</a><span class="lay">layer 35</span></li><li><a href="prop.symplectic-volume.html">辛体积形式</a><span class="lay">layer 35</span></li><li><a href="prop.cotangent-tautological-properties.html">典范一形式的局部表示与拉回</a><span class="lay">layer 40</span></li><li><a href="prop.cotangent-symplectic.html">余切丛的典范辛形式</a><span class="lay">layer 41</span></li><li><a href="prop.lagrangian-graph.html">Lagrange 图判据</a><span class="lay">layer 42</span></li><li><a href="prop.symplectic-vector-field-criterion.html">辛向量场的局部与全局 Hamilton 判据</a><span class="lay">layer 43</span></li><li><a href="thm.darboux.html">Darboux 定理</a><span class="lay">layer 43</span></li><li><a href="prop.hamilton-flow.html">Hamilton 方程与 Liouville 定理</a><span class="lay">layer 44</span></li><li><a href="prop.poisson-conservation.html">Poisson 括号与守恒量</a><span class="lay">layer 45</span></li><li><a href="prop.poisson-laws.html">Poisson 括号的运算律</a><span class="lay">layer 45</span></li><li><a href="prop.lagrange-poisson-matrices.html">Lagrange 与 Poisson 括号矩阵</a><span class="lay">layer 46</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.cotangent-tautological-one-form">在星图里打开「余切丛的典范一形式」</a>　·　
+      <a href="../browse/diffgeom.symplectic.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.cotangent-tautological-one-form.md">Markdown 原文</a>　·　
+      <a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>e5912d7a46</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.cotangent-tautological-one-form</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

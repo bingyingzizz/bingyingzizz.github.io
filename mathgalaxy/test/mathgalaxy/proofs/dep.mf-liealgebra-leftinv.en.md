@@ -1,6 +1,6 @@
 # dep.mf-liealgebra-leftinv · definition · reviewed translation
 
-def.lie-algebra used by prop.left-invariant-fields
+def.lie-algebra used by def.lie-algebra-of-group
 
 The Lie algebra structure is defined on the tangent space at the identity.
 

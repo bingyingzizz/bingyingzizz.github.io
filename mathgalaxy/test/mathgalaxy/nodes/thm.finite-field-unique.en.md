@@ -2,7 +2,8 @@
 English entry · root `../`
 [in graph](../#n=thm.finite-field-unique)　·　[Chinese page (authoritative)](./thm.finite-field-unique.md)
 
-> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
+> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement reviewed · notes draft · name derived
 
 layer 27 · theorem · cluster Finite Fields (`algebra.finite-fields`) · Abstract Algebra
 

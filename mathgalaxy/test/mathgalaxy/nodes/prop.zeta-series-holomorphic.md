@@ -12,7 +12,7 @@ $$\zeta'(s)=-\sum_{n\ge2}(\log n)n^{-s}.$$
 ## 它能推出什么 / 谁在用它
 - ⇒ [`prop.zeta-continuation`](../nodes/prop.zeta-continuation.md) ζ 的亚纯延拓（到 Re s>0）
 
-- …另有出边，续页见 [第 4 页](./prop.zeta-series-holomorphic.4.md)
+- …另有出边，续页见 [第 5 页](./prop.zeta-series-holomorphic.5.md)
 
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [第 2 页](./prop.zeta-series-holomorphic.2.md)

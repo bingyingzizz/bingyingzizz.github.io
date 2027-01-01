@@ -4,3 +4,5 @@
 ## 为什么成立（入边，证明在 proofs/）（续）
 - [`def.vector-bundle`](../nodes/def.vector-bundle.md) 向量丛：用到了定义 向量丛　[proofs/dep.cotangent-smooth-vector-bundle.md](../proofs/dep.cotangent-smooth-vector-bundle.md)
 - [`def.jacobian`](../nodes/def.jacobian.md) Jacobi 矩阵：用到了定义 Jacobi 矩阵　[proofs/dep.cotangent-smooth-jacobian.md](../proofs/dep.cotangent-smooth-jacobian.md)
+
+> 续见 [nodes/prop.cotangent-bundle-smooth.4.md](./prop.cotangent-bundle-smooth.4.md)

@@ -2,7 +2,7 @@
 [在星图里打开](../#n=prop.differentiable-implies-continuous)　·　第 1 页 [nodes/prop.differentiable-implies-continuous.md](./prop.differentiable-implies-continuous.md)　·　上一页 [nodes/prop.differentiable-implies-continuous.4.md](./prop.differentiable-implies-continuous.4.md)
 
 ## 它能推出什么 / 谁在用它（续）
-- ⇒ [`thm.differentiate-under-integral`](../nodes/thm.differentiate-under-integral.md) 交换极限/导数与积分
+- ⇒ [`thm.differentiate-under-integral`](../nodes/thm.differentiate-under-integral.md) 积分号下求导
 - ⇒ [`cor.constant-iff-zero-derivative`](../nodes/cor.constant-iff-zero-derivative.md) 导数为零 ⟺ 常函数
 - ⇒ [`prop.derivative-monotone`](../nodes/prop.derivative-monotone.md) 导数符号 ⟹ 单调性
 - ⇒ [`thm.lhopital`](../nodes/thm.lhopital.md) L'Hôpital 法则

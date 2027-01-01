@@ -1,6 +1,6 @@
 # 上下极限与数列收敛　`prop.limsup-criterion`
 上下极限与数列收敛
-layer 22 · 命题 · 实数与极限 · 数学分析
+layer 25 · 命题 · 实数与极限 · 数学分析
 [在星图里打开](../#n=prop.limsup-criterion)　·　[节点索引](../index.md)
 
 所属主题 · [数列的上、下极限](./def.limsup-liminf.md)

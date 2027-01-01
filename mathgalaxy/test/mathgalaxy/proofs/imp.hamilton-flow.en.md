@@ -1,7 +1,7 @@
-# imp.hamilton-flow · implication · reviewed translation
+# imp.hamilton-flow · implication · draft translation
 
-def.hamiltonian-vector-field + thm.darboux + prop.symplectic-volume + prop.pullback-form-manifold + thm.cartan-formula + lem.poincare-lemma + prop.flow-lie-derivative + prop.exterior-derivative-manifold ⇒ prop.hamilton-flow
+def.hamiltonian-vector-field + thm.darboux + prop.symplectic-volume + prop.pullback-form-manifold + prop.symplectic-vector-field-criterion + prop.exterior-derivative-manifold ⇒ prop.hamilton-flow
 
-Solve the interior multiplication equation in Darboux coordinates, then differentiate using Cartan's formula
+Solve the contraction equation in Darboux coordinates and apply the symplectic vector field criterion
 
 > continued in proofs/imp.hamilton-flow.en.2.md

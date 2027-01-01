@@ -1,4 +1,4 @@
-# imp.conformal · implication · reviewed translation
+# imp.conformal · implication · draft translation
 
 Both sides are the same complex number, and the argument of $w_1/w_2$ is the oriented angle from $w_2$ to $w_1$. The angle between the image curves therefore has the **same magnitude and orientation** as the original angle, proving conformality.
 

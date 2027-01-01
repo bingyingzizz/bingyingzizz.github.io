@@ -3,6 +3,6 @@
 
 ## 为什么成立（入边，证明在 proofs/）（续）
 - [`def.limsup-filter`](../nodes/def.limsup-filter.md) 上、下极限（滤子/网）：用到了定义 上、下极限（滤子/网）　[proofs/dep.filter-limsup-entire-order.md](../proofs/dep.filter-limsup-entire-order.md)
-- [`def.entire-meromorphic`](../nodes/def.entire-meromorphic.md) 整函数与亚纯函数：用到了定义 整函数与亚纯函数　[proofs/dep.entire-order.md](../proofs/dep.entire-order.md)
+- [`def.entire-function`](../nodes/def.entire-function.md) 整函数：用到了定义 整函数　[proofs/dep.entire-order.md](../proofs/dep.entire-order.md)
 
 > 续见 [nodes/def.entire-order.4.md](./def.entire-order.4.md)

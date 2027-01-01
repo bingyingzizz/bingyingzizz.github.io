@@ -10,6 +10,7 @@
 - 相关性质与结果 · [p 进整数构成子环](./prop.p-adic-integers-ring.md)
 - 相关性质与结果 · [p 进整数环的有限商环](./cor.p-adic-residue-quotients.md)
 - 相关性质与结果 · [p 进整数环的理想分类](./thm.p-adic-integer-ideals.md)
+- 相关性质与结果 · [p 进整数环是逆极限](./thm.p-adic-integers-inverse-limit.md)
 - 相关性质与结果 · [纯循环 p 进展开](./thm.p-adic-purely-periodic-expansion.md)
 
 > 续见 [nodes/def.p-adic-integers.3.md](./def.p-adic-integers.3.md)

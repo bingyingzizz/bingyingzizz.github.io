@@ -3,7 +3,7 @@
 layer 29 · 命题 · 可测函数与收敛 · 实变函数+数学分析
 [在星图里打开](../#n=prop.convergence-counterexamples)　·　[节点索引](../index.md)
 
-所属主题 · [五种收敛](./def.convergence-modes.md)
+所属主题 · [L¹ 收敛](./def.convergence-modes.md)
 
 
 > 陈述续见 [第 2 页](./prop.convergence-counterexamples.2.md)

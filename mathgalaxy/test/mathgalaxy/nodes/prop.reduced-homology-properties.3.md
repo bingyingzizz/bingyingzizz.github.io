@@ -1,7 +1,7 @@
 # 约化同调的函子性　`prop.reduced-homology-properties`　·　续页（第 3 页）
 [在星图里打开](../#n=prop.reduced-homology-properties)　·　第 1 页 [nodes/prop.reduced-homology-properties.md](./prop.reduced-homology-properties.md)　·　上一页 [nodes/prop.reduced-homology-properties.2.md](./prop.reduced-homology-properties.2.md)
 
-## 为什么成立（入边，证明在 proofs/）（续）
-- [`def.reduced-homology`](../nodes/def.reduced-homology.md) 约化同调 + [`prop.singular-chain-functor`](../nodes/prop.singular-chain-functor.md) 奇异链与同调的函子性 + [`thm.homotopy-invariance`](../nodes/thm.homotopy-invariance.md) 同伦不变性 + [`prop.point-homology`](../nodes/prop.point-homology.md) 一点的奇异同调：把诱导同态限制到增广的核　[proofs/imp.reduced-homology-properties.md](../proofs/imp.reduced-homology-properties.md)
+## 陈述（续）
+故 $H_0(X)\cong\widetilde H_0(X)\oplus\mathbb Z$。但分裂不能对所有连续映射自然地选取：不存在对每个非空空间 $X$ 选定的截面 $s_X:\mathbb Z\to H_0(X)$，使 $f_*s_X=s_Y$ 对一切连续映射 $f:X\to Y$ 成立。
 
 > 续见 [nodes/prop.reduced-homology-properties.4.md](./prop.reduced-homology-properties.4.md)

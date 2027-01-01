@@ -8,7 +8,7 @@
 - ⇒ [`prop.two-sided-limit`](../nodes/prop.two-sided-limit.md) 双侧极限的单侧判据
 - 被 [`def.function-limit-onesided`](../nodes/def.function-limit-onesided.md) 单侧极限 用
 - 被 [`thm.heine-function-limit`](../nodes/thm.heine-function-limit.md) 函数极限的 Heine 判据 用
-- 被 [`prop.limit-arithmetic`](../nodes/prop.limit-arithmetic.md) 极限的四则运算与保序性 用
+- 被 [`prop.limit-arithmetic`](../nodes/prop.limit-arithmetic.md) 极限的四则运算与绝对值 用
 - ⇒ [`thm.heine-function-limit`](../nodes/thm.heine-function-limit.md) 函数极限的 Heine 判据
 
 > 续见 [nodes/def.function-limit.5.md](./def.function-limit.5.md)

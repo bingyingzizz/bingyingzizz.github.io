@@ -2,10 +2,9 @@
 [在星图里打开](../#n=def.fourier-transform-schwartz)　·　第 1 页 [nodes/def.fourier-transform-schwartz.md](./def.fourier-transform-schwartz.md)　·　上一页 [nodes/def.fourier-transform-schwartz.7.md](./def.fourier-transform-schwartz.7.md)
 
 ## 它能推出什么 / 谁在用它（续）
-- 被 [`thm.fourier-transform-convolution`](../nodes/thm.fourier-transform-convolution.md) 卷积的 Fourier 变换是变换之积 用
-- ⇒ [`thm.fourier-transform-convolution`](../nodes/thm.fourier-transform-convolution.md) 卷积的 Fourier 变换是变换之积
-- 被 [`prop.schwartz-periodization`](../nodes/prop.schwartz-periodization.md) Schwartz 函数的周期化与整数频率采样 用
-- 被 [`thm.plancherel-schwartz`](../nodes/thm.plancherel-schwartz.md) Schwartz 空间上的 Plancherel 公式 用
-- 被 [`thm.poisson-summation-schwartz`](../nodes/thm.poisson-summation-schwartz.md) Poisson 求和公式 用
+- 被 [`thm.fourier-transform-schwartz-to-schwartz`](../nodes/thm.fourier-transform-schwartz-to-schwartz.md) Fourier 变换把 Schwartz 空间映到自身 用
+- 被 [`thm.fourier-inversion`](../nodes/thm.fourier-inversion.md) Fourier 反演公式 用
+- 被 [`cor.fourier-transform-automorphism-schwartz`](../nodes/cor.fourier-transform-automorphism-schwartz.md) Fourier 变换是 Schwartz 空间的自同构 用
+- ⇒ [`cor.fourier-transform-automorphism-schwartz`](../nodes/cor.fourier-transform-automorphism-schwartz.md) Fourier 变换是 Schwartz 空间的自同构
 
 > 续见 [nodes/def.fourier-transform-schwartz.9.md](./def.fourier-transform-schwartz.9.md)

@@ -12,7 +12,7 @@ English entry · root `../`
 
 - [dep.lieg-homdiff-functor](../proofs/dep.lieg-homdiff-functor.en.md) · definition (reviewed)
 
-- [imp.lieg-homdiff](../proofs/imp.lieg-homdiff.en.md) · implication (reviewed)
+- [imp.lieg-homdiff](../proofs/imp.lieg-homdiff.en.md) · implication (draft)
 
 
 Cite: `prop.lie-group-hom-differential` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

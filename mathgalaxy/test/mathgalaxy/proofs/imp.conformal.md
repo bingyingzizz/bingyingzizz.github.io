@@ -3,7 +3,7 @@
 
 `thm.cauchy-riemann` Cauchy–Riemann 方程 + `def.holomorphic` 全纯函数 → `prop.conformal-iff` 保角性
 
-**(i) 全纯 + 导数非零推出保角。** 设 $\gamma_1, \gamma_2$ 是过 $z_0$ 的两条光滑曲线，切向量 $\gamma_1'(0), \gamma_2'(0)$ 都非零。由复可微，
+**(i) 全纯 + 导数非零推出保角。** 设 $\gamma_1, \gamma_2$ 是两条光滑曲线，$\gamma_1(0)=\gamma_2(0)=z_0$，切向量 $\gamma_1'(0), \gamma_2'(0)$ 都非零。由复可微，
 
 $$(f \circ \gamma_j)'(0) = f'(z_0)\,\gamma_j'(0).$$
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.integrability-criteria)　·　[Chinese page (authoritative)](./prop.integrability-criteria.md)
 
-> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
+> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 
 layer 31 · proposition · cluster Integration (`analysis.integral`) · Functions of a Real Variable / Mathematical Analysis
 

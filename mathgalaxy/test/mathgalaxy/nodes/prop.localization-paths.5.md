@@ -3,3 +3,5 @@
 
 ## 为什么成立（入边，证明在 proofs/）（续）
 - [`def.natural-transformation`](../nodes/def.natural-transformation.md) 自然变换：用到了定义 自然变换　[proofs/dep.natural-transformation-to-localization-paths.md](../proofs/dep.natural-transformation-to-localization-paths.md)
+
+> 续见 [nodes/prop.localization-paths.6.md](./prop.localization-paths.6.md)

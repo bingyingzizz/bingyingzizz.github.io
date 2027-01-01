@@ -8,7 +8,7 @@
 - 被 [`thm.mct`](../nodes/thm.mct.md) 单调收敛定理 用
 - 被 [`thm.termwise-integration`](../nodes/thm.termwise-integration.md) 逐项积分 用
 - 被 [`def.integral-over-set`](../nodes/def.integral-over-set.md) 集合上的积分 用
+- 被 [`prop.finite-integral-positive-set`](../nodes/prop.finite-integral-positive-set.md) 有限积分的正值集 σ-有限 用
 - 被 [`prop.markov-integral`](../nodes/prop.markov-integral.md) Markov 不等式 用
-- ⇒ [`prop.riemann-implies-lebesgue`](../nodes/prop.riemann-implies-lebesgue.md) Riemann 可积蕴含 Lebesgue 可积
 
 > 续见 [nodes/def.integral-nonneg.6.md](./def.integral-nonneg.6.md)

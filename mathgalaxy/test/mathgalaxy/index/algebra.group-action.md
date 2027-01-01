@@ -1,7 +1,7 @@
 # 群作用与置换 / Group Actions and Permutations（algebra.group-action）· 节点清单（第 1/6 页）
 
 造出「让群去搬东西」这套机器：群作用（轨道 / 稳定子）→ **轨道–稳定子定理** → 类方程 → Lagrange 定理 → 置换群 $S_n$ 与循环分解 → 符号与交错群 $A_n$ → Cayley 定理 → 循环群 → Sylow 定理。核心一句话：**数轨道的大小 = 算稳定子的指数**。
-中心天体 def.group-action　·　56 个节点　·　根 `../`　·　续页 `index/algebra.group-action.2.md`
+中心天体 def.group-action　·　57 个节点　·　根 `../`　·　续页 `index/algebra.group-action.2.md`
 
 - def.group-action　群作用　layer 6
 - def.centralizer　中心化子　layer 6

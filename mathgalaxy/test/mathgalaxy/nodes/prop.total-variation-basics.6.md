@@ -5,8 +5,8 @@
 - ⇒ [`prop.total-variation-null-sets`](../nodes/prop.total-variation-null-sets.md) 零集与奇异性的全变差判据
 - ⇒ [`prop.signed-finiteness`](../nodes/prop.signed-finiteness.md) 符号测度与全变差的有限性
 - ⇒ [`thm.ac-epsilon-delta`](../nodes/thm.ac-epsilon-delta.md) 绝对连续的 ε–δ 刻画
-- ⇒ [`prop.rn-chain-rule`](../nodes/prop.rn-chain-rule.md) Radon–Nikodym 导数的链式法则
 - ⇒ [`prop.ac-and-variations`](../nodes/prop.ac-and-variations.md) 绝对连续与变差
+- ⇒ [`prop.rn-change-of-measure`](../nodes/prop.rn-change-of-measure.md) RN 导数换测度公式
 - ⇒ [`thm.rn-pointwise`](../nodes/thm.rn-pointwise.md) Radon–Nikodym 导数的点态公式
 - ⇒ [`prop.nbv-atom`](../nodes/prop.nbv-atom.md) 规范有界变差函数的跳跃与复测度的单点质量
 

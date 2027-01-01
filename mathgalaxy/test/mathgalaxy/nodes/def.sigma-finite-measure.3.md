@@ -7,6 +7,6 @@
 - 被 [`def.measure-space`](../nodes/def.measure-space.md) 测度空间的有限性条件 用
 - 被 [`prop.measure-finiteness`](../nodes/prop.measure-finiteness.md) 有限、σ-有限与半有限的关系 用
 - ⇒ [`thm.caratheodory-uniqueness`](../nodes/thm.caratheodory-uniqueness.md) Carathéodory 扩张的唯一性
-- 被 [`thm.product-measure-sections`](../nodes/thm.product-measure-sections.md) 乘积测度由截口给出 用
+- ⇒ [`prop.finite-integral-positive-set`](../nodes/prop.finite-integral-positive-set.md) 有限积分的正值集 σ-有限
 
 > 续见 [nodes/def.sigma-finite-measure.4.md](./def.sigma-finite-measure.4.md)

@@ -9,6 +9,6 @@ Even if the whole space is not sigma-finite, the study of a single integrable fu
 
 - [dep.integral41-17](../proofs/dep.integral41-17.en.md) · definition (reviewed)
 
-- [imp.L1-support-absolute](../proofs/imp.L1-support-absolute.en.md) · implication (reviewed)
+- [imp.L1-support-absolute](../proofs/imp.L1-support-absolute.en.md) · implication (draft)
 
 > continued in nodes/prop.L1-support-sigma-finite.en.3.md

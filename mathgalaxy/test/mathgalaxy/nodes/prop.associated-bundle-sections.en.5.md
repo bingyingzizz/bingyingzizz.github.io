@@ -2,10 +2,10 @@
 English entry · root `../`
 [in graph](../#n=prop.associated-bundle-sections)　·　[Chinese page (authoritative)](./prop.associated-bundle-sections.md)
 
-- [dep.prop-associated-bundle-sections-associated-bundle](../proofs/dep.prop-associated-bundle-sections-associated-bundle.en.md) · definition (draft)
+- [dep.prop-associated-bundle-sections-bundle-section](../proofs/dep.prop-associated-bundle-sections-bundle-section.en.md) · definition (draft)
 
-- [imp.associated-bundle-sections](../proofs/imp.associated-bundle-sections.en.md) · implication (draft)
+- [dep.prop-associated-bundle-sections-fiber-bundle](../proofs/dep.prop-associated-bundle-sections-fiber-bundle.en.md) · definition (draft)
 
+- [dep.prop-associated-bundle-sections-vector-bundle](../proofs/dep.prop-associated-bundle-sections-vector-bundle.en.md) · definition (draft)
 
-Cite: `prop.associated-bundle-sections` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/prop.associated-bundle-sections.en.6.md

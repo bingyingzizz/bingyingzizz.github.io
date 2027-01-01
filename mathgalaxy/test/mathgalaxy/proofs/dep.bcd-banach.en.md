@@ -1,7 +1,7 @@
-# dep.bcd-banach · definition · reviewed translation
+# dep.bcd-banach · definition · draft translation
 
-def.banach-space used by prop.banach-as-condensed
+def.normed-space used by prop.banach-as-condensed
 
-The proposition takes a Banach space $E$ as input. Its norm determines the topology and the criterion for boundedness.
+The input is a real normed space $E$, including Banach spaces; its norm determines the topology and the bound criterion, and completeness is not required.
 
 [Chinese original](./dep.bcd-banach.md)

@@ -2,15 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.nonnegative-nth-root)　·　[Chinese page (authoritative)](./def.nonnegative-nth-root.md)
 
-## Notes · **reviewed**
-In any ordered field, a nonnegative root is unique if it exists; see “Strict Monotonicity of Positive Integer Powers on Nonnegative Bases”. Existence is not guaranteed in general; for existence in a complete ordered field, see the “Nth-Root Theorem”. The nonnegative root of zero is always zero.
+## Statement · **reviewed**
+Let $K$ be an ordered field, $a\in K$ with $a\ge0$, and let $n$ be a positive integer. If $b\in K$ satisfies $b\ge0$ and $b^n=a$, call $b$ the nonnegative root of $a$ of order $n$. When such a root $b$ exists and is unique, denote it by $\sqrt[n]{a}$. For $n=2$, abbreviate it to $\sqrt a$.
 
-## Incoming relations and proofs
-
-- [dep.ordered-field-to-nonnegative-nth-root](../proofs/dep.ordered-field-to-nonnegative-nth-root.en.md) · definition (draft)
-
-- [dep.power-to-nonnegative-nth-root](../proofs/dep.power-to-nonnegative-nth-root.en.md) · definition (draft)
-
-
-Cite: `def.nonnegative-nth-root` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/def.nonnegative-nth-root.en.3.md

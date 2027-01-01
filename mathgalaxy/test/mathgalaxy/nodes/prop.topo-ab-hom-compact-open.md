@@ -1,6 +1,6 @@
 # 连续同态空间的拓扑群结构　`prop.topo-ab-hom-compact-open`
 $C_{\mathbb Z}(M,N)$ 是拓扑阿贝尔群
-layer 12 · 命题 · 拓扑阿贝尔群 · 凝聚态数学+拓扑学
+layer 13 · 命题 · 拓扑阿贝尔群 · 凝聚态数学+拓扑学
 [在星图里打开](../#n=prop.topo-ab-hom-compact-open)　·　[节点索引](../index.md)
 
 所属主题 · [拓扑阿贝尔群](./def.topo-ab-group.md)

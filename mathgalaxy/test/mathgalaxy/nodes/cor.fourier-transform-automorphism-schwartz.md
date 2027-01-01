@@ -1,6 +1,6 @@
 # Fourier 变换是 Schwartz 空间的自同构　`cor.fourier-transform-automorphism-schwartz`
 Fourier 变换是复向量空间 Schwartz 空间的线性自同构，平方是反射，四次幂是恒等
-layer 45 · 推论 · Fourier 分析 · 实变函数
+layer 46 · 推论 · Fourier 分析 · 实变函数
 [在星图里打开](../#n=cor.fourier-transform-automorphism-schwartz)　·　[节点索引](../index.md)
 
 所属主题 · [Schwartz 函数的 Fourier 变换](./def.fourier-transform-schwartz.md)

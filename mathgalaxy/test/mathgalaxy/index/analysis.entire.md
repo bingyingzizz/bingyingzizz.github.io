@@ -11,7 +11,7 @@
 - prop.planar-runge-exhaustion　平面开集的 Runge 穷竭　layer 29
 - prop.entire-order-examples　多项式与指数函数的阶　layer 37
 - thm.runge　Runge 逼近定理　layer 41
+- thm.schwarz-reflection　Schwarz 反射原理　layer 43
 - prop.elementary-factor-estimate　Weierstrass 初等因子估计　layer 43
-- thm.schwarz-reflection　Schwarz 反射原理　layer 44
 
 > 续见 `index/analysis.entire.2.md`

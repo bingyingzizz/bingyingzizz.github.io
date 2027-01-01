@@ -9,7 +9,7 @@
 - 被 [`ex.flat-not-projective`](../nodes/ex.flat-not-projective.md) 平坦但不投射 用
 - 被 [`prop.flat-equivalences`](../nodes/prop.flat-equivalences.md) 平坦的等价说法 用
 - 被 [`prop.free-flat`](../nodes/prop.free-flat.md) 自由模平坦 用
+- ⇒ [`prop.tensor-right-exact`](../nodes/prop.tensor-right-exact.md) 张量函子右正合
 - ⇒ [`thm.lazard`](../nodes/thm.lazard.md) 平坦模的结构定理
-- 被 [`def.flat-dimension`](../nodes/def.flat-dimension.md) 平坦维数 用
 
 > 续见 [nodes/def.flat-module.10.md](./def.flat-module.10.md)

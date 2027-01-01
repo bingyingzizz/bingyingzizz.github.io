@@ -1,15 +1,15 @@
 # 整数幂　`def.power`
 整数幂 $a^{n}$
-layer 8 · 定义 · 实数的运算与不等式 · 数学分析
+layer 9 · 定义 · 实数的运算与不等式 · 数学分析
 [在星图里打开](../#n=def.power)　·　[节点索引](../index.md)
 
-相关性质与结果 · [非负底数的正整数幂严格递增](./prop.nonnegative-power-monotone.md) · [指数律与幂的单调性](./prop.power-rules.md)
+相关性质与结果 · [非负底数的正整数幂严格递增](./prop.nonnegative-power-monotone.md) · [整数指数律](./prop.power-rules.md) · [正底数整数幂关于指数的单调性](./prop.integer-power-exponent-monotone.md)
 
 设 $A$ 是含幺环（不要求交换），$a\in A$。对非负整数指数递推定义
 
 $$a^0:=1,\qquad a^{n+1}:=a^n a\quad(n\in\mathbb N).$$
 
-若存在 $b\in A$ 使 $ab=ba=1$，则称 $a$ 为可逆元，并记其逆为 $a^{-1}=b$。这样的 $b$ 唯一：若 $c$ 也满足 $ac=ca=1$，则 $b=b(ac)=(ba)c=c$。此时对正整数 $n$ 定义负整数幂
+若 $a$ 是 `def.ring-unit` 中的可逆元，记其逆为 $a^{-1}$。此时对正整数 $n$ 定义负整数幂
 
 $$a^{-n}:=(a^{-1})^n.$$
 

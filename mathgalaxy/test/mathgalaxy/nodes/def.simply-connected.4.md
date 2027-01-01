@@ -5,10 +5,10 @@
 - 被 [`prop.single-valued-branch`](../nodes/prop.single-valued-branch.md) 单值支的存在判据 用
 - 被 [`thm.riemann-mapping`](../nodes/thm.riemann-mapping.md) Riemann 映射定理 用
 - 被 [`prop.holomorphic-log-criterion`](../nodes/prop.holomorphic-log-criterion.md) 全纯对数存在判据 用
+- ⇒ [`prop.exp-universal-cover`](../nodes/prop.exp-universal-cover.md) 复指数的万有覆叠
 - 被 [`thm.monodromy`](../nodes/thm.monodromy.md) 单值性定理 用
 - 被 [`prop.pi1-free-homotopy`](../nodes/prop.pi1-free-homotopy.md) 基本群的同伦不变性 用
 - 被 [`def.universal-cover`](../nodes/def.universal-cover.md) 万有覆叠 用
 - ⇒ [`prop.pi1-free-homotopy`](../nodes/prop.pi1-free-homotopy.md) 基本群的同伦不变性
-- 被 [`prop.simply-connected-paths`](../nodes/prop.simply-connected-paths.md) 单连通的道路同伦判据 用
 
 > 续见 [nodes/def.simply-connected.5.md](./def.simply-connected.5.md)

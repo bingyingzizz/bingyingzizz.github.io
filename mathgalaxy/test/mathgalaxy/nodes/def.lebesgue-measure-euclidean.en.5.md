@@ -2,16 +2,6 @@
 English entry · root `../`
 [in graph](../#n=def.lebesgue-measure-euclidean)　·　[Chinese page (authoritative)](./def.lebesgue-measure-euclidean.md)
 
-## Incoming relations and proofs
+**Specialization (only for the completed measure $m$).** By part 3 of `thm.completion` and the construction in `prop.lebesgue-euclidean-boxes`, $m$ is the completion of $m_B$ and hence a `def.complete-measure`. The two measures agree on Borel sets, but the domain of $m_B$ is not complete. The middle-thirds Cantor set $C$ is closed, has measure zero (the total length at stage $k$ is $(2/3)^k$), and has continuum cardinality. For $n\ge1$, $C^n$ is a Borel null set of continuum cardinality. Its power set has cardinality strictly greater than the continuum (see
 
-- [dep.diff-euclidean-lebesgue-completion](../proofs/dep.diff-euclidean-lebesgue-completion.en.md) · definition (reviewed)
-
-- [dep.diff-euclidean-lebesgue-real](../proofs/dep.diff-euclidean-lebesgue-real.en.md) · definition (draft)
-
-- [dep.diff-euclidean-lebesgue-product](../proofs/dep.diff-euclidean-lebesgue-product.en.md) · definition (draft)
-
-- [dep.diff-euclidean-lebesgue-borel](../proofs/dep.diff-euclidean-lebesgue-borel.en.md) · definition (draft)
-
-
-Cite: `def.lebesgue-measure-euclidean` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/def.lebesgue-measure-euclidean.en.6.md

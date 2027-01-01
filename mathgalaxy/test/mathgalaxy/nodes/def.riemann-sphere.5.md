@@ -8,7 +8,7 @@
 - 被 [`prop.mobius-three-points`](../nodes/prop.mobius-three-points.md) 三点决定分式线性变换 用
 - 被 [`prop.mobius-circle`](../nodes/prop.mobius-circle.md) 保圆性 用
 - 被 [`def.symmetric-point`](../nodes/def.symmetric-point.md) 关于圆的对称点 用
-- 被 [`prop.stereographic-circle`](../nodes/prop.stereographic-circle.md) 球极投影保圆且共形 用
+- 被 [`prop.stereographic-circle`](../nodes/prop.stereographic-circle.md) 球极投影保圆且保角 用
 - 被 [`prop.extended-plane-compact`](../nodes/prop.extended-plane-compact.md) 扩充复平面是紧的 用
 
 > 续见 [nodes/def.riemann-sphere.6.md](./def.riemann-sphere.6.md)

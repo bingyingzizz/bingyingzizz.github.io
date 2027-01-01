@@ -8,7 +8,7 @@ layer 23 · 定理 · 数项级数的敛散性 · 数学分析
 若实无穷乘积 $\prod_{n\ge1}u_n$ 收敛，则所有 $u_n\ne0$，$u_n\to1$，且 $\lim_{k\to\infty}\prod_{n=k}^\infty u_n=1$。
 
 ## 为什么成立（入边，证明在 proofs/）
-- [`prop.limit-arithmetic`](../nodes/prop.limit-arithmetic.md) 极限的四则运算与保序性：无穷乘积收敛的必要条件　[proofs/imp.mg4h1-product-necessary.md](../proofs/imp.mg4h1-product-necessary.md)
+- [`prop.limit-arithmetic`](../nodes/prop.limit-arithmetic.md) 极限的四则运算与绝对值：无穷乘积收敛的必要条件　[proofs/imp.mg4h1-product-necessary.md](../proofs/imp.mg4h1-product-necessary.md)
 
 - …另有入边，续页见 [第 2 页](./thm.product-necessary.2.md)
 

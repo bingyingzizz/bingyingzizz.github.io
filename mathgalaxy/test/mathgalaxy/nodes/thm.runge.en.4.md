@@ -1,15 +1,8 @@
-# Runge approximation theorem　`thm.runge`
+# Runge approximation theorem: rational approximation on compact sets with prescribed poles, and polynomial approximation when the complement is connected　`thm.runge`
 English entry · root `../`
 [in graph](../#n=thm.runge)　·　[Chinese page (authoritative)](./thm.runge.md)
 
-- [dep.compact-to-runge](../proofs/dep.compact-to-runge.en.md) · definition (draft)
+## Notes · **draft**
+The polynomial case comes from the last step of the proof: when the complement is connected, its only component is the unbounded one, and the poles can be moved to infinity, that is, replaced by polynomials. The points chosen in bounded components generally cannot be dropped, but for a particular $f$ they may be unnecessary (for example when $f$ is itself a polynomial); thus connectedness of the complement is a sufficient condition, not a necessary condition for a single function to be uniformly approximable by polynomials. This theorem is a too
 
-- [dep.connected-to-runge](../proofs/dep.connected-to-runge.en.md) · definition (draft)
-
-- [dep.pole-to-runge](../proofs/dep.pole-to-runge.en.md) · definition (draft)
-
-- [dep.complex-to-runge](../proofs/dep.complex-to-runge.en.md) · definition (draft)
-
-
-Cite: `thm.runge` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/thm.runge.en.5.md

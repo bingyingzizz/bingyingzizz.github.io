@@ -3,6 +3,7 @@
 layer 11 · 定理 · 仿紧与单位分解 · 拓扑学
 [在星图里打开](../#n=thm.paracompact-hausdorff-normal)　·　[节点索引](../index.md)
 
+特例 · [紧 Hausdorff 空间正规](./prop.compact-hausdorff-normal.md)
 所属主题 · [仿紧空间](./def.paracompact.md)
 
 设 $X$ 是**仿紧**的 **Hausdorff** 空间。则 $X$ 是**正规**的；证明会先得到中间结论：$X$ 已经是**正则**的。

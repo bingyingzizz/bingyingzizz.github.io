@@ -2,8 +2,6 @@
 [在星图里打开](../#n=def.category)　·　第 1 页 [nodes/def.category.md](./def.category.md)　·　上一页 [nodes/def.category.2.md](./def.category.2.md)
 
 ## 主题与特例（续）
-- 特例 · [范畴的局部化](./def.localization.md)
-- 特例 · [模范畴](./def.module-category.md)
 - 特例 · [连通范畴](./def.connected-category.md)
 - 特例 · [滤过范畴](./def.filtered-category.md)
 - 特例 · [子范畴](./def.subcategory.md)
@@ -17,5 +15,6 @@
 - 特例 · [域范畴](./def.category-of-fields.md)
 - 进一步的特例 · [阿贝尔群范畴 Ab](./def.category-of-abelian-groups.md)
 - 进一步的特例 · [向量空间范畴 Vect](./def.category-of-vector-spaces.md)
+- 进一步的特例 · [元素范畴](./def.elements-category.md)
 
 > 续见 [nodes/def.category.4.md](./def.category.4.md)

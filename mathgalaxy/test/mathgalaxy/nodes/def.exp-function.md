@@ -3,7 +3,7 @@
 layer 23 · 定义 · 函数列、幂级数与初等函数 · 数学分析
 [在星图里打开](../#n=def.exp-function)　·　[节点索引](../index.md)
 
-相关性质与结果 · [指数级数在全平面绝对收敛](./prop.exp-convergence.md) · [指数函数的局部逆](./prop.exp-local-inverse.md)
+相关性质与结果 · [指数级数在全平面绝对收敛](./prop.exp-convergence.md) · [指数函数的局部逆](./prop.exp-local-inverse.md) · [复指数的万有覆叠](./prop.exp-universal-cover.md)
 
 对 $z \in \mathbb{C}$，定义
 

@@ -8,6 +8,8 @@ English entry · root `../`
 
 - [dep.cat-ab-prop-tensor-right-exact](../proofs/dep.cat-ab-prop-tensor-right-exact.en.md) · definition (reviewed)
 
+- [imp.tensor-right-exact-adjoint](../proofs/imp.tensor-right-exact-adjoint.en.md) · implication (draft)
+
 
 Cite: `prop.tensor-right-exact` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

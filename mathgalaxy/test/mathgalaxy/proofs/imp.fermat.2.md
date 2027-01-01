@@ -1,7 +1,7 @@
 # 导数与局部极值的定义 $\implies$ Fermat 引理
 `imp.fermat` · 推出 · strong 边 · 根 `../`
 
-`def.local-extremum` 局部极值 + `def.derivative` 导数 + `def.function-limit-onesided` 单侧极限 + `prop.limit-arithmetic` 极限的四则运算与保序性 → `thm.fermat` Fermat 引理
+`def.local-extremum` 局部极值 + `def.derivative` 导数 + `def.function-limit-onesided` 单侧极限 + `prop.limit-order-preservation` 极限的保序性 → `thm.fermat` Fermat 引理
 
 $f$ 在 $x_0$ 可导，所以差商的两个单侧极限都存在且等于 $f'(x_0)$。由极限的保序性，
 

@@ -1,6 +1,6 @@
 # imp.power-rules · implication · draft translation
 
-def.power + thm.nat-arith-laws + thm.induction + prop.order-rules ⇒ prop.power-rules
+def.power + thm.nat-arith-laws + thm.induction ⇒ prop.power-rules
 
 Definition of powers $\implies$ the laws of exponents
 

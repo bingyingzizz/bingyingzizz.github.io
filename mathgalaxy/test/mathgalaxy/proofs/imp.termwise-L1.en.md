@@ -1,6 +1,6 @@
-# imp.termwise-L1 · implication · reviewed translation
+# imp.termwise-L1 · implication · draft translation
 
-thm.termwise-integration + thm.absolute-implies-convergent + prop.measurable-closure + prop.finite-integral-consequences + thm.dct + prop.L1-vector-space + prop.integrability-criteria + prop.integral-abs-ineq ⇒ thm.termwise-L1
+thm.termwise-integration + thm.absolute-implies-convergent + prop.measurable-closure + prop.finite-integral-consequences + thm.dct + prop.L1-vector-space + prop.integrable-domination + prop.integral-abs-ineq ⇒ thm.termwise-L1
 
 Dominate partial sums by the series of absolute values and apply dominated convergence to integrate term by term
 

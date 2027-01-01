@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 
-layer 22 · proposition · cluster Families of Sets and Sigma-Algebras (`analysis.setclass`) · Functions of a Real Variable / Mathematical Analysis
+layer 23 · proposition · cluster Families of Sets and Sigma-Algebras (`analysis.setclass`) · Functions of a Real Variable / Mathematical Analysis
 
 ## Statement · **draft**
 All bounded half-open intervals $(a,b]$ ($a<b$) generate the $\sigma$-algebra $\mathfrak B_{\mathbb R}$. The same holds using $[a,b)$ instead.

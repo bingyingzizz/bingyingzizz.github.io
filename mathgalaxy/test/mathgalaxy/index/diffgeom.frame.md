@@ -11,9 +11,9 @@
 - def.moving-frame　活动标架　layer 28
 - def.adapted-frame　适配标架　layer 29
 - def.connection-form　联络形式　layer 29
-- prop.adapted-frame-exists　曲面片上适配标架的存在性　layer 30
 - prop.connection-antisymmetric　联络形式反对称　layer 30
 - lem.adapted-frame　适配标架的余标架展开　layer 30
-- thm.frenet-serret　Frenet–Serret 公式　layer 30
+- prop.adapted-frame-exists　曲面片上适配标架的存在性　layer 31
+- thm.frenet-serret　Frenet–Serret 公式　layer 31
 
 > 续见 `index/diffgeom.frame.2.md`

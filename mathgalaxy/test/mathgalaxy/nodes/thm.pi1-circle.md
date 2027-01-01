@@ -1,6 +1,6 @@
 # 圆周的基本群　`thm.pi1-circle`
 $\pi_{1}(S^{1}, 1) \cong \mathbb{Z}$：绕数是一个完全的不变量
-layer 31 · 定理 · 基本群 · 拓扑学
+layer 33 · 定理 · 基本群 · 拓扑学
 [在星图里打开](../#n=thm.pi1-circle)　·　[节点索引](../index.md)
 
 令 $p : \mathbb{R} \to S^{1}$，$p(t) = e^{2\pi i t}$（这是覆叠映射）。对以 $1 \in S^{1}$ 为基点的闭道路 $\alpha$，取唯一提升 $\tilde{\alpha}$ 且 $\tilde{\alpha}(0) = 0$，定义
@@ -17,7 +17,7 @@ $$\deg : \pi_{1}(S^{1}, 1) \xrightarrow{\ \cong\ } \mathbb{Z}.$$
 - …另有入边，续页见 [第 2 页](./thm.pi1-circle.2.md)
 
 ## 它能推出什么 / 谁在用它
-- …另有出边，续页见 [第 3 页](./thm.pi1-circle.3.md)
+- …另有出边，续页见 [第 4 页](./thm.pi1-circle.4.md)
 
 refs: A. Hatcher, Algebraic Topology, §1.1, Theorem 1.7, pp. 29–30
 

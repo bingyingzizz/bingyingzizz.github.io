@@ -1,7 +1,7 @@
-# def-link.entire-holomorphic · definition · reviewed translation
+# def-link.entire-holomorphic · definition · draft translation
 
 def.holomorphic used by def.entire-meromorphic
 
-An entire function is “holomorphic everywhere on $\mathbb{C}$.” A meromorphic function is “holomorphic after its isolated poles are removed.” Both qualify the concept of holomorphicity and therefore presuppose it.
+A meromorphic function is `def.holomorphic` away from its isolated poles.
 
 [Chinese original](./def-link.entire-holomorphic.md)

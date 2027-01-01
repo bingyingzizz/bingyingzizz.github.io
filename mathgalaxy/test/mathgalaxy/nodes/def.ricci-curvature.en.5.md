@@ -2,14 +2,6 @@
 English entry · root `../`
 [in graph](../#n=def.ricci-curvature)　·　[Chinese page (authoritative)](./def.ricci-curvature.md)
 
-**Einstein tensor:** by the contracted second Bianchi identity (`thm.bianchi-identity`), $G_{ij}=\operatorname{Ric}_{ij}-\frac12 Sg_{ij}$ satisfies $\nabla^iG_{ij}=0$.
+For the two-dimensional formulas see `prop.ricci-surface`. Reversing the unit normal of a surface changes the sign of signed mean curvature $H$, whereas the intrinsic quantities $K,S$ remain unchanged.
 
-## Incoming relations and proofs
-
-- [dep.tu-trace-ricci](../proofs/dep.tu-trace-ricci.en.md) · definition (reviewed)
-
-- [dep.tu-curv-ricci](../proofs/dep.tu-curv-ricci.en.md) · definition (reviewed)
-
-
-Cite: `def.ricci-curvature` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/def.ricci-curvature.en.6.md

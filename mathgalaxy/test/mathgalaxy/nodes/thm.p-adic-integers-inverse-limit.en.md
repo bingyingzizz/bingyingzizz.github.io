@@ -2,7 +2,8 @@
 English entry · root `../`
 [in graph](../#n=thm.p-adic-integers-inverse-limit)　·　[Chinese page (authoritative)](./thm.p-adic-integers-inverse-limit.md)
 
-> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
+> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement reviewed · notes draft · name derived
 
 layer 35 · theorem · cluster Divisibility and Congruences (`number.basic`) · Number Theory
 

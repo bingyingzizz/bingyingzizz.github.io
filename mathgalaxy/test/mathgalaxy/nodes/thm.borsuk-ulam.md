@@ -7,13 +7,13 @@ layer 42 · 定理 · 复分析的拓扑应用 · 复变函数
 
 $$f(x) = f(-x).$$
 
-等价说法：不存在连续奇映射（$g(-x) = -g(x)$）$g : S^{2} \to S^{1}$。
+等价说法：不存在连续映射 $g : S^{2} \to S^{1}$ 使 $g(-x) = -g(x)$ 对一切 $x \in S^{2}$ 成立（这样的映射称为奇映射）。
 
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [第 2 页](./thm.borsuk-ulam.2.md)
 
 ## 它能推出什么 / 谁在用它
-- …另有出边，续页见 [第 3 页](./thm.borsuk-ulam.3.md)
+- …另有出边，续页见 [第 4 页](./thm.borsuk-ulam.4.md)
 
 refs: Borsuk (1933), Drei Sätze über die n-dimensionale euklidische Sphäre；Hatcher, Algebraic Topology, §1.1, Theorem 1.10
 

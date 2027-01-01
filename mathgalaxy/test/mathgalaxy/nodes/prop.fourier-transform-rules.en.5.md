@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [def-link.schwartz-space-fourier-transform-rules](../proofs/def-link.schwartz-space-fourier-transform-rules.en.md) · definition (reviewed)
 
-- [imp.fourier-transform-rules](../proofs/imp.fourier-transform-rules.en.md) · implication (reviewed)
+- [imp.fourier-transform-rules](../proofs/imp.fourier-transform-rules.en.md) · implication (draft)
 
 
 Cite: `prop.fourier-transform-rules` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

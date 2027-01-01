@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.measure-space-fubini-tonelli](../proofs/dep.measure-space-fubini-tonelli.en.md) · definition (reviewed)
 
-- [imp.fubini-integrable](../proofs/imp.fubini-integrable.en.md) · implication (reviewed)
+- [imp.fubini-integrable](../proofs/imp.fubini-integrable.en.md) · implication (draft)
 
 - [def-link.section-fubini](../proofs/def-link.section-fubini.en.md) · definition (reviewed)
 

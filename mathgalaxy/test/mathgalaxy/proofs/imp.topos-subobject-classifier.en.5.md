@@ -1,5 +1,5 @@
 # imp.topos-subobject-classifier · implication · draft translation
 
-Now let $(S_r)_{r\in R}$ be a matching family, meaning $S_{rg}=g^*S_r$. Let $S_0$ consist of all $rg$ with $r\in R$ and $g\in S_r$; this is a sieve. If $rg=r'g'$ and $g'\in S_{r'}$ then $g^*S_r=S_{rg}=S_{r'g'}=g'^*S_{r'}$ is maximal, so $g\in S_r$. This proves $r^*S_0=S_r$, hence $r^*\overline{S_0}=\overline{S_r}=S_r$. Thus $\overline{S_0}$ gives the desired gluing, and $\Omega$ satisfies `def.sheaf`.
+**Classifying maps.** For a subsheaf $A\subseteq F$ and a section $x\in F(U)$, let $\chi_A(x)$ consist of all arrows satisfying $F(f)(x)\in A(V)$, written $f:V\to U$; this is a sieve. If $f^*\chi_A(x)$ covers $V$, then $F(f)(x)$ belongs to $A$ on every arrow of a covering sieve. These restrictions glue in the sheaf $A$ and by separatedness of $F$ the glued result is $F(f)(x)$, so $f\in\chi_A(x)$. Thus $\chi_A(x)$ is closed. Moreover $g^*\chi_A(x)=\chi_A(F(g)(x))$, so $\chi_A:F\to\Omega$ is a sheaf morphism. The sieve $\chi_A(x)$ is maximal precisely when it contains the identity, i.e. $x\in A(U)$. Thus $A$ is the pullback of $\mathrm{true}$ along $\chi_A$.
 
 > continued in proofs/imp.topos-subobject-classifier.en.6.md

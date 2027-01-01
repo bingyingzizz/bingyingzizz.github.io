@@ -9,4 +9,4 @@
 - prop.evaluation-bidual　求值映射与代数双对偶　layer 26
 - prop.annihilator-dimension　零化子的维数与二重零化子　layer 27
 - prop.dual-rank　对偶映射的像与秩　layer 28
-- cor.idempotent-diagonal　幂等算子的对角形　layer 30
+- cor.idempotent-diagonal　幂等算子的对角形　layer 31

@@ -2,10 +2,6 @@
 English entry · root `../`
 [in graph](../#n=prop.stone-clopen-refinement)　·　[Chinese page (authoritative)](./prop.stone-clopen-refinement.md)
 
-## Incoming relations and proofs
-
-- [dep.stone-refinement](../proofs/dep.stone-refinement.en.md) · definition (draft)
-
 - [def-link.clopenref-clopen](../proofs/def-link.clopenref-clopen.en.md) · definition (reviewed)
 
 - [def-link.clopenref-stone](../proofs/def-link.clopenref-stone.en.md) · definition (reviewed)

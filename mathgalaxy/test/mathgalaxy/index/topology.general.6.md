@@ -3,7 +3,7 @@
 
 - prop.discrete-hom-open-kernel　到离散群的连续同态判据　layer 10
 - prop.homeomorphism-criteria　连续双射的同胚判据　layer 11
-- prop.total-separation　全分离与全不连通　layer 12
+- prop.total-separation　全分离与全不连通　layer 14
 - def.locally-path-connected　局部道路连通　layer 17
 - ex.sierpinski-space　Sierpiński 空间　layer 17
 - prop.open-subgroup-closed　开子群必为闭子群　layer 19

@@ -1,14 +1,8 @@
 # Lie 群　`def.lie-group`　·　续页（第 10 页）
 [在星图里打开](../#n=def.lie-group)　·　第 1 页 [nodes/def.lie-group.md](./def.lie-group.md)　·　上一页 [nodes/def.lie-group.9.md](./def.lie-group.9.md)
 
-## 它能推出什么 / 谁在用它（续）
-- 被 [`ex.ab-of-categories`](../nodes/ex.ab-of-categories.md) Ab(C) 的例子 用
-- ⇒ [`ex.ab-of-categories`](../nodes/ex.ab-of-categories.md) Ab(C) 的例子
-- 被 [`lem.connected-abelian-lie-coordinates`](../nodes/lem.connected-abelian-lie-coordinates.md) 连通交换 Lie 群的坐标 用
-- 被 [`prop.left-invariant-fields`](../nodes/prop.left-invariant-fields.md) 左不变场的求值与括号 用
-- 被 [`prop.lie-inverse-smooth`](../nodes/prop.lie-inverse-smooth.md) 取逆映射的光滑性 用
-- ⇒ [`prop.left-invariant-fields`](../nodes/prop.left-invariant-fields.md) 左不变场的求值与括号
-- 被 [`prop.lie-group-orientable`](../nodes/prop.lie-group-orientable.md) Lie 群可定向 用
-- 被 [`def.left-invariant-form`](../nodes/def.left-invariant-form.md) 左不变形式 用
+## 为什么成立（入边，证明在 proofs/）（续）
+- [`def.smooth-manifold`](../nodes/def.smooth-manifold.md) 光滑流形：用到了定义 光滑流形　[proofs/dep.mf-smoothmanifold-liegroup.md](../proofs/dep.mf-smoothmanifold-liegroup.md)
+- [`def.smooth-map`](../nodes/def.smooth-map.md) 光滑映射：用到了定义 光滑映射　[proofs/dep.mf-smooth-map-liegroup.md](../proofs/dep.mf-smooth-map-liegroup.md)
 
 > 续见 [nodes/def.lie-group.11.md](./def.lie-group.11.md)

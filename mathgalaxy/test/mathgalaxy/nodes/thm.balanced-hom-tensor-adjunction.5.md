@@ -4,3 +4,5 @@
 ## 为什么成立（入边，证明在 proofs/）（续）
 - [`def.adjoint`](../nodes/def.adjoint.md) 伴随函子：用到了定义 伴随函子　[proofs/dep.baladj-adjoint.md](../proofs/dep.baladj-adjoint.md)
 - [`def.module-category`](../nodes/def.module-category.md) 模范畴：用到了定义 模范畴　[proofs/dep.baladj-module-category.md](../proofs/dep.baladj-module-category.md)
+
+> 续见 [nodes/thm.balanced-hom-tensor-adjunction.6.md](./thm.balanced-hom-tensor-adjunction.6.md)

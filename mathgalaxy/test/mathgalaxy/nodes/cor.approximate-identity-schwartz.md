@@ -1,7 +1,9 @@
 # Gauss 核卷积的一致逼近　`cor.approximate-identity-schwartz`
 Schwartz 函数与 Gauss 核的卷积在整条实轴上一致收敛到该函数
-layer 43 · 推论 · Fourier 分析 · 实变函数
+layer 44 · 推论 · Fourier 分析 · 实变函数
 [在星图里打开](../#n=cor.approximate-identity-schwartz)　·　[节点索引](../index.md)
+
+一般结论 · [Gauss 核对有界一致连续函数的一致逼近](./thm.gaussian-approximate-identity-uniform.md)
 
 设 $f\in\mathcal S(\mathbb R)$（复值）。对 $\delta>0$ 令 $K_\delta(x)=\delta^{-1/2}e^{-\pi x^2/\delta}$。则
 

@@ -2,12 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.structure-group-associated)　·　[Chinese page (authoritative)](./prop.structure-group-associated.md)
 
-- [dep.prop-structure-group-associated-transition-function](../proofs/dep.prop-structure-group-associated-transition-function.en.md) · definition (draft)
+## Notes · **draft**
+Gluing transition functions and orthogonal reduction are different steps. For the real smooth vector-bundle branch, the stated orthogonal reduction corresponds to a `def.fiber-metric`. Existence on the given paracompact smooth base follows directly from the partition-of-unity construction in `prop.bundle-metric`, followed by orthonormalizing local frames.
 
-- [dep.prop-structure-group-associated-structure-group](../proofs/dep.prop-structure-group-associated-structure-group.en.md) · definition (draft)
-
-- [dep-sga-principal](../proofs/dep-sga-principal.en.md) · definition (draft)
-
-- [dep-sga-vector](../proofs/dep-sga-vector.en.md) · definition (draft)
+## Incoming relations and proofs
 
 > continued in nodes/prop.structure-group-associated.en.5.md

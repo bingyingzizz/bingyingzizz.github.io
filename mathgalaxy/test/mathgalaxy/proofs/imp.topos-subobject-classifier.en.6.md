@@ -1,5 +1,7 @@
 # imp.topos-subobject-classifier · implication · draft translation
 
-**Classifying maps.** For a subsheaf $A\subseteq F$ and a section $x\in F(U)$, let $\chi_A(x)$ consist of all arrows satisfying $F(f)(x)\in A(V)$, written $f:V\to U$; this is a sieve. If $f^*\chi_A(x)$ covers $V$, then $F(f)(x)$ belongs to $A$ on every arrow of a covering sieve. These restrictions glue in the sheaf $A$ and by separatedness of $F$ the glued result is $F(f)(x)$, so $f\in\chi_A(x)$. Thus $\chi_A(x)$ is closed. Moreover $g^*\chi_A(x)=\chi_A(F(g)(x))$, so $\chi_A:F\to\Omega$ is a sheaf morphism. The sieve $\chi_A(x)$ is maximal precisely when it contains the identity, i.e. $x\in A(U)$. Thus $A$ is the pullback of $\mathrm{true}$ along $\chi_A$.
+Conversely let $\chi:F\to\Omega$ have pullback over $\mathrm{true}$ equal to $A$. For $f:V\to U$, membership $f\in\chi(x)$ holds precisely when $f^*\chi(x)=\chi(F(f)(x))$ is maximal, i.e. $F(f)(x)\in A(V)$. Hence $\chi=\chi_A$. We obtain the bijection $\operatorname{Hom}(F,\Omega)\cong\operatorname{Sub}(F)$, given by pulling back $\mathrm{true}$ and therefore natural in $F$. By `prop.terminal-power-classifier`, $\Omega$ is the subobject classifier.
 
-> continued in proofs/imp.topos-subobject-classifier.en.7.md
+**Elementary topos.** Finite limits follow from `def.topos`, and exponentials from `prop.topos-cartesian-closed`. Together with $\Omega$, these are the conditions of `def.elementary-topos`. ∎
+
+[Chinese original](./imp.topos-subobject-classifier.md)

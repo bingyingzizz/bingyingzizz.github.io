@@ -1,7 +1,7 @@
 # 幂差分解与正性
 `imp.nonnegative-power-monotone` · 推出 · strong 边 · 根 `../`
 
-`def.power` 整数幂 + `prop.power-rules` 指数律与幂的单调性 + `prop.order-rules` 序与四则运算 → `prop.nonnegative-power-monotone` 非负底数的正整数幂严格递增
+`def.power` 整数幂 + `prop.power-rules` 整数指数律 + `prop.order-rules` 序与四则运算 → `prop.nonnegative-power-monotone` 非负底数的正整数幂严格递增
 
 对于 $0\le u<v$，用分配律和整数指数律逐项消去得
 

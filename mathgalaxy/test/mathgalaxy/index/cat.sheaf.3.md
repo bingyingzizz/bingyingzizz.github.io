@@ -1,6 +1,7 @@
 # 层与拓扑 / Sheaves and Topologies（cat.sheaf）· 节点清单（第 3/5 页）
 根 `../`　·　第 1 页 `index/cat.sheaf.md`　·　上一页 `index/cat.sheaf.2.md`
 
+- def.universal-effective-equivalence　万有有效等价关系　layer 16
 - prop.set-effective-quotient　集合的有效商与正则满射　layer 17
 - prop.finest-sheaf-topology　使给定预层族成为层的最细拓扑　layer 17
 - prop.cech-properties　Čech 函子的性质　layer 17
@@ -11,7 +12,5 @@
 - prop.site-properties　层范畴的极限与余极限　layer 19
 - prop.sheaf-epi-criterion　满态射的局部判据　layer 19
 - prop.sheafify-equivalence　层化与等价关系交换　layer 19
-- prop.constant-sheaf-preserves-limits　常层函子保有限极限　layer 19
-- prop.associated-sheaf-sections　关联层表示截面　layer 19
 
 > 续见 `index/cat.sheaf.4.md`

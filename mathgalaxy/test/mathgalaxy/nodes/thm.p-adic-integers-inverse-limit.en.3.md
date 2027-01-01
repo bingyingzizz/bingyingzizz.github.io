@@ -2,10 +2,9 @@
 English entry · root `../`
 [in graph](../#n=thm.p-adic-integers-inverse-limit)　·　[Chinese page (authoritative)](./thm.p-adic-integers-inverse-limit.md)
 
-- [dep.107-homeomorphism-to-p-adic-integers-inverse-limit](../proofs/dep.107-homeomorphism-to-p-adic-integers-inverse-limit.en.md) · definition (draft)
+## Notes · **draft**
+Forgetting ring multiplication and retaining addition, the finite discrete rings $\mathbb Z/p^n\mathbb Z$ become finite discrete groups. Hence the isomorphism above shows that the additive topological group of $\mathbb Z_p$ is a `def.profinite-group`; forgetting addition as well, its underlying topological space is a `def.profinite`. The ring isomorphism and its topological realization here are stronger than these two consequences.
 
-- [dep.107-ring-hom-to-p-adic-integers-inverse-limit](../proofs/dep.107-ring-hom-to-p-adic-integers-inverse-limit.en.md) · definition (draft)
-
-- [dep.107-subspace-topology-to-p-adic-integers-inverse-limit](../proofs/dep.107-subspace-topology-to-p-adic-integers-inverse-limit.en.md) · definition (draft)
+## Incoming relations and proofs
 
 > continued in nodes/thm.p-adic-integers-inverse-limit.en.4.md

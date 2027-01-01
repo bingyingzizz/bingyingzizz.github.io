@@ -2,14 +2,13 @@
 [在星图里打开](../#n=def.prime)　·　第 1 页 [nodes/def.prime.md](./def.prime.md)　·　上一页 [nodes/def.prime.7.md](./def.prime.7.md)
 
 ## 它能推出什么 / 谁在用它（续）
-- 被 [`lem.primorial-bound`](../nodes/lem.primorial-bound.md) 素数乘积的上界 用
-- 被 [`def.quadratic-residue`](../nodes/def.quadratic-residue.md) 二次剩余 用
-- 被 [`def.legendre-symbol`](../nodes/def.legendre-symbol.md) Legendre 符号 用
-- 被 [`def.jacobi-symbol`](../nodes/def.jacobi-symbol.md) Jacobi 符号 用
-- 被 [`thm.primitive-root-exists`](../nodes/thm.primitive-root-exists.md) 模素数有原根 用
-- 被 [`thm.euler-criterion`](../nodes/thm.euler-criterion.md) Euler 判别法 用
-- 被 [`lem.gauss-qr`](../nodes/lem.gauss-qr.md) Gauss 引理（二次剩余） 用
-- 被 [`thm.quadratic-reciprocity`](../nodes/thm.quadratic-reciprocity.md) 二次互反律 用
-- 被 [`prop.quadratic-residue-count`](../nodes/prop.quadratic-residue-count.md) 模奇素数的二次剩余计数 用
+- 被 [`prop.legendre-multiplicativity`](../nodes/prop.legendre-multiplicativity.md) Legendre 符号的完全积性 用
+- 被 [`prop.prime-degree-galois-symmetric`](../nodes/prop.prime-degree-galois-symmetric.md) 素数次多项式的两个非实根判据 用
+- 被 [`thm.euler-product`](../nodes/thm.euler-product.md) Euler 乘积 用
+- 被 [`prop.dirichlet-euler-product`](../nodes/prop.dirichlet-euler-product.md) Dirichlet L 函数的 Euler 乘积 用
+- 被 [`prop.cauchy-group-order`](../nodes/prop.cauchy-group-order.md) Cauchy 素数阶元素定理 用
+- 被 [`thm.finite-field-existence`](../nodes/thm.finite-field-existence.md) 有限域的存在性 用
+- 被 [`thm.finite-field-unique`](../nodes/thm.finite-field-unique.md) 有限域的唯一性 用
+- 被 [`def.p-adic-valuation`](../nodes/def.p-adic-valuation.md) 有理数上的 p 进赋值 用
 
 > 续见 [nodes/def.prime.9.md](./def.prime.9.md)

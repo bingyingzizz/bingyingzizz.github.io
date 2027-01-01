@@ -1,9 +1,10 @@
-# analytical continuation　`def.analytic-continuation`
+# Analytic continuation: single-valued extension, continuation chains along paths, and complete analytic functions　`def.analytic-continuation`
 English entry · root `../`
 [in graph](../#n=def.analytic-continuation)　·　[Chinese page (authoritative)](./def.analytic-continuation.md)
 
-Continuation along a path uses representatives described in `def.analytic-function-element` and local equivalence classes at a point described in `def.holomorphic-germ`.
+## Statement · **draft**
+If $U\subseteq V$ are domains and $f$ is holomorphic on $U$, and if $F$ is holomorphic on $V$ with $F|_U=f$, then $F$ is called a **single-valued analytic continuation** of $f$ to $V$.
 
-A **chain of analytic continuation** along a continuous path $\gamma:[0,1]\to\mathbb C$ is a family of function elements $(f_t,D_t)$. Each $D_t$ is centered at $\gamma(t)$, and for every $t$, whenever $s$ is sufficiently close to $t$, one has $\gamma(s)\in D_t$ and $f_s=f_t$ on $D_s\cap D_t$.
+Continuation along a path uses representatives described in `def.analytic-function-element`, compared through the local equivalence classes at a point described in `def.holomorphic-germ`.
 
 > continued in nodes/def.analytic-continuation.en.3.md

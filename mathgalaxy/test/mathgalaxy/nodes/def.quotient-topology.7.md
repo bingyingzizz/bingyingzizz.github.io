@@ -8,6 +8,6 @@
 - 被 [`prop.chaus-quotient-equiv`](../nodes/prop.chaus-quotient-equiv.md) 紧 Hausdorff 上商映射的四种说法 用
 - ⇒ [`thm.csz-free`](../nodes/thm.csz-free.md) 整值连续函数群的自由性
 - 被 [`def.lens-space`](../nodes/def.lens-space.md) 透镜空间 用
-- 被 [`lem.free-proper-quotient-manifold`](../nodes/lem.free-proper-quotient-manifold.md) 自由真不连续作用的光滑商 用
+- 被 [`lem.free-proper-quotient-manifold`](../nodes/lem.free-proper-quotient-manifold.md) 有限群自由光滑作用的商流形 用
 
 > 续见 [nodes/def.quotient-topology.8.md](./def.quotient-topology.8.md)

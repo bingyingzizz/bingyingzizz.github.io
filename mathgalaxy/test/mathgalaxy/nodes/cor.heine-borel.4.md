@@ -3,7 +3,7 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - ⇒ [`lem.connected-abelian-lie-coordinates`](../nodes/lem.connected-abelian-lie-coordinates.md) 连通交换 Lie 群的坐标
-- ⇒ [`prop.pontryagin-finite-dim-banach`](../nodes/prop.pontryagin-finite-dim-banach.md) 有限维实空间的 Pontryagin 对偶
+- ⇒ [`prop.pontryagin-finite-dim-banach`](../nodes/prop.pontryagin-finite-dim-banach.md) 实赋范空间的 Pontryagin 对偶
 - ⇒ [`thm.uniform-continuity-compact`](../nodes/thm.uniform-continuity-compact.md) 紧集上连续 ⟹ 一致连续
 - ⇒ [`thm.uniform-continuity-compact`](../nodes/thm.uniform-continuity-compact.md) 紧集上连续 ⟹ 一致连续
 - ⇒ [`prop.continuous-bounded-on-compact`](../nodes/prop.continuous-bounded-on-compact.md) 紧集上连续 ⟹ 有界

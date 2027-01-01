@@ -9,7 +9,7 @@
 - prop.exp-local-inverse　指数函数的局部逆　layer 37
 - prop.complex-power-global-branch　复幂的全局分支　layer 37
 - lem.cauchy-green　Cauchy–Green 恒等式　layer 38
-- prop.winding-integral　绕数的积分表示　layer 38
 - prop.continuous-log-holomorphic　连续对数的全纯性　layer 38
+- prop.exp-universal-cover　复指数的万有覆叠　layer 38
 
 > 续见 `index/analysis.complex.4.md`

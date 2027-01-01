@@ -6,8 +6,8 @@
 - ⇒ [`thm.lebesgue-radon-nikodym`](../nodes/thm.lebesgue-radon-nikodym.md) Lebesgue–Radon–Nikodym 定理
 - ⇒ [`prop.rn-chain-rule`](../nodes/prop.rn-chain-rule.md) Radon–Nikodym 导数的链式法则
 - ⇒ [`prop.ac-and-variations`](../nodes/prop.ac-and-variations.md) 绝对连续与变差
+- ⇒ [`prop.rn-change-of-measure`](../nodes/prop.rn-change-of-measure.md) RN 导数换测度公式
 - ⇒ [`thm.borel-measure-nbv`](../nodes/thm.borel-measure-nbv.md) 测度与规范有界变差函数的一一对应
 - ⇒ [`prop.rl1-not-analytic`](../nodes/prop.rl1-not-analytic.md) 有界测度给出的预解析环反例
-- ⇒ [`prop.L1-signed`](../nodes/prop.L1-signed.md) L¹(ν) 与全变差
 
 > 续见 [nodes/thm.jordan-decomposition.5.md](./thm.jordan-decomposition.5.md)

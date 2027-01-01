@@ -2,4 +2,4 @@
 根 `../`　·　第 1 页 `index/homology.md`
 
 - hom.resolution　消解与维数 / Resolutions and Dimensions　中心天体 thm.comparison-theorem　19 点
-- hom.group　群上同调 / Group Cohomology　中心天体 def.group-cohomology　31 点
+- hom.group　群上同调 / Group Cohomology　中心天体 def.group-cohomology　32 点

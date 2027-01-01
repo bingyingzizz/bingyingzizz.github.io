@@ -2,20 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.meusnier)　·　[Chinese page (authoritative)](./thm.meusnier.md)
 
-⚠️ The assumption $k > 0$ is needed: at a point of zero curvature there is no principal normal, and $\theta$ is undefined.
+## Notes · **draft**
+**Meaning:** infinitely many curves pass through a given point in a given tangent direction. Their curvatures may differ, but the normal component of the curvature vector is constant (when curvature is nonzero it is $k\cos\theta$). Thus normal curvature is a property of the **tangent direction**, not of a particular curve.
 
-## Incoming relations and proofs
-
-- [dep.surface-meusnier-regular](../proofs/dep.surface-meusnier-regular.en.md) · definition (draft)
-
-- [dep.surface-meusnier-curve](../proofs/dep.surface-meusnier-curve.en.md) · definition (draft)
-
-- [dep.dg-normal-meusnier](../proofs/dep.dg-normal-meusnier.en.md) · definition (reviewed)
-
-- [imp.dg-meusnier](../proofs/imp.dg-meusnier.en.md) · implication (draft)
-
-- [dep.frenet-meusnier](../proofs/dep.frenet-meusnier.en.md) · definition (draft)
-
-
-Cite: `thm.meusnier` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/thm.meusnier.en.5.md

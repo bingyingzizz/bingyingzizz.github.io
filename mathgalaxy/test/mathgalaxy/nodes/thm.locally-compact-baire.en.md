@@ -5,7 +5,7 @@ English entry · root `../`
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 > fields: statement reviewed · notes draft · name derived
 
-layer 12 · theorem · cluster Baire Category and the Three Big Theorems (`fa.baire`) · Functional Analysis
+layer 14 · theorem · cluster Baire Category and the Three Big Theorems (`fa.baire`) · Functional Analysis
 
 ## Statement · **reviewed**
 Every locally compact Hausdorff space is a Baire space.

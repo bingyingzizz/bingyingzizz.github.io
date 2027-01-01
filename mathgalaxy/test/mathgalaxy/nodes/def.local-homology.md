@@ -3,6 +3,8 @@
 layer 23 · 定义 · 同调群 · 拓扑学
 [在星图里打开](../#n=def.local-homology)　·　[节点索引](../index.md)
 
+一般概念 · [相对同调群](./def.relative-homology.md)
+
 设 $X$ 是拓扑空间，$x\in X$，$i\ge0$。称相对奇异同调群
 $$H_i(X,X\setminus\{x\};\mathbb Z)$$
 为 $X$ 在 $x$ 处的**局部同调群**（本条取整数系数）。

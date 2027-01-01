@@ -1,4 +1,4 @@
-# 有限维实空间的 Pontryagin 对偶　`prop.pontryagin-finite-dim-banach`　·　续页（第 2 页）
+# 实赋范空间的 Pontryagin 对偶　`prop.pontryagin-finite-dim-banach`　·　续页（第 2 页）
 [在星图里打开](../#n=prop.pontryagin-finite-dim-banach)　·　第 1 页 [nodes/prop.pontryagin-finite-dim-banach.md](./prop.pontryagin-finite-dim-banach.md)
 
 ## 为什么成立（入边，证明在 proofs/）（续）

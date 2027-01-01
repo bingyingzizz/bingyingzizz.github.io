@@ -1,7 +1,7 @@
 # imp.sm-canonical · implication · draft translation
 
-def.cotangent-bundle + prop.cotangent-bundle-smooth + prop.differential-chain-rule + prop.exterior-derivative-manifold + def.pullback-form-manifold ⇒ prop.cotangent-symplectic
+def.cotangent-tautological-one-form + prop.cotangent-tautological-properties + prop.exterior-derivative-manifold + def.symplectic-manifold + def.interior-product ⇒ prop.cotangent-symplectic
 
-Apply the differential of the projection and evaluate the covector on the resulting vector
+Verify closedness and nondegeneracy of the negative exterior derivative of the tautological one-form
 
 > continued in proofs/imp.sm-canonical.en.2.md

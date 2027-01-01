@@ -3,6 +3,7 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - ⇒ [`prop.left-invariant-fields`](../nodes/prop.left-invariant-fields.md) 左不变场的求值与括号
+- 被 [`def.lie-algebra-of-group`](../nodes/def.lie-algebra-of-group.md) Lie 群的 Lie 代数 用
 - 被 [`prop.left-invariant-fields`](../nodes/prop.left-invariant-fields.md) 左不变场的求值与括号 用
 - 被 [`def.left-invariant-form`](../nodes/def.left-invariant-form.md) 左不变形式 用
 - 被 [`thm.maurer-cartan`](../nodes/thm.maurer-cartan.md) Maurer–Cartan 方程 用

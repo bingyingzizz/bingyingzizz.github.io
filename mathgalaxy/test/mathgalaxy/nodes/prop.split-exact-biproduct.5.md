@@ -4,6 +4,5 @@
 ## 它能推出什么 / 谁在用它（续）
 - ⇒ [`prop.injective-complex-homotopy`](../nodes/prop.injective-complex-homotopy.md) 内射复形：零调、拟同构与同伦
 - ⇒ [`prop.injective-iff-acyclic`](../nodes/prop.injective-iff-acyclic.md) 内射与零调的等价
-- ⇒ [`prop.injective-splitting`](../nodes/prop.injective-splitting.md) 内射的单射可裂
 - ⇒ [`lem.schanuel`](../nodes/lem.schanuel.md) 合冲比较引理
 - ⇒ [`prop.injective-criterion`](../nodes/prop.injective-criterion.md) 内射对象的判据

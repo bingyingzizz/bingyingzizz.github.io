@@ -7,4 +7,3 @@
 - 被 [`thm.spectral-theorem`](../nodes/thm.spectral-theorem.md) 谱定理（实对称） 用
 - ⇒ [`thm.spectral-theorem`](../nodes/thm.spectral-theorem.md) 谱定理（实对称）
 - ⇒ [`cor.spectral-normal`](../nodes/cor.spectral-normal.md) 谱定理（复正规）
-- ⇒ [`thm.spectral-matrix-real`](../nodes/thm.spectral-matrix-real.md) 实对称矩阵谱定理

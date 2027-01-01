@@ -7,8 +7,8 @@
 - ⇒ [`thm.dirichlet-disk`](../nodes/thm.dirichlet-disk.md) 圆盘上的 Dirichlet 问题
 - ⇒ [`prop.circle-to-area-mean`](../nodes/prop.circle-to-area-mean.md) 圆周均值推出面积均值
 - ⇒ [`prop.winding-components`](../nodes/prop.winding-components.md) 绕数在补集分支上恒定
-- ⇒ [`thm.weierstrass-convergence`](../nodes/thm.weierstrass-convergence.md) Weierstrass 收敛性定理
 - ⇒ [`thm.open-mapping`](../nodes/thm.open-mapping.md) 开映射定理
 - ⇒ [`lem.schwarz`](../nodes/lem.schwarz.md) Schwarz 引理
+- ⇒ [`thm.holomorphic-integral-homotopy`](../nodes/thm.holomorphic-integral-homotopy.md) 全纯积分的同伦不变性
 
 > 续见 [nodes/thm.evt.6.md](./thm.evt.6.md)

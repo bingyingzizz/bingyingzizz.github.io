@@ -1,6 +1,6 @@
 # 幂级数在收敛区间内闭区间上的一致收敛　`thm.power-series-uniform-on-convergence-interval`
 幂级数在收敛区间内闭区间上的一致收敛
-layer 32 · 定理 · 函数列、幂级数与初等函数 · 数学分析
+layer 31 · 定理 · 函数列、幂级数与初等函数 · 数学分析
 [在星图里打开](../#n=thm.power-series-uniform-on-convergence-interval)　·　[节点索引](../index.md)
 
 所属主题 · [幂级数](./def.power-series.md)

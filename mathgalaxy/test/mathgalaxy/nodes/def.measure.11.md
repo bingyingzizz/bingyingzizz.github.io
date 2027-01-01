@@ -2,13 +2,12 @@
 [在星图里打开](../#n=def.measure)　·　第 1 页 [nodes/def.measure.md](./def.measure.md)　·　上一页 [nodes/def.measure.10.md](./def.measure.10.md)
 
 ## 它能推出什么 / 谁在用它（续）
-- ⇒ [`prop.measure-difference-signed`](../nodes/prop.measure-difference-signed.md) 正测度之差构造符号测度
-- 被 [`def.absolute-continuity`](../nodes/def.absolute-continuity.md) 绝对连续 用
-- 被 [`prop.total-variation-basics`](../nodes/prop.total-variation-basics.md) 全变差的基本性质 用
-- 被 [`prop.essential-bound`](../nodes/prop.essential-bound.md) 本性上确界本身也是几乎处处上界 用
-- 被 [`thm.minkowski`](../nodes/thm.minkowski.md) Minkowski 不等式 用
-- 被 [`thm.lp-banach`](../nodes/thm.lp-banach.md) L^p 的完备性 用
-- 被 [`thm.linf-properties`](../nodes/thm.linf-properties.md) L^∞ 的性质 用
-- 被 [`prop.dense-simple-compact-support`](../nodes/prop.dense-simple-compact-support.md) 有限测度支撑的简单函数稠密 用
+- 被 [`thm.approximation-L1`](../nodes/thm.approximation-L1.md) L¹ 里的逼近 用
+- 被 [`thm.differentiate-under-integral`](../nodes/thm.differentiate-under-integral.md) 积分号下求导 用
+- 被 [`def.integral-real`](../nodes/def.integral-real.md) 扩充实值函数的积分 用
+- 被 [`prop.nonnegative-integral-linearity`](../nodes/prop.nonnegative-integral-linearity.md) 非负积分的可加性与齐次性 用
+- ⇒ [`prop.simple-integral-props`](../nodes/prop.simple-integral-props.md) 简单函数积分的性质
+- 被 [`prop.finite-integral-positive-set`](../nodes/prop.finite-integral-positive-set.md) 有限积分的正值集 σ-有限 用
+- 被 [`prop.integrable-domination`](../nodes/prop.integrable-domination.md) 可积控制判据 用
 
 > 续见 [nodes/def.measure.12.md](./def.measure.12.md)

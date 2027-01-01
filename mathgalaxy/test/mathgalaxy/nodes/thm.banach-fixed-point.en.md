@@ -5,7 +5,7 @@ English entry · root `../`
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 > fields: statement draft · notes reviewed · name derived
 
-layer 25 · theorem · cluster Multivariable Differentiation (`analysis.multivariable`) · Mathematical Analysis
+layer 27 · theorem · cluster Multivariable Differentiation (`analysis.multivariable`) · Mathematical Analysis
 names: `Contraction Mapping Principle` (short) · `Banach Fixed Point Theorem` (full)
 
 ## Statement · **draft**

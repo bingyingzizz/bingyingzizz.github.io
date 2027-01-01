@@ -1,6 +1,6 @@
 # 函数极限的 Heine 判据　`thm.heine-function-limit`
 以数列极限刻画聚点处的函数极限
-layer 22 · 定理 · 实数与极限 · 数学分析
+layer 23 · 定理 · 实数与极限 · 数学分析
 [在星图里打开](../#n=thm.heine-function-limit)　·　[节点索引](../index.md)
 
 特例 · [实函数连续的数列判据](./prop.real-continuity-sequence.md)
@@ -11,7 +11,7 @@ layer 22 · 定理 · 实数与极限 · 数学分析
 
 
 ## 它能推出什么 / 谁在用它
-- ⇒ [`thm.differentiate-under-integral`](../nodes/thm.differentiate-under-integral.md) 交换极限/导数与积分
+- ⇒ [`thm.differentiate-under-integral`](../nodes/thm.differentiate-under-integral.md) 积分号下求导
 
 - …另有出边，续页见 [第 5 页](./thm.heine-function-limit.5.md)
 

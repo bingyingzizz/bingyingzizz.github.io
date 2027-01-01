@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>有序域中固定正底数的整数幂随指数单调（Monotonicity of integer powers in the exponent） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 K 是有序域，固定 a∈ K 且 a0 。对于任意整数 m,n ： 若 a1 ，则 m&lt;n⟺ a^m&lt;a^n ； 若 0&lt;a&lt;1 ，则 m&lt;n⟺ a^ma^n ； 若 a=1 ，则 a^n=1 。 这些整数幂均有定义，因为正元素在域中可逆。 · English: Monotonicity of integer powers in the exponent">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.integer-power-exponent-monotone.html">
+<link rel="alternate" type="text/markdown" href="prop.integer-power-exponent-monotone.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" hreflang="en" href="prop.integer-power-exponent-monotone.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.integer-power-exponent-monotone.html">
+<link rel="alternate" hreflang="x-default" href="prop.integer-power-exponent-monotone.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="有序域中固定正底数的整数幂随指数单调（Monotonicity of integer powers in the exponent） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 K 是有序域，固定 a∈ K 且 a0 。对于任意整数 m,n ： 若 a1 ，则 m&lt;n⟺ a^m&lt;a^n ； 若 0&lt;a&lt;1 ，则 m&lt;n⟺ a^ma^n ； 若 a=1 ，则 a^n=1 。 这些整数幂均有定义，因为正元素在域中可逆。 · English: Monotonicity of integer powers in the exponent">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.integer-power-exponent-monotone.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#3AA8D8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.integer-power-exponent-monotone.html#concept","name":"正底数整数幂关于指数的单调性","alternateName":"Monotonicity of integer powers in the exponent","description":"设 K 是有序域，固定 a∈ K 且 a0 。对于任意整数 m,n ： 若 a1 ，则 m<n⟺ a^m<a^n ； 若 0<a<1 ，则 m<n⟺ a^ma^n ； 若 a=1 ，则 a^n=1 。 这些整数幂均有定义，因为正元素在域中可逆。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.integer-power-exponent-monotone.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"指数, 整数幂, 有序域, 单调性"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"数学分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis"},{"@type":"ListItem","position":3,"name":"实数的运算与不等式","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.real-calc.html"},{"@type":"ListItem","position":4,"name":"正底数整数幂关于指数的单调性","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.integer-power-exponent-monotone.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#3AA8D8">
+
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.integer-power-exponent-monotone.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis">数学分析</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.real-calc.html">实数的运算与不等式</a><span class="sep">›</span><span aria-current="page">正底数整数幂关于指数的单调性</span></span>
+</nav>
+
+<main id="main" class="wrap">
+
+  <header class="np-head">
+    <h1>正底数整数幂关于指数的单调性<span class="en" lang="en">Monotonicity of integer powers in the exponent</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.integer-power-exponent-monotone">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.integer-power-exponent-monotone.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3483 个概念</a>
+    </p>
+    <p class="full">有序域中固定正底数的整数幂随指数单调</p>
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 14</li><li>数学分析</li><li>实数的运算与不等式</li></ul>
+    <p class="idline"><code>prop.integer-power-exponent-monotone</code> · 指数 · 整数幂 · 有序域 · 单调性</p>
+    <p class="aka"><span class="aka-k">又称</span>整数指数单调性<span class="aka-s">·</span>integer exponent monotonicity</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$K$</span> 是<a class="pn-xlink" data-xlink="def.ordered-field" href="def.ordered-field.html" title="有序域">有序域</a>，固定 <span class="mx">$a\in K$</span> 且 <span class="mx">$a&gt;0$</span>。对于任意<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$m,n$</span>：</p><ul><li>若 <span class="mx">$a&gt;1$</span>，则 <span class="mx">$m&lt;n\iff a^m&lt;a^n$</span>；</li><li>若 <span class="mx">$0&lt;a&lt;1$</span>，则 <span class="mx">$m&lt;n\iff a^m&gt;a^n$</span>；</li><li>若 <span class="mx">$a=1$</span>，则 <span class="mx">$a^n=1$</span>。</li></ul><p>这些<a class="pn-xlink" data-xlink="def.power" href="def.power.html" title="整数幂">整数幂</a>均有定义，因为正元素在域中可逆。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.power.html">整数幂</a></section>
+<section class="sec notes"><h2>说明</h2><p>这里固定的是底数，变化的是<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>指数。固定正整数指数而比较非负底数，是另一条结论 <a class="pn-xlink" data-xlink="prop.nonnegative-power-monotone" href="prop.nonnegative-power-monotone.html" title="非负底数的正整数幂严格递增">非负底数的正整数幂严格递增</a>。不需要完备性。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$K$</span> be an <a class="pn-xlink" data-xlink="def.ordered-field" href="def.ordered-field.en.html" title="ordered field">ordered field</a> and fix <span class="mx">$a\in K$</span> with <span class="mx">$a&gt;0$</span>. For any integers <span class="mx">$m,n$</span>:</p><ul><li>If <span class="mx">$a&gt;1$</span>, then <span class="mx">$m&lt;n\iff a^m&lt;a^n$</span>.</li><li>If <span class="mx">$0&lt;a&lt;1$</span>, then <span class="mx">$m&lt;n\iff a^m&gt;a^n$</span>.</li><li>If <span class="mx">$a=1$</span>, then <span class="mx">$a^n=1$</span>.</li></ul><p>All these <a class="pn-xlink" data-xlink="def.power" href="def.power.en.html" title="integer powers">integer powers</a> are defined since a positive element of a field is invertible.</p><h3>Notes <span class="abs-state">draft</span></h3><p>Here the base is fixed and the integer exponent varies. Strict monotonicity in the nonnegative base with a fixed positive integer exponent is the distinct conclusion <a class="pn-xlink" data-xlink="prop.nonnegative-power-monotone" href="prop.nonnegative-power-monotone.en.html" title="Positive integer powers strictly increase with a nonnegative base">Positive integer powers strictly increase with a nonnegative base</a>. Completeness is not required.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.real-power">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.nth-root.html">n 次方根</a> <span class="plus">+</span> <a href="lem.archimedean.html">Archimedes 性质</a> <span class="plus">+</span> <a href="thm.real-ordered-field.html">ℝ 是完备有序域</a> <span class="plus">+</span> <a href="prop.power-rules.html">整数指数律</a> <span class="plus">+</span> <a href="def.real-power.html">有理指数与实数指数幂</a> <span class="plus">+</span> <a href="cor.archimedean-epsilon.html">Archimedes 的 ε 形式与取整</a> <span class="plus">+</span> <a href="prop.nonnegative-power-monotone.html">非负底数的正整数幂严格递增</a> <span class="plus">+</span> <a href="prop.archimedean-ordered-field-rational-density.html">阿基米德有序域中有理数稠密</a> <span class="arrow">⟹</span> <a href="prop.real-power-laws.html">实指数幂的良定义性与加法律</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">9 前提</span><a class="edge-perma" href="../proofs/imp.real-power.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">先通分，再从下方逼近实指数</div>
+<div data-conclusion="prop.real-power-laws"><strong>结论</strong><div lang="zh-CN"><p>对<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a> <span class="mx">$a&gt;0$</span>，<a class="pn-xlink" data-xlink="def.real-power" href="def.real-power.html" title="有理指数与实数指数幂">有理幂</a>与分数表示无关，<a class="pn-xlink" data-xlink="def.real-power" href="def.real-power.html" title="有理指数与实数指数幂">实数幂</a>的确界构造给出唯一确定的正实数，且在有理指数上与原定义相同。对任意实数 <span class="mx">$x,y$</span>，有 <span class="mx">$a^{x+y}=a^xa^y$</span>。当 <span class="mx">$a&gt;1$</span> 时指数越大幂越大，<span class="mx">$0&lt;a&lt;1$</span> 时严格递减，<span class="mx">$a=1$</span> 时恒为一。</p></div></div>
+  <div class="proof"><p><strong>有理指数良定义。</strong> 设 <span class="mx">$m/n = m'/n'$</span>（<span class="mx">$n, n' \ge 1$</span>），则 <span class="mx">$mn' = m'n$</span>。先用<a class="pn-xlink" data-xlink="prop.power-rules" href="prop.power-rules.html" title="整数指数律">整数指数律</a>比较两个幂。</p><div class="mx mx-d">$$(a^{m})^{n'} = a^{mn'} = a^{m'n} = (a^{m'})^{n}.$$</div><p>由 <a class="pn-xlink" data-xlink="thm.nth-root" href="thm.nth-root.html" title="n 次方根">n 次方根</a> 的唯一性（两边都为正），<a class="pn-xlink" data-xlink="thm.nth-root" href="thm.nth-root.html" title="n 次方根"><span class="mx">$\sqrt[nn']{(a^{m})^{n'}} = \sqrt[nn']{(a^{m'})^{n}}$</span></a>，即 <a class="pn-xlink" data-xlink="thm.nth-root" href="thm.nth-root.html" title="n 次方根"><span class="mx">$\sqrt[n]{a^{m}} = \sqrt[n']{a^{m'}}$</span></a>。所以 <span class="mx">$a^{r}$</span> 只依赖 <span class="mx">$r$</span>。</p><p><strong><a class="pn-xlink" data-xlink="def.real-power" href="def.real-power.html" title="有理指数与实数指数幂">有理指数加法</a>与倒数。</strong> 对 <span class="mx">$r,s\in\mathbb Q$</span>，取共同正分母 <span class="mx">$d$</span>，将 <span class="mx">$a^{r+s}$</span> 与 <span class="mx">$a^ra^s$</span> 都取 <span class="mx">$d$</span> 次幂，得到同一<a class="pn-xlink" data-xlink="def.power" href="def.power.html" title="整数幂">整数幂</a>；由<a class="pn-xlink" data-xlink="prop.nonnegative-power-monotone" href="prop.nonnegative-power-monotone.html" title="非负底数的正整数幂严格递增">非负底数的正整数幂严格递增</a>，二者相等。同理，<span class="mx">$(1/a)^r=1/a^r$</span>（同取 <span class="mx">$d$</span> 次幂）。</p><p><strong><a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>指数。</strong> 设 <span class="mx">$a &gt; 1$</span>、<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ"><span class="mx">$x \in \mathbb{R}$</span></a>。</p><p>集合 <span class="mx">$T := \{a^{q} : q \in \mathbb{Q},\ q &lt; x\}$</span> 非空（<a class="pn-xlink" data-xlink="prop.archimedean-ordered-field-rational-density" href="prop.archimedean-ordered-field-rational-density.html" title="阿基米德有序域中有理数稠密">有理数稠密</a>取 <span class="mx">$q &lt; x$</span>）且有<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">上界</a>：取有理 <span class="mx">$q_{1}$</span> 使 <span class="mx">$x &lt; q_{1}$</span>，由 <span class="mx">$a &gt; 1$</span> 时 <span class="mx">$a^{q}$</span> 关于 <span class="mx">$q$</span> 递增（通分后取共同分母次幂，按 <a class="pn-xlink" data-xlink="prop.integer-power-exponent-monotone" href="prop.integer-power-exponent-monotone.html" title="正底数整数幂关于指数的单调性">正底数整数幂关于指数的单调性</a> 比较<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>次幂；反之，正数取同一次正整数幂严格保序）知 <span class="mx">$a^{q} &lt; a^{q_{1}}$</span> 对一切 <span class="mx">$q &lt; x$</span> 成立。</p><p>故由<a class="pn-xlink" data-xlink="thm.real-ordered-field" href="thm.real-ordered-field.html" title="ℝ 是完备有序域">实数的确界性质</a>，<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界"><span class="mx">$a^{x} := \sup T$</span></a> 存在，且因 <span class="mx">$T$</span> 至少含一个正元素而为正。若 <span class="mx">$x$</span> 本身有理，记相应<a class="pn-xlink" data-xlink="def.real-power" href="def.real-power.html" title="有理指数与实数指数幂">有理幂</a>为 <span class="mx">$b$</span>，它是上界。又 <span class="mx">$a^{x-1/n}=b/a^{1/n}$</span>（有理指数加法与倒数律），且 <span class="mx">$0\le a^{1/n}-1\le(a-1)/n$</span>，因为把 <span class="mx">$a-1$</span> 分解为根减一乘以含 <span class="mx">$n$</span> 项的几何和，和中每项至少为一。于是 <span class="mx">$0&lt;b-b/a^{1/n}\le b(a-1)/n$</span>。给定 <span class="mx">$\varepsilon&gt;0$</span>，由 <a class="pn-xlink" data-xlink="cor.archimedean-epsilon" href="cor.archimedean-epsilon.html" title="Archimedes 的 ε 形式与取整">Archimedes 的 ε 形式与取整</a> 可取 <span class="mx">$n$</span> 使右端小于 <span class="mx">$\varepsilon$</span>。因此任何小于 <span class="mx">$b$</span> 的数都不是上界，故<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">上确界</a>就是 <span class="mx">$b$</span>。</p><p><strong>指数加法。</strong> 给定实数 <span class="mx">$x,y$</span>，由<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">确界定义</a>对所有有理 <span class="mx">$r&lt;x,s&lt;y$</span> 有 <span class="mx">$a^ra^s\le a^{x+y}$</span>。先对 <span class="mx">$s$</span> 再对 <span class="mx">$r$</span> 取上确界（若 <span class="mx">$c&gt;0$</span>，则 <span class="mx">$u$</span> 是所有 <span class="mx">$ct$</span> 的上界当且仅当 <span class="mx">$u/c$</span> 是所有 <span class="mx">$t$</span> 的上界，所以取上确界也只需乘以 <span class="mx">$c$</span>），得 <span class="mx">$a^xa^y\le a^{x+y}$</span>。反之，若<a class="pn-xlink" data-xlink="def.rat" href="def.rat.html" title="有理数 ℚ">有理数</a> <span class="mx">$t&lt;x+y$</span>，由 <a class="pn-xlink" data-xlink="prop.archimedean-ordered-field-rational-density" href="prop.archimedean-ordered-field-rational-density.html" title="阿基米德有序域中有理数稠密">阿基米德有序域中有理数稠密</a> 取有理数 <span class="mx">$t-y&lt;r&lt;x$</span>，令 <span class="mx">$s=t-r&lt;y$</span>。于是 <span class="mx">$a^t=a^ra^s\le a^xa^y$</span>，对 <span class="mx">$t$</span> 取上确界即得反向不等式。</p><p>若 <span class="mx">$x&lt;y$</span>，取有理数 <span class="mx">$0&lt;r&lt;y-x$</span>，则 <span class="mx">$a^{y-x}\ge a^r&gt;1$</span>，所以 <span class="mx">$a^y&gt;a^x$</span>。<span class="mx">$0&lt;a&lt;1$</span> 时对 <span class="mx">$1/a$</span> 的结论取倒数，得到正值、加法公式及严格递减性。有理数处的一致性由上述有理倒数律保证。<span class="mx">$a=1$</span> 时所有结论直接成立。</p><p>∎</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.integer-power-exponent-monotone">
+  <div class="edge-line"><span class="edge-head"><a href="def.power.html">整数幂</a>、<a href="prop.power-rules.html">整数指数律</a>、<a href="prop.order-rules.html">序与四则运算</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.integer-power-exponent-monotone.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">相邻幂作差，底数小于一时用倒数反序</div>
+<div data-conclusion="prop.integer-power-exponent-monotone"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$K$</span> 是<a class="pn-xlink" data-xlink="def.ordered-field" href="def.ordered-field.html" title="有序域">有序域</a>，固定 <span class="mx">$a\in K$</span> 且 <span class="mx">$a&gt;0$</span>。对于任意<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$m,n$</span>：</p><ul><li>若 <span class="mx">$a&gt;1$</span>，则 <span class="mx">$m&lt;n\iff a^m&lt;a^n$</span>；</li><li>若 <span class="mx">$0&lt;a&lt;1$</span>，则 <span class="mx">$m&lt;n\iff a^m&gt;a^n$</span>；</li><li>若 <span class="mx">$a=1$</span>，则 <span class="mx">$a^n=1$</span>。</li></ul><p>这些<a class="pn-xlink" data-xlink="def.power" href="def.power.html" title="整数幂">整数幂</a>均有定义，因为正元素在域中可逆。</p></div></div>
+  <div class="proof"><p>当 <span class="mx">$a&gt;1$</span> 时，非负<a class="pn-xlink" data-xlink="def.power" href="def.power.html" title="整数幂">整数幂</a>的正性由归纳得到，负整数幂则由正数的倒数仍为正得到。因此对每个<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$n$</span>，由 <a class="pn-xlink" data-xlink="prop.power-rules" href="prop.power-rules.html" title="整数指数律">整数指数律</a> 的<a class="pn-xlink" data-xlink="prop.power-rules" href="prop.power-rules.html" title="整数指数律">指数律</a>及<a class="pn-xlink" data-xlink="def.ordered-field" href="def.ordered-field.html" title="有序域">有序域</a>的运算保序性，</p><div class="mx mx-d">$$a^{n+1}-a^n=a^n(a-1)&gt;0.$$</div><p>故 <span class="mx">$n\mapsto a^n$</span> 在整数上严格递增。若 <span class="mx">$m&lt;n$</span>，逐步比较得到 <span class="mx">$a^m&lt;a^n$</span>；反之若 <span class="mx">$a^m&lt;a^n$</span>，<span class="mx">$m=n$</span> 或 <span class="mx">$m&gt;n$</span> 均不可能，故 <span class="mx">$m&lt;n$</span>。</p><p>当 <span class="mx">$0&lt;a&lt;1$</span> 时，<span class="mx">$1/a&gt;1$</span>。对底数 <span class="mx">$1/a$</span> 应用刚证结论，用 <span class="mx">$(1/a)^k=1/a^k$</span>（<span class="mx">$k$</span> 为整数）及正数<a class="pn-xlink" data-xlink="prop.order-rules" href="prop.order-rules.html" title="序与四则运算">取倒数反序</a>，得 <span class="mx">$m&lt;n\iff a^m&gt;a^n$</span>。当 <span class="mx">$a=1$</span> 时，由整数幂定义，所有整数次幂均为 <span class="mx">$1$</span>。</p></div>
+  <div class="edge-note"><p>设 <span class="mx">$K$</span> 是<a class="pn-xlink" data-xlink="def.ordered-field" href="def.ordered-field.html" title="有序域">有序域</a>，固定 <span class="mx">$a\in K$</span> 且 <span class="mx">$a&gt;0$</span>。对于任意<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$m,n$</span>：</p><ul><li>若 <span class="mx">$a&gt;1$</span>，则 <span class="mx">$m&lt;n\iff a^m&lt;a^n$</span>；</li><li>若 <span class="mx">$0&lt;a&lt;1$</span>，则 <span class="mx">$m&lt;n\iff a^m&gt;a^n$</span>；</li><li>若 <span class="mx">$a=1$</span>，则 <span class="mx">$a^n=1$</span>。</li></ul><p>这些<a class="pn-xlink" data-xlink="def.power" href="def.power.html" title="整数幂">整数幂</a>均有定义，因为正元素在域中可逆。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.integer-exponent-monotone-power">
+  <div class="edge-line"><span class="edge-head"><a href="def.power.html">整数幂</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>固定正底数，比较不同<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>指数对应的幂。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.gap-prop.power-rules-ordered-field">
+  <div class="edge-line"><span class="edge-head"><a href="def.ordered-field.html">有序域</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.power" href="def.power.html" title="整数幂">整数幂</a>关于指数的大小比较在<a class="pn-xlink" data-xlink="def.ordered-field" href="def.ordered-field.html" title="有序域">有序域</a>中进行。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Lang, Algebra, Ch. I</li><li>J. S. Milne, Group Theory, v4.01 (2025-11-06), equation (4), p. 9（群中整数幂规则；环和有序域版本见此处证明）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">26 个</span></h2><ul class="sibs"><li><a href="def.factorial.html">阶乘</a><span class="lay">layer 3</span></li><li><a href="def.binomial-coefficient.html">二项式系数</a><span class="lay">layer 4</span></li><li><a href="prop.binomial-coefficient-laws.html">二项式系数的基本性质</a><span class="lay">layer 7</span></li><li><a href="def.abs.html">绝对值 |x|</a><span class="lay">layer 9</span></li><li><a href="def.power.html">整数幂</a><span class="lay">layer 9</span></li><li><a href="prop.order-rules.html">序与四则运算</a><span class="lay">layer 9</span></li><li><a href="def.nonnegative-nth-root.html">非负 n 次方根</a><span class="lay">layer 10</span></li><li><a href="thm.bernoulli.html">Bernoulli 不等式</a><span class="lay">layer 10</span></li><li><a href="prop.power-rules.html">整数指数律</a><span class="lay">layer 13</span></li><li><a href="prop.nonnegative-power-monotone.html">非负底数的正整数幂严格递增</a><span class="lay">layer 14</span></li><li><a href="thm.binomial.html">二项式定理</a><span class="lay">layer 14</span></li><li><a href="thm.nth-root.html">n 次方根</a><span class="lay">layer 15</span></li><li><a href="def.real-power.html">有理指数与实数指数幂</a><span class="lay">layer 17</span></li><li><a href="prop.field-rules.html">环与域的基本等式</a><span class="lay">layer 18</span></li><li><a href="prop.abs-properties.html">绝对值的运算性质</a><span class="lay">layer 19</span></li><li><a href="cor.archimedean-epsilon.html">Archimedes 的 ε 形式与取整</a><span class="lay">layer 20</span></li><li><a href="thm.triangle.html">三角不等式</a><span class="lay">layer 20</span></li><li><a href="prop.archimedean-ordered-field-rational-density.html">阿基米德有序域中有理数稠密</a><span class="lay">layer 21</span></li><li><a href="lem.archimedean.html">Archimedes 性质</a><span class="lay">layer 22</span></li><li><a href="def.tan-cot-sec.html">正切、余切、正割、余割</a><span class="lay">layer 24</span></li><li><a href="prop.real-power-laws.html">实指数幂的良定义性与加法律</a><span class="lay">layer 24</span></li><li><a href="def.inverse-trig.html">反三角函数</a><span class="lay">layer 25</span></li><li><a href="prop.trig-quotient-rules.html">三角函数的平方恒等式与商的导数</a><span class="lay">layer 34</span></li><li><a href="prop.trig-principal-intervals.html">三角函数在主值区间上的双射</a><span class="lay">layer 36</span></li><li><a href="prop.inverse-trig-derivatives.html">反三角函数的导数与端点</a><span class="lay">layer 37</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.integer-power-exponent-monotone">在星图里打开「正底数整数幂关于指数的单调性」</a>　·　
+      <a href="../browse/analysis.real-calc.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.integer-power-exponent-monotone.md">Markdown 原文</a>　·　
+      <a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>e5912d7a46</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.integer-power-exponent-monotone</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

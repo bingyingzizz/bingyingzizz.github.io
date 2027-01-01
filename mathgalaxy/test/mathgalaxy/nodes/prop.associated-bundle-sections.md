@@ -19,4 +19,6 @@ layer 29 · 命题 · 丛的示性类 · 微分几何
 
 refs: Karl-Hermann Neeb, Differential Topology of Fiber Bundles, 作者版 2024-01-22, Proposition 1.6.3 and Example 1.6.4, p. 14, https://www.math.fau.de/wp-content/uploads/2024/01/bundle-lect.pdf（等变函数与截面的对应，线性表示的配丛）
 
+> 说明见 `notes/prop.associated-bundle-sections.md`
+
 引用：`prop.associated-bundle-sections`（内容 v1.0.0）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

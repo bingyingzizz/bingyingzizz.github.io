@@ -2,7 +2,8 @@
 English entry · root `../`
 [in graph](../#n=prop.pullback-forms)　·　[Chinese page (authoritative)](./prop.pullback-forms.md)
 
-> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
+> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement reviewed · notes draft · name derived
 
 layer 33 · proposition · cluster Moving Frames and Structure Equations (`diffgeom.frame`) · Differential Geometry
 names: `Pullback (Open Sets)` (short) · `Pullback: Between Open Sets` (full)

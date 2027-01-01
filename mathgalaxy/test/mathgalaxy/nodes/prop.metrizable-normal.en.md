@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 21 · proposition · cluster Metrizability (`topology.metrizable`) · Topology
+layer 22 · proposition · cluster Metrizability (`topology.metrizable`) · Topology
 names: `Metrizable Spaces` (short) · `Properties of Metrizable Spaces` (full)
 
 ## Statement · **reviewed**

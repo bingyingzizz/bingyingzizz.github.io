@@ -2,6 +2,6 @@
 
 def.barycentric-subdivision used by lem.subdivision-mesh
 
-For the barycentric subdivision, map its vertices to the barycenters of the faces.
+Simplices of the subdivision are strict face chains, and the estimate is made on the convex hulls of the face barycenters. See `def.barycentric-subdivision`.
 
 [Chinese original](./dep.subdivision-mesh-uses-barycentric-subdivision.md)

@@ -2,16 +2,9 @@
 English entry · root `../`
 [in graph](../#n=def.path-homotopy)　·　[Chinese page (authoritative)](./def.path-homotopy.md)
 
-- [dep.product-path-homotopy](../proofs/dep.product-path-homotopy.en.md) · definition (draft)
+written $\alpha \simeq_{p} \beta$. Equivalently, $\alpha \simeq \beta \; (\operatorname{rel} \{0, 1\})$.
 
-- [dep.quotient-set-path-homotopy](../proofs/dep.quotient-set-path-homotopy.en.md) · definition (reviewed)
+The **path homotopy class** of $\alpha$ is written $[\alpha]$, i.e. $\{\, \beta : \beta \simeq_{p} \alpha \,\}$.
+A path homotopy class of closed paths is also called a **homotopy class** (based at $x_{0}$).
 
-- [e34.definition](../proofs/e34.definition.en.md) · definition (reviewed)
-
-- [e35.definition](../proofs/e35.definition.en.md) · definition (reviewed)
-
-- [e53.definition](../proofs/e53.definition.en.md) · definition (reviewed)
-
-
-Cite: `def.path-homotopy` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/def.path-homotopy.en.7.md

@@ -3,6 +3,7 @@ n 维 Lebesgue 测度与其完备化
 layer 24 · 定义 · 微分定理 · 实变函数+数学分析
 [在星图里打开](../#n=def.lebesgue-measure-euclidean)　·　[节点索引](../index.md)
 
+一般概念 · [完备测度](./def.complete-measure.md)
 相关性质与结果 · [Lebesgue 测度的方盒刻画与构造](./prop.lebesgue-euclidean-boxes.md)
 
 设 $n\ge1$，以 $m_1$ 表示实直线上的 Borel 长度测度，即 $m_1((a,b])=b-a$。$\mathbb R^n$ 上的 Borel Lebesgue 测度 $m_B$ 定义为 $m_1$ 的 $n$ 重乘积测度；其测度完备化 $m$ 称为 $n$ 维 Lebesgue 测度，定义域记作 $\mathcal L^n$，其中的元素称为 Lebesgue 可测集。

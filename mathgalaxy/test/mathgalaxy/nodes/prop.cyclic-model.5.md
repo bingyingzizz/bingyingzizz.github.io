@@ -8,7 +8,7 @@
 - ⇒ [`cor.prime-order-cyclic`](../nodes/cor.prime-order-cyclic.md) 素数阶群的非单位元都是生成元
 - ⇒ [`prop.order-of-power`](../nodes/prop.order-of-power.md) 幂的阶与循环群的生成元
 - ⇒ [`prop.cyclic-subgroups`](../nodes/prop.cyclic-subgroups.md) 循环群的子群
-- ⇒ [`thm.euler-theorem`](../nodes/thm.euler-theorem.md) Euler 定理
+- ⇒ [`prop.finite-group-power-order`](../nodes/prop.finite-group-power-order.md) 有限群元素的阶整除群阶
 - ⇒ [`thm.order-divides-phi`](../nodes/thm.order-divides-phi.md) 阶整除 Euler 函数
 
 > 续见 [nodes/prop.cyclic-model.6.md](./prop.cyclic-model.6.md)

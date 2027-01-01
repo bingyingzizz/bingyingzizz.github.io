@@ -7,6 +7,6 @@ English entry · root `../`
 3. Constant maps induce zero homomorphisms.
 4. If $X\ne\emptyset$, there is a short exact sequence
 $$0\to\widetilde H_0(X)\to H_0(X)\xrightarrow{\bar\varepsilon}\mathbb Z\to0,$$
-where $\bar\varepsilon$ is induced by augmentation. Each poi
+where $\bar\varepsilon$ is induced by augmentation. This seq
 
 > continued in nodes/prop.reduced-homology-properties.en.3.md

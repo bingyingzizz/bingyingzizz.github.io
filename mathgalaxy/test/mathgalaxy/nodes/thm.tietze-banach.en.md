@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 25 · theorem · cluster Condensed Derived Functors (`cond.cohomology`) · Condensed Mathematics / Topology
+layer 27 · theorem · cluster Condensed Derived Functors (`cond.cohomology`) · Condensed Mathematics / Topology
 
 ## Statement · **reviewed**
 Let $X$ be a **normal** topological space, $K \subseteq X$ a **compact** subset, and $V$ a **real Banach space**. Then the restriction map

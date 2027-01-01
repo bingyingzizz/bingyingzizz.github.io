@@ -17,4 +17,6 @@ $$\nabla_g f=\sum_{i,j=1}^n g^{ij}\frac{\partial f}{\partial x^j}\frac{\partial}
 
 refs: John M. Lee, Introduction to Smooth Manifolds, 2nd ed., Ch. 13, pp. 342–343
 
+> 说明见 `notes/prop.riemannian-gradient-well-defined.md`
+
 引用：`prop.riemannian-gradient-well-defined`（内容 v1.0.0）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

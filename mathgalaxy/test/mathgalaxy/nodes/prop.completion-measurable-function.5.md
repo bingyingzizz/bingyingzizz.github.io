@@ -3,3 +3,4 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - ⇒ [`thm.fubini-complete`](../nodes/thm.fubini-complete.md) 完备化上的 Fubini–Tonelli 定理
+- ⇒ [`prop.convolution-l1-well-defined`](../nodes/prop.convolution-l1-well-defined.md) L¹ 卷积的几乎处处存在性与范数估计

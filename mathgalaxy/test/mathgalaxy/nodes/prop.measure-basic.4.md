@@ -5,9 +5,9 @@
 - ⇒ [`ex.lebesgue-composition`](../nodes/ex.lebesgue-composition.md) 连续内函数与 Lebesgue 可测外函数的复合反例
 - ⇒ [`prop.completion-measurable-function`](../nodes/prop.completion-measurable-function.md) 完备化后可改在零集上
 - ⇒ [`thm.mct`](../nodes/thm.mct.md) 单调收敛定理
-- ⇒ [`thm.differentiate-under-integral`](../nodes/thm.differentiate-under-integral.md) 交换极限/导数与积分
+- ⇒ [`thm.differentiate-under-integral`](../nodes/thm.differentiate-under-integral.md) 积分号下求导
+- ⇒ [`thm.continuity-under-integral`](../nodes/thm.continuity-under-integral.md) 积分号下取极限与参数连续性
 - ⇒ [`prop.almost-uniform-convergence`](../nodes/prop.almost-uniform-convergence.md) 近一致收敛与其他收敛方式
 - ⇒ [`cor.dominated-L1-convergence`](../nodes/cor.dominated-L1-convergence.md) 可积控制下的几乎处处收敛蕴含 L¹ 收敛
-- ⇒ [`prop.measure-limit-unique`](../nodes/prop.measure-limit-unique.md) 依测度极限的唯一性与收敛子列
 
 > 续见 [nodes/prop.measure-basic.5.md](./prop.measure-basic.5.md)

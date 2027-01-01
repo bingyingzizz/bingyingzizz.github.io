@@ -1,10 +1,10 @@
 # 拓扑阿贝尔群 / Topological Abelian Groups（cond.topo）· 节点清单（第 1/3 页）
 
 造出「拓扑阿贝尔群 → 凝聚态阿贝尔群」这条通道：关联凝聚态群（保所有极限）→ 连续同态即内部 Hom → 正合列的搬运 → Pontryagin 对偶 → 局部紧阿贝尔群不是阿贝尔范畴。
-中心天体 thm.pontryagin-van-kampen　·　21 个节点　·　根 `../`　·　续页 `index/cond.topo.2.md`
+中心天体 thm.pontryagin-van-kampen　·　22 个节点　·　根 `../`　·　续页 `index/cond.topo.2.md`
 
 - def.topo-ab-group　拓扑阿贝尔群　layer 11
-- prop.topo-ab-hom-compact-open　连续同态空间的拓扑群结构　layer 12
+- prop.topo-ab-hom-compact-open　连续同态空间的拓扑群结构　layer 13
 - prop.abhaus-strict-exact　Hausdorff 拓扑阿贝尔群的核与余核　layer 19
 - prop.lc-ab-preabelian　局部紧阿贝尔群不是阿贝尔范畴　layer 20
 - def.circle-group　圆群　layer 20

@@ -1,9 +1,9 @@
-# entire and meromorphic functions　`def.entire-meromorphic`
+# Meromorphic function　`def.entire-meromorphic`
 English entry · root `../`
 [in graph](../#n=def.entire-meromorphic)　·　[Chinese page (authoritative)](./def.entire-meromorphic.md)
 
-## Notes · **reviewed**
-See `prop.meromorphic-quotient` for local quotient representations, `prop.sphere-meromorphic-rational` for classification on the sphere, and `thm.liouville` for the conclusion about bounded entire functions.
+## Notes · **draft**
+See `prop.meromorphic-quotient` for local quotient representations, `prop.sphere-meromorphic-rational` for classification on the sphere. For bounded entire functions see the properties of `def.entire-function`.
 
 ⭐ Examples: $1/\sin z$ (pole at $k\pi$), $\tan z$, and the $\Gamma$ function (poles at $0, -1, -2, \ldots$).
 

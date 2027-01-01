@@ -1,11 +1,9 @@
-# imp.abel-dirichlet · implication · reviewed translation
+# imp.abel-dirichlet · implication · draft translation
 
-**Abel's test.** The bounded monotone convergence theorem gives $b_n\to b\in\mathbb R$. Since $\sum a_n$ converges, its partial sums converge. The tail lies within $1$ of the limit and the finitely many initial terms are bounded as well. Apply Dirichlet's test just proved to $b_n-b$, which tends monotonically to zero, then use linearity to combine the series
+**Dirichlet's test.** For $b_n$ nonincreasing and tending to zero, apply the finite identity of `lem.abel-summation` directly to estimate the tails. Suppose $|A_n|\le M$ and $b_n\downarrow0$. For $n>m$ substitute $a_k=A_k-A_{k-1}$ into the block sum to obtain $\sum_{k=m+1}^{n}a_kb_k=\sum_{k=m+1}^{n}A_kb_k-\sum_{k=m}^{n-1}A_kb_{k+1}$. Separate the two endpoint terms $A_nb_n$ and $A_mb_{m+1}$ to get
+$$\sum_{k=m+1}^{n}a_kb_k=A_nb_n-A_mb_{m+1}+\sum_{k=m+1}^{n-1}A_k(b_k-b_{k+1}),$$
+Hence
+$$\Bigl|\sum_{k=m+1}^{n}a_kb_k\Bigr|\le M\Bigl(b_n+b_{m+1}+\sum_{k=m+1}^{n-1}(b_k-b_{k+1})\Bigr)=2Mb_{m+1}\to0\qquad(m\to\infty).$$
+The Cauchy criterion (`thm.cauchy-criterion-series`) now gives
 
-$$\sum a_n b_n=\sum a_n(b_n-b)+b\sum a_n.$$
-
-For complex $a_n$, boundedness or convergence of the partial sums passes to the real and imaginary parts. Since $b_n$ is real, apply the results to each part and recombine.
-
-Summation by parts applies to the part tending to zero. The constant part requires convergence of the original series.
-
-[Chinese original](./imp.abel-dirichlet.md)
+> continued in proofs/imp.abel-dirichlet.en.3.md

@@ -1,16 +1,11 @@
-# Euler 定理：Lagrange 定理在单位群上的特例
+# Euler 定理：有限群幂恒等式在单位群上的特例
 `imp.nt-lagrange-euler` · 推出 · strong 边 · 根 `../`
 
-`thm.lagrange` Lagrange 定理 + `prop.zmodn-units` 剩余类环的单位群 + `prop.cyclic-model` 循环子群与元素的阶 + `def.congruence` 同余 + `def.zmodn` 剩余类环 → `thm.euler-theorem` Euler 定理
+`prop.finite-group-power-order` 有限群元素的阶整除群阶 + `prop.zmodn-units` 剩余类环的单位群 + `def.congruence` 同余 + `def.zmodn` 剩余类环 → `thm.euler-theorem` Euler 定理
 
-由 `prop.zmodn-units`，单位群 $G=(\mathbb Z/n\mathbb Z)^{\times}$ 的阶为 $\varphi(n)$，且 $[a]\in G$。
+由 `prop.zmodn-units`，单位群 $G=(\mathbb Z/n\mathbb Z)^{\times}$ 的阶为 $\varphi(n)$，且 $[a]\in G$。模 $1$ 时该群为平凡群。
+  
+由 `prop.finite-group-power-order`，$[a]^{|G|}=1$。换回同余语言：
+$$a^{\varphi(n)}\equiv1\pmod n.$$
 
-
-
-对任意 $[a] \in G$，考虑由 $[a]$ 生成的循环子群 $H = \langle [a] \rangle$。由 Lagrange 定理，$|H| \mid |G|$，即 $|G| = |H| \cdot m$。
-
-
-
-而 $[a]^{|H|} = 1$（循环群的阶就是元素的阶），故 $[a]^{|G|} = ([a]^{|H|})^{m} = 1$。换回同余语言：$a^{\varphi(n)} \equiv 1 \pmod n$。
-
-> 这条证明里只有一步是群论（Lagrange 定理给出 $|H|\mid|G|$），其余都是同余语言的翻译；显式写出 $H=\langle[a]\rangle$ 只是把这一步落成子群的形式。
+> 一般有限群的幂恒等式应用于模 n 的单位群，再译回同余语言。

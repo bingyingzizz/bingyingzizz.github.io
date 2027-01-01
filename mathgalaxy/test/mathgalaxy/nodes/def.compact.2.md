@@ -2,6 +2,7 @@
 [在星图里打开](../#n=def.compact)　·　第 1 页 [nodes/def.compact.md](./def.compact.md)
 
 ## 主题与特例（续）
+- 一般概念 · [仿紧空间](./def.paracompact.md)
 - 相关性质与结果 · [紧的三个等价刻画](./thm.metric-compact-equiv.md)
 - 相关性质与结果 · [紧子集是闭的](./prop.compact-subset-closed.md)
 - 相关性质与结果 · [子集的紧性刻画](./prop.subset-compact-equiv.md)

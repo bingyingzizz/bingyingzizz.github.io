@@ -8,6 +8,6 @@
 - 被 [`prop.measurable-product-and-realimag`](../nodes/prop.measurable-product-and-realimag.md) 积空间与实虚部 用
 - 被 [`def.integral-real`](../nodes/def.integral-real.md) 扩充实值函数的积分 用
 - 被 [`def.integrable`](../nodes/def.integrable.md) 可积 / L¹ 用
-- 被 [`def.convergence-in-measure`](../nodes/def.convergence-in-measure.md) 依测度收敛 用
+- 被 [`prop.integrable-domination`](../nodes/prop.integrable-domination.md) 可积控制判据 用
 
 > 续见 [nodes/def.measurable-function.8.md](./def.measurable-function.8.md)

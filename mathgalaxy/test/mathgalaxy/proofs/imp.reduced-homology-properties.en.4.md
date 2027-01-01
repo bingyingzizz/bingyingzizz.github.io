@@ -1,5 +1,5 @@
 # imp.reduced-homology-properties · implication · draft translation
 
-**Degree-zero splitting.** If $x\in X$ then $\bar\varepsilon_X[x]=1$, so $\bar\varepsilon_X$ is surjective. The short sequence is exact and $1\mapsto[x]$ is a section. Every class $a\in H_0(X)$ decomposes uniquely as $\bigl(a-\bar\varepsilon_X(a)[x]\bigr)+\bar\varepsilon_X(a)[x]$, with first term in $\widetilde H_0(X)$, giving the direct sum decomposition.
+**Homotopy and constant maps.** By `thm.homotopy-invariance` homotopic maps induce equal maps on ordinary homology, hence equal restrictions to the zero-degree kernel. Homotopy equivalence $f$ and inverse up to homotopy $h$ satisfy $h_*f_*=1$ and $f_*h_*=1$, so $f_*$ is an isomorphism. A contractible space is homotopy equivalent to a singleton, whose reduced homology is zero by `prop.point-homology`. Constant maps factor through a singleton, with zero reduced homology in the middle, so induce zero maps.
 
-[Chinese original](./imp.reduced-homology-properties.md)
+> continued in proofs/imp.reduced-homology-properties.en.5.md

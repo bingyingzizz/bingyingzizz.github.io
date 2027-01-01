@@ -2,7 +2,8 @@
 English entry · root `../`
 [in graph](../#n=def.radon-measure)　·　[Chinese page (authoritative)](./def.radon-measure.md)
 
-> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
+> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement reviewed · notes draft · name derived
 
 layer 21 · definition · cluster Constructing Measures (`analysis.measure`) · Functions of a Real Variable / Mathematical Analysis
 

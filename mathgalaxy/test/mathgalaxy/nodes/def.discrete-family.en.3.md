@@ -4,6 +4,8 @@ English entry · root `../`
 
 Distinct members of a discrete family must be disjoint. The family of singletons above disproves the converse.
 
+A discrete family is a special case of `def.locally-finite-family`: every point has an open neighborhood meeting at most one member, hence meeting only finitely many members; members are counted by index.
+
 ## Incoming relations and proofs
 
 - [dep.discrete-neighborhood](../proofs/dep.discrete-neighborhood.en.md) · definition (draft)

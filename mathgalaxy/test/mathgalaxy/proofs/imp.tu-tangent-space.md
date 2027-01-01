@@ -1,7 +1,7 @@
 # 图卡相容 $\implies$ 切向量与卡无关，并给出坐标基
 `imp.tu-tangent-space` · 推出 · strong 边 · 根 `../`
 
-`def.tangent-space-manifold` 切空间 + `thm.chain-rule-multi` 多元链式法则 + `thm.ftc-riemann-part2` Newton–Leibniz 公式 + `prop.hausdorff-compact-closed` Hausdorff 空间的紧子集闭 + `thm.differentiate-under-integral` 交换极限/导数与积分 → `prop.tangent-space-coordinates` 切空间的坐标基与导子刻画
+`def.tangent-space-manifold` 切空间 + `thm.chain-rule-multi` 多元链式法则 + `thm.ftc-riemann-part2` Newton–Leibniz 公式 + `prop.hausdorff-compact-closed` Hausdorff 空间的紧子集闭 + `thm.differentiate-under-integral` 积分号下求导 → `prop.tangent-space-coordinates` 切空间的坐标基与导子刻画
 
 **(a) 良定义。** 设 $\gamma_{1},\gamma_{2}$ 在卡 $(U,\varphi)$ 里速度相同。对另一张卡 $(V,\psi)$，链式法则给出
 

@@ -1,7 +1,7 @@
 # 比较区间长度、函数高度与每点被覆盖的次数
 `imp.convergence-moving-intervals` · 推出 · strong 边 · 根 `../`
 
-`def.uniform-convergence` 一致收敛 + `def.ae-convergence` 几乎处处收敛 + `def.almost-uniform-convergence` 近一致收敛 + `def.convergence-in-measure` 依测度收敛 + `def.convergence-modes` 五种收敛 + `def.integral-simple` 简单函数的积分 + `prop.nonnegative-integral-order` 非负积分的单调性与零集不变性 → `prop.convergence-counterexamples` 四个标准反例
+`def.uniform-convergence` 一致收敛 + `def.ae-convergence` 几乎处处收敛 + `def.almost-uniform-convergence` 近一致收敛 + `def.convergence-in-measure` 依测度收敛 + `def.convergence-modes` L¹ 收敛 + `def.integral-simple` 简单函数的积分 + `prop.nonnegative-integral-order` 非负积分的单调性与零集不变性 + `def.lp-norm` L^p 空间与（拟）范数 → `prop.convergence-counterexamples` 四个标准反例
 
 前三列均非负，高度与区间长度的乘积为一，故 $L^1$ 范数不趋零。
 

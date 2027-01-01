@@ -3,4 +3,4 @@
 
 `def.inner-product` 内积 → `def.arc-length` 弧长
 
-弧长的被积函数 $\lVert\gamma'\rVert = \sqrt{\langle\gamma',\gamma'\rangle}$ 就是 $\mathbb{R}^{3}$ 的内积给出的范数。
+弧长的被积函数 $\lVert\gamma'\rVert = \sqrt{\langle\gamma',\gamma'\rangle}$ 就是 $\mathbb{R}^{n}$ 的内积给出的范数。

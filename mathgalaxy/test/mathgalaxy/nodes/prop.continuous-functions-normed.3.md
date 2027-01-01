@@ -2,6 +2,7 @@
 [在星图里打开](../#n=prop.continuous-functions-normed)　·　第 1 页 [nodes/prop.continuous-functions-normed.md](./prop.continuous-functions-normed.md)　·　上一页 [nodes/prop.continuous-functions-normed.2.md](./prop.continuous-functions-normed.2.md)
 
 ## 为什么成立（入边，证明在 proofs/）（续）
-- [`def.banach-ab-group`](../nodes/def.banach-ab-group.md) Banach 阿贝尔群 + [`def.semi-normed-ab-group`](../nodes/def.semi-normed-ab-group.md) 半范数阿贝尔群 + [`prop.stone-clopen-refinement`](../nodes/prop.stone-clopen-refinement.md) Stone 空间的闭开加细：逐点验证后取上确界　[proofs/imp.continuous-functions-normed.md](../proofs/imp.continuous-functions-normed.md)
+- [`def.continuous-map`](../nodes/def.continuous-map.md) 连续映射：用到了定义 连续映射　[proofs/dep.cond70-def-continuous-map-to-prop-continuous-functions-normed.md](../proofs/dep.cond70-def-continuous-map-to-prop-continuous-functions-normed.md)
+- [`def.stone-space`](../nodes/def.stone-space.md) Stone 空间：用到了定义 Stone 空间　[proofs/dep.stone-cfn-approximation.md](../proofs/dep.stone-cfn-approximation.md)
 
 > 续见 [nodes/prop.continuous-functions-normed.4.md](./prop.continuous-functions-normed.4.md)

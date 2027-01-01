@@ -1,4 +1,4 @@
-# 整函数与亚纯函数　`def.entire-meromorphic`　·　续页（第 2 页）
+# 亚纯函数　`def.entire-meromorphic`　·　续页（第 2 页）
 [在星图里打开](../#n=def.entire-meromorphic)　·　第 1 页 [nodes/def.entire-meromorphic.md](./def.entire-meromorphic.md)
 
 ## 为什么成立（入边，证明在 proofs/）（续）

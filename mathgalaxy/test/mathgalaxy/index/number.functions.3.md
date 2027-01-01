@@ -7,9 +7,9 @@
 - thm.chebyshev-estimate　Чебышёв 估计　layer 31
 - thm.bertrand　Bertrand 假设　layer 31
 - prop.dirichlet-euler-product　Dirichlet L 函数的 Euler 乘积　layer 31
-- lem.abel-theta-pi　θ 与 π 的 Abel 变换　layer 32
 - thm.euler-product　Euler 乘积　layer 32
-- lem.theta-pi-equivalence　θ~x 与 π~x/log x 等价　layer 33
+- lem.abel-theta-pi　θ 与 π 的 Abel 变换　layer 33
 - cor.dirichlet-principal-euler-product　主特征标的 L 函数　layer 33
+- lem.theta-pi-equivalence　θ~x 与 π~x/log x 等价　layer 34
 
 > 续见 `index/number.functions.4.md`

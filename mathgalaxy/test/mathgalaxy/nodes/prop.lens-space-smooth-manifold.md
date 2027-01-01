@@ -3,7 +3,7 @@
 layer 37 · 命题 · 基本群 · 拓扑学
 [在星图里打开](../#n=prop.lens-space-smooth-manifold)　·　[节点索引](../index.md)
 
-一般结论 · [自由真不连续作用的光滑商](./lem.free-proper-quotient-manifold.md)
+一般结论 · [有限群自由光滑作用的商流形](./lem.free-proper-quotient-manifold.md)
 所属主题 · [透镜空间](./def.lens-space.md)
 
 若 $p\ge2$ 且 $\gcd(p,q)=1$，则 $L(p,q)$ 有唯一使商映射 $S^3\to L(p,q)$ 成为局部微分同胚的光滑结构，维数为三。

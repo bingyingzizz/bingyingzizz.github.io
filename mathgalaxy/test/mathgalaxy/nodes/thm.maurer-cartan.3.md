@@ -2,7 +2,7 @@
 [在星图里打开](../#n=thm.maurer-cartan)　·　第 1 页 [nodes/thm.maurer-cartan.md](./thm.maurer-cartan.md)　·　上一页 [nodes/thm.maurer-cartan.2.md](./thm.maurer-cartan.2.md)
 
 ## 陈述（续）
-$\mathfrak{g}$-值 $1$-形式 $\omega := \sum_{i}\omega^{i}e_{i} \in \Omega^{1}(G;\mathfrak{g})$ 叫 **Maurer–Cartan 形式**。它与基的选取无关，因为 $\omega_g(v)=\mathrm d(L_{g^{-1}})_g(v)$。对两个 $\mathfrak g$-值 $1$-形式约定
+$\mathfrak{g}$-值 $1$-形式 $\omega := \sum_{i}\omega^{i}e_{i} \in \Omega^{1}(G;\mathfrak{g})$ 正是 `def.maurer-cartan-form`，因为 $\omega_g(v)=\mathrm d(L_{g^{-1}})_g(v)$。对两个 $\mathfrak g$-值 $1$-形式约定
 
 $$[\alpha\wedge\beta](X,Y):=[\alpha(X),\beta(Y)]-[\alpha(Y),\beta(X)],$$
 

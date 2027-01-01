@@ -1,7 +1,7 @@
 # 球示性函数的控制收敛
 `imp.dct-average-continuous` · 推出 · strong 边 · 根 `../`
 
-`thm.dct` 控制收敛定理 + `prop.ball-volume-scaling` 欧氏球体积的缩放公式 + `def.average-operator` 平均算子 Aᵣ + `def.locally-integrable` 局部可积 + `prop.L1-vector-space` L¹ 是向量空间 + `def.integral-complex` 复函数的积分 + `prop.integrability-criteria` 正负部与实虚部的可积性判据 → `lem.average-continuous` 平均算子联合连续
+`thm.dct` 控制收敛定理 + `prop.ball-volume-scaling` 欧氏球体积的缩放公式 + `def.average-operator` 平均算子 Aᵣ + `def.locally-integrable` 局部可积 + `prop.L1-vector-space` L¹ 是向量空间 + `def.integral-complex` 复函数的积分 + `prop.integrable-domination` 可积控制判据 → `lem.average-continuous` 平均算子联合连续
 
 $\chi_{B(x_k,r_k)}(y) \longrightarrow \chi_{B(x_0,r_0)}(y) \qquad \text{a.e. } y .$
 

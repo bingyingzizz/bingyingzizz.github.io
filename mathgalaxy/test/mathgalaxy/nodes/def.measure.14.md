@@ -2,12 +2,14 @@
 [在星图里打开](../#n=def.measure)　·　第 1 页 [nodes/def.measure.md](./def.measure.md)　·　上一页 [nodes/def.measure.13.md](./def.measure.13.md)
 
 ## 它能推出什么 / 谁在用它（续）
-- 被 [`def.cauchy-in-measure`](../nodes/def.cauchy-in-measure.md) 依测度 Cauchy 用
-- 被 [`def.product-measure`](../nodes/def.product-measure.md) 乘积测度 用
-- 被 [`def.signed-measure`](../nodes/def.signed-measure.md) 符号测度 用
-- 被 [`def.mutually-singular`](../nodes/def.mutually-singular.md) 相互奇异 用
-- 被 [`def.rn-derivative`](../nodes/def.rn-derivative.md) Radon–Nikodym 导数 用
-- 被 [`def.complex-measure`](../nodes/def.complex-measure.md) 复测度 用
-- 被 [`def.lp-norm`](../nodes/def.lp-norm.md) L^p 空间与（拟）范数 用
-- 被 [`def.essential-sup`](../nodes/def.essential-sup.md) 本性上确界与 L∞ 用
-- 被 [`def.regular-measure`](../nodes/def.regular-measure.md) 正则 Borel 测度 用
+- 被 [`def.duality-map`](../nodes/def.duality-map.md) 对偶配对 φ_g 用
+- 被 [`prop.duality-isometry`](../nodes/prop.duality-isometry.md) 对偶等距：范数相等 用
+- 被 [`prop.lp-inclusion-finite`](../nodes/prop.lp-inclusion-finite.md) 有限测度下的 Lᵖ 包含关系 用
+- ⇒ [`ex.l1-dual-semifinite`](../nodes/ex.l1-dual-semifinite.md) 半有限测度下 L∞ 不一定穷尽 L¹ 的对偶
+- 被 [`prop.lp-p-triangle`](../nodes/prop.lp-p-triangle.md) 小指数 Lᵖ 的 p 次三角不等式 用
+- 被 [`thm.holder`](../nodes/thm.holder.md) Hölder 不等式 用
+- 被 [`prop.bounded-functional-gives-lq`](../nodes/prop.bounded-functional-gives-lq.md) 积分泛函的有界性判据 用
+- 被 [`def.ae`](../nodes/def.ae.md) 几乎处处 用
+- 被 [`thm.riesz-markov`](../nodes/thm.riesz-markov.md) Riesz–Markov 表示 用
+
+> 续见 [nodes/def.measure.15.md](./def.measure.15.md)

@@ -3,7 +3,7 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - ⇒ [`prop.slice-fully-faithful-mono`](../nodes/prop.slice-fully-faithful-mono.md) 单态射的切片刻画
-- ⇒ [`prop.mitchell-exactness`](../nodes/prop.mitchell-exactness.md) 嵌入定理的细化
+- ⇒ [`prop.mitchell-exactness`](../nodes/prop.mitchell-exactness.md) 全忠实正合函子的性质
 - ⇒ [`prop.split-exact-biproduct`](../nodes/prop.split-exact-biproduct.md) 分裂引理
 - ⇒ [`thm.five-lemma`](../nodes/thm.five-lemma.md) 五引理
 - ⇒ [`thm.snake-lemma`](../nodes/thm.snake-lemma.md) 蛇引理

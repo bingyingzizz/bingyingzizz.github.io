@@ -2,12 +2,13 @@
 English entry · root `../`
 [in graph](../#n=def.ufd)　·　[Chinese page (authoritative)](./def.ufd.md)
 
-- [dep.r104-associate-elements-for-ufd](../proofs/dep.r104-associate-elements-for-ufd.en.md) · definition (draft)
+## Notes · **draft**
+Existence and uniqueness must be checked separately. The ascending chain condition on principal ideals ensures existence; see `prop.accp-factorization`. Once existence is established, use `prop.ufd-prime-criterion` to check uniqueness.
 
-- [e129.definition](../proofs/e129.definition.en.md) · definition (reviewed)
+**Special case.** By definition a unique factorization domain is first an `def.int-domain`, with the additional requirement of existence and uniqueness of irreducible factorizations. Thus every unique factorization domain is an integral domain; the converse does not hold in general.
 
-- [e130.definition](../proofs/e130.definition.en.md) · definition (reviewed)
+## Incoming relations and proofs
 
+- [dep.r104-ring-unit-for-ufd](../proofs/dep.r104-ring-unit-for-ufd.en.md) · definition (draft)
 
-Cite: `def.ufd` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/def.ufd.en.5.md

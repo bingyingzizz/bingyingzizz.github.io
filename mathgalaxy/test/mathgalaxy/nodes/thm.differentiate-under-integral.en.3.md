@@ -2,8 +2,10 @@
 English entry · root `../`
 [in graph](../#n=thm.differentiate-under-integral)　·　[Chinese page (authoritative)](./thm.differentiate-under-integral.md)
 
-**(b) Differentiation.** Suppose there is a single measurable null set $N$ and a nonnegative function $g\in L^1(\mu)$ such that for every $x\in X\setminus N$ the function $t\mapsto f(x,t)$ is differentiable on the whole of $[a,b]$, and for every $t\in[a,b]$, $|\partial_t f(x,t)|\le g(x)$. Then $F$ is differentiable, with
+The partial derivative is defined to be zero throughout $N$. In this proposition, a parameter derivative means the limit in the finite complex numbers below: for a parameter function $G:[a,b]\to\mathbb C$ (taking $G=F$ or $G(t)=f(x,t)$),
 
-$$F'(t)=\int_X\partial_t f(x,t)\,d\mu(x),$$
+$$G'(t)=\lim_{\substack{h\to 0,\ h\ne0\\ t+h\in[a,b]}}\frac{G(t+h)-G(t)}{h}.$$
+
+At an interior point this is the ordinary derivative; at either endpoint $t+h$ approaches only from within the interval.
 
 > continued in nodes/thm.differentiate-under-integral.en.4.md

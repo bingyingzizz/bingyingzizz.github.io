@@ -1,14 +1,10 @@
 # 距离空间　`def.metric-space`　·　续页（第 8 页）
 [在星图里打开](../#n=def.metric-space)　·　第 1 页 [nodes/def.metric-space.md](./def.metric-space.md)　·　上一页 [nodes/def.metric-space.7.md](./def.metric-space.7.md)
 
-## 它能推出什么 / 谁在用它（续）
-- 被 [`def.lipschitz`](../nodes/def.lipschitz.md) Lipschitz 映射 用
-- 被 [`def.metric-completion`](../nodes/def.metric-completion.md) 度量完备化 用
-- 被 [`def.metric-convergence`](../nodes/def.metric-convergence.md) 度量收敛 用
-- 被 [`prop.metric-subspace-topology`](../nodes/prop.metric-subspace-topology.md) 限制度量与子空间拓扑 用
-- 被 [`thm.metric-compact-equiv`](../nodes/thm.metric-compact-equiv.md) 紧的三个等价刻画 用
-- 被 [`prop.compact-subset-closed`](../nodes/prop.compact-subset-closed.md) 紧子集是闭的 用
-- 被 [`prop.complete-subspace`](../nodes/prop.complete-subspace.md) 度量子空间的完备性与闭性 用
-- ⇒ [`prop.metric-convergence-equiv`](../nodes/prop.metric-convergence-equiv.md) 度量收敛与拓扑收敛
+## 为什么成立（入边，证明在 proofs/）（续）
+- [`def.real`](../nodes/def.real.md) 实数系 ℝ：用到了定义 实数系 ℝ　[proofs/dep.real-metric.md](../proofs/dep.real-metric.md)
+- [`def.topology`](../nodes/def.topology.md) 拓扑空间与开集：用到了定义 拓扑空间与开集　[proofs/dep.topology-metric.md](../proofs/dep.topology-metric.md)
+- [`def.topology-base`](../nodes/def.topology-base.md) 基与子基：用到了定义 基与子基　[proofs/dep.base-metric.md](../proofs/dep.base-metric.md)
+- [`def.function`](../nodes/def.function.md) 映射：用到了定义 映射　[proofs/def-dep.function-metric-space.md](../proofs/def-dep.function-metric-space.md)
 
 > 续见 [nodes/def.metric-space.9.md](./def.metric-space.9.md)

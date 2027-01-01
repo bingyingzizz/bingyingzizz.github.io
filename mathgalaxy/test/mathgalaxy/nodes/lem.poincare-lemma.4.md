@@ -4,6 +4,6 @@
 ## 它能推出什么 / 谁在用它（续）
 - ⇒ [`thm.compact-de-rham-betti`](../nodes/thm.compact-de-rham-betti.md) 紧光滑流形的 Betti 数
 - ⇒ [`thm.de-rham`](../nodes/thm.de-rham.md) de Rham 定理
-- ⇒ [`prop.hamilton-flow`](../nodes/prop.hamilton-flow.md) Hamilton 方程与 Liouville 定理
 - ⇒ [`prop.lagrangian-graph`](../nodes/prop.lagrangian-graph.md) Lagrange 图判据
 - ⇒ [`thm.darboux`](../nodes/thm.darboux.md) Darboux 定理
+- ⇒ [`prop.symplectic-vector-field-criterion`](../nodes/prop.symplectic-vector-field-criterion.md) 辛向量场的局部与全局 Hamilton 判据

@@ -1,6 +1,6 @@
 # imp.convex-criterion · implication · draft translation
 
-prop.convex-secant-slopes + thm.mvt + prop.derivative-monotone + prop.differentiable-implies-continuous + prop.limit-arithmetic + def.derivative + def.function-limit-onesided + def.higher-derivative ⇒ thm.convex-criterion
+prop.convex-secant-slopes + thm.mvt + prop.derivative-monotone + prop.differentiable-implies-continuous + prop.limit-order-preservation + def.derivative + def.function-limit-onesided + def.higher-derivative ⇒ thm.convex-criterion
 
 The mean value theorem $\implies$ the derivative criterion for convexity
 

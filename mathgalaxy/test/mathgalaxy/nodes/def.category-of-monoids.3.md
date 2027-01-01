@@ -4,3 +4,4 @@
 ## 它能推出什么 / 谁在用它（续）
 - 被 [`prop.free-objects-examples`](../nodes/prop.free-objects-examples.md) 自由对象的构造 用
 - 被 [`prop.monoid-group-completion`](../nodes/prop.monoid-group-completion.md) 幺半群的群化 用
+- ⇒ [`prop.monoid-group-completion`](../nodes/prop.monoid-group-completion.md) 幺半群的群化

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.conformal-iff)　·　[Chinese page (authoritative)](./prop.conformal-iff.md)
 
-- [imp.conformal](../proofs/imp.conformal.en.md) · implication (reviewed)
+- [imp.conformal](../proofs/imp.conformal.en.md) · implication (draft)
 
 
 Cite: `prop.conformal-iff` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

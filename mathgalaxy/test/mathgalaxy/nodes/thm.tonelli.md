@@ -3,6 +3,8 @@ Tonelli 定理：非负可测函数的积分换序
 layer 35 · 定理 · 乘积测度与 Fubini · 实变函数+数学分析
 [在星图里打开](../#n=thm.tonelli)　·　[节点索引](../index.md)
 
+特例 · [乘积测度由截口给出](./thm.product-measure-sections.md)
+
 设 $(X,\mathcal M,\mu)$、$(Y,\mathcal N,\nu)$ 为 $\sigma$ 有限测度空间，$m=\mu\times\nu$。设 $f$ 在 $\mathcal M\otimes\mathcal N$ 上可测，记
 
 $$G(x)=\int_Y f_x\,d\nu,\qquad H(y)=\int_X f^y\,d\mu.$$

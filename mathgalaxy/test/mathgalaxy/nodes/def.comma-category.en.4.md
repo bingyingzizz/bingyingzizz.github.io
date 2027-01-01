@@ -2,10 +2,6 @@
 English entry · root `../`
 [in graph](../#n=def.comma-category)　·　[Chinese page (authoritative)](./def.comma-category.md)
 
-- [def-dep.function-comma](../proofs/def-dep.function-comma.en.md) · definition (reviewed)
+`prop.slice-cartesian`. Only when the presheaf is represented by an object does this construction yield the ordinary slice over that representing object.
 
-- [def-dep.functor-comma](../proofs/def-dep.functor-comma.en.md) · definition (reviewed)
-
-
-Cite: `def.comma-category` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/def.comma-category.en.5.md

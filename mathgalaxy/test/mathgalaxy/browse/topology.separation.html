@@ -35,7 +35,7 @@
   <p class="eyebrow">拓扑学 · Topology · 星团 cluster</p>
   <h1>分离公理 <span lang="en">Separation Axioms</span></h1>
   <p class="lede">造出「能把点与闭集分开」这把尺子：T0、T1、**Hausdorff（T2）**、T3、T3.5、T4，直到完全正规（T5）与完美正规（T6），外加 **Urysohn 引理**、正规空间的闭邻域、Kolmogorov 商与 Hausdorff 反射。T3、T3.5、T4 只指点或闭集的分离条件，不要求单点闭。再加 T1，才分别称为正则、完全正则与正规空间。</p>
-  <p class="at-meta"><code>topology.separation</code> · 25 个概念 concepts · 24 个证明页 proof pages ·
+  <p class="at-meta"><code>topology.separation</code> · 25 个概念 concepts · 25 个证明页 proof pages ·
     <a href="../#c=topology.separation">在星图中打开 · open in map</a></p>
   <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
 </header>
@@ -194,19 +194,19 @@
   
   <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.subspace-topology.html">子空间拓扑</a> · <a href="../nodes/def.product-topology.html">积拓扑</a> · <a href="../nodes/def.completely-regular-space.html">完全正则空间</a> · <a href="../nodes/def.homeomorphism.html">同胚</a></p>
 </li>
-<li class="an" id="prop.compact-hausdorff-normal">
-  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.compact-hausdorff-normal.html">紧 Hausdorff 空间正规</a><span class="an-en" lang="en">Normality of compact Hausdorff spaces</span><code>prop.compact-hausdorff-normal</code><span class="lay" title="依赖深度 dependency depth">L10</span></div>
-  <div class="an-stm"><p>每个<a class="pn-xlink" data-xlink="def.chaus" href="../nodes/def.chaus.html" title="紧 Hausdorff 空间范畴">紧 Hausdorff 空间</a>都是<a class="pn-xlink" data-xlink="def.normal-space" href="../nodes/def.normal-space.html" title="正规空间">正规空间</a>。换言之，它满足 <a class="pn-xlink" data-xlink="def.t1-space" href="../nodes/def.t1-space.html" title="T1 空间"><span class="mx">$T_1$</span></a>，且任意两个不交<a class="pn-xlink" data-xlink="def.closed-set" href="../nodes/def.closed-set.html" title="闭集与闭包">闭集</a>都有互不相交的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="../nodes/def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>。</p></div>
-  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.compact-basic-operations.html">紧性的基本操作</a> + <a href="../nodes/def.compact.html">紧</a> + <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> + <a href="../nodes/def.normal-space.html">正规空间</a> <a class="pf" href="../proofs/imp.compact-hausdorff-normal.html" title="证明 · proof">⊢</a></p>
-  
-  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.normal-space.html">正规空间</a> · <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> · <a href="../nodes/def.compact.html">紧</a> · <a href="../nodes/def.neighborhood-basis.html">邻域与邻域基</a></p>
-</li>
 <li class="an" id="prop.hausdorff-reflective">
   <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.hausdorff-reflective.html">Hausdorff 空间是反射子范畴</a><span class="an-en" lang="en">Hausdorff spaces are a reflective subcategory</span><code>prop.hausdorff-reflective</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
   <div class="an-stm"><p><a class="pn-xlink" data-xlink="def.hausdorff" href="../nodes/def.hausdorff.html" title="Hausdorff 空间">Hausdorff 空间</a>构成 <a class="pn-xlink" data-xlink="def.category-of-topological-spaces" href="../nodes/def.category-of-topological-spaces.html" title="拓扑空间范畴 Top"><span class="mx">$\mathbf{Top}$</span></a> 的<a class="pn-xlink" data-xlink="def.reflective-subcategory" href="../nodes/def.reflective-subcategory.html" title="反射子范畴">反射子范畴</a>。反射把<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a> <span class="mx">$X$</span> 送到<a class="pn-xlink" data-xlink="def.quotient-topology" href="../nodes/def.quotient-topology.html" title="商拓扑">商空间</a> <a class="pn-xlink" data-xlink="def.quotient-topology" href="../nodes/def.quotient-topology.html" title="商拓扑"><span class="mx">$X/{\sim}$</span></a>，其中 <span class="mx">$x\sim y$</span> 表示从 <span class="mx">$X$</span> 到任意 Hausdorff 空间的<a class="pn-xlink" data-xlink="def.continuous-map" href="../nodes/def.continuous-map.html" title="连续映射">连续映射</a>都将二者映为同一点，商空间取<a class="pn-xlink" data-xlink="def.quotient-topology" href="../nodes/def.quotient-topology.html" title="商拓扑">商拓扑</a>。这个商空间称为 <span class="mx">$X$</span> 的 <strong>Hausdorff 化</strong>。</p></div>
   <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> + <a href="../nodes/def.reflective-subcategory.html">反射子范畴</a> + <a href="../nodes/def.quotient-topology.html">商拓扑</a> + <a href="../nodes/prop.quotient-continuity.html">商拓扑的开集与映射判据</a> <a class="pf" href="../proofs/imp.hausdorff-reflective.html" title="证明 · proof">⊢</a></p>
   
   <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.quotient-topology.html">商拓扑</a> · <a href="../nodes/def.continuous-map.html">连续映射</a> · <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> · <a href="../nodes/def.reflective-subcategory.html">反射子范畴</a> · <a href="../nodes/def.category-of-topological-spaces.html">拓扑空间范畴 Top</a></p>
+</li>
+<li class="an" id="prop.compact-hausdorff-normal">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.compact-hausdorff-normal.html">紧 Hausdorff 空间正规</a><span class="an-en" lang="en">Normality of compact Hausdorff spaces</span><code>prop.compact-hausdorff-normal</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>每个<a class="pn-xlink" data-xlink="def.chaus" href="../nodes/def.chaus.html" title="紧 Hausdorff 空间范畴">紧 Hausdorff 空间</a>都是<a class="pn-xlink" data-xlink="def.normal-space" href="../nodes/def.normal-space.html" title="正规空间">正规空间</a>。换言之，它满足 <a class="pn-xlink" data-xlink="def.t1-space" href="../nodes/def.t1-space.html" title="T1 空间"><span class="mx">$T_1$</span></a>，且任意两个不交<a class="pn-xlink" data-xlink="def.closed-set" href="../nodes/def.closed-set.html" title="闭集与闭包">闭集</a>都有互不相交的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="../nodes/def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.compact-basic-operations.html">紧性的基本操作</a> + <a href="../nodes/def.compact.html">紧</a> + <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> + <a href="../nodes/def.normal-space.html">正规空间</a> <a class="pf" href="../proofs/imp.compact-hausdorff-normal.html" title="证明 · proof">⊢</a> · <a href="../nodes/def.compact.html">紧</a> + <a href="../nodes/def.paracompact.html">仿紧空间</a> + <a href="../nodes/thm.paracompact-hausdorff-normal.html">仿紧 Hausdorff 空间正规</a> + <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> <a class="pf" href="../proofs/imp.compact-hausdorff-normal-via-paracompact.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.normal-space.html">正规空间</a> · <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> · <a href="../nodes/def.compact.html">紧</a> · <a href="../nodes/def.neighborhood-basis.html">邻域与邻域基</a></p>
 </li>
 <li class="an" id="prop.perfectly-normal-zero">
   <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.perfectly-normal-zero.html">完美正规空间的零点集判据</a><span class="an-en" lang="en">Characterizing perfect normality by zero sets of continuous functions</span><code>prop.perfectly-normal-zero</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
@@ -216,7 +216,7 @@
   <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.t1-space.html">T1 空间</a> · <a href="../nodes/def.closed-set.html">闭集与闭包</a> · <a href="../nodes/def.continuous-map.html">连续映射</a> · <a href="../nodes/def.perfectly-normal-space.html">完美正规空间</a></p>
 </li>
 </ol>
-<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">24</span></h2>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">25</span></h2>
 <ul class="pf-list">
 <li data-kind="implication"><a class="pf-id" href="../proofs/imp.normal-shrink.html">imp.normal-shrink</a> <span class="pf-rel"><a href="../nodes/def.normal-space.html">正规空间</a> <span class="op">+</span> <a href="../nodes/prop.closed-closure-laws.html">闭集运算与闭包的邻域判据</a> <span class="op">⟹</span> <a href="../nodes/prop.normal-shrink.html">正规空间的邻域收缩判据</a></span></li>
 <li data-kind="implication"><a class="pf-id" href="../proofs/imp.closed-normal-subspace.html">imp.closed-normal-subspace</a> <span class="pf-rel"><a href="../nodes/def.normal-space.html">正规空间</a> <span class="op">+</span> <a href="../nodes/def.subspace-topology.html">子空间拓扑</a> <span class="op">⟹</span> <a href="../nodes/prop.closed-normal-subspace.html">正规空间的闭子空间正规</a></span></li>
@@ -242,12 +242,13 @@
 <li data-kind="derived"><a class="pf-id" href="../proofs/imp.pn-cn.html">imp.pn-cn</a> <span class="pf-rel"><a href="../nodes/def.perfectly-normal-space.html">完美正规空间</a> <span class="op">+</span> <a href="../nodes/prop.perfectly-normal-zero.html">完美正规空间的零点集判据</a> <span class="op">+</span> <a href="../nodes/def.subspace-topology.html">子空间拓扑</a> <span class="op">⟹</span> <a href="../nodes/def.completely-normal-space.html">完全正规空间</a></span></li>
 <li data-kind="derived"><a class="pf-id" href="../proofs/imp.metric-pn.html">imp.metric-pn</a> <span class="pf-rel"><a href="../nodes/def.metric-space.html">距离空间</a> <span class="op">+</span> <a href="../nodes/prop.metric-ball-basis.html">度量开球基与分离性</a> <span class="op">+</span> <a href="../nodes/prop.metric-continuity-equiv.html">度量连续与拓扑连续</a> <span class="op">⟹</span> <a href="../nodes/def.perfectly-normal-space.html">完美正规空间</a></span></li>
 <li data-kind="implication"><a class="pf-id" href="../proofs/imp.compact-hausdorff-normal.html">imp.compact-hausdorff-normal</a> <span class="pf-rel"><a href="../nodes/prop.compact-basic-operations.html">紧性的基本操作</a> <span class="op">+</span> <a href="../nodes/def.compact.html">紧</a> <span class="op">+</span> <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> <span class="op">+</span> <a href="../nodes/def.normal-space.html">正规空间</a> <span class="op">⟹</span> <a href="../nodes/prop.compact-hausdorff-normal.html">紧 Hausdorff 空间正规</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.compact-hausdorff-normal-via-paracompact.html">imp.compact-hausdorff-normal-via-paracompact</a> <span class="pf-rel"><a href="../nodes/def.compact.html">紧</a> <span class="op">+</span> <a href="../nodes/def.paracompact.html">仿紧空间</a> <span class="op">+</span> <a href="../nodes/thm.paracompact-hausdorff-normal.html">仿紧 Hausdorff 空间正规</a> <span class="op">+</span> <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> <span class="op">⟹</span> <a href="../nodes/prop.compact-hausdorff-normal.html">紧 Hausdorff 空间正规</a></span></li>
 </ul></section>
 <nav class="at-pn"><a href="topology.general.html">← 拓扑空间的基本语汇</a><a href="./">目录 Atlas</a><a href="topology.convergence.html">收敛与紧性 →</a></nav>
 </main>
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>d6a7ba4e0a</code> ·
-     3443 nodes / 14273 edges ·
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>e5912d7a46</code> ·
+     3483 nodes / 14402 edges ·
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
   <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
      <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·

@@ -1,12 +1,13 @@
-# arithmetic of limits and preservation of order　`prop.limit-arithmetic`
+# Arithmetic of limits and absolute value　`prop.limit-arithmetic`
 English entry · root `../`
 [in graph](../#n=prop.limit-arithmetic)　·　[Chinese page (authoritative)](./prop.limit-arithmetic.md)
 
-For the function version, suppose $f,g$ at an accumulation point $x_0$ of their common domain have finite limits $A,B$ respectively. Replacing the two sequences by $f,g$ and the sequence limits by $A,B$ preserves the conclusions. Order preservation requires only that, for domain points in some punctured neighborhood of $x_0$, $f\le g$ hold.
+- [def-link.function-limit-limit-arithmetic](../proofs/def-link.function-limit-limit-arithmetic.en.md) · definition (reviewed)
 
-## Notes · **reviewed**
-A strict inequality can become an equality in the limit, as in $0<1/n$. It can also remain strict, as when one sequence is constantly zero and the other constantly one.
+- [imp.limit-arithmetic](../proofs/imp.limit-arithmetic.en.md) · implication (draft)
 
-## Incoming relations and proofs
+- [def-link.abs-limit-arithmetic](../proofs/def-link.abs-limit-arithmetic.en.md) · definition (reviewed)
 
-> continued in nodes/prop.limit-arithmetic.en.4.md
+
+Cite: `prop.limit-arithmetic` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+

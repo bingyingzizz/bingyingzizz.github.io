@@ -1,4 +1,4 @@
-# imp.convolution-schwartz-closed · implication · reviewed translation
+# imp.convolution-schwartz-closed · implication · draft translation
 
 prop.convolution-well-defined + lem.schwartz-integrable-bounded + thm.differentiate-under-integral + prop.integral-abs-ineq + prop.schwartz-closed-derivative-x ⇒ prop.convolution-schwartz-closed
 

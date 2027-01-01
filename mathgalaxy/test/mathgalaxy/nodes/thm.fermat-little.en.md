@@ -5,7 +5,7 @@ English entry · root `../`
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 > fields: statement reviewed · notes draft · name derived
 
-layer 21 · theorem · cluster Divisibility and Congruences (`number.basic`) · Number Theory
+layer 22 · theorem · cluster Divisibility and Congruences (`number.basic`) · Number Theory
 
 ## Statement · **reviewed**
 Let $p$ be a prime, $a\in\mathbb Z$, and suppose $p\nmid a$. Then

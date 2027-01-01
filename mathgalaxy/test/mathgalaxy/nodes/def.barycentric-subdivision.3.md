@@ -6,7 +6,8 @@
 - 被 [`thm.simplicial-approximation`](../nodes/thm.simplicial-approximation.md) 单纯逼近 用
 - ⇒ [`lem.subdivision-mesh`](../nodes/lem.subdivision-mesh.md) 重分网径估计
 - ⇒ [`lem.small-chains`](../nodes/lem.small-chains.md) 小链定理
+- ⇒ [`lem.subdivision-realization`](../nodes/lem.subdivision-realization.md) 重分实现同胚
+- 被 [`lem.subdivision-realization`](../nodes/lem.subdivision-realization.md) 重分实现同胚 用
 - ⇒ [`prop.polygon-surface-orientation`](../nodes/prop.polygon-surface-orientation.md) 配边商的局部模型与定向判据
-- 被 [`prop.standard-polygon-homology`](../nodes/prop.standard-polygon-homology.md) 标准配边多边形的同调 用
 
 > 续见 [nodes/def.barycentric-subdivision.4.md](./def.barycentric-subdivision.4.md)

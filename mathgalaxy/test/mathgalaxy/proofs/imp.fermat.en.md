@@ -1,6 +1,6 @@
 # imp.fermat · implication · draft translation
 
-def.local-extremum + def.derivative + def.function-limit-onesided + prop.limit-arithmetic ⇒ thm.fermat
+def.local-extremum + def.derivative + def.function-limit-onesided + prop.limit-order-preservation ⇒ thm.fermat
 
 Definitions of the derivative and local extrema $\implies$ Fermat's lemma
 

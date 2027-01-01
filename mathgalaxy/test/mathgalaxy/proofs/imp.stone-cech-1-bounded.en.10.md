@@ -1,4 +1,4 @@
-# imp.stone-cech-1-bounded · implication · reviewed translation
+# imp.stone-cech-1-bounded · implication · draft translation
 
 **Conclusion.** Put $s = (h f_{\mu})\circ\mathrm{pr}$. From $f_{\mu} - d h f_{\mu} = h\, d f_{\mu}$,
 $$\|f - d s\| \le \|f - f_{\mu}\circ\mathrm{pr}\| + \|h\, d f_{\mu}\| \le \eta + \|d f\| + (n+2)\eta.$$

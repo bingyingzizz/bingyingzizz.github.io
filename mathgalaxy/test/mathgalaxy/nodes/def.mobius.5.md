@@ -5,6 +5,7 @@
 - 被 [`prop.mobius-classification`](../nodes/prop.mobius-classification.md) 分式线性变换的分类 用
 - 被 [`prop.cross-ratio-invariant`](../nodes/prop.cross-ratio-invariant.md) 交比的完全不变性 用
 - ⇒ [`prop.cross-ratio-invariant`](../nodes/prop.cross-ratio-invariant.md) 交比的完全不变性
+- ⇒ [`prop.mobius-three-points`](../nodes/prop.mobius-three-points.md) 三点决定分式线性变换
 - 被 [`prop.mobius-group`](../nodes/prop.mobius-group.md) 分式线性变换成群 用
 - ⇒ [`prop.mobius-group`](../nodes/prop.mobius-group.md) 分式线性变换成群
 - ⇒ [`prop.mobius-classification`](../nodes/prop.mobius-classification.md) 分式线性变换的分类

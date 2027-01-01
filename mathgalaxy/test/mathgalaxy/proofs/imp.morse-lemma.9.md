@@ -1,8 +1,8 @@
 # 积分形式的 Taylor 余项 + 对称矩阵的光滑配方 $\implies$ Morse 引理
 `imp.morse-lemma` · 推出 · strong 边 · 根 `../`
 
-`thm.taylor-integral-remainder` Taylor 公式（积分余项） + `thm.chain-rule-multi` 多元链式法则 + `thm.mvt` Lagrange 中值定理 + `thm.uniform-continuity-compact` 紧集上连续 ⟹ 一致连续 + `thm.mixed-partials` 混合偏导相等 + `thm.inverse-function` 逆映射定理 + `thm.sylvester-law-inertia` 惯性定理 → `thm.morse-lemma` Morse 引理
+`thm.taylor-integral-remainder` Taylor 公式（积分余项） + `thm.chain-rule-multi` 多元链式法则 + `thm.mvt` Lagrange 中值定理 + `thm.uniform-continuity-compact` 紧集上连续 ⟹ 一致连续 + `thm.mixed-partials` 混合偏导相等 + `thm.inverse-function` 逆映射定理 + `thm.sylvester-law-inertia` 惯性定理 + `def.nondegenerate-critical-point` 非退化临界点 + `def.morse-index` Morse 指数 → `thm.morse-lemma` Morse 引理
 
-**第三步：逐个配方，系数保持 $C^{m}$。** 归纳地证明：对 $k = 0, 1, \ldots, n$ 存在 $0$ 附近的 $C^{m}$ 坐标 $w = (w_1, \ldots, w_n)$（$w(0) = 0$）使
+连续，对每一阶求导，关于某个坐标的差商由一元中值定理等于该方向偏导在中间点
 
 > 续见 proofs/imp.morse-lemma.10.md

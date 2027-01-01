@@ -2,6 +2,7 @@
 [在星图里打开](../#n=def.hausdorff)　·　第 1 页 [nodes/def.hausdorff.md](./def.hausdorff.md)　·　上一页 [nodes/def.hausdorff.13.md](./def.hausdorff.13.md)
 
 ## 它能推出什么 / 谁在用它（续）
+- 被 [`thm.baire`](../nodes/thm.baire.md) Baire 纲定理 用
 - 被 [`thm.riesz-markov`](../nodes/thm.riesz-markov.md) Riesz–Markov 表示 用
 - 被 [`ex.cg-examples`](../nodes/ex.cg-examples.md) 紧生成空间的例子 用
 - ⇒ [`prop.tvs-linear-subspace`](../nodes/prop.tvs-linear-subspace.md) 拓扑向量空间的线性子空间

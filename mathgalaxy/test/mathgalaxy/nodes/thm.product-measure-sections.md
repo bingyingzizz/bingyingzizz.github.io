@@ -3,6 +3,7 @@ $\mu \times \nu(E) = \int \nu(E_{x}) d\mu(x) = \int \mu(E^{y}) d\nu(y)$
 layer 34 · 定理 · 乘积测度与 Fubini · 实变函数+数学分析
 [在星图里打开](../#n=thm.product-measure-sections)　·　[节点索引](../index.md)
 
+一般结论 · [Tonelli 定理](./thm.tonelli.md)
 所属主题 · [乘积测度](./def.product-measure.md)
 
 设 $(X, \mathcal{M}, \mu )$、$(Y, \mathcal{N}, \nu )$ 都是 **$\sigma$有限**的，$E \in \mathcal{M} \otimes  \mathcal{N}$。则

@@ -2,7 +2,8 @@
 English entry · root `../`
 [in graph](../#n=def.prime)　·　[Chinese page (authoritative)](./def.prime.md)
 
-> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
+> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement reviewed · notes draft · name derived
 
 layer 17 · definition · cluster Divisibility and Congruences (`number.basic`) · Number Theory
 

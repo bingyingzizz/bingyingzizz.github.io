@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 39 · corollary · cluster Signed Measures and Decompositions (`analysis.signed`) · Functions of a Real Variable / Mathematical Analysis
+layer 40 · corollary · cluster Signed Measures and Decompositions (`analysis.signed`) · Functions of a Real Variable / Mathematical Analysis
 
 ## Statement · **reviewed**
 If $\mu \ll  \lambda$ and $\lambda \ll  \mu$ (the two $\sigma$-finite measures are mutually absolutely continuous), then

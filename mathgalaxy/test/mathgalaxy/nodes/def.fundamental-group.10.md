@@ -9,6 +9,6 @@
 - 被 [`thm.van-kampen`](../nodes/thm.van-kampen.md) van Kampen 定理 用
 - 被 [`cor.pi1-sphere`](../nodes/cor.pi1-sphere.md) n 维球面的基本群 用
 - 被 [`prop.pi1-group`](../nodes/prop.pi1-group.md) π₁ 是群 用
-- 被 [`thm.hurewicz-one`](../nodes/thm.hurewicz-one.md) 一维 Hurewicz 定理 用
+- 被 [`prop.covering-pi1-injective`](../nodes/prop.covering-pi1-injective.md) 覆叠诱导基本群单射 用
 
 > 续见 [nodes/def.fundamental-group.11.md](./def.fundamental-group.11.md)

@@ -2,8 +2,12 @@
 English entry · root `../`
 [in graph](../#n=prop.unit-speed-parametrization)　·　[Chinese page (authoritative)](./prop.unit-speed-parametrization.md)
 
-- [imp.tu-arclength](../proofs/imp.tu-arclength.en.md) · implication (draft)
+If for $\gamma$ the two unit-speed parameters $s_1,s_2$ are both obtained by reparametrization on $I$ via $C^1$ diffeomorphisms, then there exist $\varepsilon\in\{1,-1\}$ and a constant $C$ such that $s_2=\varepsilon s_1+C$ holds on $I$. If both parameters increase with $t$, then $\varepsilon=1$.
 
+## Incoming relations and proofs
 
-Cite: `prop.unit-speed-parametrization` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+- [dep.tu-unit-arc](../proofs/dep.tu-unit-arc.en.md) · definition (draft)
 
+- [dep.tu-unit-regular](../proofs/dep.tu-unit-regular.en.md) · definition (draft)
+
+> continued in nodes/prop.unit-speed-parametrization.en.5.md

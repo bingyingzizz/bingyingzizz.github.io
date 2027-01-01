@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 12 · theorem · cluster Compactly Generated Spaces and Weak Hausdorff (`topo.cg`) · Topology
+layer 14 · theorem · cluster Compactly Generated Spaces and Weak Hausdorff (`topo.cg`) · Topology
 
 ## Abstract · **reviewed**
 Taking the product of a quotient map with the identity on a locally compact Hausdorff space again gives a quotient map. To test openness in the target product, one can therefore check the preimage. The second factor supplies arbitrarily small compact neighborhoods, which need not themselves be open.

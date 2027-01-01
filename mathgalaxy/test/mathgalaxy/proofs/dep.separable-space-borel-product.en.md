@@ -1,7 +1,7 @@
-# dep.separable-space-borel-product · definition · reviewed translation
+# dep.separable-space-borel-product · definition · draft translation
 
-def.separable-space used by cor.borel-product
+def.second-countable used by cor.borel-product
 
-The countable dense sets of the factors are used to construct countable bases.
+By second countability each factor has a countable basis, giving a countable product basis of finite-coordinate basic sets.
 
 [Chinese original](./dep.separable-space-borel-product.md)

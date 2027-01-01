@@ -1,10 +1,8 @@
-# 延拓恒等映射，反向沿推出取收缩
+# 将一般内射对象判据的第 (1)、(2)、(4) 条用于左模范畴
 `imp.injective-splitting` · 推出 · strong 边 · 根 `../`
 
-`def.injective-module` 内射模 + `prop.split-exact-biproduct` 分裂引理 → `prop.injective-splitting` 内射的单射可裂
+`prop.module-category-properties` 模范畴的正合性与生成元 + `def.injective-module` 内射模 + `prop.injective-criterion` 内射对象的判据 → `prop.injective-splitting` 内射的单射可裂
 
-若 $I$ 内射，对给定单射 $I\hookrightarrow M$ 延拓 $1_I$ 即得收缩。反之，设所有以 $I$ 为源的单射都有收缩。给定单射 $i:A\to B$ 和 $f:A\to I$，构造推出
-$$P=(I\oplus B)/\{(f(a),-i(a)):a\in A\}.$$
-若 $(x,0)$ 等于某个 $(f(a),-i(a))$，则 $i(a)=0$，由单性得 $a=0$，继而 $x=0$。所以 $I\to P$ 单，由假设取收缩 $r:P\to I$。推出关系说明 $r$ 与 $B\to P$ 的复合延拓 $f$，这就是内射性。条件 2 与 3 等价，因为任一单射可补成其余核的短正合列，`prop.split-exact-biproduct` 说明该列分裂等价于单射端有收缩。
+由 `prop.module-category-properties`，含幺环 $R$ 的左模范畴是阿贝尔范畴。由 `def.injective-module`，内射左模正是其中的内射对象；其中的单态射、收缩和短正合列就是相应的模同态及短正合列。于是 `prop.injective-criterion` 的第 (1)、(2)、(4) 条直接给出这里的第 1、2、3 条等价。其推出构造在左模范畴中可具体写为 $(I\oplus B)/\{(f(a),-i(a)):a\in A\}$，与一般证明所用余核相同。
 
 > 内射模可以是真子模，但每次嵌入都使它成为直和项。

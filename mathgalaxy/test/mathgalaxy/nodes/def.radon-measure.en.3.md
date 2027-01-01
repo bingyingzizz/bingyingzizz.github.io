@@ -6,12 +6,6 @@ Inner regularity is required only on open sets. Positive linear functionals on c
 
 On $\mathbb R^n$ a Borel measure finite on compact sets automatically satisfies the other two conditions, see `prop.regular-borel-euclidean`.
 
-## Incoming relations and proofs
-
-- [dep.radon-measure-bound](../proofs/dep.radon-measure-bound.en.md) · definition (reviewed)
-
-- [dep.radon-measure-neighborhood](../proofs/dep.radon-measure-neighborhood.en.md) · definition (reviewed)
-
-- [def-link.fa-radon-borel](../proofs/def-link.fa-radon-borel.en.md) · definition (reviewed)
+**Specialization.** In this definition a Borel measure is a nonnegative `def.measure` on the `def.borel`, with the three additional local finiteness and regularity conditions. The domain need not be a completed $\sigma$-algebra, and local finiteness is not asserted to imply $\sigma$-finiteness of the entire space.
 
 > continued in nodes/def.radon-measure.en.4.md

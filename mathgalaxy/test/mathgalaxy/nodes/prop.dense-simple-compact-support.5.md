@@ -3,3 +3,4 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - ⇒ [`thm.riesz-sigma-finite`](../nodes/thm.riesz-sigma-finite.md) σ-有限测度空间上的 Lᵖ 对偶表示
+- ⇒ [`prop.trigonometric-polynomial-l2-circle-density`](../nodes/prop.trigonometric-polynomial-l2-circle-density.md) 三角多项式在圆周 L² 中的稠密性

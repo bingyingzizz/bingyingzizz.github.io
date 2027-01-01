@@ -1,7 +1,9 @@
 # Legendre 符号的完全积性　`prop.legendre-multiplicativity`
 Legendre 符号是非主实 Dirichlet 特征标
-layer 23 · 命题 · 二次剩余与原根 · 数论
+layer 24 · 命题 · 二次剩余与原根 · 数论
 [在星图里打开](../#n=prop.legendre-multiplicativity)　·　[节点索引](../index.md)
+
+所属主题 · [Legendre 符号](./def.legendre-symbol.md)
 
 
 > 陈述续见 [第 2 页](./prop.legendre-multiplicativity.2.md)

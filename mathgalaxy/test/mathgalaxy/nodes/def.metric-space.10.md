@@ -2,13 +2,12 @@
 [在星图里打开](../#n=def.metric-space)　·　第 1 页 [nodes/def.metric-space.md](./def.metric-space.md)　·　上一页 [nodes/def.metric-space.9.md](./def.metric-space.9.md)
 
 ## 它能推出什么 / 谁在用它（续）
-- 被 [`def.average-operator`](../nodes/def.average-operator.md) 平均算子 Aᵣ 用
-- ⇒ [`lem.covering`](../nodes/lem.covering.md) 覆盖引理
-- 被 [`def.quasi-norm`](../nodes/def.quasi-norm.md) 拟范数与 p-Banach 空间 用
-- 被 [`thm.lp-banach`](../nodes/thm.lp-banach.md) L^p 的完备性 用
-- 被 [`def.real-metric-space`](../nodes/def.real-metric-space.md) 实数的度量 用
-- ⇒ [`prop.sequence-limit-metric-specialization`](../nodes/prop.sequence-limit-metric-specialization.md) 实数列极限是度量收敛的特例
-- ⇒ [`prop.continuous-map-space-metric`](../nodes/prop.continuous-map-space-metric.md) 紧源函数空间的一致距离
-- 被 [`prop.continuous-map-space-metric`](../nodes/prop.continuous-map-space-metric.md) 紧源函数空间的一致距离 用
+- ⇒ [`prop.metric-subspace-topology`](../nodes/prop.metric-subspace-topology.md) 限制度量与子空间拓扑
+- 被 [`prop.metric-ball-basis`](../nodes/prop.metric-ball-basis.md) 度量开球基与分离性 用
+- ⇒ [`prop.cauchy-subsequence-limit`](../nodes/prop.cauchy-subsequence-limit.md) Cauchy 列的子列极限
+- ⇒ [`prop.metric-ball-basis`](../nodes/prop.metric-ball-basis.md) 度量开球基与分离性
+- 被 [`def.metric-continuity`](../nodes/def.metric-continuity.md) 度量空间的连续 用
+- 被 [`def.metric-cauchy-sequence`](../nodes/def.metric-cauchy-sequence.md) 度量 Cauchy 列 用
+- 被 [`prop.ball-volume-scaling`](../nodes/prop.ball-volume-scaling.md) 欧氏球体积的缩放公式 用
 
 > 续见 [nodes/def.metric-space.11.md](./def.metric-space.11.md)

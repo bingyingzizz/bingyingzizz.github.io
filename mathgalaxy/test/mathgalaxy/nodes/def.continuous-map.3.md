@@ -7,8 +7,7 @@
 - 被 [`ex.lebesgue-composition`](../nodes/ex.lebesgue-composition.md) 连续内函数与 Lebesgue 可测外函数的复合反例 用
 - ⇒ [`cor.continuous-measurable`](../nodes/cor.continuous-measurable.md) 连续 ⟹ Borel 可测
 - 被 [`thm.approximation-L1`](../nodes/thm.approximation-L1.md) L¹ 里的逼近 用
+- 被 [`thm.continuity-under-integral`](../nodes/thm.continuity-under-integral.md) 积分号下取极限与参数连续性 用
 - 被 [`cor.lusin`](../nodes/cor.lusin.md) Лузин 定理 用
-- ⇒ [`def.continuous`](../nodes/def.continuous.md) 连续（ε-δ 判据）
-- 被 [`def.continuous`](../nodes/def.continuous.md) 连续（ε-δ 判据） 用
 
 > 续见 [nodes/def.continuous-map.4.md](./def.continuous-map.4.md)

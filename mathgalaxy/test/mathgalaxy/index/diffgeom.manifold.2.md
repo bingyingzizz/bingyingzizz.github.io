@@ -10,8 +10,8 @@
 - prop.sphere-connected　单位球面的连通性　layer 26
 - def.boundary-manifold　带边流形　layer 26
 - def.fiber-bundle　纤维丛　layer 26
-- prop.complex-bundle-real-orientation　复向量丛的复定向良定义　layer 26
 - prop.topological-bundle-operations　逐纤维运算的连续换图　layer 26
 - def.vector-bundle　向量丛　layer 27
+- def.smooth-partition-unity　光滑单位分解的从属条件　layer 27
 
 > 续见 `index/diffgeom.manifold.3.md`

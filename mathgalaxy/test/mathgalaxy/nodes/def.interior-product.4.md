@@ -5,6 +5,8 @@
 - ⇒ [`prop.interior-product-laws`](../nodes/prop.interior-product-laws.md) 内乘的反导子律与坐标公式
 - 被 [`thm.cartan-formula`](../nodes/thm.cartan-formula.md) Cartan 公式 用
 - 被 [`def.submanifold-volume`](../nodes/def.submanifold-volume.md) 诱导体积 用
-- 被 [`prop.hamilton-flow`](../nodes/prop.hamilton-flow.md) Hamilton 方程与 Liouville 定理 用
+- ⇒ [`prop.cotangent-symplectic`](../nodes/prop.cotangent-symplectic.md) 余切丛的典范辛形式
+- 被 [`prop.symplectic-vector-field-criterion`](../nodes/prop.symplectic-vector-field-criterion.md) 辛向量场的局部与全局 Hamilton 判据 用
 - 被 [`def.hamiltonian-vector-field`](../nodes/def.hamiltonian-vector-field.md) Hamilton 向量场 用
-- ⇒ [`prop.hodge-laplacian-functions`](../nodes/prop.hodge-laplacian-functions.md) Hodge Laplace 的零次符号
+
+> 续见 [nodes/def.interior-product.5.md](./def.interior-product.5.md)

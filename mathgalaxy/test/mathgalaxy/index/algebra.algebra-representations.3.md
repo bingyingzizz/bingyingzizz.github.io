@@ -7,10 +7,10 @@
 - prop.partition-of-unity　不可约表示的坐标投影　layer 17
 - thm.first-iso-ralgebra　代数的第一同构定理　layer 18
 - prop.quotient-ralgebra-universal　商代数的良定义与泛性质　layer 22
-- prop.quaternion-model　四元数代数的构造与唯一性　layer 22
-- prop.quaternion-algebra-invariance　四元数代数的参数变换　layer 23
+- prop.quaternion-model　四元数代数的构造与唯一性　layer 23
 - thm.wedderburn-artin　Wedderburn–Artin 定理　layer 24
 - thm.jacobson-criterion　Jacobson 根判定半单　layer 24
+- prop.quaternion-algebra-invariance　四元数代数的参数变换　layer 24
 - cor.jacobson-quotient　除去 Jacobson 根得到半单代数　layer 25
 - prop.fitting-decomposition　Fitting 分解　layer 26
 

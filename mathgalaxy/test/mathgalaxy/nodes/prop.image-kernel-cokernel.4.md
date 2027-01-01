@@ -6,7 +6,7 @@
 - ⇒ [`prop.abelian-exact-local-lift`](../nodes/prop.abelian-exact-local-lift.md) 正合的泛元提升判据
 - ⇒ [`lem.acyclic-to-injective-null`](../nodes/lem.acyclic-to-injective-null.md) 零调源的零伦引理
 - ⇒ [`prop.subcat-additive`](../nodes/prop.subcat-additive.md) 子范畴继承加法与阿贝尔性
-- ⇒ [`prop.mitchell-exactness`](../nodes/prop.mitchell-exactness.md) 嵌入定理的细化
+- ⇒ [`prop.mitchell-exactness`](../nodes/prop.mitchell-exactness.md) 全忠实正合函子的性质
 - ⇒ [`prop.cycle-boundary-sequences`](../nodes/prop.cycle-boundary-sequences.md) 闭链与边缘的短正合列
 - ⇒ [`thm.five-lemma`](../nodes/thm.five-lemma.md) 五引理
 

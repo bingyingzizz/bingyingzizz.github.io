@@ -1,6 +1,6 @@
 # Abel 不等式　`lem.abel-inequality`
 单调系数与有界部分和给出的乘积和估计
-layer 31 · 引理 · 数项级数的敛散性 · 数学分析
+layer 23 · 引理 · 数项级数的敛散性 · 数学分析
 [在星图里打开](../#n=lem.abel-inequality)　·　[节点索引](../index.md)
 
 设 $m\ge1$，实数 $a_1,\ldots,a_m$ 单调（不增或不减），$b_1,\ldots,b_m$ 为实数，$B_k=\sum_{i=1}^{k}b_i$，且 $M\ge0$ 满足 $\lvert B_k\rvert\le M$（$1\le k\le m$）。则

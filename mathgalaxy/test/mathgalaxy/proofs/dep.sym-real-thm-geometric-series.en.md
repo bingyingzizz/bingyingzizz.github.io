@@ -2,6 +2,6 @@
 
 def.real used by thm.geometric-series
 
-Here the common ratio is real, and the series converges if and only if the absolute value of that ratio is less than one.
+For real ratios this recovers the usual real geometric series; the general ratio is complex, and its modulus is estimated in the real numbers.
 
 [Chinese original](./dep.sym-real-thm-geometric-series.md)

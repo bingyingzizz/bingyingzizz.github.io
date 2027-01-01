@@ -2,11 +2,6 @@
 English entry · root `../`
 [in graph](../#n=thm.weierstrass-product)　·　[Chinese page (authoritative)](./thm.weierstrass-product.md)
 
-## Statement · **draft**
-Prescribe a nonnegative integer multiplicity $m$ at the origin and list the nonzero zeros with multiplicity as $a_n$, allowing a finite or empty list. If the sequence is infinite, require $|a_n|\to\infty$. Then there exists an entire function $f$ with **exactly** the prescribed zeros and multiplicities, and it can be written as
-
-$$f(z) = z^{m} e^{g(z)} \prod_n E_{p_{n}}\left(\frac{z}{a_{n}}\right),$$
-
-where $g$ is any entire function, the empty product is $1$, and $p_{n}$ are suitably chosen nonnegative integers guaranteeing locally uniform convergence of the product.
+where $g$ is arbitrary entire and the empty product is $1$. A sufficient condition on the nonnegative integer degrees $p_{n}$ is $\sum_n (R/|a_n|)^{p_n+1}<\infty$ for every $R>0$; by `lem.canonical-product`, the product converges locally uniformly and has exactly the specified nonzero zeros with their multiplicities. Once such degrees are fixed, the expression describes every such function. One may take $p_n=n$; on a fixed closed disk the deviations of sufficiently late elementary factors from one are at most $2^{-n-1}$. The tail product is nowhere zero, and the quotient of two entire functions with the same prescr
 
 > continued in nodes/thm.weierstrass-product.en.4.md

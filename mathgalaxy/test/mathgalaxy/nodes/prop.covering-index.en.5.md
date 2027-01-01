@@ -2,8 +2,6 @@
 English entry · root `../`
 [in graph](../#n=prop.covering-index)　·　[Chinese page (authoritative)](./prop.covering-index.md)
 
-- [e60.definition](../proofs/e60.definition.en.md) · definition (reviewed)
-
 - [e61.implication](../proofs/e61.implication.en.md) · implication (draft)
 
 

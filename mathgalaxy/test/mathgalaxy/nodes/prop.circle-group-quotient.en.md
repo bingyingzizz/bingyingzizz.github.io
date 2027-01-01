@@ -1,11 +1,11 @@
-# The circle group is $\mathbb R/\mathbb Z$, compact, path connected and divisible　`prop.circle-group-quotient`
+# The circle group is $\mathbb R/\mathbb Z$, compact and path-connected　`prop.circle-group-quotient`
 English entry · root `../`
 [in graph](../#n=prop.circle-group-quotient)　·　[Chinese page (authoritative)](./prop.circle-group-quotient.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 
 layer 37 · proposition · cluster Topological Abelian Groups (`cond.topo`) · Condensed Mathematics / Topology
-names: `exponential quotient description of the circle group` (short) · `The circle group is $\mathbb R/\mathbb Z$, compact, path connected and divisible` (full)
+names: `exponential quotient description of the circle group` (short) · `The circle group is $\mathbb R/\mathbb Z$, compact and path-connected` (full)
 
 ## Statement · **draft**
 The exponential map

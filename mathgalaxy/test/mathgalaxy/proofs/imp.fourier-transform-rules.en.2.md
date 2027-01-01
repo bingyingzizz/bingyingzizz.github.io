@@ -1,4 +1,4 @@
-# imp.fourier-transform-rules · implication · reviewed translation
+# imp.fourier-transform-rules · implication · draft translation
 
 For the next two identities, $f'$ and $xf$ still belong to the Schwartz space by `prop.schwartz-closed-derivative-x`, so the associated transform integrals converge absolutely by `prop.fourier-transform-well-defined`. Also `prop.complex-exp-polar` gives $|e^{i\theta}|=1$.
 

@@ -1,6 +1,6 @@
 # F 空间开映射定理　`thm.open-mapping-f-space`
 F 空间到拓扑向量空间的开映射定理
-layer 25 · 定理 · Baire 纲与三大定理 · 泛函分析
+layer 27 · 定理 · Baire 纲与三大定理 · 泛函分析
 [在星图里打开](../#n=thm.open-mapping-f-space)　·　[节点索引](../index.md)
 
 特例 · [开映射定理（Banach 版）](./thm.open-mapping-banach.md)

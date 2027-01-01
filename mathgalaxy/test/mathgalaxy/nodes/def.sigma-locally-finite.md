@@ -3,6 +3,8 @@
 layer 8 · 定义 · 仿紧与单位分解 · 拓扑学
 [在星图里打开](../#n=def.sigma-locally-finite)　·　[节点索引](../index.md)
 
+特例 · [σ-离散族](./def.sigma-discrete-family.md)
+
 $X$ 的一族子集 $\mathcal{A}$ 叫 **$\sigma$-局部有限的**，如果它是**可数多个**局部有限族之并：存在局部有限的族 $\mathcal{A}_{n}$（$n \ge 1$）使
 
 $$\mathcal{A} = \bigcup_{n \ge 1} \mathcal{A}_{n}.$$

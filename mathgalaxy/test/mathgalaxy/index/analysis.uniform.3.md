@@ -7,6 +7,6 @@
 - prop.cb-real-complete　有界连续实值函数空间的完备性　layer 30
 - prop.exp-convergence　指数级数在全平面绝对收敛　layer 30
 - prop.weierstrass-m-test　Weierstrass 判别法　layer 30
-- thm.complex-power-series-derivative　复幂级数的逐项求导　layer 31
+- thm.uniform-abel-dirichlet　一致收敛的 Abel 判别法　layer 30
 
 > 续见 `index/analysis.uniform.4.md`

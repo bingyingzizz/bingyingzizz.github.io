@@ -2,13 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.slice-category)　·　[Chinese page (authoritative)](./def.slice-category.md)
 
-## Notes · **reviewed**
-Taking $T=h_X$, a section is an arrow $Y\to X$, so $\mathcal C/h_X$ is the ordinary slice $\mathcal C/X$. A general $T$ gives the category of elements of a presheaf, with underlying arrows in the same direction as the original category. Here the underlying objects still belong to $\mathcal C$, whereas in $\widehat{\mathcal C}/T$ the domain may be an arbitrary presheaf.
-
-## Incoming relations and proofs
-
-- [dep.gap-slice-category-comma-category](../proofs/dep.gap-slice-category-comma-category.en.md) · definition (reviewed)
-
-- [def-dep.el-slice](../proofs/def-dep.el-slice.en.md) · definition (draft)
+## Notes · **draft**
+Take the Yoneda embedding $h:\mathcal C\to\widehat{\mathcal C}$ and view $T$ as a functor from the one-object terminal category. By `prop.slice-cartesian`, the Yoneda bijection associates a section $s\in T(X)$ to a natural transformation $\alpha:h_X\to T$; the morphism condition $T(f)(s')=s$ is precisely $\alpha=\alpha'\circ h_f$. Identities and composition retain the underlying arrows, so $\mathcal C/T\cong(h\downarrow T)$, a special case of `def.comma-category`. If $T=h_X$, a section is an arrow $Y\to X$, giving `def.object-slice-category`: $\mathcal C/h_X\cong\mathcal C/X$. A general $T$ need not be represe
 
 > continued in nodes/def.slice-category.en.4.md

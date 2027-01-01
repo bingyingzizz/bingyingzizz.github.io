@@ -3,6 +3,7 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - 被 [`prop.differentiable-implies-continuous`](../nodes/prop.differentiable-implies-continuous.md) 可导 ⟹ 连续 用
+- 被 [`thm.geometric-series`](../nodes/thm.geometric-series.md) 几何级数 用
 - 被 [`thm.convergence-radius`](../nodes/thm.convergence-radius.md) 收敛半径 用
 - 被 [`prop.complex-triangle`](../nodes/prop.complex-triangle.md) 模长的三角不等式 用
 - 被 [`thm.liouville`](../nodes/thm.liouville.md) Liouville 定理 用
@@ -10,6 +11,5 @@
 - 被 [`def.complex-partial`](../nodes/def.complex-partial.md) 复偏导数 用
 - 被 [`def.mobius`](../nodes/def.mobius.md) 分式线性变换 用
 - 被 [`def.contour-integral`](../nodes/def.contour-integral.md) 复围道积分 用
-- 被 [`def.isolated-singularity`](../nodes/def.isolated-singularity.md) 孤立奇点及其分类 用
 
 > 续见 [nodes/def.complex.10.md](./def.complex.10.md)

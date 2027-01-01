@@ -5,9 +5,9 @@
 
 - def.complete-ordered-field　完备有序域　layer 9
 - def.limit-point　聚点　layer 20
-- prop.limit-point-sequence　集合聚点的数列刻画　layer 22
 - thm.completeness-equivalent　完备性的六条等价　layer 22
 - thm.real-ordered-field　ℝ 是完备有序域　layer 23
+- prop.limit-point-sequence　集合聚点的数列刻画　layer 23
 - thm.monotone-convergence　单调有界定理　layer 25
 - lem.nested-intervals　闭区间套定理　layer 26
 - thm.bolzano-weierstrass　Bolzano–Weierstrass 定理　layer 27

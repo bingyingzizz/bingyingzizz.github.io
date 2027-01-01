@@ -1,7 +1,7 @@
 # 火腿三明治定理　`thm.ham-sandwich`　·　说明
 根 `../`
 
-三维 Lebesgue 测度是三个一维 Lebesgue 测度的乘积测度再完备化；见 `def.product-measure` 和 `thm.completion`。
+三维 Lebesgue 测度按 `def.lebesgue-measure-euclidean`：一维 Borel 长度测度的三重乘积测度再完备化。
 
 固定法向时，平分一个正体积集合的平面可能有一整段可选偏移。证明取这段区间的中点，利用反向法向使偏移变号。
 

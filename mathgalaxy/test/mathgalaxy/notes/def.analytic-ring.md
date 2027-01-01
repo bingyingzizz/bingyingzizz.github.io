@@ -7,3 +7,5 @@
 $$\underline{\operatorname{RHom}}_A(M,C)(U)
 \simeq\operatorname{RHom}_A(M\otimes_{\mathbb Z}\mathbb Z[U],C).$$
 右端是底层凝聚态模范畴的普通导出 Hom，取值于阿贝尔群的导出范畴；左端是凝聚态阿贝尔群值的内导出 Hom。只看单点上的普通 Hom 会同时丢掉测试空间参数和高次信息。
+
+> 续见 notes/def.analytic-ring.2.md

@@ -2,9 +2,9 @@
 根 `../`　·　第 1 页 `index/analysis.mapping.md`
 
 - prop.cross-ratio-real　交比为实 ⟺ 四点共圆　layer 25
-- prop.mobius-classification　分式线性变换的分类　layer 25
 - prop.mobius-circle　保圆性　layer 26
 - prop.mobius-symmetry　分式线性变换保对称点　layer 27
+- prop.mobius-classification　分式线性变换的分类　layer 27
 - thm.arzela-ascoli　Arzelà–Ascoli 定理　layer 30
 - prop.mobius-biholomorphic　分式线性变换的球面全纯性　layer 30
 - cor.disk-half-plane　圆盘与半平面的分式线性等价　layer 31

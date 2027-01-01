@@ -7,6 +7,6 @@
 - ⇒ [`prop.topos-morphism-point`](../nodes/prop.topos-morphism-point.md) 点给出的拓扑斯态射
 - ⇒ [`prop.forgetful-exactness`](../nodes/prop.forgetful-exactness.md) 遗忘函子的正合性
 - ⇒ [`thm.f-shriek-existence`](../nodes/thm.f-shriek-existence.md) 紧支撑推前的存在性
-- ⇒ [`prop.adjoint-additive`](../nodes/prop.adjoint-additive.md) 伴随函子都加法
+- ⇒ [`prop.tensor-right-exact`](../nodes/prop.tensor-right-exact.md) 张量函子右正合
 
 > 续见 [nodes/thm.right-adjoint-preserves-limits.6.md](./thm.right-adjoint-preserves-limits.6.md)

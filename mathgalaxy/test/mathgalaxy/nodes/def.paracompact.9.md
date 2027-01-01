@@ -8,6 +8,5 @@
 - ⇒ [`prop.paracompact-closed-refinement`](../nodes/prop.paracompact-closed-refinement.md) 闭加细
 - ⇒ [`prop.paracompact-partition-unity`](../nodes/prop.paracompact-partition-unity.md) 仿紧性与单位分解
 - 被 [`thm.paracompact-cech-equals-sheaf`](../nodes/thm.paracompact-cech-equals-sheaf.md) 仿紧空间上的 Čech 就是上同调 用
-- ⇒ [`thm.metric-paracompact`](../nodes/thm.metric-paracompact.md) Stone 定理
 
 > 续见 [nodes/def.paracompact.10.md](./def.paracompact.10.md)

@@ -7,6 +7,6 @@
 - 被 [`lem.compact-abelian-character-separation`](../nodes/lem.compact-abelian-character-separation.md) 紧交换群的连续特征标分离点 用
 - 被 [`prop.pontryagin-discrete-compact-duality`](../nodes/prop.pontryagin-discrete-compact-duality.md) 离散群与紧群的对偶 用
 - 被 [`prop.chaus-two-term-resolution`](../nodes/prop.chaus-two-term-resolution.md) 紧阿贝尔群的两项消解 用
-- 被 [`prop.pontryagin-finite-dim-banach`](../nodes/prop.pontryagin-finite-dim-banach.md) 有限维实空间的 Pontryagin 对偶 用
+- 被 [`prop.pontryagin-finite-dim-banach`](../nodes/prop.pontryagin-finite-dim-banach.md) 实赋范空间的 Pontryagin 对偶 用
 
 > 续见 [nodes/def.circle-group.4.md](./def.circle-group.4.md)

@@ -1,6 +1,6 @@
 # imp.p-series · implication · draft translation
 
-thm.cauchy-condensation + thm.geometric-series + prop.real-power-laws + thm.nth-root + prop.power-rules + thm.series-term-zero + lem.archimedean ⇒ thm.p-series
+thm.cauchy-condensation + thm.geometric-series + prop.real-power-laws + thm.nth-root + prop.power-rules + thm.series-term-zero + lem.archimedean + prop.archimedean-ordered-field-rational-density ⇒ thm.p-series
 
 The condensation test and geometric series $\implies$ the p-series test
 

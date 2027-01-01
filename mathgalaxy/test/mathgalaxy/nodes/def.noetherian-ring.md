@@ -3,6 +3,7 @@ Noether 环
 layer 10 · 定义 · 整环与分解 · 抽象代数
 [在星图里打开](../#n=def.noetherian-ring)　·　[节点索引](../index.md)
 
+特例 · [主理想整环](./def.pid.md)
 相关性质与结果 · [Noether 环的升链判据](./prop.noetherian-acc.md) · [Noether 环上的有限生成模](./cor.noetherian-finitely-generated-module.md) · [Noether 环的商环](./cor.noetherian-quotient-ring.md)
 
 含单位交换环 $R$ 称为 Noether 环，若其每个理想均有限生成。

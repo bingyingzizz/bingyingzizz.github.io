@@ -1,7 +1,9 @@
 # 笛卡尔积是集合范畴的积　`prop.cartesian-product-is-set-product`
 $\mathbf{Set}$ 中的积就是笛卡尔积
-layer 14 · 命题 · 图与极限 · 范畴论+set
+layer 17 · 命题 · 图与极限 · 范畴论+set
 [在星图里打开](../#n=prop.cartesian-product-is-set-product)　·　[节点索引](../index.md)
+
+一般结论 · [Set、Top、Ab 的完备性](./prop.set-top-ab-complete.md)
 
 在 $\mathbf{Set}$ 中，**范畴论积就是笛卡尔积**：积对象是 $X\times Y$，两条投影 $\pi_1,\pi_2$ 是两个分量映射。
 对任意集合 $Z$ 与函数 $f:Z\to X$、$g:Z\to Y$，配对映射 $\langle f,g\rangle:Z\to X\times Y$（$z\mapsto(f(z),g(z))$）是唯一使 $\pi_1\circ\langle f,g\rangle=f$、$\pi_2\circ\langle f,g\rangle=g$ 的映射。

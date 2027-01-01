@@ -11,7 +11,7 @@
 - lem.hensel-simple-congruence　Hensel 引理：单根逐级提升　layer 19
 - thm.fundamental-arithmetic　算术基本定理　layer 20
 - prop.zmodn-field　剩余类环的域判据　layer 20
-- thm.euler-theorem　Euler 定理　layer 20
-- thm.fermat-little　Fermat 小定理　layer 21
+- thm.euler-theorem　Euler 定理　layer 21
+- cor.wilson　Wilson 定理　layer 21
 
 > 续见 `index/number.basic.3.md`

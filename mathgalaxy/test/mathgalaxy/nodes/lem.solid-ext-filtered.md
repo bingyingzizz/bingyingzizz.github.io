@@ -12,11 +12,14 @@ layer 39 · 引理 · 固态阿贝尔群 · 凝聚态数学
 ## 它能推出什么 / 谁在用它
 - ⇒ [`lem.solid-matrix-kernel`](../nodes/lem.solid-matrix-kernel.md) 整数矩阵的系数延拓
 - ⇒ [`lem.solid-complex-bound`](../nodes/lem.solid-complex-bound.md) 固态比较中的次数上界
-- ⇒ [`lem.solid-complex-comparison`](../nodes/lem.solid-complex-comparison.md) 自由固态阿贝尔群的导出比较
+
+- …另有出边，续页见 [第 5 页](./lem.solid-ext-filtered.5.md)
 
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [第 3 页](./lem.solid-ext-filtered.3.md)
 
 refs: Scholze, Lectures on Condensed Mathematics (Bonn 2019), Lecture VI, proof of Theorem 5.8, pp. 38–39
+
+> 说明见 `notes/lem.solid-ext-filtered.md`
 
 引用：`lem.solid-ext-filtered`（内容 v1.0.0）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

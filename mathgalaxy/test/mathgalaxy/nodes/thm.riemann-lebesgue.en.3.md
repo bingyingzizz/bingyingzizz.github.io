@@ -4,8 +4,12 @@ English entry · root `../`
 
 Boundedness alone does not guarantee existence of the Riemann integral. For example on a nondegenerate interval $\mathbf1_{\mathbb Q}$ is discontinuous everywhere yet zero almost everywhere in the Lebesgue sense.
 
-For $L^1$ functions, density of step functions in $L^1$ shows that the Fourier transform vanishes at infinity. The key is that the $L^1$ norm of the approximation error uniformly controls transform errors at all frequencies. To compare the $L^2$ norms of a function and its Fourier transform, see `thm.plancherel-schwartz` for Schwartz functions.
+The Fourier transforms of general $L^1$ functions vanish at infinity; see `thm.riemann-lebesgue-l1`. To compare the $L^2$ norms of a function and its Fourier transform, see `thm.plancherel-schwartz` for Schwartz functions.
 
 ## Incoming relations and proofs
+
+- [dep-rl-int](../proofs/dep-rl-int.en.md) · definition (reviewed)
+
+- [dep-rl-sum](../proofs/dep-rl-sum.en.md) · definition (reviewed)
 
 > continued in nodes/thm.riemann-lebesgue.en.4.md

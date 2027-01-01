@@ -1,11 +1,14 @@
-# Associated sheaves represent sections, and the associated-sheaf functor preserves existing finite limits　`prop.associated-sheaf-sections`
+# Representation of sections by the associated sheaf　`prop.associated-sheaf-sections`
 English entry · root `../`
 [in graph](../#n=prop.associated-sheaf-sections)　·　[Chinese page (authoritative)](./prop.associated-sheaf-sections.md)
 
-$$\operatorname{Hom}\bigl(X^{\sharp},\ F\bigr) \;\cong\; F(X).$$
-The functor $X\mapsto X^{\sharp}$ preserves finite limits that exist in the site. In general it need not be faithful nor preserve coproducts or countable products.
+## Notes · **draft**
+For preservation of existing finite limits by the associated-sheaf functor, and counterexamples to preservation of coproducts and countable products in general, see `prop.associated-sheaf-finite-limits`.
 
-## Notes · **reviewed**
-If the empty sieve covers every object, the sheaf condition forces every sheaf to have singleton values objectwise, and any two parallel arrows are identified.
+## Incoming relations and proofs
 
-> continued in nodes/prop.associated-sheaf-sections.en.3.md
+- [imp.associated-sheaf-sections](../proofs/imp.associated-sheaf-sections.en.md) · implication (draft)
+
+
+Cite: `prop.associated-sheaf-sections` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+

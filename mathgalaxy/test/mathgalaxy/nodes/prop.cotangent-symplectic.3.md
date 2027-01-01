@@ -3,7 +3,6 @@
 
 ## 为什么成立（入边，证明在 proofs/）（续）
 - [`def.exterior-derivative-manifold`](../nodes/def.exterior-derivative-manifold.md) 流形上的外微分：用到了定义 流形上的外微分　[proofs/dep.exterior-derivative-manifold-to-cotangent-symplectic.md](../proofs/dep.exterior-derivative-manifold-to-cotangent-symplectic.md)
-- [`def.pullback-form-manifold`](../nodes/def.pullback-form-manifold.md) 流形上微分形式的拉回：用到了定义 流形上微分形式的拉回　[proofs/dep.sm-canonical-pullback.md](../proofs/dep.sm-canonical-pullback.md)
-- [`def.differential-map`](../nodes/def.differential-map.md) 切映射：用到了定义 切映射　[proofs/dep.sm-canonical-differential.md](../proofs/dep.sm-canonical-differential.md)
+- [`def.symplectic-manifold`](../nodes/def.symplectic-manifold.md) 辛流形：用到了定义 辛流形　[proofs/dep.sm-canonical.md](../proofs/dep.sm-canonical.md)
 
 > 续见 [nodes/prop.cotangent-symplectic.4.md](./prop.cotangent-symplectic.4.md)

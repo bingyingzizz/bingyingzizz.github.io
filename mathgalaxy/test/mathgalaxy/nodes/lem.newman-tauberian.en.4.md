@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [imp.newman-contour](../proofs/imp.newman-contour.en.md) · implication (draft)
 
-- [def-link.newman-analytic](../proofs/def-link.newman-analytic.en.md) · definition (reviewed)
+- [def-link.newman-analytic](../proofs/def-link.newman-analytic.en.md) · definition (draft)
 
 - [def-link.newman-holomorphic](../proofs/def-link.newman-holomorphic.en.md) · definition (draft)
 

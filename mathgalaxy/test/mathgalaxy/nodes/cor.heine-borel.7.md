@@ -9,5 +9,6 @@
 - ⇒ [`thm.dirichlet-disk`](../nodes/thm.dirichlet-disk.md) 圆盘上的 Dirichlet 问题
 - ⇒ [`prop.circle-to-area-mean`](../nodes/prop.circle-to-area-mean.md) 圆周均值推出面积均值
 - ⇒ [`cor.holomorphic-disk-fixed-point`](../nodes/cor.holomorphic-disk-fixed-point.md) 全纯自映射的闭圆盘不动点
+- ⇒ [`thm.montel`](../nodes/thm.montel.md) Montel 定理
 
 > 续见 [nodes/cor.heine-borel.8.md](./cor.heine-borel.8.md)

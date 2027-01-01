@@ -1,6 +1,6 @@
 # 固定次数的典范乘积增长估计　`prop.canonical-product-growth`
 固定次数的典范乘积增长估计
-layer 46 · 命题 · 解析延拓与整函数 · 复变函数
+layer 45 · 命题 · 解析延拓与整函数 · 复变函数
 [在星图里打开](../#n=prop.canonical-product-growth)　·　[节点索引](../index.md)
 
 所属主题 · [Weierstrass 初等因子](./def.elementary-factor.md)

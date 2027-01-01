@@ -7,6 +7,6 @@
 - 被 [`def.left-invariant-form`](../nodes/def.left-invariant-form.md) 左不变形式 用
 - 被 [`thm.darboux`](../nodes/thm.darboux.md) Darboux 定理 用
 - 被 [`prop.hamilton-flow`](../nodes/prop.hamilton-flow.md) Hamilton 方程与 Liouville 定理 用
-- 被 [`prop.cotangent-symplectic`](../nodes/prop.cotangent-symplectic.md) 余切丛的典范辛形式 用
+- 被 [`prop.cotangent-tautological-properties`](../nodes/prop.cotangent-tautological-properties.md) 典范一形式的局部表示与拉回 用
 
 > 续见 [nodes/def.pullback-form-manifold.5.md](./def.pullback-form-manifold.5.md)

@@ -11,7 +11,7 @@ layer 29 · 命题 · 函数列、幂级数与初等函数 · 数学分析
 ## 它能推出什么 / 谁在用它
 - ⇒ [`prop.cb-real-complete`](../nodes/prop.cb-real-complete.md) 有界连续实值函数空间的完备性
 
-- …另有出边，续页见 [第 4 页](./prop.uniform-cauchy-criterion.4.md)
+- …另有出边，续页见 [第 5 页](./prop.uniform-cauchy-criterion.5.md)
 
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [第 2 页](./prop.uniform-cauchy-criterion.2.md)

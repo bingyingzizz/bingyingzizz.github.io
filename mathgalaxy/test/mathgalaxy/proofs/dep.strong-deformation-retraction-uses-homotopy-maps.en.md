@@ -1,6 +1,6 @@
 # dep.strong-deformation-retraction-uses-homotopy-maps · definition · draft translation
 
-def.homotopy-maps used by def.strong-deformation-retraction
+def.relative-homotopy-maps used by def.strong-deformation-retraction
 
 The additional condition says that the homotopy is relative to the subspace $A$.
 

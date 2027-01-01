@@ -3,6 +3,9 @@
 layer 21 · 定义 · 测度的构造 · 实变函数+数学分析
 [在星图里打开](../#n=def.semifinite-measure)　·　[节点索引](../index.md)
 
+特例 · [σ-有限测度](./def.sigma-finite-measure.md)
+进一步的特例 · [有限测度](./def.finite-measure.md)
+
 设 $(X,\mathcal M,\mu)$ 是测度空间。若每个测度无穷的可测集都含有测度为正且有限的可测子集，即
 
 $$\forall E\in\mathcal M:\quad \mu(E)=\infty\implies\exists F\in\mathcal M,\ F\subseteq E,\ 0<\mu(F)<\infty,$$

@@ -3,7 +3,7 @@ Radon–Nikodym 导数 $d\nu/d\mu$
 layer 27 · 定义 · 符号测度与分解 · 实变函数+数学分析
 [在星图里打开](../#n=def.rn-derivative)　·　[节点索引](../index.md)
 
-相关性质与结果 · [Radon–Nikodym 导数的链式法则](./prop.rn-chain-rule.md) · [互为绝对连续时导数互逆](./cor.rn-inverse.md)
+相关性质与结果 · [Radon–Nikodym 导数的链式法则](./prop.rn-chain-rule.md) · [互为绝对连续时导数互逆](./cor.rn-inverse.md) · [RN 导数换测度公式](./prop.rn-change-of-measure.md)
 
 
 > 陈述续见 [第 2 页](./def.rn-derivative.2.md)

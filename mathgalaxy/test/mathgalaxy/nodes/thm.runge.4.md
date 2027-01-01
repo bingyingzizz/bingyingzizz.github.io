@@ -6,3 +6,5 @@
 - [`def.connected`](../nodes/def.connected.md) 连通与连通分量：用到了定义 连通与连通分量　[proofs/dep.connected-to-runge.md](../proofs/dep.connected-to-runge.md)
 - [`def.isolated-singularity`](../nodes/def.isolated-singularity.md) 孤立奇点及其分类：用到了定义 孤立奇点及其分类　[proofs/dep.pole-to-runge.md](../proofs/dep.pole-to-runge.md)
 - [`def.complex`](../nodes/def.complex.md) 复数 ℂ：用到了定义 复数 ℂ　[proofs/dep.complex-to-runge.md](../proofs/dep.complex-to-runge.md)
+
+> 续见 [nodes/thm.runge.5.md](./thm.runge.5.md)

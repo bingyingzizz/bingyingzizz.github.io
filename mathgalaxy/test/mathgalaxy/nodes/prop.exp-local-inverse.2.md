@@ -8,6 +8,6 @@ $$w \longmapsto \log w := \log|w| + i\arg_{U} w$$
 
 全纯，其中 $\arg_{U} w$ 取在区间 $(\operatorname{Im} z_{0} - \pi,\ \operatorname{Im} z_{0} + \pi)$ 内。
 
-进一步：$\exp$ 是局部双全纯的（局部同构），且 $\exp$ 是覆叠映射 $\mathbb{C} \to \mathbb{C} \setminus \{0\}$，任取 $e^u=w$，点 $w$ 的纤维是 $u+2\pi i\mathbb{Z}$。
+更一般地，对任意实数 $a$，指数在开水平带 $a<\operatorname{Im}z<a+2\pi$ 上双全纯映到割平面 $\mathbb C\setminus\{te^{ia}:t\ge0\}$，其逆的导数为 $1/w$。
 
 > 续见 [nodes/prop.exp-local-inverse.3.md](./prop.exp-local-inverse.3.md)

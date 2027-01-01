@@ -10,7 +10,7 @@ $$\Bigl| \sum_{n=1}^{\infty} a_n \Bigr| \le \sum_{n=1}^{\infty} |a_n|$$
 ## 它能推出什么 / 谁在用它
 - ⇒ [`thm.termwise-L1`](../nodes/thm.termwise-L1.md) L¹ 的逐项积分
 
-- …另有出边，续页见 [第 4 页](./thm.absolute-implies-convergent.4.md)
+- …另有出边，续页见 [第 5 页](./thm.absolute-implies-convergent.5.md)
 
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [第 2 页](./thm.absolute-implies-convergent.2.md)

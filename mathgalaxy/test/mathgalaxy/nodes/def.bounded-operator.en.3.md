@@ -2,14 +2,8 @@
 English entry · root `../`
 [in graph](../#n=def.bounded-operator)　·　[Chinese page (authoritative)](./def.bounded-operator.md)
 
-- [dep.fa48-bounded-operator-bound](../proofs/dep.fa48-bounded-operator-bound.en.md) · definition (draft)
+**Relation to seminormed abelian groups.** On forgetting scalar multiplication, the additive group of a normed space is a special case of `def.semi-normed-ab-group`. Additivity of a linear operator and the same bound show that every bounded linear operator is a `def.bounded-seminormed-ab-hom` on the underlying additive groups. A general bounded homomorphism of seminormed groups need not preserve the given scalar multiplication, so this comparison is not a converse characterization of bounded linear operators. The original definition still requires linearity over the same scalar field.
 
-- [dep.boundedop-normed](../proofs/dep.boundedop-normed.en.md) · definition (reviewed)
+## Incoming relations and proofs
 
-- [def-link.fa-linmap-op](../proofs/def-link.fa-linmap-op.en.md) · definition (draft)
-
-- [def-link.fa-norm-op](../proofs/def-link.fa-norm-op.en.md) · definition (draft)
-
-
-Cite: `def.bounded-operator` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/def.bounded-operator.en.4.md

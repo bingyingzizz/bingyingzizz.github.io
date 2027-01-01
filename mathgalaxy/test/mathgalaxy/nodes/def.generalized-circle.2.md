@@ -9,4 +9,4 @@
 - 被 [`prop.symmetric-orthogonality`](../nodes/prop.symmetric-orthogonality.md) 对称点的正交判据 用
 - 被 [`prop.mobius-symmetry`](../nodes/prop.mobius-symmetry.md) 分式线性变换保对称点 用
 - 被 [`prop.mobius-circle`](../nodes/prop.mobius-circle.md) 保圆性 用
-- 被 [`prop.stereographic-circle`](../nodes/prop.stereographic-circle.md) 球极投影保圆且共形 用
+- 被 [`prop.stereographic-circle`](../nodes/prop.stereographic-circle.md) 球极投影保圆且保角 用

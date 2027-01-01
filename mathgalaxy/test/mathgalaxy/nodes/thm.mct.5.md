@@ -3,7 +3,7 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - ⇒ [`thm.lebesgue-radon-nikodym`](../nodes/thm.lebesgue-radon-nikodym.md) Lebesgue–Radon–Nikodym 定理
-- ⇒ [`prop.rn-chain-rule`](../nodes/prop.rn-chain-rule.md) Radon–Nikodym 导数的链式法则
+- ⇒ [`prop.rn-change-of-measure`](../nodes/prop.rn-change-of-measure.md) RN 导数换测度公式
 - ⇒ [`prop.lp-p-triangle`](../nodes/prop.lp-p-triangle.md) 小指数 Lᵖ 的 p 次三角不等式
 - ⇒ [`ex.l1-dual-semifinite`](../nodes/ex.l1-dual-semifinite.md) 半有限测度下 L∞ 不一定穷尽 L¹ 的对偶
 - ⇒ [`thm.riesz-sigma-finite`](../nodes/thm.riesz-sigma-finite.md) σ-有限测度空间上的 Lᵖ 对偶表示

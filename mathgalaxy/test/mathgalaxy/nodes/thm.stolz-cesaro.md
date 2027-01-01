@@ -1,6 +1,6 @@
 # Stolz–Cesàro 定理　`thm.stolz-cesaro`
 Stolz–Cesàro：数列极限的离散 L'Hôpital 法则
-layer 23 · 定理 · 实数与极限 · 数学分析
+layer 24 · 定理 · 实数与极限 · 数学分析
 [在星图里打开](../#n=thm.stolz-cesaro)　·　[节点索引](../index.md)
 
 特例 · [Cesàro 平均收敛](./thm.cesaro-mean-limit.md)
@@ -10,7 +10,7 @@ layer 23 · 定理 · 实数与极限 · 数学分析
 
 
 ## 为什么成立（入边，证明在 proofs/）
-- [`def.sequence-limit`](../nodes/def.sequence-limit.md) 数列极限 + [`prop.limit-arithmetic`](../nodes/prop.limit-arithmetic.md) 极限的四则运算与保序性：对差分不等式相消求和　[proofs/imp.stolz-cesaro.md](../proofs/imp.stolz-cesaro.md)
+- [`def.sequence-limit`](../nodes/def.sequence-limit.md) 数列极限 + [`prop.limit-arithmetic`](../nodes/prop.limit-arithmetic.md) 极限的四则运算与绝对值 + [`prop.limit-order-preservation`](../nodes/prop.limit-order-preservation.md) 极限的保序性：对差分不等式相消求和　[proofs/imp.stolz-cesaro.md](../proofs/imp.stolz-cesaro.md)
 
 - …另有入边，续页见 [第 3 页](./thm.stolz-cesaro.3.md)
 

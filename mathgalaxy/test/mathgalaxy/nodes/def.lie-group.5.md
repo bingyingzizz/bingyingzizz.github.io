@@ -2,6 +2,8 @@
 [在星图里打开](../#n=def.lie-group)　·　第 1 页 [nodes/def.lie-group.md](./def.lie-group.md)　·　上一页 [nodes/def.lie-group.4.md](./def.lie-group.4.md)
 
 ## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative（续）
-are diffeomorphisms with inverses $L_{g^{-1}}$ and $R_{g^{-1}}$, and $L_{g} \circ L_{h} = L_{gh}$. Examples include $\operatorname{GL}(n,\mathbb{R}) = \{A : \det A \ne 0\}$ (open subset of $\mathbb{R}^{n^{2}}$, dimension $n^{2}$), $\operatorname{SL}(n,\mathbb{R})$, $\operatorname{O}(n)$, $\operatorname{SO}(n)$, $\operatorname{U}(n)$ (see `thm.regular-level-set`), $(\mathbb{R}^{n},+)$ and $S^{1} \subseteq \mathbb{C}^{\times}$. Discrete groups qualify precisely when countable (by second countability), with dimension zero. Smooth multiplication implies smooth inversion (see 
+A group $G$ is a **Lie group** when it is a finite-dimensional smooth manifold with smooth multiplication $m : G \times G \to G$ ($m(g,h) := gh$, $G \times G$ carrying the product structure) and inversion $i : G \to G$ ($i(g) := g^{-1}$). For $g \in G$, left and right translations
+
+$$L_{g} : G \to G,\quad L_{g}(h) := gh ;\qquad R_{g} : G \to G,\quad R_{g}(h) := hg .$$
 
 > 续见 [nodes/def.lie-group.6.md](./def.lie-group.6.md)

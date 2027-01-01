@@ -8,6 +8,6 @@
 - 被 [`cor.fatou`](../nodes/cor.fatou.md) Fatou 的推论 用
 - 被 [`prop.nonnegative-integral-order`](../nodes/prop.nonnegative-integral-order.md) 非负积分的单调性与零集不变性 用
 - 被 [`prop.integral-zero-iff`](../nodes/prop.integral-zero-iff.md) 积分为零 ⟺ 几乎处处为零 用
-- 被 [`prop.finite-integral-consequences`](../nodes/prop.finite-integral-consequences.md) 积分有限的后果 用
+- 被 [`prop.finite-integral-consequences`](../nodes/prop.finite-integral-consequences.md) 积分有限则几乎处处有限 用
 
 > 续见 [nodes/def.integral-nonneg.5.md](./def.integral-nonneg.5.md)

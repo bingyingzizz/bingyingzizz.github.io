@@ -2,7 +2,7 @@
 [在星图里打开](../#n=def.projective-object)　·　第 1 页 [nodes/def.projective-object.md](./def.projective-object.md)　·　上一页 [nodes/def.projective-object.11.md](./def.projective-object.11.md)
 
 ## 它能推出什么 / 谁在用它（续）
-- ⇒ [`prop.mitchell-exactness`](../nodes/prop.mitchell-exactness.md) 嵌入定理的细化
+- ⇒ [`prop.mitchell-exactness`](../nodes/prop.mitchell-exactness.md) 全忠实正合函子的性质
 - ⇒ [`thm.group-cohomology-long-exact`](../nodes/thm.group-cohomology-long-exact.md) 群上同调长正合列
 - 被 [`prop.injective-sheaf-flabby`](../nodes/prop.injective-sheaf-flabby.md) 内射层松弛 用
 - 被 [`prop.closed-embedding-pushforward`](../nodes/prop.closed-embedding-pushforward.md) 闭嵌入的层推前 用

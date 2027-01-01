@@ -7,7 +7,7 @@
 - 被 [`def.boundary-manifold`](../nodes/def.boundary-manifold.md) 带边流形 用
 - 被 [`def.singular-cube`](../nodes/def.singular-cube.md) 奇异方块 用
 - 被 [`prop.lens-space-smooth-manifold`](../nodes/prop.lens-space-smooth-manifold.md) 透镜空间的光滑结构 用
-- 被 [`lem.free-proper-quotient-manifold`](../nodes/lem.free-proper-quotient-manifold.md) 自由真不连续作用的光滑商 用
+- 被 [`lem.free-proper-quotient-manifold`](../nodes/lem.free-proper-quotient-manifold.md) 有限群自由光滑作用的商流形 用
 - 被 [`def.form-on-manifold`](../nodes/def.form-on-manifold.md) 微分形式 用
 
 > 续见 [nodes/def.smooth-manifold.9.md](./def.smooth-manifold.9.md)

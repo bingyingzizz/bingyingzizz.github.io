@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.unit-speed-parametrization)　·　[Chinese page (authoritative)](./prop.unit-speed-parametrization.md)
 
-> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
+> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 
 layer 32 · proposition · cluster Moving Frames and Structure Equations (`diffgeom.frame`) · Differential Geometry
 names: `Existence and uniqueness of unit-speed parametrizations` (short) · `Arc-length parametrization of regular curves` (full)

@@ -4,12 +4,12 @@
 - prop.sphere-compact　单位球面的闭性与紧性　layer 29
 - def.parallelizable-manifold　可平行化流形　layer 29
 - def.boundary-orientation　边界的诱导定向　layer 29
-- prop.bundle-isomorphism-criterion　丛同构的逐纤维判据　layer 29
 - def.fiber-metric　纤维度量　layer 29
 - def.immersed-submanifold　浸入子流形　layer 29
-- prop.bundle-section-frame　整体标架判据　layer 30
 - def.stiefel-whitney-class　Stiefel–Whitney 类　layer 30
 - def.euler-class　Euler 类　layer 30
+- prop.bundle-isomorphism-criterion　丛同构的逐纤维判据　layer 30
+- prop.bundle-section-frame　整体标架判据　layer 31
 - def.pontryagin-class　Pontryagin 类　layer 31
 - prop.euler-class-properties　Euler 类的基本性质　layer 31
 

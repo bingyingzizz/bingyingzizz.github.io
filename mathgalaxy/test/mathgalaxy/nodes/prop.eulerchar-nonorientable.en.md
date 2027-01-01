@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 35 · proposition · cluster Surfaces: connected sum and genus (`topology.surfaces`) · Topology
+layer 37 · proposition · cluster Surfaces: connected sum and genus (`topology.surfaces`) · Topology
 
 ## Statement · **reviewed**
 Let $S$ be a closed surface that is nonorientable and already expressed as a connected sum of $k$ real projective planes, with $k\ge1$. Then

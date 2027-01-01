@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 40 · corollary · cluster The Riemann Integral (`analysis.riemann`) · Mathematical Analysis
+layer 41 · corollary · cluster The Riemann Integral (`analysis.riemann`) · Mathematical Analysis
 
 ## Statement · **reviewed**
 Let $f$ be a bounded complex-valued function on the circle $\mathbb T=\mathbb R/2\pi\mathbb Z$ whose real and imaginary parts are Riemann integrable on $[0,2\pi]$.

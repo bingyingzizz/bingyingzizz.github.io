@@ -1,7 +1,7 @@
-# def-link.metric-borel-product · definition · reviewed translation
+# def-link.metric-borel-product · definition · draft translation
 
 def.metric-space used by cor.borel-product
 
-Let $X_1, X_2, \ldots$ be **metric spaces** and equip $X = \prod_j X_j$ with the product metric. Continuity of the projections, balls, and separability all refer to these metric spaces.
+Separable metric spaces are a special case because they have countable bases (see `prop.metric-countability`); the general result does not require metrizability of the product.
 
 [Chinese original](./def-link.metric-borel-product.md)

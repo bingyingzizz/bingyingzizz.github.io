@@ -1,6 +1,6 @@
 # 光滑自治方程的初值问题　`thm.smooth-autonomous-ode`
 光滑自治方程的局部解与初值的光滑依赖
-layer 27 · 定理 · 多元微分 · 数学分析
+layer 28 · 定理 · 多元微分 · 数学分析
 [在星图里打开](../#n=thm.smooth-autonomous-ode)　·　[节点索引](../index.md)
 
 

@@ -2,8 +2,6 @@
 English entry · root `../`
 [in graph](../#n=def.slice-category)　·　[Chinese page (authoritative)](./def.slice-category.md)
 
-- [def-dep.presheaf-slice](../proofs/def-dep.presheaf-slice.en.md) · definition (reviewed)
+ntable; the underlying objects here still belong to $\mathcal C$, whereas the ordinary slice of the presheaf category $\widehat{\mathcal C}/T$ allows arbitrary presheaves as domains.
 
-
-Cite: `def.slice-category` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/def.slice-category.en.5.md

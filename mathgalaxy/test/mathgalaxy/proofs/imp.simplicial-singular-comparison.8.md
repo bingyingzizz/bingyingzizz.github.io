@@ -1,7 +1,7 @@
 # 对有限复形逐个加入单形，再比较相对链
 `imp.simplicial-singular-comparison` · 推出 · strong 边 · 根 `../`
 
-`lem.subdivision-mesh` 重分网径估计 + `prop.chain-homotopy-induced` 链同伦与诱导映射 + `prop.reduced-homology-properties` 约化同调的函子性 + `prop.simplex-chain-contraction` 单形的增广链复形可缩 + `thm.homotopy-invariance` 同伦不变性 + `lem.small-chains` 小链定理 + `thm.long-exact` 长正合列 + `thm.long-exact-pair` 对的长正合列 + `thm.five-lemma` 五引理 → `thm.simplicial-singular-comparison` 单纯同调与奇异同调的比较
+`lem.subdivision-realization` 重分实现同胚 + `prop.chain-homotopy-induced` 链同伦与诱导映射 + `prop.reduced-homology-properties` 约化同调的函子性 + `prop.simplex-chain-contraction` 单形的增广链复形可缩 + `thm.homotopy-invariance` 同伦不变性 + `lem.small-chains` 小链定理 + `thm.long-exact` 长正合列 + `thm.long-exact-pair` 对的长正合列 + `thm.five-lemma` 五引理 → `thm.simplicial-singular-comparison` 单纯同调与奇异同调的比较
 
 **相对版本。** 对任意子复形 $A$ 取限制的顶点序。比较映射与含入逐链交换，故给出从单纯链短正合列
 $$0\to C_*(A)\to C_*(K)\to C_*(K)/C_*(A)\to0$$

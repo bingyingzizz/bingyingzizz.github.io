@@ -1,6 +1,6 @@
 # Morera 定理　`thm.morera`
 Morera 定理（Cauchy 定理的逆）
-layer 43 · 定理 · Cauchy 理论 · 复变函数
+layer 42 · 定理 · Cauchy 理论 · 复变函数
 [在星图里打开](../#n=thm.morera)　·　[节点索引](../index.md)
 
 

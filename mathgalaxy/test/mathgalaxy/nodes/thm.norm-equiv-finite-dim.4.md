@@ -3,7 +3,7 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - ⇒ [`thm.pontryagin-van-kampen`](../nodes/thm.pontryagin-van-kampen.md) Pontryagin–van Kampen 对偶
-- ⇒ [`prop.pontryagin-finite-dim-banach`](../nodes/prop.pontryagin-finite-dim-banach.md) 有限维实空间的 Pontryagin 对偶
+- ⇒ [`prop.pontryagin-finite-dim-banach`](../nodes/prop.pontryagin-finite-dim-banach.md) 实赋范空间的 Pontryagin 对偶
 - ⇒ [`thm.matrix-spectral-radius`](../nodes/thm.matrix-spectral-radius.md) 谱半径公式
 - ⇒ [`prop.matrix-spectrum-comparison`](../nodes/prop.matrix-spectrum-comparison.md) 矩阵谱的特化
 - ⇒ [`thm.matrix-spectral-radius`](../nodes/thm.matrix-spectral-radius.md) 谱半径公式

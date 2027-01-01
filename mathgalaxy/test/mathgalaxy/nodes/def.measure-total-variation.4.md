@@ -7,6 +7,6 @@
 - 被 [`def.integral-signed-measure`](../nodes/def.integral-signed-measure.md) 对符号测度与复测度的积分 用
 - 被 [`prop.signed-finiteness`](../nodes/prop.signed-finiteness.md) 符号测度与全变差的有限性 用
 - 被 [`prop.ac-and-variations`](../nodes/prop.ac-and-variations.md) 绝对连续与变差 用
-- 被 [`prop.rn-chain-rule`](../nodes/prop.rn-chain-rule.md) Radon–Nikodym 导数的链式法则 用
+- 被 [`prop.rn-change-of-measure`](../nodes/prop.rn-change-of-measure.md) RN 导数换测度公式 用
 
 > 续见 [nodes/def.measure-total-variation.5.md](./def.measure-total-variation.5.md)

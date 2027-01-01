@@ -9,15 +9,17 @@ $$\int_M\mathrm d\omega=\int_{\partial M}i^*\omega.$$
 
 在紧致 $M$ 上，更一般地可取在 $M$ 上连续、在内部为 $C^1$ 且 $\mathrm d\omega$ 在内部绝对可积的形式。
 
+## 它能推出什么 / 谁在用它
+- ⇒ [`thm.gauss-bonnet`](../nodes/thm.gauss-bonnet.md) Gauss–Bonnet 定理
+- ⇒ [`lem.cauchy-green`](../nodes/lem.cauchy-green.md) Cauchy–Green 恒等式
+
+- …另有出边，续页见 [第 5 页](./thm.stokes.5.md)
+
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [第 2 页](./thm.stokes.2.md)
 
-## 它能推出什么 / 谁在用它
-- …另有出边，续页见 [第 5 页](./thm.stokes.5.md)
-
 refs: Tu, An Introduction to Manifolds, 2nd ed., Theorem 23.12
 
-## 说明
-在正向区间 $[0,1]$ 上，$\omega=f$ 是零次形式，$\mathrm d\omega=f'(x)\,\mathrm dx$，故 $\int_0^1f'(x)\,\mathrm dx=f(1)-f(0)$。紧致流形上紧支条件自动满足。
+> 说明见 `notes/thm.stokes.md`
 
 引用：`thm.stokes`（内容 v1.0.0）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

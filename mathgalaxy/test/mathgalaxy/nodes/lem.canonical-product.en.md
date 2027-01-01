@@ -4,6 +4,6 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 45 · lemma · cluster Analytic Continuation and Entire Functions (`analysis.entire`) · Complex Analysis
+layer 44 · lemma · cluster Analytic Continuation and Entire Functions (`analysis.entire`) · Complex Analysis
 
 > continued in nodes/lem.canonical-product.en.2.md

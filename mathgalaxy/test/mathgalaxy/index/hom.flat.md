@@ -4,14 +4,14 @@
 中心天体 def.flat-module　·　25 个节点　·　根 `../`　·　续页 `index/hom.flat.2.md`
 
 - def.flat-module　平坦模　layer 17
-- prop.tensor-right-exact　张量函子右正合　layer 23
 - def.tor　挠积　layer 23
+- prop.tensor-right-exact　张量函子右正合　layer 24
 - prop.flat-summand　平坦的直和项　layer 24
 - ex.tor-dual-numbers　对偶数环的周期消解　layer 24
-- thm.watts　张量函子的刻画　layer 24
 - prop.free-flat　自由模平坦　layer 25
 - prop.flat-domain-torsionfree　平坦模无挠　layer 25
 - thm.lambek　只需有限生成理想　layer 25
+- thm.watts　张量函子的刻画　layer 25
 - prop.flat-equivalences　平坦的等价说法　layer 26
 - prop.tor-flat-vanishing　平坦与挠积消失　layer 26
 - thm.lazard　平坦模的结构定理　layer 26

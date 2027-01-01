@@ -1,7 +1,7 @@
 # 逐点构造极限，再用统一的尾和估计
 `imp.uniform-cauchy-series` · 推出 · strong 边 · 根 `../`
 
-`thm.cauchy-criterion` Cauchy 收敛准则 + `def.uniform-convergence` 一致收敛 + `prop.limit-arithmetic` 极限的四则运算与保序性 + `thm.triangle` 三角不等式 → `thm.uniform-cauchy-series` 函数项级数一致收敛的 Cauchy 准则
+`thm.cauchy-criterion` Cauchy 收敛准则 + `def.uniform-convergence` 一致收敛 + `prop.limit-arithmetic` 极限的四则运算与绝对值 + `thm.triangle` 三角不等式 + `prop.limit-order-preservation` 极限的保序性 → `thm.uniform-cauchy-series` 函数项级数一致收敛的 Cauchy 准则
 
 注意 $\sum_{k=m+1}^{n}u_k=S_n-S_m$。
 

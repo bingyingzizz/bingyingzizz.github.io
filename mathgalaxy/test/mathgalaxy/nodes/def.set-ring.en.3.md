@@ -4,10 +4,6 @@ English entry · root `../`
 
 A nonempty ring of sets becomes a Boolean ring under symmetric difference as addition and intersection as multiplication; a multiplicative identity need not exist. For closure under intersections and the countable case, see `prop.set-class-properties`.
 
-## Incoming relations and proofs
+**Specialization.** Every ring of sets is a `def.fundamental-class`: for members $A,B$, the identity $A\cap B=A\setminus(A\setminus B)$ shows that their intersection belongs to the ring, and $A\setminus B$ itself is a member, hence is a disjoint union of one member. For the empty ring both conditions hold vacuously. An algebra of sets is a ring containing the ambient set, so it also satisfies these conditions.
 
-- [def-dep.subset-set-ring](../proofs/def-dep.subset-set-ring.en.md) · definition (reviewed)
-
-
-Cite: `def.set-ring` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/def.set-ring.en.4.md

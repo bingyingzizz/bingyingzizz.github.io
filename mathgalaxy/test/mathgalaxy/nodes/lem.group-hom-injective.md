@@ -9,8 +9,7 @@ layer 19 · 引理 · 群作用与置换 · 抽象代数
 
 ## 它能推出什么 / 谁在用它
 - ⇒ [`prop.action-permutations`](../nodes/prop.action-permutations.md) 群作用与置换表示
-- ⇒ [`prop.covering-index`](../nodes/prop.covering-index.md) 覆叠的指数
-- ⇒ [`thm.first-iso`](../nodes/thm.first-iso.md) 群的第一同构定理
+- ⇒ [`prop.covering-pi1-injective`](../nodes/prop.covering-pi1-injective.md) 覆叠诱导基本群单射
 
 - …另有出边，续页见 [第 4 页](./lem.group-hom-injective.4.md)
 

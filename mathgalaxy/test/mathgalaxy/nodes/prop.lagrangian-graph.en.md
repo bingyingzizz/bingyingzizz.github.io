@@ -5,6 +5,6 @@ English entry · root `../`
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 > fields: statement draft · notes reviewed · name derived
 
-layer 41 · proposition · cluster Symplectic Manifolds and Hamiltonian Mechanics (`diffgeom.symplectic`) · Differential Geometry
+layer 42 · proposition · cluster Symplectic Manifolds and Hamiltonian Mechanics (`diffgeom.symplectic`) · Differential Geometry
 
 > continued in nodes/prop.lagrangian-graph.en.2.md

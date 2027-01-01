@@ -1,6 +1,6 @@
 # imp.uniform-cauchy-series · implication · draft translation
 
-thm.cauchy-criterion + def.uniform-convergence + prop.limit-arithmetic + thm.triangle ⇒ thm.uniform-cauchy-series
+thm.cauchy-criterion + def.uniform-convergence + prop.limit-arithmetic + thm.triangle + prop.limit-order-preservation ⇒ thm.uniform-cauchy-series
 
 Constructing the limit pointwise and then estimating the tails uniformly
 

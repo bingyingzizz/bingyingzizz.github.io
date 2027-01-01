@@ -1,6 +1,6 @@
 # imp.absolute-implies · implication · reviewed translation
 
-thm.cauchy-criterion-series + thm.triangle + thm.comparison-test + prop.complex-triangle + prop.limit-arithmetic ⇒ thm.absolute-implies-convergent
+thm.cauchy-criterion-series + thm.triangle + thm.comparison-test + prop.complex-triangle + prop.limit-arithmetic + prop.limit-order-preservation ⇒ thm.absolute-implies-convergent
 
 The real Cauchy criterion and componentwise comparison for complex series
 

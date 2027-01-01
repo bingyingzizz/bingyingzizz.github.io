@@ -1,6 +1,6 @@
 # 闭图像定理　`thm.closed-graph`
 闭图像定理：图像闭的线性映射连续
-layer 27 · 定理 · Baire 纲与三大定理 · 泛函分析
+layer 29 · 定理 · Baire 纲与三大定理 · 泛函分析
 [在星图里打开](../#n=thm.closed-graph)　·　[节点索引](../index.md)
 
 一般结论 · [F 空间闭图像定理](./thm.closed-graph-f-space.md)

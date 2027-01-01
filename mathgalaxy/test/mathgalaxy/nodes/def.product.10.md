@@ -6,8 +6,8 @@
 - 被 [`prop.coproduct-chaus`](../nodes/prop.coproduct-chaus.md) 紧 Hausdorff 空间的余积 用
 - ⇒ [`prop.cartesian-product-is-set-product`](../nodes/prop.cartesian-product-is-set-product.md) 笛卡尔积是集合范畴的积
 - 被 [`prop.cartesian-product-is-set-product`](../nodes/prop.cartesian-product-is-set-product.md) 笛卡尔积是集合范畴的积 用
+- ⇒ [`prop.cartesian-product-is-set-product`](../nodes/prop.cartesian-product-is-set-product.md) 笛卡尔积是集合范畴的积
 - ⇒ [`prop.constant-sheaf-adjunction`](../nodes/prop.constant-sheaf-adjunction.md) 常层的伴随
 - ⇒ [`prop.discrete-functor-coproduct`](../nodes/prop.discrete-functor-coproduct.md) 离散函子保直和
-- ⇒ [`prop.cat-final-initial-products`](../nodes/prop.cat-final-initial-products.md) Cat 的终始对象与有限积
 
 > 续见 [nodes/def.product.11.md](./def.product.11.md)

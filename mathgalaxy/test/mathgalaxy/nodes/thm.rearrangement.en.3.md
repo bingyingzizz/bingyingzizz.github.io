@@ -6,9 +6,9 @@ English entry · root `../`
 
 - [dep.5f3-absolute-convergence-rearrangement](../proofs/dep.5f3-absolute-convergence-rearrangement.en.md) · definition (reviewed)
 
-- [imp.rearrangement](../proofs/imp.rearrangement.en.md) · implication (reviewed)
+- [imp.rearrangement](../proofs/imp.rearrangement.en.md) · implication (draft)
 
-- [imp.rearrangement-2](../proofs/imp.rearrangement-2.en.md) · implication (reviewed)
+- [imp.rearrangement-2](../proofs/imp.rearrangement-2.en.md) · implication (draft)
 
 
 Cite: `thm.rearrangement` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

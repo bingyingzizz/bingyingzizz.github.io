@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.stone-cech-1-bounded-uses-cech-complex](../proofs/dep.stone-cech-1-bounded-uses-cech-complex.en.md) · definition (reviewed)
 
-- [imp.stone-cech-1-bounded](../proofs/imp.stone-cech-1-bounded.en.md) · implication (reviewed)
+- [imp.stone-cech-1-bounded](../proofs/imp.stone-cech-1-bounded.en.md) · implication (draft)
 
 - [def-dep.stonecech-stone](../proofs/def-dep.stonecech-stone.en.md) · definition (reviewed)
 

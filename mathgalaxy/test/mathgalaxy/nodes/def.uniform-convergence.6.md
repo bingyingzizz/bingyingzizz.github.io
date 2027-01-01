@@ -6,7 +6,7 @@
 - 被 [`prop.almost-uniform-convergence`](../nodes/prop.almost-uniform-convergence.md) 近一致收敛与其他收敛方式 用
 - 被 [`prop.convergence-counterexamples`](../nodes/prop.convergence-counterexamples.md) 四个标准反例 用
 - 被 [`thm.egorov`](../nodes/thm.egorov.md) Егоров 定理 用
-- 被 [`def.convergence-modes`](../nodes/def.convergence-modes.md) 五种收敛 用
+- 被 [`def.convergence-modes`](../nodes/def.convergence-modes.md) L¹ 收敛 用
 - ⇒ [`prop.convergence-counterexamples`](../nodes/prop.convergence-counterexamples.md) 四个标准反例
 - 被 [`thm.linf-properties`](../nodes/thm.linf-properties.md) L^∞ 的性质 用
 

@@ -2,10 +2,6 @@
 English entry · root `../`
 [in graph](../#n=prop.lie-group-orientable)　·　[Chinese page (authoritative)](./prop.lie-group-orientable.md)
 
-Orientability does not guarantee a Lie group structure. For example $S^2$ is orientable, but the hairy ball theorem excludes a nowhere-zero tangent vector field, whereas every positive-dimensional Lie group admits one by left translation. On the other hand, a homogeneous space of a Lie group need not be orientable, as $\mathbb{RP}^2$ illustrates.
-
-See `prop.lie-group-parallelizable` for the stronger global frame result; the left-invariant top form here also gives an explicit invariant orientation.
-
-## Incoming relations and proofs
+**Haar measure.** The density $|\omega|$ is left invariant; integrating it gives left Haar measure. Choose an inner product at the identity with volume density equal to the absolute value of the given top form, then left-translate it to a left-invariant Riemannian metric; its `def.volume-density` defines a nonzero Radon measure by `prop.volume-density-well-defined`. Reversing orientation does not change the density. The modular function is positive and describes the scaling of left Haar measure by right translation, not whether an orientation is reversed. For a compact Lie group here, the integral of the left
 
 > continued in nodes/prop.lie-group-orientable.en.6.md

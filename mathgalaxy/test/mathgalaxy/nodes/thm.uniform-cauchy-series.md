@@ -13,7 +13,7 @@ layer 29 · 定理 · 函数列、幂级数与初等函数 · 数学分析
 ## 它能推出什么 / 谁在用它
 - ⇒ [`thm.uniform-abel-dirichlet`](../nodes/thm.uniform-abel-dirichlet.md) 一致收敛的 Abel 判别法
 
-- …另有出边，续页见 [第 6 页](./thm.uniform-cauchy-series.6.md)
+- …另有出边，续页见 [第 7 页](./thm.uniform-cauchy-series.7.md)
 
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [第 3 页](./thm.uniform-cauchy-series.3.md)

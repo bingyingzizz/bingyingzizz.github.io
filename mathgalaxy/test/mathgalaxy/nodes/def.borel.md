@@ -3,6 +3,7 @@ Borel σ-代数（Borel σ-Algebra $\mathfrak{B}_X$）
 layer 3 · 定义 · 集合族与 σ-代数 · 实变函数+数学分析+拓扑学
 [在星图里打开](../#n=def.borel)　·　[节点索引](../index.md)
 
+一般概念 · [σ-代数](./def.sigma-algebra.md)
 相关性质与结果 · [实轴的半开区间生成 Borel 族](./prop.borel-half-open.md)
 
 设 $X$ 是拓扑空间。$X$ 上的 **Borel $\sigma$-代数**是由全体开集生成的 $\sigma$-代数：

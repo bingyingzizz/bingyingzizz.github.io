@@ -2,13 +2,13 @@
 [在星图里打开](../#n=def.prime)　·　第 1 页 [nodes/def.prime.md](./def.prime.md)　·　上一页 [nodes/def.prime.3.md](./def.prime.3.md)
 
 ## 它能推出什么 / 谁在用它（续）
-- 被 [`cor.group-order-prime-square-abelian`](../nodes/cor.group-order-prime-square-abelian.md) 素数平方阶群是阿贝尔群 用
-- 被 [`lem.binomial-prime-power-valuation`](../nodes/lem.binomial-prime-power-valuation.md) 素数幂二项式系数的赋值 用
-- 被 [`prop.group-order-pq-normal-sylow`](../nodes/prop.group-order-pq-normal-sylow.md) pq 阶群的正规 Sylow 子群 用
-- 被 [`cor.pq-cyclic`](../nodes/cor.pq-cyclic.md) 两素数乘积阶群的循环性判据 用
-- 被 [`cor.prime-order-cyclic`](../nodes/cor.prime-order-cyclic.md) 素数阶群的非单位元都是生成元 用
-- 被 [`lem.prime-transposition`](../nodes/lem.prime-transposition.md) 素数个点上的传递群与换位 用
-- 被 [`def.prufer-group`](../nodes/def.prufer-group.md) Prüfer p-群 用
-- 被 [`def.p-adic-absolute-value`](../nodes/def.p-adic-absolute-value.md) p 进绝对值 用
+- 被 [`lem.hensel-simple-congruence`](../nodes/lem.hensel-simple-congruence.md) Hensel 引理：单根逐级提升 用
+- 被 [`thm.hensel-p-adic-simple-root`](../nodes/thm.hensel-p-adic-simple-root.md) Hensel 引理：p 进单根提升 用
+- 被 [`lem.euclid-prime-divisor`](../nodes/lem.euclid-prime-divisor.md) Euclid 引理与素数的乘积判据 用
+- ⇒ [`lem.euclid-prime-divisor`](../nodes/lem.euclid-prime-divisor.md) Euclid 引理与素数的乘积判据
+- 被 [`prop.zmodn-field`](../nodes/prop.zmodn-field.md) 剩余类环的域判据 用
+- ⇒ [`prop.zmodn-field`](../nodes/prop.zmodn-field.md) 剩余类环的域判据
+- ⇒ [`prop.euler-phi-product`](../nodes/prop.euler-phi-product.md) Euler 函数的乘积公式
+- ⇒ [`thm.euclid-infinite-primes`](../nodes/thm.euclid-infinite-primes.md) 素数有无穷多个
 
 > 续见 [nodes/def.prime.5.md](./def.prime.5.md)

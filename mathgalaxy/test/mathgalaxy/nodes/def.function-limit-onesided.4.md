@@ -8,6 +8,6 @@
 - 被 [`prop.two-sided-limit`](../nodes/prop.two-sided-limit.md) 双侧极限的单侧判据 用
 - ⇒ [`prop.two-sided-limit`](../nodes/prop.two-sided-limit.md) 双侧极限的单侧判据
 - ⇒ [`prop.onesided-limit-restriction`](../nodes/prop.onesided-limit-restriction.md) 单侧极限等价于限制定义域后的函数极限
-- 被 [`prop.monotone-jumps`](../nodes/prop.monotone-jumps.md) 单调函数的跳跃间断点至多可数 用
+- ⇒ [`prop.limit-order-preservation`](../nodes/prop.limit-order-preservation.md) 极限的保序性
 
 > 续见 [nodes/def.function-limit-onesided.5.md](./def.function-limit-onesided.5.md)

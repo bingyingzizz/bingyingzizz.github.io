@@ -2,6 +2,6 @@
 
 def.module-category used by prop.mitchell-exactness
 
-The target of the embedding is a module category; injectivity and projectivity must distinguish the test monomorphisms and epimorphisms in the source and target.
+A module category is the particular target of a Freyd–Mitchell embedding and supplies the setting for the counterexample in the notes; the general result does not require a module category as its target.
 
 [Chinese original](./dep.61-module-category-to-mitchell-exactness.md)

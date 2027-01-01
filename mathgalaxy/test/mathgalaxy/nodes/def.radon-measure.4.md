@@ -1,8 +1,8 @@
 # Radon 测度　`def.radon-measure`　·　续页（第 4 页）
 [在星图里打开](../#n=def.radon-measure)　·　第 1 页 [nodes/def.radon-measure.md](./def.radon-measure.md)　·　上一页 [nodes/def.radon-measure.3.md](./def.radon-measure.3.md)
 
-## 它能推出什么 / 谁在用它（续）
-- 被 [`prop.rl1-not-analytic`](../nodes/prop.rl1-not-analytic.md) 有界测度给出的预解析环反例 用
-- 被 [`prop.volume-density-well-defined`](../nodes/prop.volume-density-well-defined.md) 密度与定向无关 用
-- 被 [`thm.riesz-markov`](../nodes/thm.riesz-markov.md) Riesz–Markov 表示 用
-- ⇒ [`thm.riesz-markov`](../nodes/thm.riesz-markov.md) Riesz–Markov 表示
+## 为什么成立（入边，证明在 proofs/）（续）
+- [`def.hausdorff`](../nodes/def.hausdorff.md) Hausdorff 空间：用到了定义 Hausdorff 空间　[proofs/def-link.fa-radon-hausdorff.md](../proofs/def-link.fa-radon-hausdorff.md)
+- [`def.measure`](../nodes/def.measure.md) 测度：用到了定义 测度　[proofs/dep.radon-measure.md](../proofs/dep.radon-measure.md)
+
+> 续见 [nodes/def.radon-measure.5.md](./def.radon-measure.5.md)

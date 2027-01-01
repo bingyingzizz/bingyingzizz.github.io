@@ -3,6 +3,8 @@
 layer 22 · 定义 · 同调群 · 拓扑学
 [在星图里打开](../#n=def.relative-homology)　·　[节点索引](../index.md)
 
+一般概念 · [同调](./def.cohomology.md)
+特例 · [局部同调群](./def.local-homology.md) · [奇异同调群](./def.singular-homology.md)
 相关性质与结果 · [相对同调的函子性](./prop.relative-homology-functoriality.md)
 
 
@@ -15,8 +17,6 @@ layer 22 · 定义 · 同调群 · 拓扑学
 - …另有入边，续页见 [第 3 页](./def.relative-homology.3.md)
 
 ## 它能推出什么 / 谁在用它
-- 被 [`thm.long-exact-pair`](../nodes/thm.long-exact-pair.md) 对的长正合列 用
-
 - …另有出边，续页见 [第 4 页](./def.relative-homology.4.md)
 
 refs: A. Hatcher, Algebraic Topology, §2.1, Relative Homology Groups, p. 115

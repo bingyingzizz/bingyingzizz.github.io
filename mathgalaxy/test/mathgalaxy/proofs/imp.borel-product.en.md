@@ -1,6 +1,6 @@
 # imp.borel-product · implication · draft translation
 
-def.product-sigma + def.borel + def.product-topology + prop.metric-countability + prop.product-sigma-base ⇒ cor.borel-product
+def.product-sigma + def.borel + def.product-topology + def.second-countable + prop.product-sigma-base ⇒ cor.borel-product
 
 Checking both inclusions on cylinder sets
 

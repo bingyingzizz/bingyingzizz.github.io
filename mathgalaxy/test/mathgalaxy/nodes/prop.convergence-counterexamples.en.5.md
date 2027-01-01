@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [imp.convergence-moving-intervals](../proofs/imp.convergence-moving-intervals.en.md) · implication (reviewed)
 
-- [def-link.modes-counterexamples](../proofs/def-link.modes-counterexamples.en.md) · definition (reviewed)
+- [def-link.modes-counterexamples](../proofs/def-link.modes-counterexamples.en.md) · definition (draft)
 
 
 Cite: `prop.convergence-counterexamples` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

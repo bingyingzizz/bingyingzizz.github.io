@@ -1,6 +1,6 @@
 # 完备性 ⟺ 不破坏可测性　`prop.complete-measurable`
 $\mu$ 完备 $\iff$ 几乎处处相等 / 几乎处处收敛不破坏可测性
-layer 24 · 命题 · 可测函数与收敛 · 实变函数+数学分析
+layer 25 · 命题 · 可测函数与收敛 · 实变函数+数学分析
 [在星图里打开](../#n=prop.complete-measurable)　·　[节点索引](../index.md)
 
 所属主题 · [完备测度](./def.complete-measure.md)

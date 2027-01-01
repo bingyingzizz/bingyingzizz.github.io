@@ -2,14 +2,6 @@
 English entry · root `../`
 [in graph](../#n=prop.lie-group-orientable)　·　[Chinese page (authoritative)](./prop.lie-group-orientable.md)
 
-- [dep.prop-lie-group-orientable-left-invariant-form](../proofs/dep.prop-lie-group-orientable-left-invariant-form.en.md) · definition (reviewed)
+-invariant density is finite and nonzero, and right translation preserves the integral over the whole group. Thus its positive scaling factor is identically $1$. In dimension zero, choose the same nonzero constant zero-form; its absolute density gives a constant multiple of counting measure.
 
-- [dep.lie-group-to-lie-group-orientable](../proofs/dep.lie-group-to-lie-group-orientable.en.md) · definition (reviewed)
-
-- [e2.definition](../proofs/e2.definition.en.md) · definition (reviewed)
-
-- [imp.lieg-orientable](../proofs/imp.lieg-orientable.en.md) · implication (reviewed)
-
-
-Cite: `prop.lie-group-orientable` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/prop.lie-group-orientable.en.7.md

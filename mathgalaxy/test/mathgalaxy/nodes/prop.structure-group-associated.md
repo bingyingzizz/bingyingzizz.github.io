@@ -16,4 +16,6 @@ layer 35 · 命题 · 丛的示性类 · 微分几何
 
 refs: Karl-Hermann Neeb, Differential Topology of Fiber Bundles, §§2.2–2.3.；Milnor–Stasheff, Characteristic Classes.
 
+> 说明见 `notes/prop.structure-group-associated.md`
+
 引用：`prop.structure-group-associated`（内容 v1.0.0）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

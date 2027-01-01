@@ -3,7 +3,7 @@
 layer 20 · 定义 · 复变函数基础 · 复变函数
 [在星图里打开](../#n=def.riemann-sphere)　·　[节点索引](../index.md)
 
-相关性质与结果 · [球极投影是同胚](./prop.stereographic-homeomorphism.md) · [球极投影保圆且共形](./prop.stereographic-circle.md) · [扩充复平面是紧的](./prop.extended-plane-compact.md)
+相关性质与结果 · [球极投影是同胚](./prop.stereographic-homeomorphism.md) · [球极投影保圆且保角](./prop.stereographic-circle.md) · [扩充复平面是紧的](./prop.extended-plane-compact.md)
 
 
 > 陈述续见 [第 2 页](./def.riemann-sphere.2.md)

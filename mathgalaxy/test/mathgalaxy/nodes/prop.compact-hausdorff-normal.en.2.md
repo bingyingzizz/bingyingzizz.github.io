@@ -2,16 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.compact-hausdorff-normal)　·　[Chinese page (authoritative)](./prop.compact-hausdorff-normal.md)
 
-- [def-link.compact-normal](../proofs/def-link.compact-normal.en.md) · definition (reviewed)
+## Notes · **draft**
+Every open cover of a compact space has a finite subcover. This finite open cover is itself an open refinement of the original cover; a finite family is locally finite, so a compact space is paracompact (see `def.paracompact`). Retaining the Hausdorff hypothesis allows us to apply `thm.paracompact-hausdorff-normal` directly to deduce normality. This special-case argument and the original proof separating closed sets using finite subcovers are two distinct arguments. See `imp.compact-hausdorff-normal-via-paracompact`.
 
-- [def-link.compact-haus](../proofs/def-link.compact-haus.en.md) · definition (reviewed)
+## Incoming relations and proofs
 
-- [dep.compact-normal-compact](../proofs/dep.compact-normal-compact.en.md) · definition (reviewed)
-
-- [dep.neighborhood-compact-normal](../proofs/dep.neighborhood-compact-normal.en.md) · definition (draft)
-
-- [imp.compact-hausdorff-normal](../proofs/imp.compact-hausdorff-normal.en.md) · implication (reviewed)
-
-
-Cite: `prop.compact-hausdorff-normal` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/prop.compact-hausdorff-normal.en.3.md

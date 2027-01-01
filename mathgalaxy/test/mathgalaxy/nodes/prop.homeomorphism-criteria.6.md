@@ -3,7 +3,7 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - ⇒ [`thm.boolean-stone`](../nodes/thm.boolean-stone.md) 布尔环与 Stone 空间反等价
-- ⇒ [`lem.subdivision-mesh`](../nodes/lem.subdivision-mesh.md) 重分网径估计
+- ⇒ [`lem.subdivision-realization`](../nodes/lem.subdivision-realization.md) 重分实现同胚
 - ⇒ [`thm.boundary-correspondence`](../nodes/thm.boundary-correspondence.md) 边界对应定理
 - ⇒ [`prop.jordan-small-arc-component`](../nodes/prop.jordan-small-arc-component.md) Jordan 区域中趋短弧切出的小域
 - ⇒ [`thm.sphere-homology`](../nodes/thm.sphere-homology.md) 球面的同调

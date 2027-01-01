@@ -16,4 +16,4 @@
 - prop.set-class-properties　σ-代数的封闭性与判据　layer 4
 - thm.monotone-class　单调类定理　layer 5
 - cor.algebra-monotone-class　集合代数生成的单调类　layer 6
-- prop.borel-half-open　实轴的半开区间生成 Borel 族　layer 22
+- prop.borel-half-open　实轴的半开区间生成 Borel 族　layer 23

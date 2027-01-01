@@ -11,7 +11,9 @@ layer 23 · 定理 · 模的张量积与标量限制 · 同调代数
 
 
 ## 它能推出什么 / 谁在用它
-- ⇒ [`prop.character-tor-ext`](../nodes/prop.character-tor-ext.md) 挠积的特征对偶
+- ⇒ [`prop.tensor-right-exact`](../nodes/prop.tensor-right-exact.md) 张量函子右正合
+
+- …另有出边，续页见 [第 6 页](./thm.balanced-hom-tensor-adjunction.6.md)
 
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [第 3 页](./thm.balanced-hom-tensor-adjunction.3.md)

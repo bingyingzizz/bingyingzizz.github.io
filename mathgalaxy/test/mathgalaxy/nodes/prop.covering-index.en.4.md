@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.covering-index)　·　[Chinese page (authoritative)](./prop.covering-index.md)
 
-- [dep.group-kernel-for-prop-covering-index](../proofs/dep.group-kernel-for-prop-covering-index.en.md) · definition (draft)
+## Incoming relations and proofs
 
 - [dep.group-image-for-prop-covering-index](../proofs/dep.group-image-for-prop-covering-index.en.md) · definition (draft)
 
@@ -11,5 +11,7 @@ English entry · root `../`
 - [dep.covering-index-uses-fundamental-group](../proofs/dep.covering-index-uses-fundamental-group.en.md) · definition (draft)
 
 - [dep.path-connected-covering-index](../proofs/dep.path-connected-covering-index.en.md) · definition (reviewed)
+
+- [e60.definition](../proofs/e60.definition.en.md) · definition (reviewed)
 
 > continued in nodes/prop.covering-index.en.5.md

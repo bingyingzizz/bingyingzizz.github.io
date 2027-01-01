@@ -7,6 +7,4 @@ The operator norm is also the least nonnegative constant in the above estimate. 
 
 Discontinuous linear functionals can sometimes be constructed explicitly. In the space of polynomials on $[0,1]$ with the uniform norm, $p\mapsto p^\prime(1)$ takes, at the unit vector $p(t)=t^n$, the value $n$.
 
-## Incoming relations and proofs
-
 > continued in nodes/def.bounded-operator.en.3.md

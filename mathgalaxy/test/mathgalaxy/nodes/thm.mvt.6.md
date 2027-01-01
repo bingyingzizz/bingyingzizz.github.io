@@ -10,3 +10,5 @@
 - ⇒ [`prop.trig-principal-intervals`](../nodes/prop.trig-principal-intervals.md) 三角函数在主值区间上的双射
 - ⇒ [`prop.antiderivative-constant`](../nodes/prop.antiderivative-constant.md) 区间上原函数只差常数
 - ⇒ [`cor.approximate-identity-schwartz`](../nodes/cor.approximate-identity-schwartz.md) Gauss 核卷积的一致逼近
+
+> 续见 [nodes/thm.mvt.7.md](./thm.mvt.7.md)

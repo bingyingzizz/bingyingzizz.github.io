@@ -1,10 +1,8 @@
 # 幂的定义 $\implies$ 指数律
 `imp.power-rules` · 推出 · strong 边 · 根 `../`
 
-`def.power` 整数幂 + `thm.nat-arith-laws` 自然数的运算律 + `thm.induction` 归纳原理与递推定义 + `prop.order-rules` 序与四则运算 → `prop.power-rules` 指数律与幂的单调性
+`def.power` 整数幂 + `thm.nat-arith-laws` 自然数的运算律 + `thm.induction` 归纳原理与递推定义 → `prop.power-rules` 整数指数律
 
 **负指数。** $a^{-n} = (a^{-1})^{n}$，其中 $n\ge0$ 且底可逆（在一般环中非零不够）。两个非正指数的加法公式由逆元的非负指数公式给出。异号时，设 $m,n\ge0$，若 $m\ge n$，则 $a^ma^{-n}=a^{m-n}a^na^{-n}=a^{m-n}$；若 $m<n$，则约去 $a^m$ 后得 $(a^{-1})^{n-m}$。由 $aa^{-1}=a^{-1}a$，交换因子即涵盖另一顺序。于是任意整数内指数的幂再取非负次幂可用加法公式归纳；取负次幂时先用 $(a^m)^{-1}=a^{-m}$。乘积公式的负次情形由 $(ab)^{-1}=b^{-1}a^{-1}=(ba)^{-1}=a^{-1}b^{-1}$ 得到。
 
-**单调性。** $a > 1$ 时 $a^{n+1} - a^{n} = a^{n}(a - 1) > 0$（非负整数幂的正性由归纳得到，负整数幂则是正数的倒数），故 $n \mapsto a^{n}$ 严格递增；
-
-> 续见 proofs/imp.power-rules.3.md
+∎

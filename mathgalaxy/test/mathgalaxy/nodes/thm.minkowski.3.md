@@ -3,3 +3,5 @@
 
 ## 为什么成立（入边，证明在 proofs/）（续）
 - [`def.lp-norm`](../nodes/def.lp-norm.md) L^p 空间与（拟）范数：用到了定义 L^p 空间与（拟）范数　[proofs/def-link.lp-minkowski.md](../proofs/def-link.lp-minkowski.md)
+
+> 续见 [nodes/thm.minkowski.4.md](./thm.minkowski.4.md)

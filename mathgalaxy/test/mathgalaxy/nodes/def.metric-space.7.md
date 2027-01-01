@@ -1,10 +1,7 @@
 # 距离空间　`def.metric-space`　·　续页（第 7 页）
 [在星图里打开](../#n=def.metric-space)　·　第 1 页 [nodes/def.metric-space.md](./def.metric-space.md)　·　上一页 [nodes/def.metric-space.6.md](./def.metric-space.6.md)
 
-## 为什么成立（入边，证明在 proofs/）（续）
-- [`def.real`](../nodes/def.real.md) 实数系 ℝ：用到了定义 实数系 ℝ　[proofs/dep.real-metric.md](../proofs/dep.real-metric.md)
-- [`def.topology`](../nodes/def.topology.md) 拓扑空间与开集：用到了定义 拓扑空间与开集　[proofs/dep.topology-metric.md](../proofs/dep.topology-metric.md)
-- [`def.topology-base`](../nodes/def.topology-base.md) 基与子基：用到了定义 基与子基　[proofs/dep.base-metric.md](../proofs/dep.base-metric.md)
-- [`def.function`](../nodes/def.function.md) 映射：用到了定义 映射　[proofs/def-dep.function-metric-space.md](../proofs/def-dep.function-metric-space.md)
+## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative（续）
+Forgetting the specified metric of a metric space and retaining only its induced topology gives a special case of `def.metrizable`: the original metric is a witness to existence of a compatible metric. Conversely, metrizability guarantees a choice of compatible metric, not a specified distance, and in particular not completeness for every compatible metric.
 
 > 续见 [nodes/def.metric-space.8.md](./def.metric-space.8.md)

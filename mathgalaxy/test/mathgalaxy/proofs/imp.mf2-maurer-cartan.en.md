@@ -1,6 +1,6 @@
 # imp.mf2-maurer-cartan · implication · draft translation
 
-prop.left-invariant-form-evaluation + prop.left-invariant-fields + prop.exterior-derivative-one-form ⇒ thm.maurer-cartan
+prop.left-invariant-form-evaluation + prop.left-invariant-fields + prop.exterior-derivative-one-form + def.lie-algebra-of-group + def.lie-algebra-structure-constants + def.maurer-cartan-form ⇒ thm.maurer-cartan
 
 Compute exterior derivatives on a left-invariant frame
 

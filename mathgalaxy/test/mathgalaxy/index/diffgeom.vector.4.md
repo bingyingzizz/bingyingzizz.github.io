@@ -5,3 +5,4 @@
 - thm.frobenius　Frobenius 定理　layer 42
 - prop.commuting-flows　交换向量场与流　layer 42
 - thm.cartan-formula　Cartan 公式　layer 42
+- lem.maximal-integral-leaf-weakly-embedded　极大积分叶的弱嵌入性质　layer 43

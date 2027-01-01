@@ -1,6 +1,6 @@
 # imp.dct-average-continuous · implication · draft translation
 
-thm.dct + prop.ball-volume-scaling + def.average-operator + def.locally-integrable + prop.L1-vector-space + def.integral-complex + prop.integrability-criteria ⇒ lem.average-continuous
+thm.dct + prop.ball-volume-scaling + def.average-operator + def.locally-integrable + prop.L1-vector-space + def.integral-complex + prop.integrable-domination ⇒ lem.average-continuous
 
 Dominated convergence for ball indicator functions
 

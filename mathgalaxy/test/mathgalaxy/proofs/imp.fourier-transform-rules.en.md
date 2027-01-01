@@ -1,4 +1,4 @@
-# imp.fourier-transform-rules · implication · reviewed translation
+# imp.fourier-transform-rules · implication · draft translation
 
 prop.fourier-affine-modulation + prop.fourier-transform-well-defined + prop.schwartz-closed-derivative-x + lem.schwartz-integration-by-parts + thm.differentiate-under-integral + prop.exp-properties + prop.complex-exp-polar ⇒ prop.fourier-transform-rules
 

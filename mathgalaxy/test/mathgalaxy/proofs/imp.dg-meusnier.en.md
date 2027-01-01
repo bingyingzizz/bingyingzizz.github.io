@@ -1,7 +1,7 @@
 # imp.dg-meusnier · implication · draft translation
 
-def.frenet-frame + prop.unit-speed-parametrization + def.normal-curvature + def.second-fundamental-form ⇒ thm.meusnier
+def.frenet-frame + prop.unit-speed-parametrization + def.normal-curvature + def.second-fundamental-form + prop.curvature-split ⇒ thm.meusnier
 
-Definition of normal curvature $\implies$ Meusnier’s theorem
+Normal projection of the curvature vector and the angle formula for nonzero curvature
 
 > continued in proofs/imp.dg-meusnier.en.2.md

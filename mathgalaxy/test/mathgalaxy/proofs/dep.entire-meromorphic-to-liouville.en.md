@@ -1,6 +1,6 @@
 # dep.entire-meromorphic-to-liouville · definition · reviewed translation
 
-def.entire-meromorphic used by thm.liouville
+def.entire-function used by thm.liouville
 
 Boundedness must hold together with holomorphicity on the whole complex plane.
 

@@ -1,6 +1,6 @@
 # 初等因子乘积的收敛与零点　`lem.canonical-product`
 初等因子乘积的收敛与零点
-layer 45 · 引理 · 解析延拓与整函数 · 复变函数
+layer 44 · 引理 · 解析延拓与整函数 · 复变函数
 [在星图里打开](../#n=lem.canonical-product)　·　[节点索引](../index.md)
 
 所属主题 · [Weierstrass 初等因子](./def.elementary-factor.md)

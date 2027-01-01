@@ -1,6 +1,6 @@
 # imp.fa-polarization-parallelogram · implication · draft translation
 
-thm.polarization + def.inner-product + def.norm + lem.archimedean + thm.real-ordered-field ⇒ thm.parallelogram-inner-product
+thm.polarization + def.inner-product + def.norm + lem.archimedean + thm.real-ordered-field + prop.archimedean-ordered-field-rational-density ⇒ thm.parallelogram-inner-product
 
 Bilinearity of $B(x,y)=\frac14(\|x+y\|^2-\|x-y\|^2)$ by the parallelogram law and construction of the complex inner product by polarization
 

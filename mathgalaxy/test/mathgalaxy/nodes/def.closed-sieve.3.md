@@ -4,3 +4,5 @@
 ## 它能推出什么 / 谁在用它（续）
 - ⇒ [`prop.topos-subobject-classifier`](../nodes/prop.topos-subobject-classifier.md) Grothendieck 拓扑斯的子对象分类子
 - 被 [`prop.topos-subobject-classifier`](../nodes/prop.topos-subobject-classifier.md) Grothendieck 拓扑斯的子对象分类子 用
+- ⇒ [`prop.closed-sieve-closure`](../nodes/prop.closed-sieve-closure.md) Grothendieck 拓扑的筛闭包性质
+- 被 [`prop.closed-sieve-closure`](../nodes/prop.closed-sieve-closure.md) Grothendieck 拓扑的筛闭包性质 用

@@ -1,15 +1,7 @@
-# 交换极限/导数与积分　`thm.differentiate-under-integral`　·　续页（第 3 页）
+# 积分号下求导　`thm.differentiate-under-integral`　·　续页（第 3 页）
 [在星图里打开](../#n=thm.differentiate-under-integral)　·　第 1 页 [nodes/thm.differentiate-under-integral.md](./thm.differentiate-under-integral.md)　·　上一页 [nodes/thm.differentiate-under-integral.2.md](./thm.differentiate-under-integral.2.md)
 
-## 陈述（续）
-**(b) 求导**：若存在同一个可测零集 $N$ 和非负函数 $g\in L^1(\mu)$，使对所有 $x\in X\setminus N$，函数 $t\mapsto f(x,t)$ 在整个 $[a,b]$ 上可导，且对所有 $t\in[a,b]$ 有 $|\partial_t f(x,t)|\le g(x)$，则 $F$ 可微，且
-
-$$F'(t)=\int_X\partial_t f(x,t)\,d\mu(x),$$
-
-其中偏导数在 $N$ 上统一补零。本命题中的参数导数指以下有限复数极限：对参数函数 $G:[a,b]\to\mathbb C$（取 $G=F$ 或 $G(t)=f(x,t)$），
-
-$$G'(t)=\lim_{\substack{h\to 0,\ h\ne0\\ t+h\in[a,b]}}\frac{G(t+h)-G(t)}{h}.$$
-
-在内点这就是通常的导数；两个端点都只让 $t+h$ 从区间内趋近。
+## 为什么成立（入边，证明在 proofs/）（续）
+- [`thm.dct`](../nodes/thm.dct.md) 控制收敛定理 + [`thm.mvt`](../nodes/thm.mvt.md) Lagrange 中值定理 + [`prop.L1-vector-space`](../nodes/prop.L1-vector-space.md) L¹ 是向量空间 + [`def.integral-complex`](../nodes/def.integral-complex.md) 复函数的积分 + [`prop.measurable-closure`](../nodes/prop.measurable-closure.md) 可测函数的封闭性 + [`thm.heine-function-limit`](../nodes/thm.heine-function-limit.md) 函数极限的 Heine 判据 + [`prop.nonnegative-integral-order`](../nodes/prop.nonnegative-integral-order.md) 非负积分的单调性与零集不变性
 
 > 续见 [nodes/thm.differentiate-under-integral.4.md](./thm.differentiate-under-integral.4.md)

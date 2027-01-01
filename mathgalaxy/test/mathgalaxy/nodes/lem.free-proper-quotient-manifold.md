@@ -1,4 +1,4 @@
-# 自由真不连续作用的光滑商　`lem.free-proper-quotient-manifold`
+# 有限群自由光滑作用的商流形　`lem.free-proper-quotient-manifold`
 有限群自由光滑作用的商流形
 layer 26 · 引理 · 基本群 · 拓扑学
 [在星图里打开](../#n=lem.free-proper-quotient-manifold)　·　[节点索引](../index.md)

@@ -9,6 +9,6 @@
 - 被 [`def.complex-elementary`](../nodes/def.complex-elementary.md) 复数初等函数 用
 - 被 [`prop.exp-local-inverse`](../nodes/prop.exp-local-inverse.md) 指数函数的局部逆 用
 - 被 [`prop.winding-integral`](../nodes/prop.winding-integral.md) 绕数的积分表示 用
-- 被 [`prop.entire-order-examples`](../nodes/prop.entire-order-examples.md) 多项式与指数函数的阶 用
+- 被 [`prop.exp-universal-cover`](../nodes/prop.exp-universal-cover.md) 复指数的万有覆叠 用
 
 > 续见 [nodes/def.exp-function.5.md](./def.exp-function.5.md)

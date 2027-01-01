@@ -1,7 +1,7 @@
 # imp.injective-splitting · implication · draft translation
 
-def.injective-module + prop.split-exact-biproduct ⇒ prop.injective-splitting
+prop.module-category-properties + def.injective-module + prop.injective-criterion ⇒ prop.injective-splitting
 
-Extend the identity map; conversely take a retraction along a pushout
+Apply conditions (1), (2), and (4) of the general injectivity criterion to left modules
 
 > continued in proofs/imp.injective-splitting.en.2.md

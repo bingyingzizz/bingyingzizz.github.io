@@ -4,6 +4,6 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 41 · theorem · cluster The Riemann Integral (`analysis.riemann`) · Mathematical Analysis
+layer 42 · theorem · cluster The Riemann Integral (`analysis.riemann`) · Mathematical Analysis
 
 > continued in nodes/thm.isoperimetric-fourier.en.2.md

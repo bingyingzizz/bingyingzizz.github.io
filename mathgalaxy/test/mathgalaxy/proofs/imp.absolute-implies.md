@@ -1,7 +1,7 @@
 # 实数 Cauchy 准则与复级数的分量比较
 `imp.absolute-implies` · 推出 · strong 边 · 根 `../`
 
-`thm.cauchy-criterion-series` 级数的 Cauchy 准则 + `thm.triangle` 三角不等式 + `thm.comparison-test` 比较判别法 + `prop.complex-triangle` 模长的三角不等式 + `prop.limit-arithmetic` 极限的四则运算与保序性 → `thm.absolute-implies-convergent` 绝对收敛 ⟹ 收敛
+`thm.cauchy-criterion-series` 级数的 Cauchy 准则 + `thm.triangle` 三角不等式 + `thm.comparison-test` 比较判别法 + `prop.complex-triangle` 模长的三角不等式 + `prop.limit-arithmetic` 极限的四则运算与绝对值 + `prop.limit-order-preservation` 极限的保序性 → `thm.absolute-implies-convergent` 绝对收敛 ⟹ 收敛
 
 **实数情形。** 设 $(a_n)$ 为实数列且 $\sum |a_n|$ 收敛。由级数的 Cauchy 准则，给定 $\varepsilon > 0$ 存在 $N$ 使 $n > m \ge N$ 时 $\sum_{k=m+1}^{n} |a_k| < \varepsilon$。由三角不等式
 

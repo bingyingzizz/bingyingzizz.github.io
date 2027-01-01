@@ -3,6 +3,7 @@
 layer 21 · 定义 · 测度的构造 · 实变函数+数学分析
 [在星图里打开](../#n=def.sigma-finite-measure)　·　[节点索引](../index.md)
 
+一般概念 · [半有限测度](./def.semifinite-measure.md)
 特例 · [有限测度](./def.finite-measure.md)
 
 设 $(X,\mathcal M,\mu)$ 是测度空间，$E\in\mathcal M$。若存在可测集列 $(E_j)_{j\ge1}$ 使

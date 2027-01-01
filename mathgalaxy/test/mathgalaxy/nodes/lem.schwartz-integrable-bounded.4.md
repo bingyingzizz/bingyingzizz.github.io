@@ -6,6 +6,6 @@
 - ⇒ [`prop.convolution-well-defined`](../nodes/prop.convolution-well-defined.md) 卷积良定
 - ⇒ [`cor.approximate-identity-schwartz`](../nodes/cor.approximate-identity-schwartz.md) Gauss 核卷积的一致逼近
 - ⇒ [`prop.fourier-multiplication-formula`](../nodes/prop.fourier-multiplication-formula.md) Fourier 变换的双线性配对公式（乘法公式）
-- ⇒ [`lem.schwartz-integration-by-parts`](../nodes/lem.schwartz-integration-by-parts.md) Schwartz 函数在全实轴上的分部积分
+- ⇒ [`cor.approximate-identity-schwartz`](../nodes/cor.approximate-identity-schwartz.md) Gauss 核卷积的一致逼近
 
 > 续见 [nodes/lem.schwartz-integrable-bounded.5.md](./lem.schwartz-integrable-bounded.5.md)

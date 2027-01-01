@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 24 · theorem · cluster Measurable Functions and Convergence (`analysis.measurable`) · Functions of a Real Variable / Mathematical Analysis
+layer 25 · theorem · cluster Measurable Functions and Convergence (`analysis.measurable`) · Functions of a Real Variable / Mathematical Analysis
 
 ## Statement · **reviewed**
 **(a)** If $f : X \to [0, +\infty]$ is measurable, then there exists a sequence of simple functions $\{\varphi_n\}$ that **increases pointwise** to $f$:

@@ -6,7 +6,7 @@
 - ⇒ [`prop.compactification-order`](../nodes/prop.compactification-order.md) 紧化的支配序
 - ⇒ [`prop.polygon-surface-orientation`](../nodes/prop.polygon-surface-orientation.md) 配边商的局部模型与定向判据
 - ⇒ [`thm.rado`](../nodes/thm.rado.md) Radó 定理
-- ⇒ [`prop.banach-as-condensed`](../nodes/prop.banach-as-condensed.md) Banach 空间都是凝聚态阿贝尔群
+- ⇒ [`prop.banach-as-condensed`](../nodes/prop.banach-as-condensed.md) 赋范空间都是凝聚态阿贝尔群
 - ⇒ [`prop.branched-cover-degree`](../nodes/prop.branched-cover-degree.md) 分支覆盖的次数与纤维重数
 
 > 续见 [nodes/prop.compact-hausdorff-closed-map.8.md](./prop.compact-hausdorff-closed-map.8.md)

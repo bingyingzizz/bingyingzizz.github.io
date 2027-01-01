@@ -8,4 +8,4 @@
 - thm.dimension　维数良定义　layer 20
 - def.conjugate-vector-space　共轭向量空间　layer 20
 - lem.infinite-field-finite-subspace-union　无限域上有限个真子空间不能覆盖全空间　layer 20
-- prop.vector-space-orientation-top-form　顶次余向量与定向　layer 28
+- prop.vector-space-orientation-top-form　顶次余向量与定向　layer 29

@@ -14,7 +14,7 @@
 - def.pro-object　Pro-对象　layer 14
 - def.zero-object　零对象　layer 14
 - def.biproduct　双积　layer 14
-- prop.cartesian-product-is-set-product　笛卡尔积是集合范畴的积　layer 14
 - prop.kernel-pair-equivalence　核对是内部等价关系　layer 15
+- thm.coinitial-limit　共始函子不改变极限　layer 15
 
 > 续见 `index/cat.limit.3.md`

@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 23 · proposition · cluster Flat Modules (`hom.flat`) · Homological Algebra
+layer 24 · proposition · cluster Flat Modules (`hom.flat`) · Homological Algebra
 names: `Tensor Is Right Exact` (short) · `Right Exactness of the Tensor Functor` (full)
 
 ## Statement · **reviewed**

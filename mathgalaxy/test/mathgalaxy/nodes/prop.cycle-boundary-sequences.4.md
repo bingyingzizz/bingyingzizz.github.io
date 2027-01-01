@@ -6,7 +6,7 @@
 - ⇒ [`prop.injective-resolution-lift`](../nodes/prop.injective-resolution-lift.md) 内射消解之间的提升
 - ⇒ [`prop.flat-tensor-acyclic`](../nodes/prop.flat-tensor-acyclic.md) 平坦张量保持零调
 - ⇒ [`prop.hypercohomology-spectral`](../nodes/prop.hypercohomology-spectral.md) 下有界复形的超上同调谱序列
+- ⇒ [`prop.low-degree-exact`](../nodes/prop.low-degree-exact.md) 低次正合列
 - ⇒ [`thm.euler-characteristic`](../nodes/thm.euler-characteristic.md) Euler 示性数
-- ⇒ [`prop.leray-acyclicity`](../nodes/prop.leray-acyclicity.md) Leray 零调性
 
 > 续见 [nodes/prop.cycle-boundary-sequences.5.md](./prop.cycle-boundary-sequences.5.md)

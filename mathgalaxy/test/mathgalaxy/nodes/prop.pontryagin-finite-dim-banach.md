@@ -1,11 +1,11 @@
-# 有限维实空间的 Pontryagin 对偶　`prop.pontryagin-finite-dim-banach`
-有限维实赋范空间的 Pontryagin 对偶
+# 实赋范空间的 Pontryagin 对偶　`prop.pontryagin-finite-dim-banach`
+实赋范空间的 Pontryagin 对偶
 layer 38 · 命题 · 拓扑阿贝尔群 · 凝聚态数学
 [在星图里打开](../#n=prop.pontryagin-finite-dim-banach)　·　[节点索引](../index.md)
 
 所属主题 · [Pontryagin 对偶](./def.pontryagin-dual.md)
 
-设 $V$ 为有限维实 Banach 空间。令 $\widehat V$ 为加法群的 Pontryagin 对偶，带紧开拓扑。下列映射是从带对偶范数的连续实对偶到 $\widehat V$ 的拓扑群同构：
+设 $V$ 为实赋范空间。令 $\widehat V$ 为加法群的 Pontryagin 对偶，带紧开拓扑。下列映射从带对偶范数的连续实对偶到 $\widehat V$ 是连续群同构；若空间有限维，则进一步是拓扑群同构：
 $$V^*\longrightarrow\widehat V,\qquad \ell\longmapsto\bigl(x\mapsto e^{2\pi i\ell(x)}\bigr).$$
 
 ## 为什么成立（入边，证明在 proofs/）

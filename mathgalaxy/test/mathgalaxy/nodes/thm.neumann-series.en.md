@@ -5,7 +5,7 @@ English entry · root `../`
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 > fields: statement draft · notes reviewed · name derived
 
-layer 26 · theorem · cluster Normed Spaces and Bounded Operators (`fa.norm`) · Functional Analysis
+layer 27 · theorem · cluster Normed Spaces and Bounded Operators (`fa.norm`) · Functional Analysis
 
 ## Statement · **draft**
 Let $E$ be Banach, with $u \in B(E)$ and $\|u\| < 1$. Then $I - u$ is invertible, and

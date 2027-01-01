@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 20 · theorem · cluster Metrizability (`topology.metrizable`) · Topology
+layer 21 · theorem · cluster Metrizability (`topology.metrizable`) · Topology
 names: `Stone's Theorem` (short) · `A. H. Stone's Theorem` (full)
 
 ## Statement · **reviewed**

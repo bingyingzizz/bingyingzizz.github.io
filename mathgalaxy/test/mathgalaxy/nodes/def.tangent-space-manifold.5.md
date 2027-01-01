@@ -8,6 +8,6 @@
 - 被 [`prop.left-invariant-fields`](../nodes/prop.left-invariant-fields.md) 左不变场的求值与括号 用
 - 被 [`prop.differential-chain-rule`](../nodes/prop.differential-chain-rule.md) 切映射的链式法则 用
 - ⇒ [`prop.tangent-bundle-smooth`](../nodes/prop.tangent-bundle-smooth.md) 切丛的光滑结构
-- 被 [`thm.regular-value-manifold`](../nodes/thm.regular-value-manifold.md) 流形间映射的正则值定理 用
+- 被 [`def.lie-algebra-of-group`](../nodes/def.lie-algebra-of-group.md) Lie 群的 Lie 代数 用
 
 > 续见 [nodes/def.tangent-space-manifold.6.md](./def.tangent-space-manifold.6.md)

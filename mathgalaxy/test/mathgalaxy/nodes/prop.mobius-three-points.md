@@ -1,6 +1,6 @@
 # 三点决定分式线性变换　`prop.mobius-three-points`
 三对点唯一决定一个分式线性变换
-layer 24 · 命题 · 共形映射与正规族 · 复变函数
+layer 23 · 命题 · 共形映射与正规族 · 复变函数
 [在星图里打开](../#n=prop.mobius-three-points)　·　[节点索引](../index.md)
 
 所属主题 · [分式线性变换](./def.mobius.md)

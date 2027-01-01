@@ -3,6 +3,6 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - 被 [`def.lagrangian-submanifold`](../nodes/def.lagrangian-submanifold.md) Lagrange 子流形 用
-- ⇒ [`prop.cotangent-symplectic`](../nodes/prop.cotangent-symplectic.md) 余切丛的典范辛形式
+- ⇒ [`prop.cotangent-tautological-properties`](../nodes/prop.cotangent-tautological-properties.md) 典范一形式的局部表示与拉回
 - 被 [`thm.chern-weil`](../nodes/thm.chern-weil.md) 陈–Weil 同态 用
 - ⇒ [`prop.pullback-form-manifold`](../nodes/prop.pullback-form-manifold.md) 拉回的光滑性与运算律

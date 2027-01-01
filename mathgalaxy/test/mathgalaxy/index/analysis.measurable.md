@@ -10,11 +10,11 @@
 - def.simple-function　简单函数　layer 20
 - def.convergence-in-measure　依测度收敛　layer 21
 - def.cauchy-in-measure　依测度 Cauchy　layer 21
-- prop.measurable-level-sets　实值与扩充实值函数的水平集判据　layer 22
-- prop.measurable-closure　可测函数的封闭性　layer 23
+- prop.measurable-level-sets　实值与扩充实值函数的水平集判据　layer 23
 - def.ae-convergence　几乎处处收敛　layer 23
 - def.almost-uniform-convergence　近一致收敛　layer 23
 - def.lebesgue-measurable　Lebesgue 可测　layer 24
-- thm.simple-approximation　简单函数逼近　layer 24
+- prop.measurable-closure　可测函数的封闭性　layer 24
+- thm.simple-approximation　简单函数逼近　layer 25
 
 > 续见 `index/analysis.measurable.2.md`

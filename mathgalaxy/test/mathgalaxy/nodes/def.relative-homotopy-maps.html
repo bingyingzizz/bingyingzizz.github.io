@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>相对映射同伦（Homotopy relative to a subset） · 数学星图 MathGalaxy</title>
+<meta name="description" content="沿用 def.homotopy-maps 的记号。设 A ⊆ X 。若该同伦还满足 F(a, t) = f(a) = g(a) 对一切 a ∈ A 、 t ∈ [0, 1] 成立， 则称 f 与 g 相对于 A 同伦，记 f ≃ g (rel A) 。 · English: Homotopy relative to a subset">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.relative-homotopy-maps.html">
+<link rel="alternate" type="text/markdown" href="def.relative-homotopy-maps.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" hreflang="en" href="def.relative-homotopy-maps.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.relative-homotopy-maps.html">
+<link rel="alternate" hreflang="x-default" href="def.relative-homotopy-maps.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="相对映射同伦（Homotopy relative to a subset） · 数学星图 MathGalaxy">
+<meta property="og:description" content="沿用 def.homotopy-maps 的记号。设 A ⊆ X 。若该同伦还满足 F(a, t) = f(a) = g(a) 对一切 a ∈ A 、 t ∈ [0, 1] 成立， 则称 f 与 g 相对于 A 同伦，记 f ≃ g (rel A) 。 · English: Homotopy relative to a subset">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.relative-homotopy-maps.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#D9649F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.relative-homotopy-maps.html#concept","name":"相对映射同伦","alternateName":"Homotopy relative to a subset","description":"沿用 def.homotopy-maps 的记号。设 A ⊆ X 。若该同伦还满足 F(a, t) = f(a) = g(a) 对一切 a ∈ A 、 t ∈ [0, 1] 成立， 则称 f 与 g 相对于 A 同伦，记 f ≃ g (rel A) 。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.relative-homotopy-maps.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.relative-homotopy-maps","keywords":"代数拓扑, 相对同伦"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"拓扑学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology"},{"@type":"ListItem","position":3,"name":"基本群","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.fg.html"},{"@type":"ListItem","position":4,"name":"相对映射同伦","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.relative-homotopy-maps.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#D9649F">
+
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.relative-homotopy-maps.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology">拓扑学</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.fg.html">基本群</a><span class="sep">›</span><span aria-current="page">相对映射同伦</span></span>
+</nav>
+
+<main id="main" class="wrap">
+
+  <header class="np-head">
+    <h1>相对映射同伦<span class="en" lang="en">Homotopy relative to a subset</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.relative-homotopy-maps">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.relative-homotopy-maps.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3483 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 8</li><li>拓扑学</li><li>基本群</li></ul>
+    <p class="idline"><code>def.relative-homotopy-maps</code> · 代数拓扑 · 相对同伦</p>
+    <p class="aka"><span class="aka-k">又称</span>相对映射同伦<span class="aka-s">·</span>相对同伦<span class="aka-s">·</span>relative homotopy<span class="aka-s">·</span>homotopy rel A<span class="aka-s">·</span>Homotopy relative to a subset</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>沿用 <a class="pn-xlink" data-xlink="def.homotopy-maps" href="def.homotopy-maps.html" title="映射同伦">映射同伦</a> 的记号。设 <span class="mx">$A \subseteq X$</span>。若该同伦还满足 <span class="mx">$F(a, t) = f(a) = g(a)$</span> 对一切 <span class="mx">$a \in A$</span>、<span class="mx">$t \in [0, 1]$</span> 成立， 则称 <span class="mx">$f$</span> 与 <span class="mx">$g$</span> <strong>相对于 <span class="mx">$A$</span> 同伦</strong>，记 <span class="mx">$f \simeq g \; (\operatorname{rel} A)$</span>。</p>
+  </section>
+
+  <section class="sec"><h2>特例</h2><a href="def.path-homotopy.html">道路同伦</a> <details data-case-proof-notes="def.path-homotopy"><summary>严格包含证明</summary><div class="proof" lang="zh-CN"><p>道路同伦是 <a class="pn-xlink" data-xlink="def.relative-homotopy-maps" href="def.relative-homotopy-maps.html" title="相对映射同伦">相对映射同伦</a> 的特例。一般定义中取定义域为单位区间、固定<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>为其两个端点，靶空间取这里的空间：相对条件正好是起点与终点各自保持不动。道路同伦的等价关系见 <a class="pn-xlink" data-xlink="prop.relative-homotopy-equivalence" href="prop.relative-homotopy-equivalence.html" title="相对同伦是等价关系">相对同伦是等价关系</a>。放开端点后的判据见 <a class="pn-xlink" data-xlink="prop.free-path-homotopy" href="prop.free-path-homotopy.html" title="允许端点移动时的道路同伦判据">允许端点移动时的道路同伦判据</a>。</p></div></details></section><section class="sec"><h2>所属主题</h2><a href="def.homotopy-maps.html">映射同伦</a></section><section class="sec"><h2>相关性质与结果</h2><a href="prop.relative-homotopy-equivalence.html">相对同伦是等价关系</a></section>
+<section class="sec notes"><h2>说明</h2><p>这里固定的是定义域中给定<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>上的每一点的值，而不仅仅是把子集仍映入某个<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">子空间</a>。取<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>即<a class="pn-xlink" data-xlink="def.homotopy-maps" href="def.homotopy-maps.html" title="映射同伦">通常的映射同伦</a>，取单位区间端点则是 <a class="pn-xlink" data-xlink="def.path-homotopy" href="def.path-homotopy.html" title="道路同伦">道路同伦</a>。相对同伦的<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">等价关系</a>见 <a class="pn-xlink" data-xlink="prop.relative-homotopy-equivalence" href="prop.relative-homotopy-equivalence.html" title="相对同伦是等价关系">相对同伦是等价关系</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Using the notation of <a class="pn-xlink" data-xlink="def.homotopy-maps" href="def.homotopy-maps.en.html" title="homotopy of maps">homotopy of maps</a>, let <span class="mx">$A \subseteq X$</span>. If the homotopy also satisfies <span class="mx">$F(a, t) = f(a) = g(a)$</span> for every <span class="mx">$a \in A$</span> and <span class="mx">$t \in [0, 1]$</span>, then <span class="mx">$f$</span> and <span class="mx">$g$</span> are <strong>homotopic relative to <span class="mx">$A$</span></strong>, written <span class="mx">$f \simeq g \; (\operatorname{rel} A)$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>Each value on the specified <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subset</a> of the domain is fixed pointwise, rather than merely requiring that the subset map into another subspace. Taking the empty subset gives <a class="pn-xlink" data-xlink="def.homotopy-maps" href="def.homotopy-maps.en.html" title="homotopy of maps">ordinary homotopy of maps</a>; taking the endpoints of the unit interval gives <a class="pn-xlink" data-xlink="def.path-homotopy" href="def.path-homotopy.en.html" title="path homotopy">path homotopy</a>. For the <a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.en.html" title="Equivalence relation">equivalence relation</a> of relative homotopy, see <a class="pn-xlink" data-xlink="prop.relative-homotopy-equivalence" href="prop.relative-homotopy-equivalence.en.html" title="relative homotopy is an equivalence relation">relative homotopy is an equivalence relation</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.relative-homotopy-equivalence">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.pasting-closed-cover.html">有限闭覆盖的粘贴引理</a> <span class="plus">+</span> <a href="def.product-topology.html">积拓扑</a> <span class="arrow">⟹</span> <a href="prop.relative-homotopy-equivalence.html">相对同伦是等价关系</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.relative-homotopy-equivalence.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">反转时间并在两个闭时间段上拼接</div>
+<div data-conclusion="prop.relative-homotopy-equivalence"><strong>结论</strong><div lang="zh-CN"><p>给定<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a> <span class="mx">$X,Y$</span> 和<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a> <span class="mx">$A\subseteq X$</span>，相对于 <span class="mx">$A$</span> 同伦（见 <a class="pn-xlink" data-xlink="def.relative-homotopy-maps" href="def.relative-homotopy-maps.html" title="相对映射同伦">相对映射同伦</a>）是<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a> <span class="mx">$X\to Y$</span> 之间的<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">等价关系</a>。取 <span class="mx">$A=\emptyset$</span> 得<a class="pn-xlink" data-xlink="def.homotopy-maps" href="def.homotopy-maps.html" title="映射同伦">通常同伦</a>；取 <span class="mx">$X=[0,1]$</span>、<span class="mx">$A=\{0,1\}$</span> 得<a class="pn-xlink" data-xlink="def.path-homotopy" href="def.path-homotopy.html" title="道路同伦">道路同伦</a>。</p></div></div>
+  <div class="proof"><p>设各同伦都相对于 <span class="mx">$A$</span>。常值形变 <span class="mx">$F(x,t)=f(x)$</span> 给出<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">自反性</a>，<span class="mx">$F(x,1-t)$</span> 给出<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">对称性</a>。若 <span class="mx">$F$</span> 从 <span class="mx">$f$</span> 到 <span class="mx">$g$</span>，<span class="mx">$G$</span> 从 <span class="mx">$g$</span> 到 <span class="mx">$h$</span>，分别在 <span class="mx">$t\le1/2$</span> 和 <span class="mx">$t\ge1/2$</span> 取 <span class="mx">$F(x,2t)$</span> 与 <span class="mx">$G(x,2t-1)$</span>。两式在交界均为 <span class="mx">$g(x)$</span>，且在相应闭片上<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续</a>。按 <a class="pn-xlink" data-xlink="def.product-topology" href="def.product-topology.html" title="积拓扑">积拓扑</a>，投影到时间坐标连续，故 <span class="mx">$X\times[0,1/2]$</span> 与 <span class="mx">$X\times[1/2,1]$</span> 作为闭区间的<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a>都闭。由 <a class="pn-xlink" data-xlink="prop.pasting-closed-cover" href="prop.pasting-closed-cover.html" title="有限闭覆盖的粘贴引理">有限闭覆盖的粘贴引理</a>，拼成的映射连续。对 <span class="mx">$a\in A$</span>，三个映射的值 <span class="mx">$f(a)=g(a)=h(a)$</span> 相同，以上构造始终取这个值。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.strong-deformation-retraction-uses-homotopy-maps">
+  <div class="edge-line"><span class="edge-head"><a href="def.strong-deformation-retraction.html">强形变收缩</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>额外的条件是这段同伦相对于子空间 <span class="mx">$A$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.relative-homotopy-equivalence-uses-homotopy-maps">
+  <div class="edge-line"><span class="edge-head"><a href="prop.relative-homotopy-equivalence.html">相对同伦是等价关系</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>固定<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>上的值定义相对同伦。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.induced-homomorphism-uses-homotopy-maps">
+  <div class="edge-line"><span class="edge-head"><a href="prop.induced-homomorphism.html">诱导同态</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>保基点同伦的映射诱导相同的同态。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-e53.definition">
+  <div class="edge-line"><span class="edge-head"><a href="def.path-homotopy.html">道路同伦</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>道路同伦就是取 <span class="mx">$A = \{0, 1\}$</span> 的<strong>相对同伦</strong>：<span class="mx">$F(0, s)$</span> 与 <span class="mx">$F(1, s)$</span> 都被钉死。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.relative-homotopy-maps-ordinary">
+  <div class="edge-line"><span class="edge-head"><a href="def.homotopy-maps.html">映射同伦</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>先取通常的<a class="pn-xlink" data-xlink="def.homotopy-maps" href="def.homotopy-maps.html" title="映射同伦">映射同伦</a>，再要求它在指定<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>上逐点固定。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Munkres, Topology (2nd ed.), Ch. 9 · Homotopy of Paths</li><li>Hatcher, Algebraic Topology, Ch. 1 §1.1 · Homotopy and homotopy type</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">40 个</span></h2><ul class="sibs"><li><a href="def.covering-space.html">覆叠空间</a><span class="lay">layer 7</span></li><li><a href="def.homotopy-maps.html">映射同伦</a><span class="lay">layer 7</span></li><li><a href="def.retraction.html">收缩核</a><span class="lay">layer 7</span></li><li><a href="def.deformation-retraction.html">形变收缩</a><span class="lay">layer 8</span></li><li><a href="prop.covering-sheets.html">覆叠层数的良定义</a><span class="lay">layer 8</span></li><li><a href="def.strong-deformation-retraction.html">强形变收缩</a><span class="lay">layer 9</span></li><li><a href="prop.relative-homotopy-equivalence.html">相对同伦是等价关系</a><span class="lay">layer 9</span></li><li><a href="def.path-homotopy.html">道路同伦</a><span class="lay">layer 15</span></li><li><a href="def.path-concatenation.html">道路拼接</a><span class="lay">layer 16</span></li><li><a href="def.path-connected.html">道路连通</a><span class="lay">layer 16</span></li><li><a href="prop.free-path-homotopy.html">允许端点移动时的道路同伦判据</a><span class="lay">layer 16</span></li><li><a href="def.fundamental-group.html">基本群</a><span class="lay">layer 17</span></li><li><a href="def.fundamental-groupoid.html">基本群胚</a><span class="lay">layer 17</span></li><li><a href="def.path-component.html">道路连通分支</a><span class="lay">layer 17</span></li><li><a href="lem.path-product.html">道路拼接的算律</a><span class="lay">layer 17</span></li><li><a href="def.lens-space.html">透镜空间</a><span class="lay">layer 18</span></li><li><a href="def.simply-connected.html">单连通</a><span class="lay">layer 18</span></li><li><a href="prop.path-components.html">道路可达关系与分支的极大性</a><span class="lay">layer 18</span></li><li><a href="prop.pi1-group.html">π₁ 是群</a><span class="lay">layer 18</span></li><li><a href="def.universal-cover.html">万有覆叠</a><span class="lay">layer 19</span></li><li><a href="prop.fundamental-groupoid-functor.html">基本群胚的函子性</a><span class="lay">layer 19</span></li><li><a href="prop.induced-homomorphism.html">诱导同态</a><span class="lay">layer 19</span></li><li><a href="prop.pi1-basepoint.html">基点变换</a><span class="lay">layer 19</span></li><li><a href="prop.pi1-free-homotopy.html">基本群的同伦不变性</a><span class="lay">layer 20</span></li><li><a href="prop.retract-pi1-injective.html">收缩核的基本群单射</a><span class="lay">layer 20</span></li><li><a href="prop.simply-connected-basepoint.html">单连通与基点无关</a><span class="lay">layer 20</span></li><li><a href="prop.simply-connected-paths.html">单连通的道路同伦判据</a><span class="lay">layer 21</span></li><li><a href="lem.free-proper-quotient-manifold.html">有限群自由光滑作用的商流形</a><span class="lay">layer 26</span></li><li><a href="thm.covering-path-lifting.html">道路提升定理</a><span class="lay">layer 29</span></li><li><a href="thm.van-kampen.html">van Kampen 定理</a><span class="lay">layer 29</span></li><li><a href="thm.van-kampen-groupoid.html">群胚版 van Kampen 定理</a><span class="lay">layer 29</span></li><li><a href="thm.lifting.html">同伦提升定理</a><span class="lay">layer 30</span></li><li><a href="prop.covering-pi1-injective.html">覆叠诱导基本群单射</a><span class="lay">layer 31</span></li><li><a href="prop.covering-index.html">覆叠的指数</a><span class="lay">layer 32</span></li><li><a href="thm.pi1-circle.html">圆周的基本群</a><span class="lay">layer 33</span></li><li><a href="cor.pi1-sphere.html">n 维球面的基本群</a><span class="lay">layer 34</span></li><li><a href="thm.no-retraction-disk.html">圆周不是闭圆盘的收缩子空间</a><span class="lay">layer 34</span></li><li><a href="prop.lens-space-pi1.html">透镜空间的基本群</a><span class="lay">layer 35</span></li><li><a href="prop.lens-space-smooth-manifold.html">透镜空间的光滑结构</a><span class="lay">layer 37</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.relative-homotopy-maps">在星图里打开「相对映射同伦」</a>　·　
+      <a href="../browse/topology.fg.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.relative-homotopy-maps.md">Markdown 原文</a>　·　
+      <a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>e5912d7a46</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.relative-homotopy-maps</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

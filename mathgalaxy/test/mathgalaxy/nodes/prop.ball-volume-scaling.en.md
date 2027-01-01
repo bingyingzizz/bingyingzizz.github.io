@@ -10,6 +10,4 @@ names: `Scaling formula for Euclidean ball volume` (short) · `Scaling formula f
 ## Statement · **draft**
 Let $n\ge1$. On $\mathbb R^n$, for Lebesgue measure $m$ and $r>0$, one has $m(B(x,r))=r^n m(B(0,1))$, where $0<m(B(0,1))<\infty$.
 
-## Incoming relations and proofs
-
 > continued in nodes/prop.ball-volume-scaling.en.2.md

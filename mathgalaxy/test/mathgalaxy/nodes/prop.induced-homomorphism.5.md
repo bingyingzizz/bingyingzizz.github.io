@@ -6,4 +6,5 @@
 - ⇒ [`prop.retract-pi1-injective`](../nodes/prop.retract-pi1-injective.md) 收缩核的基本群单射
 - ⇒ [`prop.covering-index`](../nodes/prop.covering-index.md) 覆叠的指数
 - ⇒ [`thm.van-kampen`](../nodes/thm.van-kampen.md) van Kampen 定理
+- ⇒ [`prop.covering-pi1-injective`](../nodes/prop.covering-pi1-injective.md) 覆叠诱导基本群单射
 - ⇒ [`thm.van-kampen`](../nodes/thm.van-kampen.md) van Kampen 定理

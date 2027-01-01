@@ -11,10 +11,10 @@ layer 29 · 命题 · 复变函数基础 · 复变函数
 - [`thm.cauchy-riemann`](../nodes/thm.cauchy-riemann.md) Cauchy–Riemann 方程 + [`def.holomorphic`](../nodes/def.holomorphic.md) 全纯函数：Cauchy–Riemann 方程 $\implies$ 保角性即全纯且导数非零　[proofs/imp.conformal.md](../proofs/imp.conformal.md)
 - [`def.holomorphic`](../nodes/def.holomorphic.md) 全纯函数：用到了定义 全纯函数　[proofs/dep.holomorphic-to-conformal-iff.md](../proofs/dep.holomorphic-to-conformal-iff.md)
 
-- …另有入边，续页见 [第 3 页](./prop.conformal-iff.3.md)
+- …另有入边，续页见 [第 4 页](./prop.conformal-iff.4.md)
 
 ## 它能推出什么 / 谁在用它
-- …另有出边，续页见 [第 4 页](./prop.conformal-iff.4.md)
+- …另有出边，续页见 [第 5 页](./prop.conformal-iff.5.md)
 
 refs: 王晓光《复变函数》，高等教育出版社，2025，§5.2；Ahlfors, Complex Analysis (3rd ed.), Ch. 3 §2.3
 

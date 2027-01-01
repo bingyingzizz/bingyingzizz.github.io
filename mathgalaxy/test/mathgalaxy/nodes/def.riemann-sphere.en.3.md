@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.riemann-sphere)　·　[Chinese page (authoritative)](./def.riemann-sphere.md)
 
-- [dep.base-to-riemann-sphere](../proofs/dep.base-to-riemann-sphere.en.md) · definition (reviewed)
+## Notes · **draft**
+Draw a line from the north pole through another point on the sphere; its intersection with the equatorial plane gives the projection coordinate. For the inverse map see `prop.stereographic-homeomorphism` and for correspondence of circles and lines see `prop.stereographic-circle`.
 
-
-Cite: `def.riemann-sphere` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/def.riemann-sphere.en.4.md

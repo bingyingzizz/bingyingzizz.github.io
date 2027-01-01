@@ -1,6 +1,6 @@
 # Tietze 延拓（Banach 值）　`thm.tietze-banach`
 Tietze 延拓定理：$C(X, V) \twoheadrightarrow C(K, V)$
-layer 25 · 定理 · 凝聚态导出函子 · 凝聚态数学+拓扑学
+layer 27 · 定理 · 凝聚态导出函子 · 凝聚态数学+拓扑学
 [在星图里打开](../#n=thm.tietze-banach)　·　[节点索引](../index.md)
 
 

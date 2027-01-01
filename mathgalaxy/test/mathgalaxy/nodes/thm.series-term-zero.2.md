@@ -7,8 +7,8 @@
 - ⇒ [`thm.infinite-product-absolute-convergence`](../nodes/thm.infinite-product-absolute-convergence.md) 无穷乘积的绝对收敛充分判据
 - ⇒ [`thm.root-test`](../nodes/thm.root-test.md) 根值判别法
 - ⇒ [`thm.riemann-rearrangement`](../nodes/thm.riemann-rearrangement.md) Riemann 重排定理
-- ⇒ [`thm.geometric-series`](../nodes/thm.geometric-series.md) 几何级数
 - ⇒ [`thm.p-series`](../nodes/thm.p-series.md) p-级数
 - ⇒ [`thm.positive-product`](../nodes/thm.positive-product.md) 非负增量无穷乘积判据
+- ⇒ [`prop.ratio-test-eventual`](../nodes/prop.ratio-test-eventual.md) 比值判别法（最终控制与上下极限形式）
 
 > 续见 [nodes/thm.series-term-zero.3.md](./thm.series-term-zero.3.md)

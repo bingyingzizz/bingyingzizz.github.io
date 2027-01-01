@@ -4,3 +4,5 @@
 ## 为什么成立（入边，证明在 proofs/）（续）
 - [`def.equalizer`](../nodes/def.equalizer.md) 等化子 / 余等化子：用到了定义 等化子 / 余等化子　[proofs/dep.cokernel-from-coequalizer.md](../proofs/dep.cokernel-from-coequalizer.md)
 - [`def.zero-morphism`](../nodes/def.zero-morphism.md) 零态射：用到了定义 零态射　[proofs/dep.cokernel-from-zero-morphism.md](../proofs/dep.cokernel-from-zero-morphism.md)
+
+> 续见 [nodes/def.cokernel.4.md](./def.cokernel.4.md)

@@ -6,8 +6,8 @@
 - ⇒ [`thm.ac-epsilon-delta`](../nodes/thm.ac-epsilon-delta.md) 绝对连续的 ε–δ 刻画
 - ⇒ [`prop.ac-and-variations`](../nodes/prop.ac-and-variations.md) 绝对连续与变差
 - 被 [`thm.lebesgue-radon-nikodym`](../nodes/thm.lebesgue-radon-nikodym.md) Lebesgue–Radon–Nikodym 定理 用
+- 被 [`prop.rn-change-of-measure`](../nodes/prop.rn-change-of-measure.md) RN 导数换测度公式 用
 - 被 [`prop.L1-signed`](../nodes/prop.L1-signed.md) L¹(ν) 与全变差 用
 - ⇒ [`prop.ac-iff-measure-ac`](../nodes/prop.ac-iff-measure-ac.md) 函数绝对连续 ⟺ 测度绝对连续
-- 被 [`prop.ac-iff-measure-ac`](../nodes/prop.ac-iff-measure-ac.md) 函数绝对连续 ⟺ 测度绝对连续 用
 
 > 续见 [nodes/def.absolute-continuity.7.md](./def.absolute-continuity.7.md)

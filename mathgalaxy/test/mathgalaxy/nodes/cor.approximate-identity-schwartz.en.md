@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 43 · corollary · cluster Fourier Analysis (`analysis.fourier`) · Functions of a Real Variable
+layer 44 · corollary · cluster Fourier Analysis (`analysis.fourier`) · Functions of a Real Variable
 
 ## Statement · **reviewed**
 Let $f\in\mathcal S(\mathbb R)$ be complex-valued. For $\delta>0$ set $K_\delta(x)=\delta^{-1/2}e^{-\pi x^2/\delta}$. Then

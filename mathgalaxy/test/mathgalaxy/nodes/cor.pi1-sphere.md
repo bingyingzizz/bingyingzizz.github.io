@@ -1,6 +1,6 @@
 # n 维球面的基本群　`cor.pi1-sphere`
 $\pi_{1}(S^{n}) = 1$ 对 $n \ge 2$
-layer 32 · 推论 · 基本群 · 拓扑学
+layer 34 · 推论 · 基本群 · 拓扑学
 [在星图里打开](../#n=cor.pi1-sphere)　·　[节点索引](../index.md)
 
 所属主题 · [单位球面](./def.unit-sphere.md)

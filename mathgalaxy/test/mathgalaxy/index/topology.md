@@ -8,8 +8,8 @@
 - topology.convergence　收敛与紧性 / Convergence and Compactness　中心天体 def.net　35 点
 - topology.metric　度量空间 / Metric Spaces　中心天体 def.metric-space　23 点
 - topo.chaus　紧 Hausdorff 空间 / Compact Hausdorff Spaces　中心天体 prop.chaus-reflective　17 点
-- topo.stone　Stone 与 Stonean / Stone and Stonean Spaces　中心天体 thm.stone-profinite　33 点
+- topo.stone　Stone 与 Stonean / Stone and Stonean Spaces　中心天体 thm.stone-profinite　34 点
 - topo.cg　紧生成空间与弱 Hausdorff / Compactly Generated Spaces and Weak Hausdorff　中心天体 def.compactly-generated　27 点
-- topology.paracompact　仿紧与单位分解 / Paracompact Spaces and Partitions of Unity　中心天体 def.paracompact　17 点
+- topology.paracompact　仿紧与单位分解 / Paracompact Spaces and Partitions of Unity　中心天体 def.paracompact　18 点
 
 > 续见 `index/topology.2.md`

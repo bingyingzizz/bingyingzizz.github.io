@@ -2,12 +2,6 @@
 English entry · root `../`
 [in graph](../#n=def.cw-complex)　·　[Chinese page (authoritative)](./def.cw-complex.md)
 
-**Examples:** $S^{n}$ consists of a $0$-cell and a $n$-cell. The space $\mathbb{R}P^{n}$ has one cell in each dimension from zero through its dimension. The torus has $1$ cell of dimension $0$, $2$ cells of dimension $1$ and $1$ cell of dimension $2$.
-
-Closure-finiteness controls how many cells meet the closure of a single cell, not how many cells meet a neighborhood of a point. For example, the wedge of infinitely many circles has a natural CW structure, and every neighborhood of the wedge point meets all circles.
-
-## Incoming relations and proofs
-
-- [dep.cw-simplicial](../proofs/dep.cw-simplicial.en.md) · definition (reviewed)
+ weak-topology condition holds. For a finite complex, a set whose intersection with each closed simplex is closed is a finite union of closed sets, so the coordinate topology induced by `def.product-topology` equals the weak topology; the realization of a finite simplicial complex is therefore a finite CW complex, with $c_n$ the number of $n$-simplices. For infinite complexes the two topologies can differ. Take infinitely many edges $[v_0,v_n]$ with common endpoint $v_0$, and on the $n$-th edge the point $(1-\frac{1}{n})e_{v_0}+\frac{1}{n}e_{v_n}$. The set of these points meets each closed edge in at most one point, so it is closed in the weak topology; but the points conv
 
 > continued in nodes/def.cw-complex.en.6.md

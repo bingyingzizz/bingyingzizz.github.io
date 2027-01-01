@@ -5,7 +5,7 @@ layer 22 · 定义 · 积分 · 实变函数+数学分析
 
 一般概念 · [扩充实值函数的积分](./def.integral-real.md)
 特例 · [简单函数的积分](./def.integral-simple.md)
-相关性质与结果 · [非负积分的可加性与齐次性](./prop.nonnegative-integral-linearity.md) · [非负积分的单调性与零集不变性](./prop.nonnegative-integral-order.md) · [积分为零 ⟺ 几乎处处为零](./prop.integral-zero-iff.md) · [积分有限的后果](./prop.finite-integral-consequences.md)
+相关性质与结果 · [非负积分的可加性与齐次性](./prop.nonnegative-integral-linearity.md) · [非负积分的单调性与零集不变性](./prop.nonnegative-integral-order.md) · [积分为零 ⟺ 几乎处处为零](./prop.integral-zero-iff.md) · [积分有限则几乎处处有限](./prop.finite-integral-consequences.md)
 
 
 > 陈述续见 [第 2 页](./def.integral-nonneg.2.md)

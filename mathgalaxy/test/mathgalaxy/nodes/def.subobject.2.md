@@ -1,11 +1,7 @@
 # 子对象　`def.subobject`　·　续页（第 2 页）
 [在星图里打开](../#n=def.subobject)　·　第 1 页 [nodes/def.subobject.md](./def.subobject.md)
 
-## 陈述（续）
-对象 $X$ 的**子对象**是到 $X$ 的单态射的同构类。若 $i:Y\to X$ 与 $j:Z\to X$ 满足 $i=ju$，其中 $u:Y\to Z$ 为同构，则它们表示同一子对象。记 $Y\subseteq Z$ 表示 $i$ 经 $j$ 分解。子对象的交与原像见 `def.intersection-subobject` 和 `def.preimage-subobject`。
-
-$$Y \cap Z := Y \times_{X} Z, \qquad f^{-1}(Y) := Y \times_{X} X'$$
-
-（对 $Y, Z \subseteq X$ 与任意 $f : X' \to X$；存在时才有定义）。
+## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative（续）
+A subobject of an object $X$ is an isomorphism class of monomorphisms into $X$, with isomorphisms required to commute with the maps into the ambient object. Factorization defines a partial order independent of representatives. Pullbacks, when they exist, give intersections of subobjects and inverse images along arbitrary morphisms, as described in `def.intersection-subobject` and `def.preimage-subobject`. For sets these constructions reduce to ordinary intersections and inverse images of subsets. In a category of topological spaces an injective continuous map representing a subobject need not be a topological embed
 
 > 续见 [nodes/def.subobject.3.md](./def.subobject.3.md)

@@ -4,6 +4,6 @@ English entry · root `../`
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 
-layer 9 · definition · cluster Matrices and Determinants (`algebra.matrix`) · Abstract Algebra
+layer 10 · definition · cluster Matrices and Determinants (`algebra.matrix`) · Abstract Algebra
 
 > continued in nodes/def.elementary-matrix.en.2.md

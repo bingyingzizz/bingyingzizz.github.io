@@ -3,3 +3,5 @@
 
 ## 为什么成立（入边，证明在 proofs/）（续）
 - [`def.exp-function`](../nodes/def.exp-function.md) 指数函数：用到了定义 指数函数　[proofs/def-link.exp-function-fourier-partial-sum-best-approximation.md](../proofs/def-link.exp-function-fourier-partial-sum-best-approximation.md)
+
+> 续见 [nodes/prop.fourier-partial-sum-best-approximation.9.md](./prop.fourier-partial-sum-best-approximation.9.md)

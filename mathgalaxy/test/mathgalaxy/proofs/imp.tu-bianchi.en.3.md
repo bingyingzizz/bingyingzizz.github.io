@@ -1,4 +1,4 @@
-# imp.tu-bianchi · implication · reviewed translation
+# imp.tu-bianchi · implication · draft translation
 
 $$\nabla_a R_{bcde}+\nabla_b R_{cade}+\nabla_c R_{abde}=0.$$
 

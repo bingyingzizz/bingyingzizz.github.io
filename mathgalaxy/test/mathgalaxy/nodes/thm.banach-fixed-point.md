@@ -1,6 +1,6 @@
 # 压缩映射原理　`thm.banach-fixed-point`
 定理（Banach）：完备度量空间上的压缩映射有唯一不动点
-layer 25 · 定理 · 多元微分 · 数学分析
+layer 27 · 定理 · 多元微分 · 数学分析
 [在星图里打开](../#n=thm.banach-fixed-point)　·　[节点索引](../index.md)
 
 

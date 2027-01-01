@@ -1,6 +1,6 @@
-# imp.continuous-functions-normed · implication · reviewed translation
+# imp.continuous-functions-normed · implication · draft translation
 
-def.banach-ab-group + def.semi-normed-ab-group + prop.stone-clopen-refinement ⇒ prop.continuous-functions-normed
+def.banach-ab-group + def.semi-normed-ab-group ⇒ prop.continuous-functions-normed
 
 Checking pointwise and taking the supremum
 

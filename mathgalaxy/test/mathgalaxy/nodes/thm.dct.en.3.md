@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [dep.ae-dct](../proofs/dep.ae-dct.en.md) · definition (reviewed)
 
-- [imp.dct](../proofs/imp.dct.en.md) · implication (reviewed)
+- [imp.dct](../proofs/imp.dct.en.md) · implication (draft)
 
 - [def-link.integrable-dct](../proofs/def-link.integrable-dct.en.md) · definition (reviewed)
 

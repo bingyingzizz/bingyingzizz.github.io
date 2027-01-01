@@ -2,14 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.measurable-level-sets)　·　[Chinese page (authoritative)](./prop.measurable-level-sets.md)
 
-- [dep.borel-measurable-level-sets](../proofs/dep.borel-measurable-level-sets.en.md) · definition (draft)
+## Notes · **draft**
+This is a specialization of the generator criterion in part (2) of `prop.measurable-criterion`: the codomain carries the Borel structure of the real or extended real line, and the generators are strict upper rays with rational endpoints. It is not a specialization of part (1), which concerns composition; the existing proof here verifies the particular generating family.
 
-- [dep.extended-real-measurable-level-sets](../proofs/dep.extended-real-measurable-level-sets.en.md) · definition (reviewed)
+## Incoming relations and proofs
 
-- [dep.measurable-function-measurable-level-sets](../proofs/dep.measurable-function-measurable-level-sets.en.md) · definition (draft)
-
-- [imp.measurable-level-sets](../proofs/imp.measurable-level-sets.en.md) · implication (draft)
-
-
-Cite: `prop.measurable-level-sets` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/prop.measurable-level-sets.en.4.md

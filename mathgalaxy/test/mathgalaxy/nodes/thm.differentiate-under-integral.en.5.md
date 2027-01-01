@@ -2,7 +2,6 @@
 English entry · root `../`
 [in graph](../#n=thm.differentiate-under-integral)　·　[Chinese page (authoritative)](./thm.differentiate-under-integral.md)
 
-## Notes · **draft**
-Each part requires an integrable dominating function independent of the parameter. In (a) along any parameter sequence take the countable union of the exceptional null sets for its domination inequalities. Part (b) requires one common full-measure set usable for all intermediate parameter values, not just differentiability almost everywhere for each parameter separately. Take $X=[0,1]$ with Lebesgue measure and $f(x,t)=\chi_{[0,t]}(x)$. At every interior parameter the partial derivative vanishes when $x\ne t$, yet $F(t)=t$ has derivativ
+direction. The cited book gives the pointwise version; the extension here is obtained by setting the functions equal to zero on a common measurable null set. For the separate continuity theorem obtained by passing a parameter limit under the integral, see `thm.continuity-under-integral`.
 
 > continued in nodes/thm.differentiate-under-integral.en.6.md

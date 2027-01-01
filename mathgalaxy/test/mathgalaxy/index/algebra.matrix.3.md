@@ -8,9 +8,9 @@
 - prop.adjugate-identity　古典伴随矩阵恒等式　layer 21
 - thm.matrix-linear-map　线性映射 ⟷ 矩阵　layer 21
 - thm.det-exists-unique　行列式的存在唯一性　layer 21
-- thm.det-multiplicative　行列式的乘性　layer 22
 - thm.cramer　Cramer 法则　layer 22
 - prop.multilinear-tensor-dual　多重线性型与张量幂的对偶　layer 24
 - thm.linear-system-solutions　线性方程组的解结构　layer 25
+- prop.matrix-invertibility　方阵可逆的秩与核判据　layer 26
 
 > 续见 `index/algebra.matrix.4.md`

@@ -3,5 +3,5 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - ⇒ [`prop.divergence-calculus`](../nodes/prop.divergence-calculus.md) 散度的坐标式与乘积律
-- ⇒ [`prop.hamilton-flow`](../nodes/prop.hamilton-flow.md) Hamilton 方程与 Liouville 定理
 - ⇒ [`thm.darboux`](../nodes/thm.darboux.md) Darboux 定理
+- ⇒ [`prop.symplectic-vector-field-criterion`](../nodes/prop.symplectic-vector-field-criterion.md) 辛向量场的局部与全局 Hamilton 判据

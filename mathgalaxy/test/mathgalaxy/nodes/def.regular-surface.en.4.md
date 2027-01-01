@@ -6,6 +6,4 @@ Another possibility occurs for $r(u,v)=(\sin u,\sin 2u,v)$. The parameters $(0,0
 
 When computing geometric quantities on one branch, use $\mathrm dr_p$ to identify the tangent space of the parameter domain with the space of tangent vectors to that branch. With the convention $e_3=n$, interchanging the parameters reverses the normal.
 
-## Incoming relations and proofs
-
 > continued in nodes/def.regular-surface.en.5.md

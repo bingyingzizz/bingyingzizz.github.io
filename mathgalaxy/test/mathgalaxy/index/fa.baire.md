@@ -13,7 +13,7 @@
 - def.topological-vector-space　拓扑向量空间　layer 9
 - lem.countable-closed-cover　闭覆盖的内点　layer 9
 - def.locally-convex-space　局部凸空间　layer 10
-- thm.locally-compact-baire　局部紧 Hausdorff 是 Baire　layer 12
+- thm.locally-compact-baire　局部紧 Hausdorff 是 Baire　layer 14
 - prop.tvs-linear-subspace　拓扑向量空间的线性子空间　layer 20
 - prop.metric-gdelta　度量空间中闭集是 Gδ 集，开集是 Fσ 集　layer 21
 

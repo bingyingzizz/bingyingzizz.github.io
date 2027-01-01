@@ -7,7 +7,7 @@
 - def.condensed-abelian-group　凝聚态阿贝尔群　layer 20
 - def.condensed-module　凝聚态环上的模　layer 21
 - def.condensed-abelian-group-category　凝聚态阿贝尔群范畴 CondAb　layer 21
-- prop.banach-as-condensed　Banach 空间都是凝聚态阿贝尔群　layer 25
+- prop.banach-as-condensed　赋范空间都是凝聚态阿贝尔群　layer 25
 - prop.discrete-functor-coproduct　离散函子保直和　layer 34
 - prop.condab-section　截面函子保极限余极限　layer 35
 - thm.condab-ab　凝聚态阿贝尔群满足 AB6 与 AB4*　layer 36

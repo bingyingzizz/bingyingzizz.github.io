@@ -2,12 +2,10 @@
 English entry · root `../`
 [in graph](../#n=prop.associates-principal-ideals)　·　[Chinese page (authoritative)](./prop.associates-principal-ideals.md)
 
-- [dep.r104-principal-ideal-for-associates-principal-ideals](../proofs/dep.r104-principal-ideal-for-associates-principal-ideals.en.md) · definition (draft)
+- [dep.r104-equivalence-relation-for-associates-principal-ideals](../proofs/dep.r104-equivalence-relation-for-associates-principal-ideals.en.md) · definition (reviewed)
 
-- [dep.r104-poset-for-associates-principal-ideals](../proofs/dep.r104-poset-for-associates-principal-ideals.en.md) · definition (draft)
+- [dep.r104-associate-elements-for-associates-principal-ideals](../proofs/dep.r104-associate-elements-for-associates-principal-ideals.en.md) · definition (reviewed)
 
-- [imp.associates-principal-ideals](../proofs/imp.associates-principal-ideals.en.md) · implication (draft)
+- [dep.r104-domain-divisibility-for-associates-principal-ideals](../proofs/dep.r104-domain-divisibility-for-associates-principal-ideals.en.md) · definition (reviewed)
 
-
-Cite: `prop.associates-principal-ideals` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/prop.associates-principal-ideals.en.5.md

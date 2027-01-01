@@ -9,8 +9,7 @@ $$F : X \times [0, 1] \longrightarrow Y$$
 使 $F(x, 0) = f(x)$ 且 $F(x, 1) = g(x)$ 对一切 $x \in X$ 成立。记 $f \simeq g$，
 把 $F$ 叫一个**同伦**（也叫同伦映射）。
 
-设 $A \subseteq X$。若还有 $F(a, t) = f(a) = g(a)$ 对一切 $a \in A$、$t \in [0, 1]$ 成立，
-则称 $f$ 与 $g$ **相对于 $A$ 同伦**，记 $f \simeq g \; (\operatorname{rel} A)$。
+固定子集上的版本单独见 `def.relative-homotopy-maps`。
 
 两个空间**同伦等价**，如果存在连续 $f : X \to Y$、$h : Y \to X$ 使 
 $h \circ f \simeq 1_{X}$ 且 $f \circ h \simeq 1_{Y}$；这时说 $X, Y$ 有相同的**同伦型**。

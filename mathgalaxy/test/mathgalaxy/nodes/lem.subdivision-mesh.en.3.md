@@ -1,11 +1,9 @@
-# Barycentric subdivision preserves the geometric realization and reduces the mesh　`lem.subdivision-mesh`
+# Barycentric subdivision multiplies the mesh by at most $d/(d+1)$　`lem.subdivision-mesh`
 English entry · root `../`
 [in graph](../#n=lem.subdivision-mesh)　·　[Chinese page (authoritative)](./lem.subdivision-mesh.md)
 
-- [dep.subdivision-mesh-uses-barycentric-subdivision](../proofs/dep.subdivision-mesh-uses-barycentric-subdivision.en.md) · definition (draft)
+arycenter $\frac{1}{\#\sigma}\sum_{v\in\sigma}p_v$ and take convex hulls of its simplices in the same way. Then
+$$\operatorname{mesh}(K^{(1)})\le\frac{d}{d+1}\operatorname{mesh}(K).$$
+Since $K^{(1)}$ again has dimension $d$, iterating gives $\operatorname{mesh}(K^{(m)})\le\bigl(\frac{d}{d+1}\bigr)^m\operatorname{mesh}(K)$.
 
-- [imp.subdivision-mesh](../proofs/imp.subdivision-mesh.en.md) · implication (draft)
-
-
-Cite: `lem.subdivision-mesh` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/lem.subdivision-mesh.en.4.md

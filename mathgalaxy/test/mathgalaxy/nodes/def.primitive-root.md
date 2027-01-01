@@ -3,6 +3,7 @@
 layer 20 · 定义 · 二次剩余与原根 · 数论
 [在星图里打开](../#n=def.primitive-root)　·　[节点索引](../index.md)
 
+一般概念 · [循环群](./def.cyclic-group.md)
 相关性质与结果 · [模素数有原根](./thm.primitive-root-exists.md)
 
 
@@ -15,8 +16,6 @@ layer 20 · 定义 · 二次剩余与原根 · 数论
 - …另有入边，续页见 [第 3 页](./def.primitive-root.3.md)
 
 ## 它能推出什么 / 谁在用它
-- 被 [`def.discrete-log`](../nodes/def.discrete-log.md) 离散对数 用
-
 - …另有出边，续页见 [第 4 页](./def.primitive-root.4.md)
 
 refs: T. M. Apostol, Introduction to Analytic Number Theory, Ch. 10 (Primitive Roots)；F. Al-Faisal, PMATH 340 Elementary Number Theory (2026-09-14), Definition 17.10, p. 95, https://www.math.uwaterloo.ca/~f2alfais/notes/pm340-notes.pdf

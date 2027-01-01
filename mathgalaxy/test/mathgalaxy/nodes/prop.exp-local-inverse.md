@@ -10,11 +10,10 @@ layer 37 · 命题 · 复变函数基础 · 复变函数
 
 
 ## 它能推出什么 / 谁在用它
-- ⇒ [`prop.winding-integral`](../nodes/prop.winding-integral.md) 绕数的积分表示
-- ⇒ [`thm.borsuk-ulam`](../nodes/thm.borsuk-ulam.md) Borsuk–Ulam 定理（二维）
 - ⇒ [`prop.continuous-log-holomorphic`](../nodes/prop.continuous-log-holomorphic.md) 连续对数的全纯性
+- ⇒ [`prop.exp-universal-cover`](../nodes/prop.exp-universal-cover.md) 复指数的万有覆叠
 
-- …另有出边，续页见 [第 7 页](./prop.exp-local-inverse.7.md)
+- …另有出边，续页见 [第 6 页](./prop.exp-local-inverse.6.md)
 
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [第 3 页](./prop.exp-local-inverse.3.md)

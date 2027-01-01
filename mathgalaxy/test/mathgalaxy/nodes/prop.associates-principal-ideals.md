@@ -10,7 +10,6 @@ layer 10 · 定义 · 整环与分解 · 抽象代数
 
 refs: The Stacks Project, Commutative Algebra, §10.120, Lemma 10.120.2 (Tag 034Q), p. 288（相伴的主理想判据；零元单列）；University of Toronto, Rings and Modules (Selick lecture notes), Definition 2.2.10 and Proposition 2.2.11, p. 59 (PDF p. 5)
 
-## 说明
-整除的方向与主理想的包含方向相反：$a\mid b$ 等价于 $(b)\subseteq(a)$。
+> 说明见 `notes/prop.associates-principal-ideals.md`
 
 引用：`prop.associates-principal-ideals`（内容 v1.0.0）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

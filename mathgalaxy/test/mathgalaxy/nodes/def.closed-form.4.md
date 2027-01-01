@@ -5,6 +5,7 @@
 - ⇒ [`thm.cartan-formula`](../nodes/thm.cartan-formula.md) Cartan 公式
 - 被 [`prop.lagrangian-graph`](../nodes/prop.lagrangian-graph.md) Lagrange 图判据 用
 - 被 [`def.symplectic-manifold`](../nodes/def.symplectic-manifold.md) 辛流形 用
+- 被 [`prop.symplectic-vector-field-criterion`](../nodes/prop.symplectic-vector-field-criterion.md) 辛向量场的局部与全局 Hamilton 判据 用
 - 被 [`thm.chern-weil`](../nodes/thm.chern-weil.md) 陈–Weil 同态 用
 - 被 [`thm.cartan-formula`](../nodes/thm.cartan-formula.md) Cartan 公式 用
 - 被 [`lem.poincare-lemma`](../nodes/lem.poincare-lemma.md) Poincaré 引理 用

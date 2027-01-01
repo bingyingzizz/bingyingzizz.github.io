@@ -1,6 +1,7 @@
 # 层与拓扑 / Sheaves and Topologies（cat.sheaf）· 节点清单（第 2/5 页）
 根 `../`　·　第 1 页 `index/cat.sheaf.md`
 
+- def.effective-equivalence　有效等价关系　layer 14
 - def.disjoint-coproduct　不交余积　layer 14
 - lem.kernel-pair-quotient-mono　核对商的单态射引理　layer 14
 - def.skyscraper-sheaf-set　集合值天际线层　layer 14
@@ -14,6 +15,5 @@
 - prop.sheaf-stalk-iso　茎判别层同构　layer 15
 - prop.site-covering-families-pretopology　覆盖族构成预拓扑　layer 15
 - def.constant-sheaf　常层　layer 16
-- def.universal-effective-equivalence　万有有效等价关系　layer 16
 
 > 续见 `index/cat.sheaf.3.md`

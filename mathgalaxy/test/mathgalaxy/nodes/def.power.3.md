@@ -6,7 +6,7 @@
 - 被 [`prop.adjugate-identity`](../nodes/prop.adjugate-identity.md) 古典伴随矩阵恒等式 用
 - ⇒ [`prop.nonnegative-power-monotone`](../nodes/prop.nonnegative-power-monotone.md) 非负底数的正整数幂严格递增
 - 被 [`prop.nonnegative-power-monotone`](../nodes/prop.nonnegative-power-monotone.md) 非负底数的正整数幂严格递增 用
-- 被 [`prop.power-rules`](../nodes/prop.power-rules.md) 指数律与幂的单调性 用
+- 被 [`prop.power-rules`](../nodes/prop.power-rules.md) 整数指数律 用
 - 被 [`thm.nth-root`](../nodes/thm.nth-root.md) n 次方根 用
 - 被 [`def.real-power`](../nodes/def.real-power.md) 有理指数与实数指数幂 用
 - 被 [`thm.binomial`](../nodes/thm.binomial.md) 二项式定理 用

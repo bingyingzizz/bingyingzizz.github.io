@@ -1,4 +1,4 @@
-# imp.pontryagin-finite-dim-banach · implication · reviewed translation
+# imp.pontryagin-finite-dim-banach · implication · draft translation
 
 def.pontryagin-dual + def.compact-open-topology + thm.norm-equiv-finite-dim + cor.heine-borel + prop.topological-group-translations + prop.circle-group-quotient ⇒ prop.pontryagin-finite-dim-banach
 

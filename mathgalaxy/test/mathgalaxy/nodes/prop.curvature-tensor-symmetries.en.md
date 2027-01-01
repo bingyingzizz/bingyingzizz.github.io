@@ -2,7 +2,8 @@
 English entry · root `../`
 [in graph](../#n=prop.curvature-tensor-symmetries)　·　[Chinese page (authoritative)](./prop.curvature-tensor-symmetries.md)
 
-> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
+> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement reviewed · notes draft · name derived
 
 layer 30 · proposition · cluster Intrinsic Geometry (`diffgeom.intrinsic`) · Differential Geometry
 names: `Curvature Symmetries` (short) · `Symmetries of the Curvature Tensor` (full)

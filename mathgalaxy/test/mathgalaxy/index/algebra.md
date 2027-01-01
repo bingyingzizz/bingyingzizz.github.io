@@ -10,6 +10,6 @@
 - algebra.spectral　特征值与 Jordan 型 / Eigenvalues and Jordan Form　中心天体 thm.jordan-canonical-form　43 点
 - algebra.inner　内积空间与正交性 / Inner Product Spaces and Orthogonality　中心天体 thm.spectral-theorem　63 点
 - algebra.multilinear　多重线性与张量 / Multilinear Algebra and Tensors　中心天体 def.exterior-algebra　61 点
-- algebra.group-action　群作用与置换 / Group Actions and Permutations　中心天体 def.group-action　56 点
+- algebra.group-action　群作用与置换 / Group Actions and Permutations　中心天体 def.group-action　57 点
 
 > 续见 `index/algebra.2.md`

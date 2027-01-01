@@ -2,6 +2,8 @@
 English entry · root `../`
 [in graph](../#n=def.ricci-curvature)　·　[Chinese page (authoritative)](./def.ricci-curvature.md)
 
+Let $(M,g)$ be a Riemannian manifold and $R$ the curvature operator of its Levi-Civita connection (`def.curvature-tensor`). The **Ricci curvature** is
+
 $$\operatorname{Ric}(X,Y) := \operatorname{tr}\bigl(Z\mapsto R(Z,X)Y\bigr) = \sum_{k}\langle R(e_{k},X)Y,e_{k}\rangle ,$$
 
 where $\{e_{k}\}$ is any orthonormal basis (the trace is basis-independent, precisely the similarity invariance of `def.trace`). In components,

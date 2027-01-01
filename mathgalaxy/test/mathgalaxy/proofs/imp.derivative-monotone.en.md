@@ -1,6 +1,6 @@
 # imp.derivative-monotone · implication · draft translation
 
-thm.mvt + prop.differentiable-implies-continuous + def.derivative + prop.limit-arithmetic ⇒ prop.derivative-monotone
+thm.mvt + prop.differentiable-implies-continuous + def.derivative + prop.limit-order-preservation ⇒ prop.derivative-monotone
 
 Lagrange's mean value theorem $\implies$ (a sign condition on the derivative $\implies$ monotonicity)
 

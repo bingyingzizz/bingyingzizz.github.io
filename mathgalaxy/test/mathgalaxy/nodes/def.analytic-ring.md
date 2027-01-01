@@ -3,6 +3,7 @@
 layer 24 · 定义 · 解析环与固态模 · 凝聚态数学
 [在星图里打开](../#n=def.analytic-ring)　·　[节点索引](../index.md)
 
+一般概念 · [预解析环](./def.pre-analytic-ring.md)
 相关性质与结果 · [解析环的标量延拓](./prop.analytic-base-change.md) · [解析环的例子](./prop.analytic-examples.md) · [有界测度给出的预解析环反例](./prop.rl1-not-analytic.md)
 
 

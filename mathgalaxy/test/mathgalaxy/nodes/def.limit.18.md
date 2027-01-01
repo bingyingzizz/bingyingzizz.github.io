@@ -6,7 +6,7 @@
 - 被 [`thm.presheaf-limits-colimits`](../nodes/thm.presheaf-limits-colimits.md) 预层范畴的极限与余极限 用
 - ⇒ [`thm.functor-category-pointwise-limits`](../nodes/thm.functor-category-pointwise-limits.md) 函子范畴的逐对象极限与余极限
 - 被 [`thm.functor-category-pointwise-limits`](../nodes/thm.functor-category-pointwise-limits.md) 函子范畴的逐对象极限与余极限 用
+- 被 [`prop.associated-sheaf-finite-limits`](../nodes/prop.associated-sheaf-finite-limits.md) 关联层函子保持已有的有限极限 用
 - 被 [`prop.kan-extension-fully-faithful`](../nodes/prop.kan-extension-fully-faithful.md) 沿全忠实函子的 Kan 延拓 用
-- ⇒ [`prop.kan-extension-fully-faithful`](../nodes/prop.kan-extension-fully-faithful.md) 沿全忠实函子的 Kan 延拓
 
 > 续见 [nodes/def.limit.19.md](./def.limit.19.md)

@@ -2,7 +2,8 @@
 English entry · root `../`
 [in graph](../#n=prop.surface-orientation)　·　[Chinese page (authoritative)](./prop.surface-orientation.md)
 
-> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
+> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement reviewed · notes draft · name derived
 
 layer 32 · proposition · cluster Theory of Surfaces (`diffgeom.surface`) · Differential Geometry
 

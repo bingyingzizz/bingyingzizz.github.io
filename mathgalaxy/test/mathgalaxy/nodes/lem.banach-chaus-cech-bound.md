@@ -1,6 +1,6 @@
 # 实 Banach 系数的 Čech 估计　`lem.banach-chaus-cech-bound`
 紧 Hausdorff 空间之间的连续满射给出实 Banach 系数的 1-有界零调复形
-layer 26 · 引理 · 凝聚态导出函子 · 凝聚态数学+同调代数
+layer 28 · 引理 · 凝聚态导出函子 · 凝聚态数学+同调代数
 [在星图里打开](../#n=lem.banach-chaus-cech-bound)　·　[节点索引](../index.md)
 
 所属主题 · [K-有界正合](./def.k-bounded-exact.md)

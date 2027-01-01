@@ -1,4 +1,4 @@
-# 极限的四则运算与保序性　`prop.limit-arithmetic`　·　续页（第 3 页）
+# 极限的四则运算与绝对值　`prop.limit-arithmetic`　·　续页（第 3 页）
 [在星图里打开](../#n=prop.limit-arithmetic)　·　第 1 页 [nodes/prop.limit-arithmetic.md](./prop.limit-arithmetic.md)　·　上一页 [nodes/prop.limit-arithmetic.2.md](./prop.limit-arithmetic.2.md)
 
 ## 为什么成立（入边，证明在 proofs/）（续）

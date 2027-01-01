@@ -8,9 +8,9 @@ layer 22 · 定理 · 拓扑斯 · 范畴论
 
 
 ## 它能推出什么 / 谁在用它
-- ⇒ [`prop.g-sets-topos`](../nodes/prop.g-sets-topos.md) 群作用与拓扑斯
 - ⇒ [`prop.topos-cartesian-closed`](../nodes/prop.topos-cartesian-closed.md) Grothendieck 拓扑斯是笛卡尔闭范畴
 - ⇒ [`prop.quasi-separated-closure`](../nodes/prop.quasi-separated-closure.md) 拟分离对象的封闭性
+- ⇒ [`prop.topos-sheaf-limits`](../nodes/prop.topos-sheaf-limits.md) 拓扑斯上的层即保极限的预层
 
 - …另有出边，续页见 [第 6 页](./thm.giraud.6.md)
 

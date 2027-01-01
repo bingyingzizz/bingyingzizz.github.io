@@ -2,14 +2,12 @@
 English entry · root `../`
 [in graph](../#n=def.complex-elementary)　·　[Chinese page (authoritative)](./def.complex-elementary.md)
 
+The exponential series here is the same definition as `def.exp-function`. The exponential expressions for sine and cosine agree with the odd and even power series of `def.trig-function` via `thm.euler-formula`; they are not different functions. Once a branch has been chosen, complex powers use the definition in `def.logarithm-branch`.
+
+## Incoming relations and proofs
+
+- [dep.rework30-factorial-complex-elementary](../proofs/dep.rework30-factorial-complex-elementary.en.md) · definition (draft)
+
 - [dep.exp-complex-elementary](../proofs/dep.exp-complex-elementary.en.md) · definition (draft)
 
-- [dep.trig-complex-elementary](../proofs/dep.trig-complex-elementary.en.md) · definition (draft)
-
-- [dep.complex-elementary-domain](../proofs/dep.complex-elementary-domain.en.md) · definition (reviewed)
-
-- [dep.branch-complex-elementary](../proofs/dep.branch-complex-elementary.en.md) · definition (reviewed)
-
-
-Cite: `def.complex-elementary` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/def.complex-elementary.en.4.md

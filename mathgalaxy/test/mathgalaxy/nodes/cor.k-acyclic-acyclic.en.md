@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 26 · corollary · cluster Condensed Derived Functors (`cond.cohomology`) · Condensed Mathematics / Homological Algebra
+layer 28 · corollary · cluster Condensed Derived Functors (`cond.cohomology`) · Condensed Mathematics / Homological Algebra
 names: `K-Bounded Acyclicity` (short) · `K-Bounded Acyclicity Implies Acyclicity` (full)
 
 ## Statement · **reviewed**

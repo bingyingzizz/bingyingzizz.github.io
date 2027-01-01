@@ -1,10 +1,8 @@
-# 按重心坐标分层，再估计嵌套面重心的距离
+# 估计嵌套面重心的距离
 `imp.subdivision-mesh` · 推出 · strong 边 · 根 `../`
 
-`def.barycentric-subdivision` 重心重分 + `def.convex-combination` 凸组合 + `def.simplicial-complex` 单纯复形 + `prop.homeomorphism-criteria` 连续双射的同胚判据 + `prop.pasting-closed-cover` 有限闭覆盖的粘贴引理 → `lem.subdivision-mesh` 重分网径估计
+`def.barycentric-subdivision` 重心重分 + `def.convex-combination` 凸组合 + `def.simplicial-complex` 单纯复形 → `lem.subdivision-mesh` 重分网径估计
 
-**覆盖与唯一性。** 设点的正重心坐标依次为 $t_1\ge\cdots\ge t_k>0$，令 $t_{k+1}=0$。记前 $i$ 个顶点张成的面为 $F_i$，其重心为 $b_i$。则
-$$x=\sum_{i=1}^k i(t_i-t_{i+1})b_i.$$
-系数非负，和为一，第 $j$ 个坐标为 $\sum_{i\ge j}(t_i-t_{i+1})=t_j$。并列坐标之间的系数为零。反过来，嵌套面重心的正凸组合中，越早进入面链的顶点坐标越大，同一步进入的坐标相等。因此正系数对应的面恰是各坐标层的上水平集，系数也被上式唯一确定。逐片仿射映射在公共面上一致，有限闭覆盖保证连续，由 `prop.homeomorphism-criteria`，紧空间到 Hausdorff 空间的
+$K^{(1)}$ 的单形对应严格链 $F_1\subsetneq\cdots\subsetneq F_k$，实现为各面重心的凸包，含于 $|F_k|$。
 
-> 续见 proofs/imp.subdivision-mesh.2.md
+**直径。** 若 $F\subset G$ 的顶点数为 $a<b$，则 $b_G$ 是 $b_F$ 与其余顶点平均值的`def.convex-combination`，权为 $a/b$ 和 $1-a/b$。二者都在 $|G|$ 中，故 $b_F,b_G$ 之距至多为 $|G|$ 直径的 $1-a/b\le d/(d+1)$ 倍。任意两点之差是顶点差的凸组合（两组重心坐标两两相乘），故直径由顶点对控制。零维时直径本来就是零。重分后顶点仍按同一规则放在重心，维数仍为 $d$，故可反复使用。

@@ -11,7 +11,7 @@ Commutativity of convolution $f*g=g*f$ is part (2) of `prop.convolution-well-def
 
 - [def-link.schwartz-space-convolution-schwartz-closed](../proofs/def-link.schwartz-space-convolution-schwartz-closed.en.md) · definition (reviewed)
 
-- [imp.convolution-schwartz-closed](../proofs/imp.convolution-schwartz-closed.en.md) · implication (reviewed)
+- [imp.convolution-schwartz-closed](../proofs/imp.convolution-schwartz-closed.en.md) · implication (draft)
 
 
 Cite: `prop.convolution-schwartz-closed` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

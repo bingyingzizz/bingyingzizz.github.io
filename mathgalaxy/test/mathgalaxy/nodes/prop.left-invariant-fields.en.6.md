@@ -6,12 +6,12 @@ A Lie algebra records only local structure. For example, $S^1$ and the additive 
 
 ## Incoming relations and proofs
 
-- [dep.mf-liealgebra-leftinv](../proofs/dep.mf-liealgebra-leftinv.en.md) · definition (reviewed)
-
 - [dep.mf-liegroup-leftinv](../proofs/dep.mf-liegroup-leftinv.en.md) · definition (reviewed)
 
 - [dep.mf-bracket-leftinv](../proofs/dep.mf-bracket-leftinv.en.md) · definition (reviewed)
 
 - [dep.mf-tangent-leftinv](../proofs/dep.mf-tangent-leftinv.en.md) · definition (reviewed)
+
+- [imp.mf-left-invariant](../proofs/imp.mf-left-invariant.en.md) · implication (draft)
 
 > continued in nodes/prop.left-invariant-fields.en.7.md

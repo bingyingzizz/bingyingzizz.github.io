@@ -2,7 +2,8 @@
 English entry · root `../`
 [in graph](../#n=prop.riemannian-gradient-well-defined)　·　[Chinese page (authoritative)](./prop.riemannian-gradient-well-defined.md)
 
-> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
+> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement reviewed · notes draft · name derived
 
 layer 32 · proposition · cluster Differential Forms, Integration and de Rham Cohomology (`diffgeom.form`) · Differential Geometry
 

@@ -8,6 +8,6 @@
 - ⇒ [`thm.convergence-radius`](../nodes/thm.convergence-radius.md) 收敛半径
 - ⇒ [`thm.fundamental-algebra`](../nodes/thm.fundamental-algebra.md) 代数基本定理
 - ⇒ [`prop.differentiable-implies-continuous`](../nodes/prop.differentiable-implies-continuous.md) 可导 ⟹ 连续
-- ⇒ [`prop.complex-triangle`](../nodes/prop.complex-triangle.md) 模长的三角不等式
+- ⇒ [`thm.geometric-series`](../nodes/thm.geometric-series.md) 几何级数
 
 > 续见 [nodes/prop.complex-field.4.md](./prop.complex-field.4.md)

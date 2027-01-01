@@ -2,13 +2,12 @@
 [在星图里打开](../#n=def.homotopy-maps)　·　第 1 页 [nodes/def.homotopy-maps.md](./def.homotopy-maps.md)　·　上一页 [nodes/def.homotopy-maps.4.md](./def.homotopy-maps.4.md)
 
 ## 它能推出什么 / 谁在用它（续）
-- 被 [`def.deformation-retraction`](../nodes/def.deformation-retraction.md) 形变收缩 用
-- 被 [`prop.relative-homotopy-equivalence`](../nodes/prop.relative-homotopy-equivalence.md) 相对同伦是等价关系 用
-- 被 [`prop.free-path-homotopy`](../nodes/prop.free-path-homotopy.md) 允许端点移动时的道路同伦判据 用
-- 被 [`prop.induced-homomorphism`](../nodes/prop.induced-homomorphism.md) 诱导同态 用
-- ⇒ [`prop.relative-homotopy-equivalence`](../nodes/prop.relative-homotopy-equivalence.md) 相对同伦是等价关系
-- 被 [`def.path-homotopy`](../nodes/def.path-homotopy.md) 道路同伦 用
 - ⇒ [`prop.induced-homomorphism`](../nodes/prop.induced-homomorphism.md) 诱导同态
 - ～弱边 [`def.homotopy`](../nodes/def.homotopy.md) 同伦
+- 被 [`def.relative-homotopy-maps`](../nodes/def.relative-homotopy-maps.md) 相对映射同伦 用
+- 被 [`prop.degree-laws`](../nodes/prop.degree-laws.md) 度的基本性质 用
+- ⇒ [`thm.simplicial-approximation`](../nodes/thm.simplicial-approximation.md) 单纯逼近
+- 被 [`prop.reduced-homology-properties`](../nodes/prop.reduced-homology-properties.md) 约化同调的函子性 用
+- 被 [`prop.relative-homology-functoriality`](../nodes/prop.relative-homology-functoriality.md) 相对同调的函子性 用
 
 > 续见 [nodes/def.homotopy-maps.6.md](./def.homotopy-maps.6.md)

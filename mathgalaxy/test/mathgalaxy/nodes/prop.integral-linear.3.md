@@ -9,6 +9,6 @@
 - ⇒ [`prop.improper-comparison`](../nodes/prop.improper-comparison.md) 反常积分的比较判敛
 - ⇒ [`thm.integral-test`](../nodes/thm.integral-test.md) 积分判别法
 - ⇒ [`thm.euler-maclaurin`](../nodes/thm.euler-maclaurin.md) 欧拉–麦克劳林公式
-- ⇒ [`thm.uniform-limit-integral`](../nodes/thm.uniform-limit-integral.md) 积分与极限交换
+- ⇒ [`lem.abel-summation-integral`](../nodes/lem.abel-summation-integral.md) Abel 分部求和的积分形式
 
 > 续见 [nodes/prop.integral-linear.4.md](./prop.integral-linear.4.md)

@@ -1,7 +1,9 @@
 # 用单调的尾部确界夹住数列
 `imp.limsup-criterion` · 推出 · strong 边 · 根 `../`
 
-`def.limsup-liminf` 数列的上、下极限 + `def.sequence-limit` 数列极限 + `def.extended-real` 扩充实数 [−∞,+∞] + `def.bound` 界与确界 → `prop.limsup-criterion` 上下极限与数列收敛
+`def.limsup-liminf` 数列的上、下极限 + `def.sequence-limit` 数列极限 + `def.extended-real` 扩充实数 [−∞,+∞] + `def.bound` 界与确界 + `prop.extended-real-complete-order` 扩充实数的确界完备性 → `prop.limsup-criterion` 上下极限与数列收敛
+
+由 `prop.extended-real-complete-order`，以下所有在扩充实数中取得的上下确界均存在。
 
 **尾部确界的极限。** 尾集随 $n$ 增大而缩小，故 $U_n$ 非增，$V_n$ 非减。对任意 $n,k$ 取 $m=\max\{n,k\}$，则 $V_n\le V_m\le U_m\le U_k$，因而 $\liminf x_n\le\limsup x_n$。
 

@@ -1,6 +1,6 @@
 # 绕数的积分表示　`prop.winding-integral`
 绕数是整数，等于连续辐角的总增量除以 $2\pi$
-layer 38 · 命题 · 复变函数基础 · 复变函数
+layer 40 · 命题 · 复变函数基础 · 复变函数
 [在星图里打开](../#n=prop.winding-integral)　·　[节点索引](../index.md)
 
 所属主题 · [绕数](./def.winding-number.md)

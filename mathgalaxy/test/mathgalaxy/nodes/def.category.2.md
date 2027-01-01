@@ -7,9 +7,7 @@
 - 特例 · [集合范畴 Set](./def.category-of-sets.md)
 - 特例 · [拓扑空间范畴 Top](./def.category-of-topological-spaces.md)
 - 特例 · [平衡范畴](./def.balanced-category.md)
-- 特例 · [元素范畴](./def.elements-category.md)
 - 特例 · [预层范畴](./def.presheaf-cat.md)
-- 特例 · [切片范畴](./def.slice-category.md)
 - 特例 · [逗号范畴](./def.comma-category.md)
 - 特例 · [紧 Hausdorff 空间范畴](./def.chaus.md)
 - 特例 · [预拓扑斯](./def.pretopos.md)
@@ -18,5 +16,7 @@
 - 特例 · [预加法范畴](./def.pre-additive-category.md)
 - 特例 · [复形范畴](./def.category-of-complexes.md)
 - 特例 · [同伦范畴](./def.homotopy-category.md)
+- 特例 · [范畴的局部化](./def.localization.md)
+- 特例 · [模范畴](./def.module-category.md)
 
 > 续见 [nodes/def.category.3.md](./def.category.3.md)

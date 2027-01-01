@@ -1,9 +1,9 @@
 # 近一致收敛与其他收敛方式　`prop.almost-uniform-convergence`
 近一致收敛与其他收敛方式
-layer 25 · 命题 · 可测函数与收敛 · 实变函数+数学分析
+layer 26 · 命题 · 可测函数与收敛 · 实变函数+数学分析
 [在星图里打开](../#n=prop.almost-uniform-convergence)　·　[节点索引](../index.md)
 
-所属主题 · [五种收敛](./def.convergence-modes.md)
+所属主题 · [L¹ 收敛](./def.convergence-modes.md)
 
 一致收敛蕴含近一致收敛。近一致收敛同时蕴含几乎处处收敛和依测度收敛。若 $\mu(X)<\infty$，几乎处处收敛也蕴含依测度收敛。
 

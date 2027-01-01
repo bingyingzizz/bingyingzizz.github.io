@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 31 · lemma · cluster Convergence Tests for Series (`analysis.series`) · Mathematical Analysis
+layer 23 · lemma · cluster Convergence Tests for Series (`analysis.series`) · Mathematical Analysis
 
 ## Statement · **reviewed**
 Let $m\ge1$, let the real numbers $a_1,\ldots,a_m$ be monotone (nonincreasing or nondecreasing), let $b_1,\ldots,b_m$ be real numbers, $B_k=\sum_{i=1}^{k}b_i$, and let $M\ge0$ satisfy $\lvert B_k\rvert\le M$ ($1\le k\le m$). Then

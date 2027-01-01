@@ -3,7 +3,7 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - 被 [`prop.measure-limit-unique`](../nodes/prop.measure-limit-unique.md) 依测度极限的唯一性与收敛子列 用
-- 被 [`def.convergence-modes`](../nodes/def.convergence-modes.md) 五种收敛 用
+- 被 [`def.convergence-modes`](../nodes/def.convergence-modes.md) L¹ 收敛 用
 - 被 [`prop.almost-uniform-convergence`](../nodes/prop.almost-uniform-convergence.md) 近一致收敛与其他收敛方式 用
 - 被 [`prop.convergence-counterexamples`](../nodes/prop.convergence-counterexamples.md) 四个标准反例 用
 - 被 [`prop.L1-implies-measure`](../nodes/prop.L1-implies-measure.md) L¹ 收敛 ⟹ 依测度收敛 用

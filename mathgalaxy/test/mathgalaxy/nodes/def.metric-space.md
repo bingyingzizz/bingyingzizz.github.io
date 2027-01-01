@@ -10,15 +10,15 @@ layer 19 · 定义 · 度量空间 · 拓扑学
 
 
 ## 为什么成立（入边，证明在 proofs/）
-- …另有入边，续页见 [第 7 页](./def.metric-space.7.md)
+- …另有入边，续页见 [第 8 页](./def.metric-space.8.md)
 
 ## 它能推出什么 / 谁在用它
-- …另有出边，续页见 [第 8 页](./def.metric-space.8.md)
+- …另有出边，续页见 [第 9 页](./def.metric-space.9.md)
 
 ## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative
 > English abstract 续见 [第 4 页](./def.metric-space.4.md)
 
-> 参考文献与外部资料 [第 18 页](./def.metric-space.18.md)
+> 参考文献与外部资料 [第 19 页](./def.metric-space.19.md)
 
 > 说明见 `notes/def.metric-space.md`
 

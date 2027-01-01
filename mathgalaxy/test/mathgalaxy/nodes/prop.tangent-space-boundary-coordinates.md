@@ -3,19 +3,18 @@
 layer 36 · 命题 · 流形与向量丛 · 微分几何
 [在星图里打开](../#n=prop.tangent-space-boundary-coordinates)　·　[节点索引](../index.md)
 
+特例 · [切空间的坐标基与导子刻画](./prop.tangent-space-coordinates.md)
 所属主题 · [切空间（含边界点）](./def.tangent-space-with-boundary.md)
 
 
 > 陈述续见 [第 2 页](./prop.tangent-space-boundary-coordinates.2.md)
 
 
-## 它能推出什么 / 谁在用它
-- ⇒ [`prop.manifold-orientation-atlas`](../nodes/prop.manifold-orientation-atlas.md) 定向的图册判据
-
-- …另有出边，续页见 [第 7 页](./prop.tangent-space-boundary-coordinates.7.md)
-
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [第 4 页](./prop.tangent-space-boundary-coordinates.4.md)
+
+## 它能推出什么 / 谁在用它
+- …另有出边，续页见 [第 7 页](./prop.tangent-space-boundary-coordinates.7.md)
 
 refs: L. W. Tu, An Introduction to Manifolds, 2nd ed., §§8.6–8.7, §22.4, pp. 253–254（导子的坐标刻画用于局部光滑延拓）
 

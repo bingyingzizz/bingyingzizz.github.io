@@ -1,6 +1,6 @@
 # Лузин 定理　`cor.lusin`
 Лузин 定理：去掉测度任意小的集合后，可测函数在剩余紧集上连续
-layer 34 · 推论 · 可测函数与收敛 · 实变函数+数学分析
+layer 36 · 推论 · 可测函数与收敛 · 实变函数+数学分析
 [在星图里打开](../#n=cor.lusin)　·　[节点索引](../index.md)
 
 记 $m$ 为 Lebesgue 测度。设 $f : [a, b] \to \mathbb{C}$ 是 Lebesgue 可测的。则对任意 $\varepsilon > 0$，存在**紧集** $E \subseteq [a, b]$ 使

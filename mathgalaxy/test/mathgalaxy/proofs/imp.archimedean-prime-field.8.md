@@ -1,8 +1,9 @@
 # 用二项式估计排除有界情形，再比较两种进位制
 `imp.archimedean-prime-field` · 推出 · strong 边 · 根 `../`
 
-`def.characteristic` 域的特征 + `def.absolute-value` 域上的绝对值 + `def.nonarch-absolute-value` 非 Archimedes 绝对值 + `thm.binomial` 二项式定理 + `thm.int-division` 整数的带余除法 + `prop.prime-subfield` 域的特征与素域分类 + `prop.limit-arithmetic` 极限的四则运算与保序性 + `thm.induction` 归纳原理与递推定义 + `thm.nth-root` n 次方根 + `prop.real-power-laws` 实指数幂的良定义性与加法律 + `def.log-function` 对数函数与 e + `prop.log-properties` 实对数的乘积公式与导数 + `prop.exp-real-range` 实指数函数的单调性与值域 → `prop.archimedean-prime-field` Archimedes 绝对值在素域上的限制
+`def.characteristic` 域的特征 + `def.absolute-value` 域上的绝对值 + `def.nonarch-absolute-value` 非 Archimedes 绝对值 + `thm.binomial` 二项式定理 + `thm.int-division` 整数的带余除法 + `prop.prime-subfield` 域的特征与素域分类 + `prop.limit-arithmetic` 极限的四则运算与绝对值 + `thm.induction` 归纳原理与递推定义 + `thm.nth-root` n 次方根 + `prop.real-power-laws` 实指数幂的良定义性与加法律 + `def.log-function` 对数函数与 e + `prop.log-properties` 实对数的乘积公式与导数 + `prop.exp-real-range` 实指数函数的单调性与值域 + `prop.limit-order-preservation` 极限的保序性 → `prop.archimedean-prime-field` Archimedes 绝对值在素域上的限制
 
-证其 $M$ 次根趋一。记 $B=\max(1,|b|)$；由 `prop.real-power-laws` 的实指数幂单调性与有理幂一致性，开 $M$ 次方后 $B^{s_M/M}\le B^{\log_b a}$，于是令 $M\to\infty$ 得 $|a|\le B^{\log_b a}$。先取 $a=m$，由左端大于一知每个 
+`prop.exp-real-range` 中自然对数是严格递增实指数函数的逆，以及 `prop.log-properties` 的乘积公式，得 $s_M\le M\log_b a$。由三角不等式和 $|c_j|\le C_b:=\max_{0\le c<b}|c|$ 得
+
 
 > 续见 proofs/imp.archimedean-prime-field.9.md

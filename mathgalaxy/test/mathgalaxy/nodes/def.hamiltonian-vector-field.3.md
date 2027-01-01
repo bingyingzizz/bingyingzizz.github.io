@@ -6,3 +6,4 @@
 - 被 [`prop.poisson-conservation`](../nodes/prop.poisson-conservation.md) Poisson 括号与守恒量 用
 - ⇒ [`prop.hamilton-flow`](../nodes/prop.hamilton-flow.md) Hamilton 方程与 Liouville 定理
 - 被 [`def.poisson-bracket`](../nodes/def.poisson-bracket.md) Poisson 括号 用
+- ⇒ [`prop.symplectic-vector-field-criterion`](../nodes/prop.symplectic-vector-field-criterion.md) 辛向量场的局部与全局 Hamilton 判据

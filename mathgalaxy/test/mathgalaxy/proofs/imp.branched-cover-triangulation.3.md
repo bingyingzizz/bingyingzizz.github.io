@@ -1,8 +1,8 @@
 # 先隔开分支值，再延拓单形的提升
 `imp.branched-cover-triangulation` · 推出 · strong 边 · 根 `../`
 
-`prop.branched-cover-degree` 分支覆盖的次数与纤维重数 + `thm.rado` Radó 定理 + `def.barycentric-subdivision` 重心重分 + `thm.lifting` 提升定理 + `prop.homeomorphism-criteria` 连续双射的同胚判据 + `def.simplicial-map` 单纯映射 + `lem.subdivision-mesh` 重分网径估计 → `prop.branched-cover-triangulation` 分支覆盖下的适配剖分
+`prop.branched-cover-degree` 分支覆盖的次数与纤维重数 + `thm.rado` Radó 定理 + `def.barycentric-subdivision` 重心重分 + `thm.lifting` 同伦提升定理 + `prop.homeomorphism-criteria` 连续双射的同胚判据 + `def.simplicial-map` 单纯映射 + `lem.subdivision-realization` 重分实现同胚 + `thm.covering-path-lifting` 道路提升定理 → `prop.branched-cover-triangulation` 分支覆盖下的适配剖分
 
-若去掉了一个顶点，每张截面都连续延拓至该点：在原单形中取充分小的顶点邻域，使其像落在 `prop.branched-cover-degree` 给出的分支值的坐标圆盘内，该圆盘的原像是有限个幂映射模型的不交并。去掉顶点后邻域仍可取为连通的，所以该截面的像落在同一个局部模型中，由 $|z|=|p(z)|^{1/e_q}$（以相应局部坐标表示）知它趋于唯一的 $q$。延拓后截面仍是投影的右逆，故每张闭单形都同胚地投到基底的闭单形。
+**提升。** 对正维闭单形，若有分支值顶点就暂时去掉它。余下部分仍凸，且在 $X\setminus B$ 内。由 `thm.covering-path-lifting`，指定一个内点及其一个原像，沿道路作提升。任意两条同端点道路在此凸集中相对端点同伦，由同伦提升，终点相同。由局部覆叠图可知所得截面连续。对该内点的全部原像这样做，就得到 $d$ 张在去掉分支值的部分互不相交且覆盖全部原像的截面。
 
 > 续见 proofs/imp.branched-cover-triangulation.4.md

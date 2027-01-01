@@ -1,6 +1,6 @@
 # 等周不等式的 Fourier 形式　`thm.isoperimetric-fourier`
 等周不等式的 Fourier 形式
-layer 41 · 定理 · Riemann 积分 · 数学分析
+layer 42 · 定理 · Riemann 积分 · 数学分析
 [在星图里打开](../#n=thm.isoperimetric-fourier)　·　[节点索引](../index.md)
 
 设 $x,y$ 是以 $2\pi$ 为周期的实值连续可导函数且 $x'^2+y'^2=1$。令 $A$ 为 $xy'-yx'$ 在 $[0,2\pi]$ 上积分之半的绝对值。则 $A\le\pi$，等号成立当且仅当 $s\mapsto(x(s),y(s))$ 匀速绕行一个单位圆一周。进而，长度为 $l$ 的简单闭正则连续可导曲线所围面积不超过 $l^2/(4\pi)$。

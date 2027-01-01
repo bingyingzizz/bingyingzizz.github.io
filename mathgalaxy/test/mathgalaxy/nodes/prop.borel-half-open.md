@@ -1,6 +1,6 @@
 # 实轴的半开区间生成 Borel 族　`prop.borel-half-open`
 实轴的半开区间生成 Borel 族
-layer 22 · 命题 · 集合族与 σ-代数 · 实变函数+数学分析
+layer 23 · 命题 · 集合族与 σ-代数 · 实变函数+数学分析
 [在星图里打开](../#n=prop.borel-half-open)　·　[节点索引](../index.md)
 
 所属主题 · [Borel σ-代数](./def.borel.md)

@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 
-layer 23 · theorem · cluster Real Numbers and Limits (`analysis.real`) · Mathematical Analysis
+layer 24 · theorem · cluster Real Numbers and Limits (`analysis.real`) · Mathematical Analysis
 
 ## Statement · **draft**
 Let $\{x_n\}$ and $\{y_n\}$ be real sequences and $y_n$ strictly monotone.

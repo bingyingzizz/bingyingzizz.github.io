@@ -2,12 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.sectional-curvature-invariance)　·　[Chinese page (authoritative)](./prop.sectional-curvature-invariance.md)
 
-- [dep.prop-sectional-curvature-invariance-gauss-curvature](../proofs/dep.prop-sectional-curvature-invariance-gauss-curvature.en.md) · definition (draft)
+## Notes · **draft**
+**Distinction between pointwise and global assertions.** The final tensor formula only requires equality of all sectional curvatures at a single point, and the value may vary from point to point. On a smooth Riemannian manifold of dimension at least three, `thm.schur-sectional-curvature` shows that this pointwise condition implies constant curvature on each connected component. In dimension two there is only one tangent plane at each point, and such a condition cannot imply 
 
-- [dep.tu-sectional-curvature-invariance](../proofs/dep.tu-sectional-curvature-invariance.en.md) · definition (draft)
-
-- [imp.tu-sectional](../proofs/imp.tu-sectional.en.md) · implication (draft)
-
-
-Cite: `prop.sectional-curvature-invariance` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/prop.sectional-curvature-invariance.en.4.md

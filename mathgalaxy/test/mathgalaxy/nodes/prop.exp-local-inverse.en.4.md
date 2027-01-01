@@ -2,14 +2,14 @@
 English entry · root `../`
 [in graph](../#n=prop.exp-local-inverse)　·　[Chinese page (authoritative)](./prop.exp-local-inverse.md)
 
+- [dep.biholomorphic-for-exp-local-inverse](../proofs/dep.biholomorphic-for-exp-local-inverse.en.md) · definition (reviewed)
+
+- [dep.exp-function-to-exp-local-inverse](../proofs/dep.exp-function-to-exp-local-inverse.en.md) · definition (reviewed)
+
+- [dep.log-function-to-exp-local-inverse](../proofs/dep.log-function-to-exp-local-inverse.en.md) · definition (reviewed)
+
 - [dep.holomorphic-to-exp-local-inverse](../proofs/dep.holomorphic-to-exp-local-inverse.en.md) · definition (reviewed)
 
 - [dep.pi-to-exp-local-inverse](../proofs/dep.pi-to-exp-local-inverse.en.md) · definition (draft)
 
-- [dep.complex-to-exp-local-inverse](../proofs/dep.complex-to-exp-local-inverse.en.md) · definition (reviewed)
-
-- [e4.implication](../proofs/e4.implication.en.md) · implication (reviewed)
-
-
-Cite: `prop.exp-local-inverse` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/prop.exp-local-inverse.en.5.md

@@ -3,7 +3,7 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - 被 [`prop.lens-space-smooth-manifold`](../nodes/prop.lens-space-smooth-manifold.md) 透镜空间的光滑结构 用
-- 被 [`lem.free-proper-quotient-manifold`](../nodes/lem.free-proper-quotient-manifold.md) 自由真不连续作用的光滑商 用
+- 被 [`lem.free-proper-quotient-manifold`](../nodes/lem.free-proper-quotient-manifold.md) 有限群自由光滑作用的商流形 用
 - 被 [`def.pullback-form-manifold`](../nodes/def.pullback-form-manifold.md) 流形上微分形式的拉回 用
 - 被 [`def.fiber-bundle`](../nodes/def.fiber-bundle.md) 纤维丛 用
 - 被 [`def.lagrangian-submanifold`](../nodes/def.lagrangian-submanifold.md) Lagrange 子流形 用

@@ -5,3 +5,4 @@
 - 被 [`prop.ufd-gcd`](../nodes/prop.ufd-gcd.md) 唯一分解整环是最大公因子整环 用
 - ⇒ [`prop.ufd-gcd`](../nodes/prop.ufd-gcd.md) 唯一分解整环是最大公因子整环
 - ⇒ [`prop.bezout-gcd`](../nodes/prop.bezout-gcd.md) Bézout 整环的二元判据
+- 被 [`def.polynomial-content`](../nodes/def.polynomial-content.md) 多项式的容度与本原多项式 用

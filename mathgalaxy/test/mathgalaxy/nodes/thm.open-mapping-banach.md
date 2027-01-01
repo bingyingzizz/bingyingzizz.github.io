@@ -1,6 +1,6 @@
 # 开映射定理（Banach 版）　`thm.open-mapping-banach`
 开映射定理的第二纲条件与满射条件
-layer 25 · 定理 · Baire 纲与三大定理 · 泛函分析
+layer 27 · 定理 · Baire 纲与三大定理 · 泛函分析
 [在星图里打开](../#n=thm.open-mapping-banach)　·　[节点索引](../index.md)
 
 一般结论 · [F 空间开映射定理](./thm.open-mapping-f-space.md)

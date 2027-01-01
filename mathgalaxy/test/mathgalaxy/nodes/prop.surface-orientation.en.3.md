@@ -2,12 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.surface-orientation)　·　[Chinese page (authoritative)](./prop.surface-orientation.md)
 
-- [dep.prop-surface-orientation-area-element](../proofs/dep.prop-surface-orientation-area-element.en.md) · definition (draft)
+## Notes · **draft**
+**The smooth case and general orientation theory.** For a smooth embedded surface, a continuous unit normal is equivalent to choosing an orientation on its tangent spaces, using the standard orientation of the ambient Euclidean space. Its positive-atlas criterion is the two-dimensional boundaryless case of `prop.manifold-orientation-atlas`. A nowhere-zero two-form gives an orientation, see `prop.volume-form-orientation`; once the induced metric and orientation are chosen, `prop.riemannian-volume-form` yields the unique unit area form taking the value one on ea
 
-- [dep.tu-surface-orientation](../proofs/dep.tu-surface-orientation.en.md) · definition (draft)
-
-- [imp.tu-area-orientation](../proofs/imp.tu-area-orientation.en.md) · implication (draft)
-
-
-Cite: `prop.surface-orientation` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/prop.surface-orientation.en.4.md

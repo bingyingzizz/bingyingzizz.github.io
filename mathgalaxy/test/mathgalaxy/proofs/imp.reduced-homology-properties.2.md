@@ -1,4 +1,4 @@
-# 把诱导同态限制到增广的核
+# 限制到增广的核，用 $S^0$ 的对换排除自然分裂
 `imp.reduced-homology-properties` · 推出 · strong 边 · 根 `../`
 
 `def.reduced-homology` 约化同调 + `prop.singular-chain-functor` 奇异链与同调的函子性 + `thm.homotopy-invariance` 同伦不变性 + `prop.point-homology` 一点的奇异同调 → `prop.reduced-homology-properties` 约化同调的函子性

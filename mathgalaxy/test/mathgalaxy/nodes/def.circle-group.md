@@ -4,7 +4,7 @@ layer 20 · 定义 · 拓扑阿贝尔群 · 凝聚态数学+拓扑学
 [在星图里打开](../#n=def.circle-group)　·　[节点索引](../index.md)
 
 一般概念 · [拓扑阿贝尔群](./def.topo-ab-group.md)
-相关性质与结果 · [圆群的指数商表示](./prop.circle-group-quotient.md)
+相关性质与结果 · [圆群的指数商表示](./prop.circle-group-quotient.md) · [圆群可除](./prop.circle-group-divisible.md)
 
 **圆群**是复平面中的单位圆，赋予复数乘法与子空间拓扑：
 $$\mathbb T:=\{z\in\mathbb C:|z|=1\}.$$

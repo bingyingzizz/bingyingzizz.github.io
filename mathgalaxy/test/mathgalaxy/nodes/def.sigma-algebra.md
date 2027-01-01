@@ -3,6 +3,8 @@
 layer 1 · 定义 · 集合族与 σ-代数 · 实变函数+数学分析
 [在星图里打开](../#n=def.sigma-algebra)　·　[节点索引](../index.md)
 
+一般概念 · [σ-环](./def.sigma-ring.md)
+特例 · [Borel σ-代数](./def.borel.md)
 相关性质与结果 · [σ-代数的封闭性与判据](./prop.set-class-properties.md)
 
 

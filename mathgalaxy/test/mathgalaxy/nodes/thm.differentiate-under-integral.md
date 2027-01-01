@@ -1,5 +1,5 @@
-# 交换极限/导数与积分　`thm.differentiate-under-integral`
-在积分号下取极限与求导
+# 积分号下求导　`thm.differentiate-under-integral`
+积分号下求导
 layer 34 · 定理 · 积分 · 实变函数+数学分析
 [在星图里打开](../#n=thm.differentiate-under-integral)　·　[节点索引](../index.md)
 
@@ -12,10 +12,10 @@ layer 34 · 定理 · 积分 · 实变函数+数学分析
 - ⇒ [`prop.de-rham-homotopy`](../nodes/prop.de-rham-homotopy.md) 光滑同伦公式
 - ⇒ [`thm.harmonic-conjugate`](../nodes/thm.harmonic-conjugate.md) 调和函数的共轭
 
-- …另有出边，续页见 [第 8 页](./thm.differentiate-under-integral.8.md)
+- …另有出边，续页见 [第 7 页](./thm.differentiate-under-integral.7.md)
 
 ## 为什么成立（入边，证明在 proofs/）
-- …另有入边，续页见 [第 4 页](./thm.differentiate-under-integral.4.md)
+- …另有入边，续页见 [第 3 页](./thm.differentiate-under-integral.3.md)
 
 refs: G. B. Folland, Real Analysis, 2nd ed., Theorem 2.27, p. 56
 

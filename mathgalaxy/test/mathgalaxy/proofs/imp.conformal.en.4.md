@@ -1,4 +1,4 @@
-# imp.conformal · implication · reviewed translation
+# imp.conformal · implication · draft translation
 
 **(iii) Counterexamples.** For $f(z) = z^2$ at $0$ we have $f'(0) = 0$. Take the rays through $0$ with $\arg z = 0$ and $\arg z = \pi/4$. Their images have arguments $0$ and $\pi/2$, **doubling** the angle from $\pi/4$ to $\pi/2$. Here we compare the directions of the image rays themselves. In the original parametrization the image curves have zero velocity at the vertex, already violating conformality.
 

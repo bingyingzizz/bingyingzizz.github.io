@@ -2,7 +2,7 @@
 [在星图里打开](../#n=def.ring)　·　第 1 页 [nodes/def.ring.md](./def.ring.md)　·　上一页 [nodes/def.ring.11.md](./def.ring.11.md)
 
 ## 它能推出什么 / 谁在用它（续）
-- 被 [`prop.power-rules`](../nodes/prop.power-rules.md) 指数律与幂的单调性 用
+- 被 [`prop.power-rules`](../nodes/prop.power-rules.md) 整数指数律 用
 - 被 [`thm.binomial`](../nodes/thm.binomial.md) 二项式定理 用
 - ⇒ [`prop.field-rules`](../nodes/prop.field-rules.md) 环与域的基本等式
 - ⇒ [`prop.ideal-basic`](../nodes/prop.ideal-basic.md) 理想的交、和、积

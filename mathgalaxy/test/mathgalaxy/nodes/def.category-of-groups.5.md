@@ -8,3 +8,4 @@
 - 被 [`prop.abelianization`](../nodes/prop.abelianization.md) 交换化 用
 - 被 [`thm.van-kampen`](../nodes/thm.van-kampen.md) van Kampen 定理 用
 - 被 [`prop.monoid-group-completion`](../nodes/prop.monoid-group-completion.md) 幺半群的群化 用
+- ⇒ [`prop.monoid-group-completion`](../nodes/prop.monoid-group-completion.md) 幺半群的群化

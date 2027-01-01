@@ -1,7 +1,7 @@
-# dep.cw-simplicial · definition · reviewed translation
+# dep.cw-simplicial · definition · draft translation
 
 def.simplicial-complex used by def.cw-complex
 
-The geometric realization of a simplicial complex with the weak topology is a CW complex whose open cells are the relative interiors of the simplices.
+This is an example supplied by `def.simplicial-complex`, not a premise of the general definition of a CW complex. In the weak topology, the relative interiors of simplices are open cells; for finite complexes the coordinate topology agrees with the weak topology.
 
 [Chinese original](./dep.cw-simplicial.md)

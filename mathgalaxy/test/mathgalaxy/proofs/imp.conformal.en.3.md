@@ -1,4 +1,4 @@
-# imp.conformal · implication · reviewed translation
+# imp.conformal · implication · draft translation
 
 Orientation-preserving conformality means that $T$ takes nonzero vectors to nonzero vectors and preserves oriented angles. For nonzero $u, v$ we have $Tv/Tu \in (v/u)\cdot(0,\infty)$. Taking $u = 1$ and $v = e^{i\theta}$ shows that $(A + Be^{-2i\theta})/(A + B)$ is a positive real number for every $\theta$.
 

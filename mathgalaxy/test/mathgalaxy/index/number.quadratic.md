@@ -11,10 +11,10 @@
 - prop.quadratic-residue-count　模奇素数的二次剩余计数　layer 21
 - def.jacobi-symbol　Jacobi 符号　layer 21
 - def.discrete-log　离散对数　layer 21
-- thm.euler-criterion　Euler 判别法　layer 22
-- prop.legendre-multiplicativity　Legendre 符号的完全积性　layer 23
-- lem.gauss-qr　Gauss 引理（二次剩余）　layer 23
+- thm.euler-criterion　Euler 判别法　layer 23
 - thm.primitive-root-exists　模素数有原根　layer 23
-- thm.quadratic-reciprocity　二次互反律　layer 24
+- prop.legendre-multiplicativity　Legendre 符号的完全积性　layer 24
+- lem.gauss-qr　Gauss 引理（二次剩余）　layer 24
+- thm.quadratic-reciprocity　二次互反律　layer 25
 
 > 续见 `index/number.quadratic.2.md`

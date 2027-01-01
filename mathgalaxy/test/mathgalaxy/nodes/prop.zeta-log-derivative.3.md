@@ -2,6 +2,7 @@
 [在星图里打开](../#n=prop.zeta-log-derivative)　·　第 1 页 [nodes/prop.zeta-log-derivative.md](./prop.zeta-log-derivative.md)　·　上一页 [nodes/prop.zeta-log-derivative.2.md](./prop.zeta-log-derivative.2.md)
 
 ## 为什么成立（入边，证明在 proofs/）（续）
+ + [`thm.holomorphic-derivative-convergence`](../nodes/thm.holomorphic-derivative-convergence.md) 全纯函数列的导数收敛：先以收敛幂级数选定对数，再逐项求导　[proofs/imp.zeta-log-derivative.md](../proofs/imp.zeta-log-derivative.md)
 - [`def.von-mangoldt`](../nodes/def.von-mangoldt.md) von Mangoldt 函数：用到了定义 von Mangoldt 函数　[proofs/dep.prop-zeta-log-derivative-von-mangoldt.md](../proofs/dep.prop-zeta-log-derivative-von-mangoldt.md)
-- [`def.riemann-zeta`](../nodes/def.riemann-zeta.md) Riemann ζ 函数：用到了定义 Riemann ζ 函数　[proofs/dep.prop-zeta-log-derivative-riemann-zeta.md](../proofs/dep.prop-zeta-log-derivative-riemann-zeta.md)
-- [`def.holomorphic`](../nodes/def.holomorphic.md) 全纯函数：用到了定义 全纯函数　[proofs/dep.zeta-log-holomorphic.md](../proofs/dep.zeta-log-holomorphic.md)
+
+> 续见 [nodes/prop.zeta-log-derivative.4.md](./prop.zeta-log-derivative.4.md)

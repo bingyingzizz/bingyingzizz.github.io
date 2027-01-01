@@ -7,4 +7,4 @@ $M$ 不交换时，群化也未必交换。以集合 $X$ 为字母表的自由�
 
 群化添加逆元，交换化则把已有的群变成阿贝尔群，后者见 `prop.abelianization`。
 
-若把 $M$ 看作单对象范畴，群化也可由反转其中全部态射得到，参见 `prop.localization-paths`。
+若把 $M$ 看作单对象范畴 $BM$，全部态射组成集合 $W$，则群化是 `prop.localization-paths` 的特例：保持单对象的局部化 $BM[W^{-1}]$ 中每支箭头均可逆，取该对象的自同构群便得到群化。其泛性质的识别见 `imp.monoid-group-completion-localization`。

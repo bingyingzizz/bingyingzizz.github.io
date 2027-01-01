@@ -6,6 +6,6 @@
 - 被 [`prop.pontryagin-discrete-compact-duality`](../nodes/prop.pontryagin-discrete-compact-duality.md) 离散群与紧群的对偶 用
 - ⇒ [`prop.continuous-map-space-metric`](../nodes/prop.continuous-map-space-metric.md) 紧源函数空间的一致距离
 - 被 [`prop.continuous-map-space-metric`](../nodes/prop.continuous-map-space-metric.md) 紧源函数空间的一致距离 用
-- ⇒ [`prop.pontryagin-finite-dim-banach`](../nodes/prop.pontryagin-finite-dim-banach.md) 有限维实空间的 Pontryagin 对偶
+- ⇒ [`prop.pontryagin-finite-dim-banach`](../nodes/prop.pontryagin-finite-dim-banach.md) 实赋范空间的 Pontryagin 对偶
 
 > 续见 [nodes/def.compact-open-topology.6.md](./def.compact-open-topology.6.md)

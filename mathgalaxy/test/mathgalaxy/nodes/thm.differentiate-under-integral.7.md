@@ -1,8 +1,8 @@
-# 交换极限/导数与积分　`thm.differentiate-under-integral`　·　续页（第 7 页）
+# 积分号下求导　`thm.differentiate-under-integral`　·　续页（第 7 页）
 [在星图里打开](../#n=thm.differentiate-under-integral)　·　第 1 页 [nodes/thm.differentiate-under-integral.md](./thm.differentiate-under-integral.md)　·　上一页 [nodes/thm.differentiate-under-integral.6.md](./thm.differentiate-under-integral.6.md)
 
-## 为什么成立（入边，证明在 proofs/）（续）
-- [`def.derivative`](../nodes/def.derivative.md) 导数：用到了定义 导数　[proofs/def-link.thm.differentiate-under-integral-derivative.md](../proofs/def-link.thm.differentiate-under-integral-derivative.md)
-- [`def.metric-continuity`](../nodes/def.metric-continuity.md) 度量空间的连续：用到了定义 度量空间的连续　[proofs/dep.integral41-metric-continuity.md](../proofs/dep.integral41-metric-continuity.md)
-
-> 续见 [nodes/thm.differentiate-under-integral.8.md](./thm.differentiate-under-integral.8.md)
+## 它能推出什么 / 谁在用它（续）
+- ⇒ [`prop.tangent-space-boundary-coordinates`](../nodes/prop.tangent-space-boundary-coordinates.md) 带边切空间的坐标刻画
+- ⇒ [`prop.fourier-transform-rules`](../nodes/prop.fourier-transform-rules.md) Fourier 变换的运算规则
+- ⇒ [`prop.convolution-schwartz-closed`](../nodes/prop.convolution-schwartz-closed.md) Schwartz 函数的卷积仍是 Schwartz 函数
+- ⇒ [`lem.planar-divergence-c1`](../nodes/lem.planar-divergence-c1.md) 正则连续可导边界的平面散度公式

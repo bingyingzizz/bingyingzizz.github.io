@@ -13,4 +13,6 @@ layer 37 · 引理 · Fourier 分析 · 实变函数
 
 refs: J. K. Hunter, Notes on Partial Differential Equations, §1.12, Theorem 1.46, p. 17（有界开集的边界连续可导，取平面向量场 (x/2, y/2)；下文直接证明这一特例）
 
+> 说明见 `notes/lem.planar-divergence-c1.md`
+
 引用：`lem.planar-divergence-c1`（内容 v1.0.0）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

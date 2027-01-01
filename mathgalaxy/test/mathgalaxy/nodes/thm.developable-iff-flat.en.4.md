@@ -2,6 +2,14 @@
 English entry · root `../`
 [in graph](../#n=thm.developable-iff-flat)　·　[Chinese page (authoritative)](./thm.developable-iff-flat.md)
 
+- [dep-dif-plane](../proofs/dep-dif-plane.en.md) · definition (draft)
+
+- [dep-dif-det](../proofs/dep-dif-det.en.md) · definition (draft)
+
+- [dep-dif-iso](../proofs/dep-dif-iso.en.md) · definition (draft)
+
+- [dep-dif-ds](../proofs/dep-dif-ds.en.md) · definition (reviewed)
+
 - [dep-dif-rs](../proofs/dep-dif-rs.en.md) · definition (reviewed)
 
 - [dep-dif-k](../proofs/dep-dif-k.en.md) · definition (draft)

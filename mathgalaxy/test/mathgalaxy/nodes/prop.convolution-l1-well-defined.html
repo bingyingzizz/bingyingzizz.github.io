@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>L¹ 卷积的几乎处处存在性与范数估计（Almost-everywhere existence and L¹ bound of convolution） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 f,g∈ L^1(mathbb R) 。则 ∫mathbb R|f(t)g(x-t)| dt&lt;∞ 对 Lebesgue 几乎处处的 x 成立。由点态卷积积分得到的函数（在异常零测集上补零）确定一个与代表元无关的 L^1(mathbb R) 元素 fg ，且 |fg|1≤|f|1|g|1. · English: Almost-everywhere existence and L¹ bound of convolution">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.convolution-l1-well-defined.html">
+<link rel="alternate" type="text/markdown" href="prop.convolution-l1-well-defined.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" hreflang="en" href="prop.convolution-l1-well-defined.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.convolution-l1-well-defined.html">
+<link rel="alternate" hreflang="x-default" href="prop.convolution-l1-well-defined.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="L¹ 卷积的几乎处处存在性与范数估计（Almost-everywhere existence and L¹ bound of convolution） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 f,g∈ L^1(mathbb R) 。则 ∫mathbb R|f(t)g(x-t)| dt&lt;∞ 对 Lebesgue 几乎处处的 x 成立。由点态卷积积分得到的函数（在异常零测集上补零）确定一个与代表元无关的 L^1(mathbb R) 元素 fg ，且 |fg|1≤|f|1|g|1. · English: Almost-everywhere existence and L¹ bound of convolution">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.convolution-l1-well-defined.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1C86B0">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.convolution-l1-well-defined.html#concept","name":"L¹ 卷积的几乎处处存在性与范数估计","alternateName":"Almost-everywhere existence and L¹ bound of convolution","description":"设 f,g∈ L^1(mathbb R) 。则 ∫mathbb R|f(t)g(x-t)| dt<∞ 对 Lebesgue 几乎处处的 x 成立。由点态卷积积分得到的函数（在异常零测集上补零）确定一个与代表元无关的 L^1(mathbb R) 元素 fg ，且 |fg|1≤|f|1|g|1.","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.convolution-l1-well-defined.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"卷积, L¹, Tonelli"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"实变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure"},{"@type":"ListItem","position":3,"name":"Fourier 分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.fourier.html"},{"@type":"ListItem","position":4,"name":"L¹ 卷积的几乎处处存在性与范数估计","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.convolution-l1-well-defined.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#1C86B0">
+
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.convolution-l1-well-defined.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure">实变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.fourier.html">Fourier 分析</a><span class="sep">›</span><span aria-current="page">L¹ 卷积的几乎处处存在性与范数估计</span></span>
+</nav>
+
+<main id="main" class="wrap">
+
+  <header class="np-head">
+    <h1>L¹ 卷积的几乎处处存在性与范数估计<span class="en" lang="en">Almost-everywhere existence and L¹ bound of convolution</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.convolution-l1-well-defined">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.convolution-l1-well-defined.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3483 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 37</li><li>实变函数</li><li>数学分析</li><li>Fourier 分析</li></ul>
+    <p class="idline"><code>prop.convolution-l1-well-defined</code> · 卷积 · L¹ · Tonelli</p>
+    <p class="aka"><span class="aka-k">又称</span>L¹ 卷积的几乎处处存在性与范数估计<span class="aka-s">·</span>Almost-everywhere existence and L¹ bound of convolution</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx" data-mg-linked-tex="f,g\in \href{def.lp-norm.html}{L^1(\mathbb R)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.lp-norm.html&quot;,&quot;target&quot;:&quot;def.lp-norm&quot;}]">$f,g\in L^1(\mathbb R)$</span>。则</p><div class="mx mx-d">$$\int_{\mathbb R}|f(t)g(x-t)|\,dt&lt;\infty$$</div><p>对 Lebesgue <a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a>的 <span class="mx">$x$</span> 成立。由<a class="pn-xlink" data-xlink="def.convolution-pointwise" href="def.convolution-pointwise.html" title="函数的点态卷积">点态卷积积分</a>得到的函数（在异常零测集上补零）确定一个与代表元无关的 <span class="mx" data-mg-linked-tex="\href{def.lp-norm.html}{L^1(\mathbb R)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.lp-norm.html&quot;,&quot;target&quot;:&quot;def.lp-norm&quot;}]">$L^1(\mathbb R)$</span> 元素 <span class="mx">$f*g$</span>，且</p><div class="mx mx-d">$$\|f*g\|_1\le\|f\|_1\|g\|_1.$$</div>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>不保证对每个点绝对收敛。例如取 <span class="mx">$f(t)=g(t)=|t|^{-1/2}\mathbf1_{\{0&lt;|t|&lt;1\}}$</span>。二者均<a class="pn-xlink" data-xlink="def.integral-complex" href="def.integral-complex.html" title="复函数的积分">绝对可积</a>，但在 <span class="mx">$x=0$</span> 处乘积为 <span class="mx">$|t|^{-1}$</span>（在 <span class="mx">$0&lt;|t|&lt;1$</span> 上），积分发散。异常点补零是等价类的代表选择，不是宣称该点原积分收敛。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx" data-mg-linked-tex="f,g\in \href{def.lp-norm.en.html}{L^1(\mathbb R)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.lp-norm.en.html&quot;,&quot;target&quot;:&quot;def.lp-norm&quot;}]">$f,g\in L^1(\mathbb R)$</span>. Then</p><div class="mx mx-d">$$\int_{\mathbb R}|f(t)g(x-t)|\,dt&lt;\infty$$</div><p>for Lebesgue <a class="pn-xlink" data-xlink="def.ae" href="def.ae.en.html" title="almost everywhere">almost every</a> <span class="mx">$x$</span>. The function obtained from the <a class="pn-xlink" data-xlink="def.convolution-pointwise" href="def.convolution-pointwise.en.html" title="Pointwise convolution under absolute integrability">pointwise convolution integral</a> (assigning zero on the exceptional null set) determines an element <span class="mx">$f*g$</span> of <span class="mx" data-mg-linked-tex="\href{def.lp-norm.en.html}{L^1(\mathbb R)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.lp-norm.en.html&quot;,&quot;target&quot;:&quot;def.lp-norm&quot;}]">$L^1(\mathbb R)$</span> independent of the representatives, and</p><div class="mx mx-d">$$\|f*g\|_1\le\|f\|_1\|g\|_1.$$</div><h3>Notes <span class="abs-state">draft</span></h3><p>Absolute convergence need not hold at every point. For example take <span class="mx">$f(t)=g(t)=|t|^{-1/2}\mathbf1_{\{0&lt;|t|&lt;1\}}$</span>. Both are <a class="pn-xlink" data-xlink="def.integral-complex" href="def.integral-complex.en.html" title="integral of a complex-valued function">absolutely integrable</a>, but at <span class="mx">$x=0$</span> their product is <span class="mx">$|t|^{-1}$</span> (on <span class="mx">$0&lt;|t|&lt;1$</span>), whose integral diverges. Assigning zero at exceptional points is a choice of representative of the equivalence class, not a claim that the original integral converges there.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.convolution-l1-well-defined">
+  <div class="edge-line"><span class="edge-head"><a href="def.convolution-pointwise.html">函数的点态卷积</a>、<a href="def.lebesgue-measure-euclidean.html">欧氏空间的 Lebesgue 测度</a>、<a href="prop.lebesgue-euclidean-boxes.html">Lebesgue 测度的方盒刻画与构造</a>、<a href="prop.completion-measurable-function.html">完备化后可改在零集上</a>、<a href="cor.borel-product.html">可数积的 Borel 代数</a>、<a href="thm.tonelli.html">Tonelli 定理</a>、<a href="thm.fubini-tonelli.html">Fubini 定理</a>、<a href="prop.integral-abs-ineq.html">积分绝对值不等式</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">8 前提</span><a class="edge-perma" href="../proofs/imp.convolution-l1-well-defined.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">Borel 代表元、Tonelli 与逐点零集不变性</div>
+<div data-conclusion="prop.convolution-l1-well-defined"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx" data-mg-linked-tex="f,g\in \href{def.lp-norm.html}{L^1(\mathbb R)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.lp-norm.html&quot;,&quot;target&quot;:&quot;def.lp-norm&quot;}]">$f,g\in L^1(\mathbb R)$</span>。则</p><div class="mx mx-d">$$\int_{\mathbb R}|f(t)g(x-t)|\,dt&lt;\infty$$</div><p>对 Lebesgue <a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a>的 <span class="mx">$x$</span> 成立。由<a class="pn-xlink" data-xlink="def.convolution-pointwise" href="def.convolution-pointwise.html" title="函数的点态卷积">点态卷积积分</a>得到的函数（在异常零测集上补零）确定一个与代表元无关的 <span class="mx" data-mg-linked-tex="\href{def.lp-norm.html}{L^1(\mathbb R)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.lp-norm.html&quot;,&quot;target&quot;:&quot;def.lp-norm&quot;}]">$L^1(\mathbb R)$</span> 元素 <span class="mx">$f*g$</span>，且</p><div class="mx mx-d">$$\|f*g\|_1\le\|f\|_1\|g\|_1.$$</div></div></div>
+  <div class="proof"><p>实轴 <a class="pn-xlink" data-xlink="def.lebesgue-measure-euclidean" href="def.lebesgue-measure-euclidean.html" title="欧氏空间的 Lebesgue 测度">Lebesgue 测度</a>是 Borel 长度测度的完备化（<a class="pn-xlink" data-xlink="def.lebesgue-measure-euclidean" href="def.lebesgue-measure-euclidean.html" title="欧氏空间的 Lebesgue 测度">欧氏空间的 Lebesgue 测度</a>）。平移及反射把半开区间送到同长度的半开区间（反射交换左右开闭），由 <a class="pn-xlink" data-xlink="prop.lebesgue-euclidean-boxes" href="prop.lebesgue-euclidean-boxes.html" title="Lebesgue 测度的方盒刻画与构造">Lebesgue 测度的方盒刻画与构造</a> 的唯一性保持 Borel 长度测度，故也保持完备化的测度与零集。从示性函数再到简单函数、非负可测函数，可得相应积分变量代换。</p><p>由 <a class="pn-xlink" data-xlink="prop.completion-measurable-function" href="prop.completion-measurable-function.html" title="完备化后可改在零集上">完备化后可改在零集上</a> 为两个等价类选 <a class="pn-xlink" data-xlink="def.measurable-function" href="def.measurable-function.html" title="可测函数">Borel 可测</a>的有限值代表元。函数 <span class="mx">$(x,t)\mapsto |f(t)g(x-t)|$</span> 非负且 Borel 可测，因为坐标映射与差映射连续，而乘法及绝对值连续。由 <a class="pn-xlink" data-xlink="cor.borel-product" href="cor.borel-product.html" title="可数积的 Borel 代数">可数积的 Borel 代数</a>，它在实轴的 Borel 积可测空间上可测；由 <a class="pn-xlink" data-xlink="thm.tonelli" href="thm.tonelli.html" title="Tonelli 定理">Tonelli 定理</a> 和平移不变性，</p><div class="mx mx-d">$$\int_{\mathbb R}\int_{\mathbb R}|f(t)g(x-t)|\,dt\,dx=\int_{\mathbb R}|f(t)|\left(\int_{\mathbb R}|g(x-t)|\,dx\right)dt=\|f\|_1\|g\|_1&lt;\infty.$$</div><p>因此内层积分对<a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a>的 <span class="mx">$x$</span> 有限。由 <a class="pn-xlink" data-xlink="thm.fubini-tonelli" href="thm.fubini-tonelli.html" title="Fubini 定理">Fubini 定理</a>，复值积分在此几乎处处给出可测函数，异常点置零后，由 <a class="pn-xlink" data-xlink="prop.integral-abs-ineq" href="prop.integral-abs-ineq.html" title="积分绝对值不等式">积分绝对值不等式</a> 取绝对值、积分即得 <span class="mx">$\|f*g\|_1\le\|f\|_1\|g\|_1$</span>。</p><p>对固定 <span class="mx">$x$</span>，若另一组代表元只在零集 <span class="mx">$N_f,N_g$</span> 上不同，则被积函数只可能在 <span class="mx">$N_f\cup(x-N_g)$</span> 上改变。反射与平移保持零集，因此绝对可积性及有限积分值均不因更换代表元而改变。由此卷积的 <span class="mx">$L^1$</span> 等价类良定义。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep-fourier-l1-general-7">
+  <div class="edge-line"><span class="edge-head"><a href="def.convolution-pointwise.html">函数的点态卷积</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在绝对收敛的点采用点态卷积。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep-fourier-l1-general-8">
+  <div class="edge-line"><span class="edge-head"><a href="def.lp-norm.html">L^p 空间与（拟）范数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论为 L¹ 范数估计。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep-fourier-l1-general-9">
+  <div class="edge-line"><span class="edge-head"><a href="def.ae.html">几乎处处</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>积分值只要求<a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a>存在。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>R. Weikard, Real Analysis, MA 645/646 (2024), §§3.2.4–3.2.5, pp. 23–24 (Tonelli and Fubini; application to Borel representatives here)</li><li>E. M. Stein and R. Shakarchi, Fourier Analysis: An Introduction, Ch. 5, formula (7), p. 139 (Schwartz formula; L¹ result proved here)</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">39 个</span></h2><ul class="sibs"><li><a href="def.schwartz-space.html">Schwartz 空间</a><span class="lay">layer 25</span></li><li><a href="def.convolution.html">Schwartz 函数的卷积</a><span class="lay">layer 26</span></li><li><a href="def.convolution-pointwise.html">函数的点态卷积</a><span class="lay">layer 26</span></li><li><a href="def.fourier-transform-l1.html">L¹ 函数的 Fourier 变换</a><span class="lay">layer 26</span></li><li><a href="def.fourier-transform-schwartz.html">Schwartz 函数的 Fourier 变换</a><span class="lay">layer 26</span></li><li><a href="prop.schwartz-closed-derivative-x.html">Schwartz 空间对求导与乘 x 封闭</a><span class="lay">layer 28</span></li><li><a href="prop.schwartz-pointwise-algebra.html">Schwartz 空间对线性组合、逐点乘积与共轭封闭</a><span class="lay">layer 28</span></li><li><a href="lem.schwartz-integrable-bounded.html">Schwartz 函数有界且可积</a><span class="lay">layer 32</span></li><li><a href="prop.moderate-decrease-integrable.html">二次下降函数的广义积分</a><span class="lay">layer 32</span></li><li><a href="prop.schwartz-closed-translation-dilation-modulation.html">Schwartz 空间对平移、伸缩与调制封闭</a><span class="lay">layer 33</span></li><li><a href="prop.schwartz-inner-product.html">Schwartz 空间的内积</a><span class="lay">layer 33</span></li><li><a href="lem.integral-affine-real-line.html">全实轴上的仿射换元</a><span class="lay">layer 34</span></li><li><a href="lem.schwartz-integration-by-parts.html">Schwartz 函数在全实轴上的分部积分</a><span class="lay">layer 34</span></li><li><a href="prop.convolution-well-defined.html">卷积良定</a><span class="lay">layer 34</span></li><li><a href="prop.fourier-transform-well-defined.html">Schwartz 函数的 Fourier 积分良定</a><span class="lay">layer 34</span></li><li><a href="prop.convolution-schwartz-closed.html">Schwartz 函数的卷积仍是 Schwartz 函数</a><span class="lay">layer 35</span></li><li><a href="prop.fourier-affine-modulation.html">平移、伸缩与调制的联合 Fourier 公式</a><span class="lay">layer 35</span></li><li><a href="prop.schwartz-position-derivative.html">Schwartz 函数的位置与导数范数估计</a><span class="lay">layer 35</span></li><li><a href="prop.gaussian-schwartz.html">Gauss 函数属于 Schwartz 空间</a><span class="lay">layer 36</span></li><li><a href="thm.riemann-lebesgue-l1.html">L¹ 函数的 Riemann–Lebesgue 引理</a><span class="lay">layer 36</span></li><li><a href="lem.planar-divergence-c1.html">正则连续可导边界的平面散度公式</a><span class="lay">layer 37</span></li><li><a href="prop.fourier-multiplication-formula.html">Fourier 变换的双线性配对公式（乘法公式）</a><span class="lay">layer 37</span></li><li><a href="prop.fourier-transform-rules.html">Fourier 变换的运算规则</a><span class="lay">layer 37</span></li><li><a href="thm.fourier-transform-convolution.html">卷积的 Fourier 变换是变换之积</a><span class="lay">layer 37</span></li><li><a href="prop.schwartz-periodization.html">Schwartz 函数的周期化与整数频率采样</a><span class="lay">layer 38</span></li><li><a href="thm.fourier-transform-schwartz-to-schwartz.html">Fourier 变换把 Schwartz 空间映到自身</a><span class="lay">layer 38</span></li><li><a href="prop.gaussian-integral.html">Gauss 积分</a><span class="lay">layer 39</span></li><li><a href="thm.gaussian-fixed-by-fourier.html">Gauss 函数的 Fourier 自对偶</a><span class="lay">layer 40</span></li><li><a href="cor.gaussian-kernel-fourier.html">Gauss 核的 Fourier 变换</a><span class="lay">layer 41</span></li><li><a href="prop.fourier-gaussian-regularization.html">Gauss 卷积的频率积分公式</a><span class="lay">layer 42</span></li><li><a href="thm.gaussian-kernels-good.html">Gauss 核是好核</a><span class="lay">layer 42</span></li><li><a href="thm.poisson-summation-schwartz.html">Poisson 求和公式</a><span class="lay">layer 42</span></li><li><a href="thm.gaussian-approximate-identity-uniform.html">Gauss 核对有界一致连续函数的一致逼近</a><span class="lay">layer 43</span></li><li><a href="cor.approximate-identity-schwartz.html">Gauss 核卷积的一致逼近</a><span class="lay">layer 44</span></li><li><a href="thm.fourier-inversion.html">Fourier 反演公式</a><span class="lay">layer 45</span></li><li><a href="cor.fourier-transform-automorphism-schwartz.html">Fourier 变换是 Schwartz 空间的自同构</a><span class="lay">layer 46</span></li><li><a href="thm.plancherel-schwartz.html">Schwartz 空间上的 Plancherel 公式</a><span class="lay">layer 47</span></li><li><a href="thm.heisenberg-uncertainty.html">Heisenberg 不确定性不等式</a><span class="lay">layer 48</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.convolution-l1-well-defined">在星图里打开「L¹ 卷积的几乎处处存在性与范数估计」</a>　·　
+      <a href="../browse/analysis.fourier.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.convolution-l1-well-defined.md">Markdown 原文</a>　·　
+      <a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>e5912d7a46</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.convolution-l1-well-defined</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

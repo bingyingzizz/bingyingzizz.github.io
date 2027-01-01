@@ -4,4 +4,5 @@
 ## 它能推出什么 / 谁在用它（续）
 - ⇒ [`thm.ac-epsilon-delta`](../nodes/thm.ac-epsilon-delta.md) 绝对连续的 ε–δ 刻画
 - ⇒ [`prop.rn-chain-rule`](../nodes/prop.rn-chain-rule.md) Radon–Nikodym 导数的链式法则
+- ⇒ [`prop.rn-change-of-measure`](../nodes/prop.rn-change-of-measure.md) RN 导数换测度公式
 - ⇒ [`prop.ac-iff-measure-ac`](../nodes/prop.ac-iff-measure-ac.md) 函数绝对连续 ⟺ 测度绝对连续

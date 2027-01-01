@@ -2,12 +2,8 @@
 English entry · root `../`
 [in graph](../#n=def.polynomial-content)　·　[Chinese page (authoritative)](./def.polynomial-content.md)
 
-- [def-link.gcd-domain-polynomial-content](../proofs/def-link.gcd-domain-polynomial-content.en.md) · definition (reviewed)
+In a general gcd domain every pair of elements has a greatest common divisor; iteration along the nonempty finite family of coefficients gives a greatest common divisor of the entire family, with zero chosen when all coefficients vanish. Unique factorization domains are gcd domains, see `prop.ufd-gcd`. The definition here does not require unique factorization; the calculation by exponents of irreducible factors and the existing proofs in `lem.gauss-content` and `prop.primitive-normalization` retain their respective unique-factorization-domain hypotheses.
 
-- [def-link.polynomial-ring-over-ring-polynomial-content](../proofs/def-link.polynomial-ring-over-ring-polynomial-content.en.md) · definition (reviewed)
+## Incoming relations and proofs
 
-- [def-link.irreducible-element-polynomial-content](../proofs/def-link.irreducible-element-polynomial-content.en.md) · definition (reviewed)
-
-
-Cite: `def.polynomial-content` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/def.polynomial-content.en.4.md

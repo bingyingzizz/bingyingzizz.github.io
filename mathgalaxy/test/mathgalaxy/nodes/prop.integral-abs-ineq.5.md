@@ -5,5 +5,7 @@
 - ⇒ [`prop.fourier-transform-well-defined`](../nodes/prop.fourier-transform-well-defined.md) Schwartz 函数的 Fourier 积分良定
 - ⇒ [`prop.convolution-well-defined`](../nodes/prop.convolution-well-defined.md) 卷积良定
 - ⇒ [`cor.approximate-identity-schwartz`](../nodes/cor.approximate-identity-schwartz.md) Gauss 核卷积的一致逼近
-- ⇒ [`prop.convolution-schwartz-closed`](../nodes/prop.convolution-schwartz-closed.md) Schwartz 函数的卷积仍是 Schwartz 函数
-- ⇒ [`thm.weierstrass-polynomial-approximation`](../nodes/thm.weierstrass-polynomial-approximation.md) Weierstrass 多项式逼近定理
+- ⇒ [`thm.riemann-lebesgue-l1`](../nodes/thm.riemann-lebesgue-l1.md) L¹ 函数的 Riemann–Lebesgue 引理
+- ⇒ [`prop.convolution-l1-well-defined`](../nodes/prop.convolution-l1-well-defined.md) L¹ 卷积的几乎处处存在性与范数估计
+
+> 续见 [nodes/prop.integral-abs-ineq.6.md](./prop.integral-abs-ineq.6.md)

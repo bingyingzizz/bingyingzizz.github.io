@@ -1,6 +1,6 @@
 # 相邻两条 K-有界 推出 正合　`prop.k-bounded-implies-exact`
 $K$-有界正合（相邻两处）$\implies$ 通常正合
-layer 25 · 命题 · 凝聚态导出函子 · 凝聚态数学+同调代数
+layer 27 · 命题 · 凝聚态导出函子 · 凝聚态数学+同调代数
 [在星图里打开](../#n=prop.k-bounded-implies-exact)　·　[节点索引](../index.md)
 
 所属主题 · [K-有界正合](./def.k-bounded-exact.md)

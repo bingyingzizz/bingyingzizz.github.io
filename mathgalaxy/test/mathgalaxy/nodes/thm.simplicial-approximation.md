@@ -1,6 +1,6 @@
 # 单纯逼近　`thm.simplicial-approximation`
 有限源复形上的单纯逼近定理
-layer 29 · 定理 · 同调群 · 拓扑学
+layer 30 · 定理 · 同调群 · 拓扑学
 [在星图里打开](../#n=thm.simplicial-approximation)　·　[节点索引](../index.md)
 
 设 $K, L$ 是单纯复形，$K$ **有限**，$f : |K| \to |L|$ 连续。记 $K^{(m)}$ 为 $K$ 的 $m$ 次**重心重分**（$|K^{(m)}| = |K|$，沿重分同胚识别两个实现）。则存在 $m \ge 1$ 与**单纯映射**

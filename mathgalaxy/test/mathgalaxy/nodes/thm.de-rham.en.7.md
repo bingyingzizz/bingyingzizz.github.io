@@ -2,11 +2,9 @@
 English entry · root `../`
 [in graph](../#n=thm.de-rham)　·　[Chinese page (authoritative)](./thm.de-rham.md)
 
-## Notes · **reviewed**
-Integration is defined only on smooth singular simplices. When comparing continuous and smooth singular cochains using the subdivision construction of `lem.small-chains` and `lem.bicomplex-total-comparison`, one can first cover Euclidean open subsets by open balls, then cover manifolds by coordinate domains. The intersections in the second step need only fit inside a coordinate chart; they need not be contractible.
+For a smooth singular $k$-simplex $\sigma$, define
+$$I(\omega)(\sigma)=\int_{\Delta^k}\sigma^*\omega.$$
+For smooth simplices and real-valued cochains, see `def.smooth-singular-complex`; orient the standard parameter domain by its vertex order, and use evaluation in degree zero. The simplex Stokes formula appears in `lem.simplex-stokes`. It gives a cochain map $I:\Omega^\bullet(M)\to\operatorname{Hom}(S^\infty_\bullet(M),\mathbb R)$. Both the map $H^k(I)$ induced by integration and the map $H^k(j^*)$ induced by restriction are isomorphisms. Hence there is a natural isomorphism
 
-## Incoming relations and proofs
-
-- [dep.97-singular-cohomology-de-rham](../proofs/dep.97-singular-cohomology-de-rham.en.md) · definition (reviewed)
 
 > continued in nodes/thm.de-rham.en.8.md

@@ -3,6 +3,8 @@
 layer 27 · 定义 · 曲面论 · 微分几何
 [在星图里打开](../#n=def.regular-surface)　·　[节点索引](../index.md)
 
+一般概念 · [浸入 / 淹没 / 嵌入](./def.submersion-immersion.md)
+
 
 > 陈述续见 [第 2 页](./def.regular-surface.2.md)
 

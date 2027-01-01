@@ -14,6 +14,9 @@ layer 14 · 定义 · 加法与阿贝尔范畴 · 同调代数+范畴论
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [第 3 页](./def.cokernel.3.md)
 
+## 它能推出什么 / 谁在用它
+- …另有出边，续页见 [第 4 页](./def.cokernel.4.md)
+
 refs: Bernard Le Stum, An introduction to condensed mathematics (10 March 2025), Definition 1.3.8, p. 23, and Definition 5.1.5(1), p. 101（后者在加法范畴中表述，此处只用零态射的吸收律和相应的泛性质）
 
 > 说明见 `notes/def.cokernel.md`

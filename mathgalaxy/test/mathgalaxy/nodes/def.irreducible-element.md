@@ -3,7 +3,7 @@
 layer 9 · 定义 · 整环与分解 · 抽象代数
 [在星图里打开](../#n=def.irreducible-element)　·　[节点索引](../index.md)
 
-特例 · [不可约多项式](./def.irreducible-poly.md)
+特例 · [不可约多项式](./def.irreducible-poly.md) · [素数](./def.prime.md)
 相关性质与结果 · [不可约元未必是素元](./ex.irreducible-not-prime.md) · [主理想升链条件保证不可约分解](./prop.accp-factorization.md) · [整环中的素元不可约](./prop.prime-irreducible-domain.md)
 
 设 $R$ 是整环。非零非单位的 $p\in R$ 称为不可约元，若每当 $p=ab$（$a,b\in R$）时，$a$ 或 $b$ 至少有一个为单位。

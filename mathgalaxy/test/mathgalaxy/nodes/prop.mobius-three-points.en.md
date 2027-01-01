@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 24 · proposition · cluster Conformal Maps and Normal Families (`analysis.mapping`) · Complex Analysis
+layer 23 · proposition · cluster Conformal Maps and Normal Families (`analysis.mapping`) · Complex Analysis
 
 ## Statement · **reviewed**
 Let $z_{1}, z_{2}, z_{3}$ and $w_{1}, w_{2}, w_{3}$ each be an ordered triple of distinct points of $\widehat{\mathbb{C}}$. Then there is a **unique** Möbius transformation $T$ with $T(z_{k}) = w_{k}$ ($k = 1, 2, 3$).

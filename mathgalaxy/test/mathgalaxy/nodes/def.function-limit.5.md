@@ -3,10 +3,11 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - ⇒ [`thm.squeeze`](../nodes/thm.squeeze.md) 夹逼定理
-- ⇒ [`prop.limit-arithmetic`](../nodes/prop.limit-arithmetic.md) 极限的四则运算与保序性
+- ⇒ [`prop.limit-arithmetic`](../nodes/prop.limit-arithmetic.md) 极限的四则运算与绝对值
 - ⇒ [`prop.function-limit-filter-equivalence`](../nodes/prop.function-limit-filter-equivalence.md) 函数极限是沿滤子收敛的特例
 - ⇒ [`prop.onesided-limit-restriction`](../nodes/prop.onesided-limit-restriction.md) 单侧极限等价于限制定义域后的函数极限
+- ⇒ [`prop.limit-order-preservation`](../nodes/prop.limit-order-preservation.md) 极限的保序性
+- 被 [`prop.limit-order-preservation`](../nodes/prop.limit-order-preservation.md) 极限的保序性 用
 - 被 [`thm.lhopital`](../nodes/thm.lhopital.md) L'Hôpital 法则 用
-- ⇒ [`prop.continuous-arithmetic`](../nodes/prop.continuous-arithmetic.md) 连续函数的运算
-- 被 [`thm.squeeze`](../nodes/thm.squeeze.md) 夹逼定理 用
-- 被 [`def.limsup-function`](../nodes/def.limsup-function.md) 函数的上、下极限 用
+
+> 续见 [nodes/def.function-limit.6.md](./def.function-limit.6.md)

@@ -1,11 +1,7 @@
 # 紧 Hausdorff 空间正规　`prop.compact-hausdorff-normal`　·　续页（第 3 页）
 [在星图里打开](../#n=prop.compact-hausdorff-normal)　·　第 1 页 [nodes/prop.compact-hausdorff-normal.md](./prop.compact-hausdorff-normal.md)　·　上一页 [nodes/prop.compact-hausdorff-normal.2.md](./prop.compact-hausdorff-normal.2.md)
 
-## 它能推出什么 / 谁在用它（续）
-- ⇒ [`prop.chaus-reflective`](../nodes/prop.chaus-reflective.md) 紧 Hausdorff 空间的反射
-- ⇒ [`prop.component-clopen`](../nodes/prop.component-clopen.md) 连通分量是闭开邻域之交
-- ⇒ [`prop.chaus-closed-equivalence`](../nodes/prop.chaus-closed-equivalence.md) 紧 Hausdorff 空间的闭等价关系商
-- ⇒ [`prop.lch-compact-neighborhood-base`](../nodes/prop.lch-compact-neighborhood-base.md) 局部紧 Hausdorff 空间的紧邻域基
-- ⇒ [`prop.topo-ab-hom-compact-open`](../nodes/prop.topo-ab-hom-compact-open.md) 连续同态空间的拓扑群结构
+## 为什么成立（入边，证明在 proofs/）（续）
+- [`def.compact`](../nodes/def.compact.md) 紧 + [`def.paracompact`](../nodes/def.paracompact.md) 仿紧空间 + [`thm.paracompact-hausdorff-normal`](../nodes/thm.paracompact-hausdorff-normal.md) 仿紧 Hausdorff 空间正规 + [`def.hausdorff`](../nodes/def.hausdorff.md) Hausdorff 空间：使用仿紧 Hausdorff 空间的正规性　[proofs/imp.compact-hausdorff-normal-via-paracompact.md](../proofs/imp.compact-hausdorff-normal-via-paracompact.md)
 
 > 续见 [nodes/prop.compact-hausdorff-normal.4.md](./prop.compact-hausdorff-normal.4.md)

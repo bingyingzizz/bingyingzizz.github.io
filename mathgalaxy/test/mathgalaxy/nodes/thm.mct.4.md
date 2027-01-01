@@ -3,7 +3,6 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - ⇒ [`prop.nonnegative-integral-linearity`](../nodes/prop.nonnegative-integral-linearity.md) 非负积分的可加性与齐次性
-- ⇒ [`thm.approximation-L1`](../nodes/thm.approximation-L1.md) L¹ 里的逼近
 - ⇒ [`thm.termwise-integration`](../nodes/thm.termwise-integration.md) 逐项积分
 - ⇒ [`lem.fatou`](../nodes/lem.fatou.md) Fatou 引理
 - ⇒ [`thm.product-measure-construction`](../nodes/thm.product-measure-construction.md) 乘积测度的构造与唯一性

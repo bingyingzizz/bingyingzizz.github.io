@@ -2,16 +2,8 @@
 English entry · root `../`
 [in graph](../#n=thm.structure-equations)　·　[Chinese page (authoritative)](./thm.structure-equations.md)
 
-- [dep.exterior-derivative-structure-equations](../proofs/dep.exterior-derivative-structure-equations.en.md) · definition (reviewed)
+The two equations have different origins: the first comes from the vanishing second exterior derivative of position. In the smooth case the second is the zero-curvature case, for the trivial ambient connection, of the general vector-bundle curvature matrix formula (see the local curvature computation of `thm.chern-weil`). It does not imply vanishing curvature of the tangential surface connection; the statement and proof retain their finite differentiability hypotheses.
 
-- [dep.dg-frame-structure](../proofs/dep.dg-frame-structure.en.md) · definition (draft)
+## Incoming relations and proofs
 
-- [dep.structure-form](../proofs/dep.structure-form.en.md) · definition (draft)
-
-- [dep.dg-conn-struct](../proofs/dep.dg-conn-struct.en.md) · definition (reviewed)
-
-- [imp.dg-struct](../proofs/imp.dg-struct.en.md) · implication (reviewed)
-
-
-Cite: `thm.structure-equations` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/thm.structure-equations.en.4.md

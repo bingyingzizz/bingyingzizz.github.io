@@ -7,11 +7,11 @@
 - def.compact-open-topology　紧开拓扑　layer 10
 - def.weak-hausdorff　弱 Hausdorff 空间　layer 10
 - prop.compact-open-discrete　离散时函数空间是积　layer 11
-- prop.weak-hausdorff-basic　弱 Hausdorff 的基本性质　layer 11
-- thm.quotient-product　商映射与局部紧空间作积　layer 12
 - def.compactly-generated　紧生成空间　layer 13
+- prop.weak-hausdorff-basic　弱 Hausdorff 的基本性质　layer 13
 - prop.cg-equivalent-conditions　紧生成空间的等价刻画　layer 14
 - prop.ktx-colimit　kX 是紧空间的余极限　layer 14
+- thm.quotient-product　商映射与局部紧空间作积　layer 14
 - def.cgwh　紧生成弱 Hausdorff 空间　layer 14
 - prop.cg-coreflective　紧生成空间是余反射子范畴　layer 15
 

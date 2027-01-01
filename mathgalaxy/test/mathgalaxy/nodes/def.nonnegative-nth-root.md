@@ -1,6 +1,6 @@
 # 非负 n 次方根　`def.nonnegative-nth-root`
 非负 $n$ 次方根
-layer 9 · 定义 · 实数的运算与不等式 · 数学分析
+layer 10 · 定义 · 实数的运算与不等式 · 数学分析
 [在星图里打开](../#n=def.nonnegative-nth-root)　·　[节点索引](../index.md)
 
 设 $K$ 为有序域，$a\in K$ 且 $a\ge0$，$n$ 为正整数。若 $b\in K$ 满足 $b\ge0$ 及 $b^n=a$，就称 $b$ 为 $a$ 的非负 $n$ 次方根。当这样的 $b$ 存在且唯一时，记作 $\sqrt[n]{a}$。$n=2$ 时简记为 $\sqrt a$。

@@ -9,7 +9,8 @@
 - 被 [`thm.harmonic-conjugate`](../nodes/thm.harmonic-conjugate.md) 调和函数的共轭 用
 - 被 [`thm.hurwitz`](../nodes/thm.hurwitz.md) Hurwitz 定理 用
 - 被 [`thm.rouche`](../nodes/thm.rouche.md) Rouché 定理 用
-- 被 [`def.entire-meromorphic`](../nodes/def.entire-meromorphic.md) 整函数与亚纯函数 用
+- 被 [`def.entire-meromorphic`](../nodes/def.entire-meromorphic.md) 亚纯函数 用
 - 被 [`def.harmonic-conjugate`](../nodes/def.harmonic-conjugate.md) 共轭调和函数 用
+- 被 [`def.entire-function`](../nodes/def.entire-function.md) 整函数 用
 
 > 续见 [nodes/def.holomorphic.13.md](./def.holomorphic.13.md)

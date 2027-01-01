@@ -6,7 +6,7 @@
 - ⇒ [`prop.injective-resolution-lift`](../nodes/prop.injective-resolution-lift.md) 内射消解之间的提升
 - ⇒ [`prop.injective-iff-acyclic`](../nodes/prop.injective-iff-acyclic.md) 内射与零调的等价
 - ⇒ [`prop.hypercohomology-spectral`](../nodes/prop.hypercohomology-spectral.md) 下有界复形的超上同调谱序列
+- ⇒ [`prop.injective-splitting`](../nodes/prop.injective-splitting.md) 内射的单射可裂
 - ⇒ [`prop.injective-sheaf-flabby`](../nodes/prop.injective-sheaf-flabby.md) 内射层松弛
-- ⇒ [`prop.skyscraper-injective`](../nodes/prop.skyscraper-injective.md) 天际线层是内射层
 
 > 续见 [nodes/prop.injective-criterion.8.md](./prop.injective-criterion.8.md)

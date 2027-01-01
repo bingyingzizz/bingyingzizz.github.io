@@ -5,15 +5,15 @@ layer 9 · 定义 · 整除与同余 · 数论
 
 一般概念 · [域上的绝对值](./def.absolute-value.md)
 特例 · [p 进绝对值](./def.p-adic-absolute-value.md)
-相关性质与结果 · [有理数域上的非 Archimedes 绝对值分类](./prop.ostrowski-nonarch.md)
+相关性质与结果 · [有理数域上的非 Archimedes 绝对值分类](./prop.ostrowski-nonarch.md) · [非 Archimedes 完备赋值域的级数判据](./prop.nonarch-series-convergence.md)
 
 若域上的绝对值满足 $|x+y|\le\max\{|x|,|y|\}$，则称其为非 Archimedes 绝对值。
 
 ## 为什么成立（入边，证明在 proofs/）
-- [`def.absolute-value`](../nodes/def.absolute-value.md) 域上的绝对值：用到了定义 域上的绝对值　[proofs/dep.mg4h1-1207f052c23972c01bf2.md](../proofs/dep.mg4h1-1207f052c23972c01bf2.md)
+- …另有入边，续页见 [第 2 页](./def.nonarch-absolute-value.2.md)
 
 ## 它能推出什么 / 谁在用它
-- …另有出边，续页见 [第 2 页](./def.nonarch-absolute-value.2.md)
+- …另有出边，续页见 [第 3 页](./def.nonarch-absolute-value.3.md)
 
 refs: M. Breuning, p-adic numbers, LTCC 2010, §1.1 Absolute values, Definition 1.1(3′), p. 2
 

@@ -1,6 +1,6 @@
 # 可度量化空间的性质　`prop.metrizable-normal`
 可度量化空间正规、仿紧且第一可数
-layer 21 · 命题 · 可度量化 · 拓扑学
+layer 22 · 命题 · 可度量化 · 拓扑学
 [在星图里打开](../#n=prop.metrizable-normal)　·　[节点索引](../index.md)
 
 所属主题 · [可度量化空间](./def.metrizable.md)

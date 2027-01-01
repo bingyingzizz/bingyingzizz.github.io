@@ -1,7 +1,7 @@
 # 确界原理 + 二项式 $\implies$ n 次方根存在
 `imp.nth-root` · 推出 · strong 边 · 根 `../`
 
-`def.bound` 界与确界 + `prop.order-rules` 序与四则运算 + `prop.power-rules` 指数律与幂的单调性 + `prop.nonnegative-power-monotone` 非负底数的正整数幂严格递增 + `thm.binomial` 二项式定理 + `thm.bernoulli` Bernoulli 不等式 → `thm.nth-root` n 次方根
+`def.bound` 界与确界 + `prop.order-rules` 序与四则运算 + `prop.power-rules` 整数指数律 + `prop.nonnegative-power-monotone` 非负底数的正整数幂严格递增 + `thm.binomial` 二项式定理 + `thm.bernoulli` Bernoulli 不等式 → `thm.nth-root` n 次方根
 
 由「非负底数的正整数幂严格递增」，若根存在则唯一。若 $a=0$，唯一非负根为 $0$。以下设 $a>0$。
 

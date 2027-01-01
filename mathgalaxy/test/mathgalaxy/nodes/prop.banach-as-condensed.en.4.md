@@ -1,4 +1,4 @@
-# Banach spaces are condensed abelian groups　`prop.banach-as-condensed`
+# Normed spaces are condensed abelian groups　`prop.banach-as-condensed`
 English entry · root `../`
 [in graph](../#n=prop.banach-as-condensed)　·　[Chinese page (authoritative)](./prop.banach-as-condensed.md)
 

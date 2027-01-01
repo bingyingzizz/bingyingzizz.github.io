@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 21 · lemma · cluster Arithmetic and Inequalities on the Reals (`analysis.real-calc`) · Mathematical Analysis / Set Theory
+layer 22 · lemma · cluster Arithmetic and Inequalities on the Reals (`analysis.real-calc`) · Mathematical Analysis / Set Theory
 
 ## Statement · **reviewed**
 Let $K$ be a **complete ordered field** (for example, $\mathbb{R}$). Then:

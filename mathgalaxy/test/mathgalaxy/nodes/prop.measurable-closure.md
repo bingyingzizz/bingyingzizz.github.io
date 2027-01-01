@@ -1,6 +1,6 @@
 # 可测函数的封闭性　`prop.measurable-closure`
 可测函数对和、积、sup、max、极限封闭
-layer 23 · 命题 · 可测函数与收敛 · 实变函数+数学分析
+layer 24 · 命题 · 可测函数与收敛 · 实变函数+数学分析
 [在星图里打开](../#n=prop.measurable-closure)　·　[节点索引](../index.md)
 
 所属主题 · [可测函数](./def.measurable-function.md)

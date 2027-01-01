@@ -1,7 +1,7 @@
-# def-link.measure-space-finite-integral · definition · reviewed translation
+# def-link.measure-space-finite-integral · definition · draft translation
 
-def.sigma-finite-measure used by prop.finite-integral-consequences
+def.sigma-finite-measure used by prop.finite-integral-positive-set
 
-The second conclusion uses **$\sigma$-finiteness**.
+The conclusion about the positive set uses **$\sigma$-finiteness**.
 
 [Chinese original](./def-link.measure-space-finite-integral.md)

@@ -2,7 +2,7 @@
 [在星图里打开](../#n=def.derivative)　·　第 1 页 [nodes/def.derivative.md](./def.derivative.md)　·　上一页 [nodes/def.derivative.4.md](./def.derivative.4.md)
 
 ## 它能推出什么 / 谁在用它（续）
-- 被 [`thm.differentiate-under-integral`](../nodes/thm.differentiate-under-integral.md) 交换极限/导数与积分 用
+- 被 [`thm.differentiate-under-integral`](../nodes/thm.differentiate-under-integral.md) 积分号下求导 用
 - 被 [`prop.bv-examples`](../nodes/prop.bv-examples.md) 有界变差函数的例子与基本性质 用
 - 被 [`prop.bv-regularity`](../nodes/prop.bv-regularity.md) 有界变差函数的正则性 用
 - 被 [`prop.nbv-derivative`](../nodes/prop.nbv-derivative.md) 规范有界变差函数的导数与测度的关系 用

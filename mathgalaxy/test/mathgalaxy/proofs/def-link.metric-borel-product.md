@@ -3,4 +3,4 @@
 
 `def.metric-space` 距离空间 → `cor.borel-product` 可数积的 Borel 代数
 
-设 $X_1, X_2, \ldots$ 是**距离空间**，$X = \prod_j X_j$ 配以积度量 —— 投影连续、球与可分性都在距离空间里说。
+可分度量空间是本结论的特例，因为其具有可数基（见 `prop.metric-countability`）；一般结论不要求积可度量。

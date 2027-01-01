@@ -8,7 +8,7 @@ layer 23 · 定理 · 数项级数的敛散性 · 数学分析
 $$\sum_{n=1}^{\infty}(\lambda a_n+\mu b_n)=\lambda\sum_{n=1}^{\infty}a_n+\mu\sum_{n=1}^{\infty}b_n.$$
 
 ## 为什么成立（入边，证明在 proofs/）
-- [`prop.limit-arithmetic`](../nodes/prop.limit-arithmetic.md) 极限的四则运算与保序性：部分和的线性性与极限运算　[proofs/imp.series-linearity.md](../proofs/imp.series-linearity.md)
+- [`prop.limit-arithmetic`](../nodes/prop.limit-arithmetic.md) 极限的四则运算与绝对值：部分和的线性性与极限运算　[proofs/imp.series-linearity.md](../proofs/imp.series-linearity.md)
 
 - …另有入边，续页见 [第 2 页](./thm.series-linearity.2.md)
 

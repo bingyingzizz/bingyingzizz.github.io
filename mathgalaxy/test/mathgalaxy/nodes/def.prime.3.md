@@ -2,14 +2,13 @@
 [在星图里打开](../#n=def.prime)　·　第 1 页 [nodes/def.prime.md](./def.prime.md)　·　上一页 [nodes/def.prime.2.md](./def.prime.2.md)
 
 ## 它能推出什么 / 谁在用它（续）
-- 被 [`prop.p-group-order-test`](../nodes/prop.p-group-order-test.md) 有限 p 群的元素阶判据 用
-- 被 [`prop.finite-abelian-unit-quotient`](../nodes/prop.finite-abelian-unit-quotient.md) 有限阿贝尔群是剩余类环单位群的商 用
-- 被 [`def.p-group`](../nodes/def.p-group.md) p-群 用
-- 被 [`prop.frobenius-endomorphism`](../nodes/prop.frobenius-endomorphism.md) Frobenius 同态 用
-- 被 [`prop.prime-subfield`](../nodes/prop.prime-subfield.md) 域的特征与素域分类 用
-- 被 [`prop.eisenstein-criterion`](../nodes/prop.eisenstein-criterion.md) Eisenstein 不可约判据 用
-- 被 [`prop.sylow-existence`](../nodes/prop.sylow-existence.md) Sylow 子群的存在性 用
-- 被 [`def.sylow-subgroup`](../nodes/def.sylow-subgroup.md) Sylow 子群 用
-- 被 [`thm.sylow`](../nodes/thm.sylow.md) Sylow 定理 用
+- 被 [`cor.group-order-prime-square-abelian`](../nodes/cor.group-order-prime-square-abelian.md) 素数平方阶群是阿贝尔群 用
+- 被 [`lem.binomial-prime-power-valuation`](../nodes/lem.binomial-prime-power-valuation.md) 素数幂二项式系数的赋值 用
+- 被 [`prop.group-order-pq-normal-sylow`](../nodes/prop.group-order-pq-normal-sylow.md) pq 阶群的正规 Sylow 子群 用
+- 被 [`cor.pq-cyclic`](../nodes/cor.pq-cyclic.md) 两素数乘积阶群的循环性判据 用
+- 被 [`cor.prime-order-cyclic`](../nodes/cor.prime-order-cyclic.md) 素数阶群的非单位元都是生成元 用
+- 被 [`lem.prime-transposition`](../nodes/lem.prime-transposition.md) 素数个点上的传递群与换位 用
+- 被 [`def.prufer-group`](../nodes/def.prufer-group.md) Prüfer p-群 用
+- 被 [`def.p-adic-absolute-value`](../nodes/def.p-adic-absolute-value.md) p 进绝对值 用
 
 > 续见 [nodes/def.prime.4.md](./def.prime.4.md)

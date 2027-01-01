@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 
-layer 21 · proposition · cluster Convergence and Compactness (`topology.convergence`) · Topology / Mathematical Analysis
+layer 25 · proposition · cluster Convergence and Compactness (`topology.convergence`) · Topology / Mathematical Analysis
 names: `Computing limits superior and inferior using a filter basis` (short) · `Reduction to a filter basis and the tail formulas for nets` (full)
 
 > continued in nodes/prop.limsup-filter-basis.en.2.md

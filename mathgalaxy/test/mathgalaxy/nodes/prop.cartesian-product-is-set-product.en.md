@@ -5,6 +5,6 @@ English entry · root `../`
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 > fields: statement reviewed · notes draft · name derived
 
-layer 14 · proposition · cluster Diagrams and Limits (`cat.limit`) · Category Theory / set
+layer 17 · proposition · cluster Diagrams and Limits (`cat.limit`) · Category Theory / set
 
 > continued in nodes/prop.cartesian-product-is-set-product.en.2.md

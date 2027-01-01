@@ -5,6 +5,10 @@ English entry · root `../`
 Each $C_{r}$ is contained in a member of the cover. For the empty space the family may be empty.
 
 ## Notes · **draft**
-Alternatively start from a clopen basis of `prop.total-separation`, choose a finite clopen subcover and subtract earlier sets from each successive set. For any metric space $M$ and continuous map $f:S\to M$, cover $S$ by preimages of open balls of radius $\varepsilon/2$. On each nonempty refined piece choose a point and use its function value as a constant, giving a locally constant map uniformly within $\varepsilon$ of $f$.
+Alternatively start from a clopen basis of `prop.total-separation`, choose a finite clopen subcover and subtract earlier sets from each successive set. This gives uniform approximation of continuous maps from a Stone space by locally constant maps; see `prop.stone-locally-constant-dense`.
+
+## Incoming relations and proofs
+
+- [dep.stone-refinement](../proofs/dep.stone-refinement.en.md) · definition (draft)
 
 > continued in nodes/prop.stone-clopen-refinement.en.3.md

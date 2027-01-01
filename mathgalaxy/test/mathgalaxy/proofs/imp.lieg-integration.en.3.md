@@ -1,7 +1,5 @@
 # imp.lieg-integration · implication · draft translation
 
-**$p$ is a covering map.** By $p\circ L_a=L_{p(a)}\circ p$ and the chain rule, $\mathrm dp$ is invertible at every point. By `thm.inverse-function`, $p$ is a local diffeomorphism. Its image is an open subgroup of $G$, and the remaining cosets are also open. Connectedness of $G$ implies that $p$ is surjective. Take an open neighborhood $U$ of $e\in P$ such that $p|_U$ is a diffeomorphism onto the open set $V$. For $a\in P$,
-
-$$p^{-1}\bigl(p(a)V\bigr)=\bigsqcup_{k\in\ker p}akU.$$
+**Construct $F$.** Connected manifolds are path connected and locally path connected. By `prop.covering-index` the number of sheets of $p$ equals the index of a subgroup of $\pi_1(G)$. As $\pi_1(G)$ is trivial, $p$ has only one sheet. A bijective local diffeomorphism is a diffeomorphism, so $p$ is a Lie group isomorphism. Put $F=q\circ p^{-1}$; then $F$ is a smooth group homomorphism and $\mathrm dF_e(v)=\mathrm dq_e(v,u(v))=u(v)$.
 
 > continued in proofs/imp.lieg-integration.en.4.md

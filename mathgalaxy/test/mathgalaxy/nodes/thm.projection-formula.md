@@ -3,6 +3,7 @@
 layer 27 · 定理 · 内积空间与正交性 · 抽象代数
 [在星图里打开](../#n=thm.projection-formula)　·　[节点索引](../index.md)
 
+特例 · [Fourier 部分和的最佳平方逼近](./prop.fourier-partial-sum-best-approximation.md)
 所属主题 · [正交投影](./def.orthogonal-projection.md)
 
 
@@ -12,7 +13,8 @@ layer 27 · 定理 · 内积空间与正交性 · 抽象代数
 ## 它能推出什么 / 谁在用它
 - ⇒ [`prop.least-squares-general`](../nodes/prop.least-squares-general.md) 最小二乘
 - ～弱边 [`thm.projection-convex`](../nodes/thm.projection-convex.md) 凸闭集的最近点
-- ⇒ [`prop.fourier-partial-sum-best-approximation`](../nodes/prop.fourier-partial-sum-best-approximation.md) Fourier 部分和的最佳平方逼近
+
+- …另有出边，续页见 [第 5 页](./thm.projection-formula.5.md)
 
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [第 3 页](./thm.projection-formula.3.md)

@@ -1,6 +1,6 @@
 # 下半连续函数 Borel 可测　`prop.lsc-borel-measurable`
 下半连续蕴含 Borel 可测
-layer 23 · 命题 · 微分定理 · 实变函数+数学分析
+layer 24 · 命题 · 微分定理 · 实变函数+数学分析
 [在星图里打开](../#n=prop.lsc-borel-measurable)　·　[节点索引](../index.md)
 
 所属主题 · [下半连续函数](./def.lower-semicontinuous.md)

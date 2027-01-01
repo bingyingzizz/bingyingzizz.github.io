@@ -1,6 +1,6 @@
 # θ 与 π 的 Abel 变换　`lem.abel-theta-pi`
 Abel 变换：$\theta$ 与 $\pi$ 的互相表示
-layer 32 · 引理 · 数论函数与素数分布 · 数论
+layer 33 · 引理 · 数论函数与素数分布 · 数论
 [在星图里打开](../#n=lem.abel-theta-pi)　·　[节点索引](../index.md)
 
 所属主题 · [素数计数函数](./def.prime-counting.md)

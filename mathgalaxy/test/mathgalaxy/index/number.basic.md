@@ -1,7 +1,7 @@
 # 整除与同余 / Divisibility and Congruences（number.basic）· 节点清单（第 1/5 页）
 
 造出整数的算术：**整除** → 带余除法 → 辗转相除与 $\gcd$ / Bézout → 素数 → 算术基本定理（唯一分解）→ 同余 → 剩余类环 → 中国剩余定理 → $\varphi$ → Euler / Fermat / Wilson。
-中心天体 def.congruence　·　54 个节点　·　根 `../`　·　续页 `index/number.basic.2.md`
+中心天体 def.congruence　·　55 个节点　·　根 `../`　·　续页 `index/number.basic.2.md`
 
 - def.absolute-value　域上的绝对值　layer 8
 - def.nonarch-absolute-value　非 Archimedes 绝对值　layer 9

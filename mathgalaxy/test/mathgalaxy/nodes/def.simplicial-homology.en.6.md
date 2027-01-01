@@ -2,13 +2,6 @@
 English entry · root `../`
 [in graph](../#n=def.simplicial-homology)　·　[Chinese page (authoritative)](./def.simplicial-homology.md)
 
-## Statement · **draft**
-Let $K$ be a simplicial complex with simplicial chain complex $(C_*(K),\partial)$. The **$p$-dimensional simplicial homology group** is the quotient group
-
-$$H_{p}(K) := Z_{p}(K)\, \big/\, B_{p}(K) \;=\; \ker\partial_{p}\, \big/\, \operatorname{im}\partial_{p+1}.$$
-
-Its elements are **homology classes**, written $[z]$ (where $z \in Z_{p}$ is the representative cycle).
-
-For well-definedness of the quotient and the criterion for two representative cycles to determine the same homology class see `prop.simplicial-homology-classes`.
+**Special case of general homology.** In the category of abelian groups, reverse the indexing of the simplicial chain complex to $L^j=C_{-j}(K)$ with differential $d^j=\partial_{-j}$ (chain groups in negative degrees are zero). By the chain-complex convention of `def.cohomology`, $H_p(K)=H^{-p}(L)$. This describes the homology of that chain complex; it does not identify the simplicial chain complex directly with the singular chain complex.
 
 > continued in nodes/def.simplicial-homology.en.7.md

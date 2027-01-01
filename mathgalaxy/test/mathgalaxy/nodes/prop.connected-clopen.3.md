@@ -7,4 +7,5 @@
 - ⇒ [`thm.mean-value-characterization`](../nodes/thm.mean-value-characterization.md) 均值公式刻画调和函数
 - ⇒ [`prop.dirichlet-uniqueness`](../nodes/prop.dirichlet-uniqueness.md) Dirichlet 问题的唯一性
 - ⇒ [`thm.harmonic-maximum`](../nodes/thm.harmonic-maximum.md) 调和函数的最大值原理
-- ⇒ [`thm.lifting`](../nodes/thm.lifting.md) 提升定理
+- ⇒ [`thm.lifting`](../nodes/thm.lifting.md) 同伦提升定理
+- ⇒ [`thm.covering-path-lifting`](../nodes/thm.covering-path-lifting.md) 道路提升定理

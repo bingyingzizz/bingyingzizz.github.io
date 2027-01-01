@@ -1,6 +1,8 @@
 # 确界的包含单调性与有向尾集
 `imp.limsup-filter-basis` · 推出 · strong 边 · 根 `../`
 
-`def.limsup-filter` 上、下极限（滤子/网） + `def.filter` 滤子 + `def.bound` 界与确界 + `def.extended-real` 扩充实数 [−∞,+∞] + `def.net` 网 → `prop.limsup-filter-basis` 上下极限可沿滤子基计算
+`def.limsup-filter` 上、下极限（滤子/网） + `def.filter` 滤子 + `def.bound` 界与确界 + `def.extended-real` 扩充实数 [−∞,+∞] + `def.net` 网 + `prop.extended-real-complete-order` 扩充实数的确界完备性 → `prop.limsup-filter-basis` 上下极限可沿滤子基计算
 
-对网，按 `def.net`，$D$ 非空且每两个指标有共同上界。每个 $T_\lambda=\{\mu\in D:\mu\ge\lambda\}$ 含 $\lambda$，而若 $\nu$ 是 $\lambda,\kappa$ 的共同上界，则 $T_\nu\subseteq T_\lambda\cap T_\kappa$。因此所有含某个尾集的 $D$ 的子集，按 `def.filter` 构成不含空集的滤子，且各尾集构成其滤子基。将前面的结果应用到该基即得两条网公式。
+故 $\inf_{B\in\mathcal B}\sup_{x\in B}f(x)$ 不大于每个 $\sup_{x\in A}f(x)$，从而不大于原下确界。这给出上极限等式。对下极限，利用 $\inf_{x\in B}f(x)\ge\inf_{x\in A}f(x)$ 和包含关系所得的相反方向不等式，同理得到第二个等式。所有比较都在扩充实数系中进行，不需要对无穷值做加减法。
+
+> 续见 proofs/imp.limsup-filter-basis.3.md

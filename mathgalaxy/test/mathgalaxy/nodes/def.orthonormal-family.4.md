@@ -8,3 +8,4 @@
 - ⇒ [`thm.bessel-parseval`](../nodes/thm.bessel-parseval.md) Bessel 与 Parseval
 - ⇒ [`thm.orthonormal-basis-exists`](../nodes/thm.orthonormal-basis-exists.md) 正交基存在
 - 被 [`def.orthonormal-set`](../nodes/def.orthonormal-set.md) 完备标准正交族 用
+- 被 [`thm.fourier-parseval-l2-circle`](../nodes/thm.fourier-parseval-l2-circle.md) 圆周 L² 的 Fourier 均方收敛与 Parseval 等式 用

@@ -1,6 +1,6 @@
 # imp.compact-abelian-character-separation · implication · draft translation
 
-lem.connected-abelian-lie-coordinates + prop.character-cogenerator + thm.pid-injective-divisible + prop.compact-basic-operations + prop.topological-group-translations + prop.circle-group-quotient ⇒ lem.compact-abelian-character-separation
+lem.connected-abelian-lie-coordinates + prop.character-cogenerator + thm.pid-injective-divisible + prop.compact-basic-operations + prop.topological-group-translations + prop.circle-group-quotient + prop.circle-group-divisible ⇒ lem.compact-abelian-character-separation
 
 Separate elements in the discrete quotient or a compact Lie quotient
 

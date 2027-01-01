@@ -2,7 +2,8 @@
 English entry · root `../`
 [in graph](../#n=def.local-homology)　·　[Chinese page (authoritative)](./def.local-homology.md)
 
-> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
+> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement reviewed · notes draft · name derived
 
 layer 23 · definition · cluster Homology Groups (`topology.homology`) · Topology
 names: `local homology groups` (short) · `Local homology groups of a space at a point` (full)

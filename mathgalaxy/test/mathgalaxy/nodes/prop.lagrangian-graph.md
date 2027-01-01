@@ -1,6 +1,6 @@
 # Lagrange 图判据　`prop.lagrangian-graph`
 余切丛中闭一形式的图
-layer 41 · 命题 · 辛流形与 Hamilton 力学 · 微分几何
+layer 42 · 命题 · 辛流形与 Hamilton 力学 · 微分几何
 [在星图里打开](../#n=prop.lagrangian-graph)　·　[节点索引](../index.md)
 
 所属主题 · [Lagrange 子流形](./def.lagrangian-submanifold.md)

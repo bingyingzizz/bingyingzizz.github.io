@@ -9,6 +9,6 @@
 - ⇒ [`prop.t3-t0-regular`](../nodes/prop.t3-t0-regular.md) T₃ 空间中 T₀ 与 T₁ 等价
 - ⇒ [`def.t1-space`](../nodes/def.t1-space.md) T1 空间
 - ⇒ [`prop.compact-hausdorff-normal`](../nodes/prop.compact-hausdorff-normal.md) 紧 Hausdorff 空间正规
-- 被 [`prop.compactification-extremes`](../nodes/prop.compactification-extremes.md) 最小与最大的 Hausdorff 紧化 用
+- ⇒ [`prop.compact-hausdorff-normal`](../nodes/prop.compact-hausdorff-normal.md) 紧 Hausdorff 空间正规
 
 > 续见 [nodes/def.hausdorff.12.md](./def.hausdorff.12.md)

@@ -2,13 +2,10 @@
 English entry · root `../`
 [in graph](../#n=def.product-measure)　·　[Chinese page (authoritative)](./def.product-measure.md)
 
-- [def-dep.measure-product-measure](../proofs/def-dep.measure-product-measure.en.md) · definition (reviewed)
+**Specialization.** By the construction in `thm.product-measure-construction`, the restriction of the outer measure induced by the premeasure to the product $\sigma$-algebra is a nonnegative countably additive `def.measure`. The construction does not require both factors to be $\sigma$-finite. Uniqueness among measures satisfying the rectangle formula is asserted here only under the stated extra hypothesis; existence in the general non-$\sigma$-finite case is not a uniqueness claim.
 
-- [def-dep.outer-product-measure](../proofs/def-dep.outer-product-measure.en.md) · definition (reviewed)
+## Incoming relations and proofs
 
-## Elsewhere
-Wikipedia: https://en.wikipedia.org/wiki/Product_measure
+- [def-link.productmeasure-premeasure](../proofs/def-link.productmeasure-premeasure.en.md) · definition (reviewed)
 
-
-Cite: `def.product-measure` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/def.product-measure.en.7.md

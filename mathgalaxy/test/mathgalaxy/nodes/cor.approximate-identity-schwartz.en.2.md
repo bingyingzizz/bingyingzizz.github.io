@@ -8,6 +8,8 @@ English entry · root `../`
 
 - [imp.approximate-identity-schwartz](../proofs/imp.approximate-identity-schwartz.en.md) · implication (draft)
 
+- [imp.gaussian-approximate-identity-schwartz-specialization](../proofs/imp.gaussian-approximate-identity-schwartz-specialization.en.md) · implication (draft)
+
 
 Cite: `cor.approximate-identity-schwartz` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

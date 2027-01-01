@@ -1,5 +1,5 @@
 # imp.lieg-integration · implication · draft translation
 
-**Uniqueness.** Suppose smooth group homomorphism $F_1:G\to H$ also satisfies $\mathrm d(F_1)_e=u$. Its graph $\{(g,F_1(g)):g\in G\}$ receives the smooth structure of $G$ via $g\mapsto(g,F_1(g))$ and is a connected Lie subgroup with Lie algebra $\mathfrak p$. By uniqueness in `thm.lie-subgroup-subalgebra` it equals $P$, i.e. the graph of $F$. Hence $F_1=F$.
+**Isomorphism case.** Suppose $H$ is also simply connected and $u$ is an isomorphism. Apply the established assertion to $u^{-1}$ to obtain a smooth group homomorphism $E:H\to G$ satisfying $\mathrm dE_e=u^{-1}$. Both $E\circ F$ and $\operatorname{id}_G$ have identity differential at the identity, so uniqueness makes them equal. Similarly $F\circ E=\operatorname{id}_H$, so $F$ is a Lie group isomorphism.
 
-> continued in proofs/imp.lieg-integration.en.6.md
+[Chinese original](./imp.lieg-integration.md)

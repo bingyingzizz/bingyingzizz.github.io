@@ -1,6 +1,8 @@
 # 预层与米田 / Presheaves and Yoneda（cat.yoneda）· 节点清单（第 2/2 页）
 根 `../`　·　第 1 页 `index/cat.yoneda.md`
 
+- prop.forgetful-representable　有自由函子时的可表示性　layer 16
+- prop.universal-unique-iso　万有元素唯一到唯一同构　layer 16
 - thm.represented-criterion　表示的两个定义等价　layer 17
 - prop.yoneda-embedding　米田嵌入　layer 17
 - thm.density　稠密性定理　layer 17

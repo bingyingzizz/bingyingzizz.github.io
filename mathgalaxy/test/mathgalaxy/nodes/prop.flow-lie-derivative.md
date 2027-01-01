@@ -11,7 +11,7 @@ layer 40 · 命题 · 向量场与 Lie 结构 · 微分几何
 
 ## 它能推出什么 / 谁在用它
 - ⇒ [`prop.commuting-flows`](../nodes/prop.commuting-flows.md) 交换向量场与流
-- ⇒ [`prop.hamilton-flow`](../nodes/prop.hamilton-flow.md) Hamilton 方程与 Liouville 定理
+- ⇒ [`prop.symplectic-vector-field-criterion`](../nodes/prop.symplectic-vector-field-criterion.md) 辛向量场的局部与全局 Hamilton 判据
 
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [第 3 页](./prop.flow-lie-derivative.3.md)

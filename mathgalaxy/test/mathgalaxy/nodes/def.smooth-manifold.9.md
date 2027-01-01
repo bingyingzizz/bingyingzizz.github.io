@@ -8,6 +8,6 @@
 - 被 [`prop.cohomology-integration-pairing`](../nodes/prop.cohomology-integration-pairing.md) 闭形式的积分配对 用
 - 被 [`def.transition-function`](../nodes/def.transition-function.md) 转移函数 用
 - 被 [`def.local-trivialization`](../nodes/def.local-trivialization.md) 局部平凡化 用
-- ⇒ [`lem.free-proper-quotient-manifold`](../nodes/lem.free-proper-quotient-manifold.md) 自由真不连续作用的光滑商
+- ⇒ [`lem.free-proper-quotient-manifold`](../nodes/lem.free-proper-quotient-manifold.md) 有限群自由光滑作用的商流形
 
 > 续见 [nodes/def.smooth-manifold.10.md](./def.smooth-manifold.10.md)

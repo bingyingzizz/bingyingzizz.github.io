@@ -1,4 +1,4 @@
-# Banach 空间都是凝聚态阿贝尔群　`prop.banach-as-condensed`　·　续页（第 4 页）
+# 赋范空间都是凝聚态阿贝尔群　`prop.banach-as-condensed`　·　续页（第 4 页）
 [在星图里打开](../#n=prop.banach-as-condensed)　·　第 1 页 [nodes/prop.banach-as-condensed.md](./prop.banach-as-condensed.md)　·　上一页 [nodes/prop.banach-as-condensed.3.md](./prop.banach-as-condensed.3.md)
 
 ## 为什么成立（入边，证明在 proofs/）（续）

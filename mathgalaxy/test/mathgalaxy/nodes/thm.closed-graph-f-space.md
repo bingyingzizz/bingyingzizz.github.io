@@ -1,6 +1,6 @@
 # F 空间闭图像定理　`thm.closed-graph-f-space`
 F 空间之间的连续性与闭图像等价
-layer 26 · 定理 · Baire 纲与三大定理 · 泛函分析
+layer 28 · 定理 · Baire 纲与三大定理 · 泛函分析
 [在星图里打开](../#n=thm.closed-graph-f-space)　·　[节点索引](../index.md)
 
 特例 · [闭图像定理](./thm.closed-graph.md)

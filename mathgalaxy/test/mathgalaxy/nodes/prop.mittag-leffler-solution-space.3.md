@@ -3,3 +3,4 @@
 
 ## 为什么成立（入边，证明在 proofs/）（续）
 - [`def.laurent-series`](../nodes/def.laurent-series.md) Laurent 级数：用到了定义 Laurent 级数　[proofs/dep.q23-mittag-solutions-laurent.md](../proofs/dep.q23-mittag-solutions-laurent.md)
+- [`def.entire-function`](../nodes/def.entire-function.md) 整函数：用到了定义 整函数　[proofs/dep.mittag-solutions-entire-difference.md](../proofs/dep.mittag-solutions-entire-difference.md)

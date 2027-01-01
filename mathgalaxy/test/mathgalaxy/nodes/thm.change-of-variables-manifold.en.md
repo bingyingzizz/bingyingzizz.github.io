@@ -2,7 +2,8 @@
 English entry · root `../`
 [in graph](../#n=thm.change-of-variables-manifold)　·　[Chinese page (authoritative)](./thm.change-of-variables-manifold.md)
 
-> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
+> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement reviewed · notes draft · name derived
 
 layer 38 · theorem · cluster Differential Forms, Integration and de Rham Cohomology (`diffgeom.form`) · Differential Geometry
 names: `Change of Variables` (short) · `Change of Variables on Manifolds` (full)

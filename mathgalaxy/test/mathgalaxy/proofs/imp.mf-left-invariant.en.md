@@ -1,6 +1,6 @@
 # imp.mf-left-invariant · implication · draft translation
 
-def.left-invariant-field + def.lie-group + prop.vector-fields-lie-algebra + prop.differential-chain-rule + def.lie-bracket + prop.related-vector-fields ⇒ prop.left-invariant-fields
+def.left-invariant-field + def.lie-group + prop.vector-fields-lie-algebra + prop.differential-chain-rule + def.lie-bracket + prop.related-vector-fields + def.lie-algebra-of-group ⇒ prop.left-invariant-fields
 
 Evaluate at the identity and use compatibility of pushforward with the Lie bracket
 

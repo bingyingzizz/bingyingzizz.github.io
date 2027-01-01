@@ -1,6 +1,6 @@
 # Schwarz 反射原理　`thm.schwarz-reflection`
 Schwarz 反射原理：跨越实轴解析地延拓
-layer 44 · 定理 · 解析延拓与整函数 · 复变函数
+layer 43 · 定理 · 解析延拓与整函数 · 复变函数
 [在星图里打开](../#n=thm.schwarz-reflection)　·　[节点索引](../index.md)
 
 设开集 $\Omega$ 关于实轴对称，$f$ 在 $\Omega\cap\{\operatorname{Im}z\ge0\}$ 上连续，在其上半平面部分全纯，在实轴部分取实值。则下式给出 $\Omega$ 上的全纯延拓，满足 $F(\bar z)=\overline{F(z)}$。

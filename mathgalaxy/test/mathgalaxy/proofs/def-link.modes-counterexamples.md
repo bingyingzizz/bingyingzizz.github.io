@@ -1,6 +1,6 @@
 # def-link.modes-counterexamples
 `def-link.modes-counterexamples` · 定义引用 · strong 边 · 根 `../`
 
-`def.convergence-modes` 五种收敛 → `prop.convergence-counterexamples` 四个标准反例
+`def.convergence-modes` L¹ 收敛 → `prop.convergence-counterexamples` 四个标准反例
 
-逐列比较五种收敛，其中 $L^1$ 收敛要求绝对误差的积分趋于零，前三列都不满足。
+比较反例中的 $L^1$ 收敛时，使用误差的 $L^1$ 范数趋零这一条件；本节点附五种收敛的导航。

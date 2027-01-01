@@ -1,6 +1,6 @@
 # 一致收敛的 Dirichlet 判别法　`thm.uniform-dirichlet-test`
 函数项级数乘积项的 Dirichlet 判别法
-layer 31 · 定理 · 函数列、幂级数与初等函数 · 数学分析
+layer 30 · 定理 · 函数列、幂级数与初等函数 · 数学分析
 [在星图里打开](../#n=thm.uniform-dirichlet-test)　·　[节点索引](../index.md)
 
 设 $X$ 为集合，实值函数列 $u_n,v_n:X\to\mathbb R$（$n\ge1$）。对每个固定的 $x\in X$，数列 $(v_n(x))_n$ 单调，单调方向可以依赖于 $x$。 若部分和的绝对值一致有界，即存在 $M\ge0$ 使 $\bigl|\sum_{k=1}^{n}u_k(x)\bigr|\le M$ 对一切 $n$ 与 $x$ 成立，且 $v_n\to0$ 在 $X$ 上一致，则 $\sum u_nv_n$ 在 $X$ 上一致收敛。

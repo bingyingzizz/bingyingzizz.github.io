@@ -12,6 +12,6 @@
 - prop.grp-zero　平凡群是群范畴的零对象　layer 18
 - prop.set-power-object　集合范畴的子对象分类子与幂对象　layer 19
 - prop.grp-obstructions　群范畴既非加法范畴也非笛卡尔闭范畴　layer 19
-- prop.grp-kernel-image　群范畴中的核与像　layer 20
+- prop.g-sets-topos　群作用与拓扑斯　layer 20
 
 > 续见 `index/cat.basic.4.md`

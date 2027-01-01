@@ -7,8 +7,8 @@
 - ⇒ [`thm.tykhonov`](../nodes/thm.tykhonov.md) Tychonoff 定理
 - 被 [`prop.compact-hausdorff-normal`](../nodes/prop.compact-hausdorff-normal.md) 紧 Hausdorff 空间正规 用
 - ⇒ [`prop.compact-hausdorff-normal`](../nodes/prop.compact-hausdorff-normal.md) 紧 Hausdorff 空间正规
+- ⇒ [`prop.compact-hausdorff-normal`](../nodes/prop.compact-hausdorff-normal.md) 紧 Hausdorff 空间正规
 - ⇒ [`def.locally-compact-space`](../nodes/def.locally-compact-space.md) 局部紧空间
 - ⇒ [`def.paracompact`](../nodes/def.paracompact.md) 仿紧空间
-- 被 [`prop.one-point-hausdorff`](../nodes/prop.one-point-hausdorff.md) 一点紧化的分离性 用
 
 > 续见 [nodes/def.compact.13.md](./def.compact.13.md)

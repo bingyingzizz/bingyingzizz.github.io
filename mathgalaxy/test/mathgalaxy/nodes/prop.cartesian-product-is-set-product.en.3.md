@@ -5,10 +5,8 @@ English entry · root `../`
 ## Notes · **draft**
 The underlying set consists of ordered pairs, and the two projections record the coordinates. By `prop.limit-cone-unique`, any other realization differs by a unique isomorphism preserving the projections.
 
-The product of any small family of sets is its indexed Cartesian product. See `prop.set-top-ab-complete`.
+This is the special case of the Set branch of `prop.set-top-ab-complete` with a discrete index category on two objects. The product of any small family of sets is its indexed Cartesian product.
 
 ## Incoming relations and proofs
-
-- [imp.cartesian-set-product](../proofs/imp.cartesian-set-product.en.md) · implication (reviewed)
 
 > continued in nodes/prop.cartesian-product-is-set-product.en.4.md

@@ -1,6 +1,8 @@
-# 球极投影保圆且共形　`prop.stereographic-circle`　·　说明
+# 球极投影保圆且保角　`prop.stereographic-circle`　·　说明
 根 `../`
 
 平面 $ax+by+cw=d$ 切出非退化圆时，是否经过北极决定其像的形状。若 $c=d$，去掉北极后投影成直线，否则投影成圆。具体配方与度量计算见证明。
 
 保角指夹角大小不变。取 $z=u+iv$，变换 $z\mapsto 1/z$ 在球面上对应 $(x,y,w)\mapsto(x,-y,-w)$，即绕 $x$ 轴旋转半周。
+
+相对于球面外法向给出的定向与平面的标准定向，$\sigma$ 反转定向：在 $z=0$ 处 $\partial_{u}\sigma\times\partial_{v}\sigma=(0,0,4)$ 指向球内。因此这里的保角只指夹角大小，不是保向意义下的共形。

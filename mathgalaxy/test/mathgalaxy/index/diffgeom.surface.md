@@ -12,9 +12,9 @@
 - def.area-element　面积元　layer 29
 - def.normal-curvature　法曲率　layer 30
 - def.mean-curvature　平均曲率　layer 30
-- prop.surface-area-change　曲面面积元的 Gram 公式与换卡律　layer 30
 - def.orientable-surface　R³ 中的可定向曲面　layer 30
 - def.developable-surface　可展曲面　layer 30
 - prop.first-form-coordinates　第一基本形式的坐标表示　layer 31
+- prop.surface-area-change　曲面面积元的 Gram 公式与换卡律　layer 31
 
 > 续见 `index/diffgeom.surface.2.md`

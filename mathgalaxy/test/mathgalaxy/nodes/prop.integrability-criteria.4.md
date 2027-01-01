@@ -3,5 +3,3 @@
 
 ## 为什么成立（入边，证明在 proofs/）（续）
 - [`def.integrable`](../nodes/def.integrable.md) 可积 / L¹：用到了定义 可积 / L¹　[proofs/dep.integrable-to-integrability-criteria.md](../proofs/dep.integrable-to-integrability-criteria.md)
-
-> 续见 [nodes/prop.integrability-criteria.5.md](./prop.integrability-criteria.5.md)

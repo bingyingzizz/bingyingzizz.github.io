@@ -5,7 +5,7 @@
 - ⇒ [`thm.cesaro-mean-limit`](../nodes/thm.cesaro-mean-limit.md) Cesàro 平均收敛
 - ⇒ [`prop.rational-cauchy-operations`](../nodes/prop.rational-cauchy-operations.md) 有理 Cauchy 列的运算与符号
 - ⇒ [`prop.rational-cauchy-classes`](../nodes/prop.rational-cauchy-classes.md) 有理 Cauchy 列的有界性与等价关系
-- ⇒ [`prop.limit-arithmetic`](../nodes/prop.limit-arithmetic.md) 极限的四则运算与保序性
+- ⇒ [`prop.limit-arithmetic`](../nodes/prop.limit-arithmetic.md) 极限的四则运算与绝对值
 - ⇒ [`thm.absolute-implies-convergent`](../nodes/thm.absolute-implies-convergent.md) 绝对收敛 ⟹ 收敛
 - ⇒ [`prop.cb-real-complete`](../nodes/prop.cb-real-complete.md) 有界连续实值函数空间的完备性
 - ⇒ [`prop.uniform-cauchy-criterion`](../nodes/prop.uniform-cauchy-criterion.md) 实值函数列的一致 Cauchy 准则

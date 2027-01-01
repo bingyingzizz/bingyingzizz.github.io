@@ -13,7 +13,9 @@ layer 19 · 定义 · 基本群 · 拓扑学
 - …另有入边，续页见 [第 2 页](./def.universal-cover.2.md)
 
 ## 它能推出什么 / 谁在用它
-- 被 [`prop.lens-space-pi1`](../nodes/prop.lens-space-pi1.md) 透镜空间的基本群 用
+- ⇒ [`prop.exp-universal-cover`](../nodes/prop.exp-universal-cover.md) 复指数的万有覆叠
+
+- …另有出边，续页见 [第 3 页](./def.universal-cover.3.md)
 
 refs: A. Hatcher, Algebraic Topology, §1.3
 

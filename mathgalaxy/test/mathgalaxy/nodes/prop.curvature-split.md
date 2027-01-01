@@ -7,6 +7,9 @@ layer 34 · 命题 · 内蕴几何 · 微分几何
 > 陈述续见 [第 2 页](./prop.curvature-split.2.md)
 
 
+## 它能推出什么 / 谁在用它
+- ⇒ [`thm.meusnier`](../nodes/thm.meusnier.md) Meusnier 定理
+
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [第 3 页](./prop.curvature-split.3.md)
 

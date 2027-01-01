@@ -3,7 +3,7 @@
 layer 15 · 定义 · 预层与米田 · 范畴论
 [在星图里打开](../#n=def.slice-category)　·　[节点索引](../index.md)
 
-一般概念 · [范畴](./def.category.md)
+一般概念 · [逗号范畴](./def.comma-category.md)
 相关性质与结果 · [切片范畴是拉回](./prop.slice-cartesian.md) · [切片上的正合左伴随](./prop.abelian-slice-adjunction.md)
 
 

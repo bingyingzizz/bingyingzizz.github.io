@@ -5,7 +5,7 @@ English entry · root `../`
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 > fields: statement reviewed · notes draft · name derived
 
-layer 32 · corollary · cluster The Fundamental Group (`topology.fg`) · Topology
+layer 34 · corollary · cluster The Fundamental Group (`topology.fg`) · Topology
 
 ## Statement · **reviewed**
 For every $n \ge 2$ the sphere $S^{n}$ is simply connected. In particular,

@@ -7,10 +7,4 @@ If $M$ is an injective $R$-module, then $\operatorname{Hom}_R(S,M)$ is an inject
 ## Notes · **draft**
 Taking $R=\mathbb Z$ allows one to construct an injective left module over any ring $S$ from an injective abelian group. The theorem `thm.mod-enough-injectives` is proved in precisely this way.
 
-## Incoming relations and proofs
-
-- [dep.coindadj-coind](../proofs/dep.coindadj-coind.en.md) · definition (draft)
-
-- [dep.coindadj-restriction](../proofs/dep.coindadj-restriction.en.md) · definition (draft)
-
 > continued in nodes/prop.coinduction-adjunction.en.4.md

@@ -1,15 +1,12 @@
-# free proper discontinuous quotient manifold　`lem.free-proper-quotient-manifold`
+# Quotient manifold of a free smooth finite-group action　`lem.free-proper-quotient-manifold`
 English entry · root `../`
 [in graph](../#n=lem.free-proper-quotient-manifold)　·　[Chinese page (authoritative)](./lem.free-proper-quotient-manifold.md)
 
-- [dep.quotient-manifold-quotient-topology](../proofs/dep.quotient-manifold-quotient-topology.en.md) · definition (draft)
+## Notes · **reviewed**
+For a finite group, freeness already implies proper discontinuity. For infinite groups, freeness is not sufficient. For example, the integer group acts freely on a circle by rotation through an irrational angle (as a fraction of a full turn), but each orbit is dense, and the quotient space is not Hausdorff.
 
-- [dep.quotient-manifold-smooth-map](../proofs/dep.quotient-manifold-smooth-map.en.md) · definition (draft)
+## Incoming relations and proofs
 
-- [dep.quotient-manifold-smooth](../proofs/dep.quotient-manifold-smooth.en.md) · definition (reviewed)
+- [dep.quotient-manifold-group-action](../proofs/dep.quotient-manifold-group-action.en.md) · definition (draft)
 
-- [imp.free-proper-quotient-manifold](../proofs/imp.free-proper-quotient-manifold.en.md) · implication (draft)
-
-
-Cite: `lem.free-proper-quotient-manifold` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/lem.free-proper-quotient-manifold.en.5.md

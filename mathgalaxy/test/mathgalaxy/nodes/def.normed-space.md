@@ -11,13 +11,11 @@ layer 22 · 定义 · 多元微分 · 数学分析
 > 陈述续见 [第 2 页](./def.normed-space.2.md)
 
 
-## 它能推出什么 / 谁在用它
-- 被 [`def.isometry`](../nodes/def.isometry.md) 线性等距映射 用
-
-- …另有出边，续页见 [第 4 页](./def.normed-space.4.md)
-
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [第 3 页](./def.normed-space.3.md)
+
+## 它能推出什么 / 谁在用它
+- …另有出边，续页见 [第 4 页](./def.normed-space.4.md)
 
 refs: Rudin, Functional Analysis, Ch. 1；Lang, Real and Functional Analysis, Ch. I；R. K. Srivastava, MA543 Functional Analysis Lecture Notes (2026-07-07), Definition 1.2, PDF p. 12, https://www.iitg.ac.in/rksri/MA543%20Functinal%20Analysis%20lecture%20notes%202020.pdf
 

@@ -8,13 +8,7 @@ $$\mu \times \nu$$
 
 called the **product measure**.
 
-## Notes · **reviewed**
+## Notes · **draft**
 For well-definedness, the measure properties, and uniqueness conditions of the construction, see `thm.product-measure-construction`.
-
-## Incoming relations and proofs
-
-- [def-link.productmeasure-premeasure](../proofs/def-link.productmeasure-premeasure.en.md) · definition (reviewed)
-
-- [def-link.productmeasure-sigma](../proofs/def-link.productmeasure-sigma.en.md) · definition (reviewed)
 
 > continued in nodes/def.product-measure.en.6.md

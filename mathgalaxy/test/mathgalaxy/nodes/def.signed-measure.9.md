@@ -8,6 +8,6 @@
 - ⇒ [`thm.jordan-decomposition`](../nodes/thm.jordan-decomposition.md) Jordan 分解定理
 - 被 [`def.positive-negative-null`](../nodes/def.positive-negative-null.md) 正集 / 负集 / 零集 用
 - 被 [`thm.jordan-decomposition`](../nodes/thm.jordan-decomposition.md) Jordan 分解定理 用
-- 被 [`prop.L1-signed`](../nodes/prop.L1-signed.md) L¹(ν) 与全变差 用
+- 被 [`prop.rn-change-of-measure`](../nodes/prop.rn-change-of-measure.md) RN 导数换测度公式 用
 
 > 续见 [nodes/def.signed-measure.10.md](./def.signed-measure.10.md)

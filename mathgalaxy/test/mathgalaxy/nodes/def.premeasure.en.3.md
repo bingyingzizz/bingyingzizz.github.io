@@ -1,0 +1,11 @@
+# Premeasure　`def.premeasure`
+English entry · root `../`
+[in graph](../#n=def.premeasure)　·　[Chinese page (authoritative)](./def.premeasure.md)
+
+- [dep.premeasure-extended-real](../proofs/dep.premeasure-extended-real.en.md) · definition (draft)
+
+- [def-dep.set-ring-premeasure](../proofs/def-dep.set-ring-premeasure.en.md) · definition (reviewed)
+
+
+Cite: `def.premeasure` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+

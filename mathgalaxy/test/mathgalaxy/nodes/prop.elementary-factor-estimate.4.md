@@ -3,6 +3,6 @@
 
 ## 为什么成立（入边，证明在 proofs/）（续）
 - [`def.elementary-factor`](../nodes/def.elementary-factor.md) Weierstrass 初等因子：用到了定义 Weierstrass 初等因子　[proofs/dep.elementary-factor-to-elementary-factor-estimate.md](../proofs/dep.elementary-factor-to-elementary-factor-estimate.md)
-- [`def.entire-meromorphic`](../nodes/def.entire-meromorphic.md) 整函数与亚纯函数：用到了定义 整函数与亚纯函数　[proofs/dep.entire-meromorphic-to-elementary-factor-estimate.md](../proofs/dep.entire-meromorphic-to-elementary-factor-estimate.md)
+- [`def.entire-function`](../nodes/def.entire-function.md) 整函数：用到了定义 整函数　[proofs/dep.entire-meromorphic-to-elementary-factor-estimate.md](../proofs/dep.entire-meromorphic-to-elementary-factor-estimate.md)
 
 > 续见 [nodes/prop.elementary-factor-estimate.5.md](./prop.elementary-factor-estimate.5.md)

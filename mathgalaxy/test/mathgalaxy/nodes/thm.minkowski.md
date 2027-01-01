@@ -13,6 +13,8 @@ $$\|f+g\|_p\le\|f\|_p+\|g\|_p.$$
 - ⇒ [`thm.lp-banach`](../nodes/thm.lp-banach.md) L^p 的完备性
 - ⇒ [`prop.trigonometric-polynomial-l2-density`](../nodes/prop.trigonometric-polynomial-l2-density.md) 三角多项式对圆周上 Riemann 可积函数的均方逼近
 
+- …另有出边，续页见 [第 4 页](./thm.minkowski.4.md)
+
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [第 2 页](./thm.minkowski.2.md)
 

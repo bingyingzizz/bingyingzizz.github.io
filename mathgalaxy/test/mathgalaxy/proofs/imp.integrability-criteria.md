@@ -5,4 +5,4 @@
 
 实值时由 $|f|=f^++f^-$ 和非负积分的可加性得第一条。复值时有
 $$\max(|\operatorname{Re}f|,|\operatorname{Im}f|)\le |f|\le|\operatorname{Re}f|+|\operatorname{Im}f|.$$
-两边分别用积分的单调性与可加性即得两向蕴含。最后若 $|f|\le |g|$ 几乎处处且 $g$ 可积，则 $\int|f|\le\int|g|<\infty$。
+两边分别用积分的单调性与可加性即得两向蕴含。

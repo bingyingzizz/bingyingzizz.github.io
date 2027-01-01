@@ -7,6 +7,4 @@ The condition $\omega^3=0$ holds if and only if $e_3$ is everywhere perpendicula
 
 A general moving frame need not satisfy this condition. For example, a constant ambient orthonormal frame along a plane can be rotated so that its third direction has a nonzero tangential component. When the frame is changed, the components of the forms transform according to the corresponding transformation law.
 
-## Incoming relations and proofs
-
 > continued in nodes/def.moving-frame.en.7.md

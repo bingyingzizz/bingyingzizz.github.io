@@ -1,5 +1,5 @@
-# Banach 空间都是凝聚态阿贝尔群　`prop.banach-as-condensed`
-用紧 Hausdorff 空间测试 Banach 空间及有界实线性映射
+# 赋范空间都是凝聚态阿贝尔群　`prop.banach-as-condensed`
+用紧 Hausdorff 空间测试实赋范空间及有界实线性映射
 layer 25 · 命题 · 凝聚态阿贝尔群 · 凝聚态数学+数学分析
 [在星图里打开](../#n=prop.banach-as-condensed)　·　[节点索引](../index.md)
 

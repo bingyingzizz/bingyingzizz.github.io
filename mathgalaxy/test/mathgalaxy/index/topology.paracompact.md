@@ -1,7 +1,7 @@
 # 仿紧与单位分解 / Paracompact Spaces and Partitions of Unity（topology.paracompact）· 节点清单（第 1/2 页）
 
 把「局部有限」这件技术做成可用的工具：仿紧的定义与等价刻画 → 收缩引理 → Hausdorff 仿紧空间正规 → 单位分解的存在 → 它在分析（光滑化）与层论（Čech 等于层上同调）里的两个用途。
-中心天体 def.paracompact　·　17 个节点　·　根 `../`　·　续页 `index/topology.paracompact.2.md`
+中心天体 def.paracompact　·　18 个节点　·　根 `../`　·　续页 `index/topology.paracompact.2.md`
 
 - def.discrete-family　离散族　layer 4
 - def.locally-finite-family　局部有限族　layer 7

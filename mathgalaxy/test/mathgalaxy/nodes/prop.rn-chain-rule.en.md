@@ -2,17 +2,17 @@
 English entry · root `../`
 [in graph](../#n=prop.rn-chain-rule)　·　[Chinese page (authoritative)](./prop.rn-chain-rule.md)
 
-> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
+> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 
-layer 38 · proposition · cluster Signed Measures and Decompositions (`analysis.signed`) · Functions of a Real Variable / Mathematical Analysis
+layer 39 · proposition · cluster Signed Measures and Decompositions (`analysis.signed`) · Functions of a Real Variable / Mathematical Analysis
 
-## Statement · **reviewed**
+## Statement · **draft**
 Let $\nu$ be a $\sigma$-finite signed measure and let $\mu$ and $\lambda$ be $\sigma$-finite measures satisfying
 
 $$\nu \ll  \mu, \quad  \mu \ll  \lambda$$
 
-**(a)** If $g \in L^1(\nu)$, then $g \frac{d\nu}{d\mu} \in L^1(\mu)$ and
+Under these hypotheses $\nu \ll  \lambda$, and the **chain rule** holds:
 
-$$\int g d\nu = \int g \frac{d\nu}{d\mu} d\mu$$
+$$\frac{d\nu}{d\lambda} = \frac{d\nu}{d\mu} \cdot \frac{d\mu}{d\lambda}\quad  (\lambda-\text{a.e.})$$
 
 > continued in nodes/prop.rn-chain-rule.en.2.md

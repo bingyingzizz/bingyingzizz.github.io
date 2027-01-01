@@ -1,6 +1,6 @@
 # imp.integrable-examples · implication · reviewed translation
 
-thm.riemann-criterion + thm.uniform-continuity-compact + lem.archimedean ⇒ prop.integrable-examples
+thm.riemann-criterion + thm.uniform-continuity-compact + lem.archimedean + prop.archimedean-ordered-field-rational-density ⇒ prop.integrable-examples
 
 The oscillation criterion and uniform continuity $\implies$ three examples of integrability
 

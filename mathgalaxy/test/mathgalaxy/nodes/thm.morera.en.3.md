@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.morera)　·　[Chinese page (authoritative)](./thm.morera.md)
 
-The triangle criterion is particularly useful for sequences of holomorphic functions converging uniformly on compact sets, since the boundary of each triangle is compact.
+Once holomorphy is established, `thm.cauchy-higher-derivative` gives that $f'$ is holomorphic and `thm.taylor-complex` gives a Taylor expansion of $f$ at each point; these are general properties of holomorphic functions.
 
 ## Incoming relations and proofs
 

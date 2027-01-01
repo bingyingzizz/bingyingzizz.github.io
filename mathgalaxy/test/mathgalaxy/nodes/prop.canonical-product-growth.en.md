@@ -4,6 +4,6 @@ English entry · root `../`
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 
-layer 46 · proposition · cluster Analytic Continuation and Entire Functions (`analysis.entire`) · Complex Analysis
+layer 45 · proposition · cluster Analytic Continuation and Entire Functions (`analysis.entire`) · Complex Analysis
 
 > continued in nodes/prop.canonical-product-growth.en.2.md

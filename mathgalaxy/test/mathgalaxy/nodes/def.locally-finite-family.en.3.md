@@ -2,12 +2,8 @@
 English entry · root `../`
 [in graph](../#n=def.locally-finite-family)　·　[Chinese page (authoritative)](./def.locally-finite-family.md)
 
-- [dep.locally-finite-family-uses-closed-set](../proofs/dep.locally-finite-family-uses-closed-set.en.md) · definition (draft)
+After forgetting the topology, a locally finite indexed family is a special case of `def.point-finite-family`: at any point its locally finite neighborhood meets only finitely many members, including all members containing the point. Thus only finitely many indices contain the point. One may also put the entire family in a single layer, leaving all other layers empty, giving `def.sigma-locally-finite`; this does not imply that every countable union of locally finite layers is point-finite.
 
-- [dep.lf-finite-set](../proofs/dep.lf-finite-set.en.md) · definition (draft)
+## Incoming relations and proofs
 
-- [dep.pcp-discrete-lf](../proofs/dep.pcp-discrete-lf.en.md) · implication (draft)
-
-
-Cite: `def.locally-finite-family` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/def.locally-finite-family.en.4.md

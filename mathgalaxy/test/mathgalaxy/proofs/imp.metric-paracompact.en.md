@@ -1,11 +1,11 @@
 # imp.metric-paracompact · implication · draft translation
 
-def.metric-space + def.discrete-family + thm.wellordering + def.paracompact ⇒ thm.metric-paracompact
+prop.metric-sigma-discrete-refinement + def.metric-space + def.discrete-family + def.paracompact ⇒ thm.metric-paracompact
 
 Building discrete families of open sets by scale and trimming later layers with increasing closed sets
 
-**Layered refinement.** Well-order the indices of any open cover $\{U_\alpha\}$, and write $a(x)$ for the index of the first open set containing $x$. Set $r_n=2^{-n}$, with $n\ge1$, and define
+By `prop.metric-sigma-discrete-refinement`, choose a sigma-discrete open refinement of the original cover, index its layers by $n\ge1$, and put $r_n=2^{-n}$.
 
-$$V_{n,\alpha}=\bigcup\{B(x,r_n):a(x)=\alpha,\ B(x,3r_n)\subseteq U_\alpha\}.$$
+**From a countable union of locally finite families to a locally finite refinement.** We are still in the metric space, and each layer obtained above is a discrete family and hence locally finite. Let $A_n$ be the union of the members of the first $n$ layers, set $F_0=\emptyset$, and define
 
 > continued in proofs/imp.metric-paracompact.en.2.md

@@ -3,7 +3,7 @@
 layer 33 · 定义 · 辛流形与 Hamilton 力学 · 微分几何
 [在星图里打开](../#n=def.symplectic-manifold)　·　[节点索引](../index.md)
 
-相关性质与结果 · [辛体积形式](./prop.symplectic-volume.md)
+相关性质与结果 · [辛体积形式](./prop.symplectic-volume.md) · [辛向量场的局部与全局 Hamilton 判据](./prop.symplectic-vector-field-criterion.md)
 
 设 $M$ 是无边界光滑流形，$\omega$ 是 $M$ 上的光滑二形式。若 $\omega$ 是闭形式（$\mathrm d\omega=0$），且对每一点 $p\in M$，$(T_pM,\omega_p)$ 都是辛空间，即 $\omega_p$ 交错且非退化，则称 $\omega$ 是**辛形式**，称 $(M,\omega)$ 为**辛流形**。
 

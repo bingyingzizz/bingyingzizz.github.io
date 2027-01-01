@@ -2,12 +2,7 @@
 English entry · root `../`
 [in graph](../#n=lem.planar-divergence-c1)　·　[Chinese page (authoritative)](./lem.planar-divergence-c1.md)
 
-- [def-link.jordan-curve-planar-divergence-c1](../proofs/def-link.jordan-curve-planar-divergence-c1.en.md) · definition (reviewed)
+## Notes · **draft**
+**Special case with smooth boundary.** If the boundary is additionally smooth so that $M=\overline\Omega$ is a compact smooth manifold with boundary, oriented by the standard plane orientation, apply `thm.divergence-theorem` with the Euclidean metric and the smooth vector field $X=(x/2,y/2)$, for which $\operatorname{div}X=1$. Along the positively oriented boundary, the outward normal and arc length satisfy $N\,ds=(dy,-dx)$. Thus the boundary flux is $\frac12\int_{\partial\Omega}(x\,dy-y\,dx)$ and the volume integral is the area of the region. A merely 
 
-- [def-link.partition-of-unity-planar-divergence-c1](../proofs/def-link.partition-of-unity-planar-divergence-c1.en.md) · definition (reviewed)
-
-- [imp.planar-divergence-c1](../proofs/imp.planar-divergence-c1.en.md) · implication (draft)
-
-
-Cite: `lem.planar-divergence-c1` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/lem.planar-divergence-c1.en.3.md

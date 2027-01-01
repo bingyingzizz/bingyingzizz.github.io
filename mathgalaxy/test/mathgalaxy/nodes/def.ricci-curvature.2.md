@@ -4,7 +4,7 @@
 ## 陈述（续）
 **在做什么**：把曲率张量缩并一次得到 Ricci 曲率、再缩并一次得到数量曲率 —— 这两个更粗的量才是 Einstein 方程里出现的对象。
 
-设 $(M,g)$ 是 Riemann 流形，$R$ 是曲率算子。**Ricci 曲率**是
+设 $(M,g)$ 是 Riemann 流形，$R$ 是其 Levi-Civita 联络的曲率算子（`def.curvature-tensor`）。**Ricci 曲率**是
 
 $$\operatorname{Ric}(X,Y) := \operatorname{tr}\bigl(Z\mapsto R(Z,X)Y\bigr) = \sum_{k}\langle R(e_{k},X)Y,e_{k}\rangle ,$$
 

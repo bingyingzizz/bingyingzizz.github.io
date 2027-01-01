@@ -1,4 +1,4 @@
-# imp.tu-bianchi · implication · reviewed translation
+# imp.tu-bianchi · implication · draft translation
 
 Applying each term to an arbitrary vector field $W$ gives by definition of covariant differentiation
 

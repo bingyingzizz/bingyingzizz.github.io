@@ -5,9 +5,9 @@
 - 被 [`prop.symplectic-volume`](../nodes/prop.symplectic-volume.md) 辛体积形式 用
 - 被 [`prop.cotangent-symplectic`](../nodes/prop.cotangent-symplectic.md) 余切丛的典范辛形式 用
 - ⇒ [`prop.symplectic-volume`](../nodes/prop.symplectic-volume.md) 辛体积形式
+- ⇒ [`prop.cotangent-symplectic`](../nodes/prop.cotangent-symplectic.md) 余切丛的典范辛形式
 - 被 [`prop.hamilton-flow`](../nodes/prop.hamilton-flow.md) Hamilton 方程与 Liouville 定理 用
 - 被 [`thm.darboux`](../nodes/thm.darboux.md) Darboux 定理 用
 - 被 [`def.hamiltonian-vector-field`](../nodes/def.hamiltonian-vector-field.md) Hamilton 向量场 用
-- 被 [`def.poisson-bracket`](../nodes/def.poisson-bracket.md) Poisson 括号 用
 
 > 续见 [nodes/def.symplectic-manifold.5.md](./def.symplectic-manifold.5.md)

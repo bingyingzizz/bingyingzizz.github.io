@@ -1,10 +1,13 @@
-# stereographic projection　`prop.stereographic-circle`
+# Stereographic Projection: Circles on the Sphere Correspond to Generalized Circles, and Angles Are Preserved　`prop.stereographic-circle`
 English entry · root `../`
 [in graph](../#n=prop.stereographic-circle)　·　[Chinese page (authoritative)](./prop.stereographic-circle.md)
 
-Moreover it **preserves angles**: the angle between two curves on the sphere equals their angle in the plane.
+## Statement · **draft**
+Stereographic projection $\pi:S^{2}\to\widehat{\mathbb{C}}$ maps circles on $S^{2}$ to generalized circles in $\widehat{\mathbb{C}}$:
 
-## Notes · **reviewed**
-When the plane $ax+by+cw=d$ cuts out a nondegenerate circle, its projection depends on whether it passes through the north pole. If $c=d$, removing the north pole and projecting gives a line. Otherwise the projection is a circle. The proof gives the details of completing the square and computing the metric.
+1. A circle not passing through the north pole $N$ $\mapsto$ an ordinary circle in the complex plane;
+2. A circle through the north pole $N$ $\mapsto$ a straight line in the complex plane (adjoining $\infty$ gives a circle through $\infty$).
+
+Conversely, every generalized circle in $\widehat{\mathbb{C}}$ is the image of some circle on $S^{2}$.
 
 > continued in nodes/prop.stereographic-circle.en.3.md

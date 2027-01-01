@@ -13,8 +13,8 @@
 - prop.induced-character-formula　诱导表示的特征标公式　layer 25
 - prop.character-operations　特征标的运算　layer 25
 - prop.square-characters　对称平方与外平方的特征标　layer 27
-- lem.fixed-space-dimension　不动点维数与特征标　layer 31
-- prop.character-inner-product-hom　特征标配对与 Hom 维数　layer 32
-- cor.group-character-determines　群特征标决定表示　layer 33
+- lem.fixed-space-dimension　不动点维数与特征标　layer 32
+- prop.character-inner-product-hom　特征标配对与 Hom 维数　layer 33
+- cor.group-character-determines　群特征标决定表示　layer 34
 
 > 续见 `index/algebra.character-theory.2.md`

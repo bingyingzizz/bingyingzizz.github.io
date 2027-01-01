@@ -1,6 +1,6 @@
 # K-有界零调 推出 零调　`cor.k-acyclic-acyclic`
 $K$-有界零调 $\implies$ 通常零调
-layer 26 · 推论 · 凝聚态导出函子 · 凝聚态数学+同调代数
+layer 28 · 推论 · 凝聚态导出函子 · 凝聚态数学+同调代数
 [在星图里打开](../#n=cor.k-acyclic-acyclic)　·　[节点索引](../index.md)
 
 所属主题 · [K-有界正合](./def.k-bounded-exact.md)

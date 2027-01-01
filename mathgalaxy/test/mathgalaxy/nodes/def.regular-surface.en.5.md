@@ -2,18 +2,8 @@
 English entry · root `../`
 [in graph](../#n=def.regular-surface)　·　[Chinese page (authoritative)](./def.regular-surface.md)
 
-- [dep.cross-regular-surface](../proofs/dep.cross-regular-surface.en.md) · definition (draft)
+**Special case.** In the immersion branch of `def.submersion-immersion`, take domain dimension two, target dimension three, and require twice continuous differentiability. The two columns of the differential are $r_u,r_v$; they are linearly independent exactly when $r_u\times r_v\ne0$, that is, when the differential has rank two and is injective at every point. This is precisely the regularity condition here. Immersion requires a locally injective differential, not a global homeomorphism onto the image, so regularity does not imply embedding.
 
-- [dep.dg-ext-inner](../proofs/dep.dg-ext-inner.en.md) · definition (draft)
+## Incoming relations and proofs
 
-- [dep.dg-ext-differential](../proofs/dep.dg-ext-differential.en.md) · definition (draft)
-
-- [e186.analogy](../proofs/e186.analogy.en.md) · analogy (draft)
-
-- [dep.regsurf-smooth](../proofs/dep.regsurf-smooth.en.md) · definition (reviewed)
-
-- [ana.topo-regsurf](../proofs/ana.topo-regsurf.en.md) · analogy (reviewed)
-
-
-Cite: `def.regular-surface` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/def.regular-surface.en.6.md

@@ -1,6 +1,6 @@
 # imp.riesz-lp · implication · draft translation
 
-thm.riesz-sigma-finite + prop.duality-isometry + prop.finite-integral-consequences + prop.integral-zero-iff ⇒ thm.riesz-representation-lp
+thm.riesz-sigma-finite + prop.duality-isometry + prop.finite-integral-positive-set + prop.integral-zero-iff ⇒ thm.riesz-representation-lp
 
 Taking the supremum of norms of representing densities on sigma-finite subsets
 

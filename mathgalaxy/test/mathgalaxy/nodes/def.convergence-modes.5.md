@@ -1,4 +1,4 @@
-# 五种收敛　`def.convergence-modes`　·　续页（第 5 页）
+# L¹ 收敛　`def.convergence-modes`　·　续页（第 5 页）
 [在星图里打开](../#n=def.convergence-modes)　·　第 1 页 [nodes/def.convergence-modes.md](./def.convergence-modes.md)　·　上一页 [nodes/def.convergence-modes.4.md](./def.convergence-modes.4.md)
 
 ## 为什么成立（入边，证明在 proofs/）（续）

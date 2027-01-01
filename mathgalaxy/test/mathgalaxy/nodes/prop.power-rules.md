@@ -1,5 +1,5 @@
-# 指数律与幂的单调性　`prop.power-rules`
-指数律
+# 整数指数律　`prop.power-rules`
+含幺环上的整数指数律
 layer 13 · 命题 · 实数的运算与不等式 · 数学分析
 [在星图里打开](../#n=prop.power-rules)　·　[节点索引](../index.md)
 
@@ -15,13 +15,13 @@ $$(ab)^n=a^nb^n$$
 
 （$n<0$ 时要求 $a,b$ 均可逆）。
 
-若 $K$ 是有序域，$a>1$，则对任意整数 $m,n$ 有 $m<n\iff a^m<a^n$；若 $0<a<1$，则不等号反向；$a=1$ 时 $a^n=1$。
+## 它能推出什么 / 谁在用它
+- ⇒ [`prop.nonnegative-power-monotone`](../nodes/prop.nonnegative-power-monotone.md) 非负底数的正整数幂严格递增
+
+- …另有出边，续页见 [第 3 页](./prop.power-rules.3.md)
 
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [第 2 页](./prop.power-rules.2.md)
-
-## 它能推出什么 / 谁在用它
-- …另有出边，续页见 [第 4 页](./prop.power-rules.4.md)
 
 refs: Lang, Algebra, Ch. I；J. S. Milne, Group Theory, v4.01 (2025-11-06), equation (4), p. 9（群中整数幂规则；环和有序域版本见此处证明）
 

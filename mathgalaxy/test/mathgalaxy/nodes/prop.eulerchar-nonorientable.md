@@ -1,6 +1,6 @@
 # Euler 示性数与不可定向亏格　`prop.eulerchar-nonorientable`
 闭不可定向曲面：$\chi = 2 - k$
-layer 35 · 命题 · 曲面的地形 · 拓扑学
+layer 37 · 命题 · 曲面的地形 · 拓扑学
 [在星图里打开](../#n=prop.eulerchar-nonorientable)　·　[节点索引](../index.md)
 
 特例 · [克莱因瓶的 Euler 示性数与亏格](./prop.klein-bottle-euler-genus.md)

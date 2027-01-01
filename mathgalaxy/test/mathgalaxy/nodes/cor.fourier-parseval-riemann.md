@@ -1,7 +1,9 @@
 # Riemann 可积函数的 Parseval 等式　`cor.fourier-parseval-riemann`
 Riemann 可积函数的 Parseval 等式
-layer 40 · 推论 · Riemann 积分 · 数学分析
+layer 41 · 推论 · Riemann 积分 · 数学分析
 [在星图里打开](../#n=cor.fourier-parseval-riemann)　·　[节点索引](../index.md)
+
+一般结论 · [圆周 L² 的 Fourier 均方收敛与 Parseval 等式](./thm.fourier-parseval-l2-circle.md)
 
 
 > 陈述续见 [第 2 页](./cor.fourier-parseval-riemann.2.md)

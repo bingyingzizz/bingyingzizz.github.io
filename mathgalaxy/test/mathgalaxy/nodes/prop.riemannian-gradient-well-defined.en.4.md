@@ -2,8 +2,6 @@
 English entry · root `../`
 [in graph](../#n=prop.riemannian-gradient-well-defined)　·　[Chinese page (authoritative)](./prop.riemannian-gradient-well-defined.md)
 
-- [imp.riemannian-gradient-well-defined](../proofs/imp.riemannian-gradient-well-defined.en.md) · implication (draft)
+is smooth; the pointwise differentiability definition of the Euclidean gradient itself does not require such global smoothness.
 
-
-Cite: `prop.riemannian-gradient-well-defined` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/prop.riemannian-gradient-well-defined.en.5.md

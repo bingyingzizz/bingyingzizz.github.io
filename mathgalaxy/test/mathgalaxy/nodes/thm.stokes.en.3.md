@@ -2,20 +2,6 @@
 English entry · root `../`
 [in graph](../#n=thm.stokes)　·　[Chinese page (authoritative)](./thm.stokes.md)
 
-- [dep.tu-integral-stokes](../proofs/dep.tu-integral-stokes.en.md) · definition (reviewed)
+**Precise scope of the related formulas.** The interval case above agrees with `thm.ftc-riemann-part2` for a smooth function. On a positive-dimensional compact oriented Riemannian manifold for a smooth vector field $X$ take $\omega=\iota_X\mathrm dV_g$; the exterior-derivative characterization of divergence and induced boundary orientation give the formula in `thm.divergence-theorem` (its degenerate zero-dimensional case is understood separately). When the parameter domain is a cube or simplex with corners, it cannot unconditionally be treated as an ordinary smooth manifold with boundary; the pullbacks, face signs, and linear extension are handled by the independent parameter-domain proof
 
-- [dep.tu-d-stokes](../proofs/dep.tu-d-stokes.en.md) · definition (draft)
-
-- [imp.tu-stokes](../proofs/imp.tu-stokes.en.md) · implication (draft)
-
-- [dep.mf3-form-stokes](../proofs/dep.mf3-form-stokes.en.md) · definition (reviewed)
-
-- [dep.mf3-stokes-dmanifold](../proofs/dep.mf3-stokes-dmanifold.en.md) · definition (draft)
-
-- [dep.mf3-stokes-orientmanifold](../proofs/dep.mf3-stokes-orientmanifold.en.md) · definition (reviewed)
-
-- [dep.stokes-boundary-orientation](../proofs/dep.stokes-boundary-orientation.en.md) · definition (draft)
-
-
-Cite: `thm.stokes` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/thm.stokes.en.4.md

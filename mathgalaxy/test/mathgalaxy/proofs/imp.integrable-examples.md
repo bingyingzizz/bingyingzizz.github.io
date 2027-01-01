@@ -1,7 +1,7 @@
 # 振幅判据 + 一致连续 $\implies$ 可积性三例
 `imp.integrable-examples` · 推出 · strong 边 · 根 `../`
 
-`thm.riemann-criterion` 可积的振幅判据 + `thm.uniform-continuity-compact` 紧集上连续 ⟹ 一致连续 + `lem.archimedean` Archimedes 性质 → `prop.integrable-examples` 哪些函数可积
+`thm.riemann-criterion` 可积的振幅判据 + `thm.uniform-continuity-compact` 紧集上连续 ⟹ 一致连续 + `lem.archimedean` Archimedes 性质 + `prop.archimedean-ordered-field-rational-density` 阿基米德有序域中有理数稠密 → `prop.integrable-examples` 哪些函数可积
 
 **① 连续 $\implies$ 可积。** 设 $f$ 在 $[a, b]$ 上连续。
 
@@ -12,7 +12,5 @@
 $$U(f, P) - L(f, P) = \sum_i \omega_i \Delta x_i \le \frac{\varepsilon}{b - a} \sum_i \Delta x_i = \varepsilon$$
 
 由振幅判据可积。
-
-**② 单调 $\implies$ 可积。** 设 $f$ 递增。取等距分割 $x_i = a + i\,(b - a)/n$，则第 $i$ 段上 $M_i = f(x_i)$、$m_i = f(x_{i-1})$，振幅和
 
 > 续见 proofs/imp.integrable-examples.2.md

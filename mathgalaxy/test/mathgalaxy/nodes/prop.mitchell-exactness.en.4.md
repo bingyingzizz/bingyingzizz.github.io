@@ -1,19 +1,7 @@
-# Refinement of the Embedding Theorem　`prop.mitchell-exactness`
+# Fully faithful exact functors preserve finite limits and colimits, reflect projectives and injectives　`prop.mitchell-exactness`
 English entry · root `../`
 [in graph](../#n=prop.mitchell-exactness)　·　[Chinese page (authoritative)](./prop.mitchell-exactness.md)
 
-- [dep.61-image-to-mitchell-exactness](../proofs/dep.61-image-to-mitchell-exactness.en.md) · definition (draft)
+otient map, so the quotient map has no section; consequently the monomorphism has no retraction either. Hence $E(\mathbb F_p)=\mathbb Z/p$ is neither projective nor injective.
 
-- [dep.mitchell-projinj](../proofs/dep.mitchell-projinj.en.md) · definition (draft)
-
-- [dep.mitchell-ff](../proofs/dep.mitchell-ff.en.md) · definition (draft)
-
-- [dep.mitchell-exact](../proofs/dep.mitchell-exact.en.md) · definition (draft)
-
-- [def-link.mitchell-abelian](../proofs/def-link.mitchell-abelian.en.md) · definition (reviewed)
-
-- [imp-link.fm-mitchell](../proofs/imp-link.fm-mitchell.en.md) · implication (draft)
-
-
-Cite: `prop.mitchell-exactness` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/prop.mitchell-exactness.en.5.md

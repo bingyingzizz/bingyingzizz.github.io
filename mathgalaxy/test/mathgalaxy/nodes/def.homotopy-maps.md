@@ -3,7 +3,7 @@
 layer 7 · 定义 · 基本群 · 拓扑学
 [在星图里打开](../#n=def.homotopy-maps)　·　[节点索引](../index.md)
 
-相关性质与结果 · [相对同伦是等价关系](./prop.relative-homotopy-equivalence.md)
+相关性质与结果 · [相对映射同伦](./def.relative-homotopy-maps.md)
 
 
 > 陈述续见 [第 2 页](./def.homotopy-maps.2.md)

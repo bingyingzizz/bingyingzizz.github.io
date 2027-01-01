@@ -1,6 +1,6 @@
 # 一致收敛的 Abel 判别法　`thm.uniform-abel-dirichlet`
 函数项级数乘积项的 Abel 判别法
-layer 31 · 定理 · 函数列、幂级数与初等函数 · 数学分析
+layer 30 · 定理 · 函数列、幂级数与初等函数 · 数学分析
 [在星图里打开](../#n=thm.uniform-abel-dirichlet)　·　[节点索引](../index.md)
 
 设 $X$ 为集合，实值函数列 $u_n,v_n:X\to\mathbb R$（$n\ge1$）。对每个固定的 $x\in X$，数列 $(v_n(x))_n$ 单调，单调方向可以依赖于 $x$。 若 $\sum u_n$ 在 $X$ 上一致收敛，且 $(v_n)$ 一致有界，即存在 $K\ge0$ 使 $|v_n(x)|\le K$ 对一切 $n$ 与 $x$ 成立，则 $\sum u_nv_n$ 在 $X$ 上一致收敛。

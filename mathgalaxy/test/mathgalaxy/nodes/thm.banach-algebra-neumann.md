@@ -1,6 +1,6 @@
 # Banach 代数的 Neumann 级数　`thm.banach-algebra-neumann`
 Banach 代数中范数小于一的扰动可逆
-layer 26 · 定理 · 赋范空间与有界算子 · 泛函分析
+layer 27 · 定理 · 赋范空间与有界算子 · 泛函分析
 [在星图里打开](../#n=thm.banach-algebra-neumann)　·　[节点索引](../index.md)
 
 

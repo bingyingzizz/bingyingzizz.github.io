@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 32 · lemma · cluster Arithmetic Functions and Distribution of Primes (`number.functions`) · Number Theory
+layer 33 · lemma · cluster Arithmetic Functions and Distribution of Primes (`number.functions`) · Number Theory
 names: `Abel transform` (short) · `Abel transform for theta and pi` (full)
 
 ## Statement · **reviewed**

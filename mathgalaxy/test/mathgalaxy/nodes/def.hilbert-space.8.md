@@ -8,6 +8,6 @@
 - 被 [`thm.adjoint-hilbert`](../nodes/thm.adjoint-hilbert.md) Hilbert 空间上伴随的存在与范数 用
 - 被 [`thm.separable-hilbert-is-l2`](../nodes/thm.separable-hilbert-is-l2.md) Hilbert 空间的正交基坐标 用
 - 被 [`thm.projection-convex`](../nodes/thm.projection-convex.md) 凸闭集的最近点 用
-- 被 [`prop.banach-as-condensed`](../nodes/prop.banach-as-condensed.md) Banach 空间都是凝聚态阿贝尔群 用
+- 被 [`prop.banach-as-condensed`](../nodes/prop.banach-as-condensed.md) 赋范空间都是凝聚态阿贝尔群 用
 
 > 续见 [nodes/def.hilbert-space.9.md](./def.hilbert-space.9.md)

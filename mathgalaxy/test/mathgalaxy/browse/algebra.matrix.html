@@ -54,13 +54,6 @@
   
   <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.matrix.html">矩阵</a> · <a href="../nodes/def.permutation-group.html">置换群与对称群</a> · <a href="../nodes/def.alternating-group.html">符号与交错群</a></p>
 </li>
-<li class="an" id="def.elementary-matrix">
-  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.elementary-matrix.html">初等变换与初等矩阵</a><span class="an-en" lang="en">Elementary operations and elementary matrices</span><code>def.elementary-matrix</code><span class="lay" title="依赖深度 dependency depth">L9</span></div>
-  <div class="an-stm"><p>在<a class="pn-xlink" data-xlink="def.ring" href="../nodes/def.ring.html" title="环">含幺交换环</a> <span class="mx">$K$</span> 上，<strong>初等行变换</strong>有三种：交换两行，将一行乘以<a class="pn-xlink" data-xlink="def.power" href="../nodes/def.power.html" title="整数幂">可逆元</a>，或将另一行的任意倍数加到这一行。把行换成列得到初等列变换。对<a class="pn-xlink" data-xlink="thm.matrix-ring" href="../nodes/thm.matrix-ring.html" title="M_n(K) 是环">单位矩阵</a>做一次初等行变换得到的<a class="pn-xlink" data-xlink="def.matrix" href="../nodes/def.matrix.html" title="矩阵">矩阵</a>称为<strong>初等矩阵</strong>。</p></div>
-  
-  
-  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.power.html">整数幂</a> · <a href="../nodes/def.matrix.html">矩阵</a></p>
-</li>
 <li class="an" id="def.matrix-operations">
   <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.matrix-operations.html">矩阵的加法与乘法</a><span class="an-en" lang="en">Addition and multiplication of matrices</span><code>def.matrix-operations</code><span class="lay" title="依赖深度 dependency depth">L9</span></div>
   <div class="an-stm"><p>设 <span class="mx">$K$</span> 是<a class="pn-xlink" data-xlink="def.ring" href="../nodes/def.ring.html" title="环">含幺环</a>，<span class="mx">$c\in K$</span> 为左乘标量，<span class="mx">$A = (a_{ij})$</span>、<span class="mx">$B = (b_{ij})$</span> 同型（都是 <span class="mx">$m \times n$</span>）。</p><p><strong>加法与数乘</strong>（逐分量）：</p><div class="mx mx-d">$$(A + B)_{ij} := a_{ij} + b_{ij}, \qquad (cA)_{ij} := c\,a_{ij}$$</div><p><strong>乘法</strong>：设 <span class="mx" data-mg-linked-tex="A \in \href{../nodes/def.matrix.html}{M_{m \times n}(K)}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.matrix.html&quot;,&quot;target&quot;:&quot;def.matrix&quot;}]">$A \in M_{m \times n}(K)$</span>、<span class="mx" data-mg-linked-tex="B \in \href{../nodes/def.matrix.html}{M_{n \times p}(K)}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.matrix.html&quot;,&quot;target&quot;:&quot;def.matrix&quot;}]">$B \in M_{n \times p}(K)$</span>，则 <span class="mx" data-mg-linked-tex="AB \in \href{../nodes/def.matrix.html}{M_{m \times p}(K)}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.matrix.html&quot;,&quot;target&quot;:&quot;def.matrix&quot;}]">$AB \in M_{m \times p}(K)$</span> 定义为</p><div class="mx mx-d">$$(AB)_{ij} := \sum_{k=1}^{n} a_{ik} b_{kj}$$</div><p>（<span class="mx">$A$</span> 的列数必须等于 <span class="mx">$B$</span> 的行数，否则不定义。）</p><p>允许零行或零列，逐分量运算在空指标上唯一确定。若中间维数 <span class="mx">$n=0$</span>，上式中的空和为 <span class="mx">$K$</span> 的零元；<span class="mx">$I_0$</span> 为唯一的 <span class="mx">$0\times0$</span> 空<a class="pn-xlink" data-xlink="def.matrix" href="../nodes/def.matrix.html" title="矩阵">矩阵</a>，矩阵乘法把它作为零维对象的恒等矩阵。</p></div>
@@ -96,6 +89,13 @@
   
   <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.alternating-group.html">符号与交错群</a> · <a href="../nodes/def.multilinear-form.html">多重线性型</a></p>
 </li>
+<li class="an" id="def.elementary-matrix">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.elementary-matrix.html">初等变换与初等矩阵</a><span class="an-en" lang="en">Elementary operations and elementary matrices</span><code>def.elementary-matrix</code><span class="lay" title="依赖深度 dependency depth">L10</span></div>
+  <div class="an-stm"><p>在<a class="pn-xlink" data-xlink="def.ring" href="../nodes/def.ring.html" title="环">含幺交换环</a> <span class="mx">$K$</span> 上，<strong>初等行变换</strong>有三种：交换两行，将一行乘以<a class="pn-xlink" data-xlink="def.power" href="../nodes/def.power.html" title="整数幂">可逆元</a>，或将另一行的任意倍数加到这一行。把行换成列得到初等列变换。对<a class="pn-xlink" data-xlink="thm.matrix-ring" href="../nodes/thm.matrix-ring.html" title="M_n(K) 是环">单位矩阵</a>做一次初等行变换得到的<a class="pn-xlink" data-xlink="def.matrix" href="../nodes/def.matrix.html" title="矩阵">矩阵</a>称为<strong>初等矩阵</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.power.html">整数幂</a> · <a href="../nodes/def.matrix.html">矩阵</a></p>
+</li>
 <li class="an" id="def.invertible-matrix">
   <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.invertible-matrix.html">可逆矩阵</a><span class="an-en" lang="en">Invertible matrix</span><code>def.invertible-matrix</code><span class="lay" title="依赖深度 dependency depth">L10</span></div>
   <div class="an-stm"><p><a class="pn-xlink" data-xlink="def.ring" href="../nodes/def.ring.html" title="环">含幺环</a> <span class="mx">$K$</span> 上的<a class="pn-xlink" data-xlink="def.matrix" href="../nodes/def.matrix.html" title="矩阵">方阵</a> <span class="mx" data-mg-linked-tex="A\in \href{../nodes/def.matrix.html}{M_n(K)}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.matrix.html&quot;,&quot;target&quot;:&quot;def.matrix&quot;}]">$A\in M_n(K)$</span> 若存在 <span class="mx">$B$</span> 满足 <span class="mx">$AB=BA=I_n$</span>，称 <span class="mx">$A$</span> <strong>可逆</strong>，称 <span class="mx">$B$</span> 为它的逆矩阵，记作 <span class="mx">$A^{-1}$</span>。全体可逆矩阵记作 <span class="mx">$\operatorname{GL}_n(K)$</span>，称为<strong>一般线性群</strong>。</p></div>
@@ -109,13 +109,6 @@
   
   
   <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.matrix.html">矩阵</a> · <a href="../nodes/def.determinant.html">行列式</a> · <a href="../nodes/def.ring.html">环</a></p>
-</li>
-<li class="an" id="def.reduced-row-echelon-form">
-  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.reduced-row-echelon-form.html">行简化阶梯形</a><span class="an-en" lang="en">Reduced row echelon form (RREF)</span><code>def.reduced-row-echelon-form</code><span class="lay" title="依赖深度 dependency depth">L10</span></div>
-  <div class="an-stm"><p>设 <span class="mx">$K$</span> 为<a class="pn-xlink" data-xlink="def.field" href="../nodes/def.field.html" title="域">域</a>。<a class="pn-xlink" data-xlink="def.row-echelon-form" href="../nodes/def.row-echelon-form.html" title="行阶梯形">行阶梯形</a>矩阵 <span class="mx" data-mg-linked-tex="R\in \href{../nodes/def.matrix.html}{M_{m\times n}(K)}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.matrix.html&quot;,&quot;target&quot;:&quot;def.matrix&quot;}]">$R\in M_{m\times n}(K)$</span> 若每个主元都是 <span class="mx">$1$</span>，且每个主元所在列的其他元素全为 <span class="mx">$0$</span>，称 <span class="mx">$R$</span> 为<strong>行简化阶梯形</strong>（RREF）。若矩阵 <span class="mx">$A$</span> 经有限次<a class="pn-xlink" data-xlink="def.elementary-matrix" href="../nodes/def.elementary-matrix.html" title="初等变换与初等矩阵">初等行变换</a>得到这样的 <span class="mx">$R$</span>，则称 <span class="mx">$R$</span> 是 <span class="mx">$A$</span> 的行简化阶梯形。</p></div>
-  
-  
-  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.row-echelon-form.html">行阶梯形</a> · <a href="../nodes/def.elementary-matrix.html">初等变换与初等矩阵</a></p>
 </li>
 <li class="an" id="def.equivalent-matrices">
   <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.equivalent-matrices.html">相抵矩阵（等价矩阵）</a><span class="an-en" lang="en">Equivalent matrices</span><code>def.equivalent-matrices</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
@@ -137,6 +130,13 @@
   
   
   <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.matrix-minor.html">矩阵的子矩阵与子式</a> · <a href="../nodes/def.matrix.html">矩阵</a> · <a href="../nodes/def.determinant.html">行列式</a></p>
+</li>
+<li class="an" id="def.reduced-row-echelon-form">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.reduced-row-echelon-form.html">行简化阶梯形</a><span class="an-en" lang="en">Reduced row echelon form (RREF)</span><code>def.reduced-row-echelon-form</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 为<a class="pn-xlink" data-xlink="def.field" href="../nodes/def.field.html" title="域">域</a>。<a class="pn-xlink" data-xlink="def.row-echelon-form" href="../nodes/def.row-echelon-form.html" title="行阶梯形">行阶梯形</a>矩阵 <span class="mx" data-mg-linked-tex="R\in \href{../nodes/def.matrix.html}{M_{m\times n}(K)}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.matrix.html&quot;,&quot;target&quot;:&quot;def.matrix&quot;}]">$R\in M_{m\times n}(K)$</span> 若每个主元都是 <span class="mx">$1$</span>，且每个主元所在列的其他元素全为 <span class="mx">$0$</span>，称 <span class="mx">$R$</span> 为<strong>行简化阶梯形</strong>（RREF）。若矩阵 <span class="mx">$A$</span> 经有限次<a class="pn-xlink" data-xlink="def.elementary-matrix" href="../nodes/def.elementary-matrix.html" title="初等变换与初等矩阵">初等行变换</a>得到这样的 <span class="mx">$R$</span>，则称 <span class="mx">$R$</span> 是 <span class="mx">$A$</span> 的行简化阶梯形。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.row-echelon-form.html">行阶梯形</a> · <a href="../nodes/def.elementary-matrix.html">初等变换与初等矩阵</a></p>
 </li>
 <li class="an" id="prop.elementary-action">
   <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.elementary-action.html">初等矩阵如何作用在行与列上</a><span class="an-en" lang="en">How elementary matrices act on rows and columns</span><code>prop.elementary-action</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
@@ -373,8 +373,8 @@
 <nav class="at-pn"><a href="algebra.solvable.html">← 合成列与可解群</a><a href="./">目录 Atlas</a><a href="algebra.polynomial.html">多项式与因式分解 →</a></nav>
 </main>
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>d6a7ba4e0a</code> ·
-     3443 nodes / 14273 edges ·
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>e5912d7a46</code> ·
+     3483 nodes / 14402 edges ·
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
   <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
      <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·

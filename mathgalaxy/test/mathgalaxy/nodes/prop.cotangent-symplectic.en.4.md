@@ -2,14 +2,10 @@
 English entry · root `../`
 [in graph](../#n=prop.cotangent-symplectic)　·　[Chinese page (authoritative)](./prop.cotangent-symplectic.md)
 
-## Incoming relations and proofs
+- [imp.sm-canonical](../proofs/imp.sm-canonical.en.md) · implication (draft)
 
-- [dep.exterior-derivative-manifold-to-cotangent-symplectic](../proofs/dep.exterior-derivative-manifold-to-cotangent-symplectic.en.md) · definition (reviewed)
+- [dep.cotangent-symplectic-tautological](../proofs/dep.cotangent-symplectic-tautological.en.md) · definition (draft)
 
-- [dep.sm-canonical-pullback](../proofs/dep.sm-canonical-pullback.en.md) · definition (reviewed)
 
-- [dep.sm-canonical-differential](../proofs/dep.sm-canonical-differential.en.md) · definition (draft)
+Cite: `prop.cotangent-symplectic` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 
-- [dep.sm-canonical](../proofs/dep.sm-canonical.en.md) · definition (reviewed)
-
-> continued in nodes/prop.cotangent-symplectic.en.5.md

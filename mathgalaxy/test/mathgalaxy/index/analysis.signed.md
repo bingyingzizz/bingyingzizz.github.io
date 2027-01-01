@@ -1,7 +1,7 @@
 # 符号测度与分解 / Signed Measures and Decompositions（analysis.signed）· 节点清单（第 1/3 页）
 
 造出「带符号的测度」及其结构定理：Hahn 分解 → Jordan 分解 → 全变差 → Radon–Nikodym。
-中心天体 def.signed-measure　·　27 个节点　·　根 `../`　·　续页 `index/analysis.signed.2.md`
+中心天体 def.signed-measure　·　28 个节点　·　根 `../`　·　续页 `index/analysis.signed.2.md`
 
 - def.signed-measure　符号测度　layer 23
 - prop.measure-difference-signed　正测度之差构造符号测度　layer 24

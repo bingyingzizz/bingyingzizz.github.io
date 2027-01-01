@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 
-layer 23 · proposition · cluster Categories and Diagrams (`cat.basic`) · Category Theory
+layer 20 · proposition · cluster Categories and Diagrams (`cat.basic`) · Category Theory
 names: `Topos of G-sets` (short) · `The topos of sets with a group action` (full)
 
 ## Statement · **draft**

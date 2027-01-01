@@ -12,10 +12,10 @@ layer 28 · 定义 · 活动标架与结构方程 · 微分几何
 ## 为什么成立（入边，证明在 proofs/）
 - [`def.differential-form`](../nodes/def.differential-form.md) 微分形式（欧氏开集）：用到了定义 微分形式（欧氏开集）　[proofs/dep.dg-form-frame.md](../proofs/dep.dg-form-frame.md)
 
-- …另有入边，续页见 [第 6 页](./def.moving-frame.6.md)
+- …另有入边，续页见 [第 7 页](./def.moving-frame.7.md)
 
 ## 它能推出什么 / 谁在用它
-- …另有出边，续页见 [第 7 页](./def.moving-frame.7.md)
+- …另有出边，续页见 [第 8 页](./def.moving-frame.8.md)
 
 ## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative
 > English abstract 续见 [第 3 页](./def.moving-frame.3.md)

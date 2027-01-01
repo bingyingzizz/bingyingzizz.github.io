@@ -3,4 +3,4 @@
 
 ## 为什么成立（入边，证明在 proofs/）（续）
 - [`def.lebesgue-stieltjes`](../nodes/def.lebesgue-stieltjes.md) Lebesgue–Stieltjes 测度：用到了定义 Lebesgue–Stieltjes 测度　[proofs/dep.lebesgue-stieltjes-convergence-counterexamples.md](../proofs/dep.lebesgue-stieltjes-convergence-counterexamples.md)
-- [`def.convergence-modes`](../nodes/def.convergence-modes.md) 五种收敛：用到了定义 五种收敛　[proofs/def-link.modes-counterexamples.md](../proofs/def-link.modes-counterexamples.md)
+- [`def.convergence-modes`](../nodes/def.convergence-modes.md) L¹ 收敛：用到了定义 L¹ 收敛　[proofs/def-link.modes-counterexamples.md](../proofs/def-link.modes-counterexamples.md)

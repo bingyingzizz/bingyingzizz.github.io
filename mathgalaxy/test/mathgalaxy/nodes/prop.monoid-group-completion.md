@@ -3,6 +3,7 @@
 layer 21 · 命题 · 范畴与图 · 范畴论+抽象代数
 [在星图里打开](../#n=prop.monoid-group-completion)　·　[节点索引](../index.md)
 
+一般结论 · [小范畴的局部化存在](./prop.localization-paths.md)
 所属主题 · [幺半群范畴](./def.category-of-monoids.md)
 
 

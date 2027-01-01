@@ -2,14 +2,8 @@
 English entry · root `../`
 [in graph](../#n=prop.coinduction-adjunction)　·　[Chinese page (authoritative)](./prop.coinduction-adjunction.md)
 
-- [dep.coindadj-adjoint](../proofs/dep.coindadj-adjoint.en.md) · definition (draft)
+**Preservation of injective modules is a special case of a general result.** By `prop.scalar-restriction-exact`, restriction of scalars $f_{\ast}$ is exact, so as a left adjoint it preserves monomorphisms. Its right adjoint, coinduction, preserves injective modules by precisely the situation of `prop.right-adjoint-injective`. The adjunction between coinduction and restriction itself is still given by the Hom isomorphism in this statement.
 
-- [dep.coindadj-natural](../proofs/dep.coindadj-natural.en.md) · definition (draft)
+## Incoming relations and proofs
 
-- [dep.coindadj-injective](../proofs/dep.coindadj-injective.en.md) · definition (draft)
-
-- [imp.coinduction-adjunction](../proofs/imp.coinduction-adjunction.en.md) · implication (draft)
-
-
-Cite: `prop.coinduction-adjunction` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/prop.coinduction-adjunction.en.5.md

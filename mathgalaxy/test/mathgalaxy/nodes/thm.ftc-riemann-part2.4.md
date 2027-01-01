@@ -8,6 +8,6 @@
 - ⇒ [`prop.integration-by-parts`](../nodes/prop.integration-by-parts.md) 分部积分
 - ⇒ [`thm.raabe-test`](../nodes/thm.raabe-test.md) 拉阿伯判别法（Raabe）
 - ⇒ [`thm.bertrand-test`](../nodes/thm.bertrand-test.md) 贝特朗判别法（Bertrand）
-- ⇒ [`cor.abel-alternating-harmonic`](../nodes/cor.abel-alternating-harmonic.md) 交错调和级数的和
+- ⇒ [`lem.abel-summation-integral`](../nodes/lem.abel-summation-integral.md) Abel 分部求和的积分形式
 
 > 续见 [nodes/thm.ftc-riemann-part2.5.md](./thm.ftc-riemann-part2.5.md)

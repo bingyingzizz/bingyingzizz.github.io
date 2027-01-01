@@ -2,12 +2,13 @@
 [在星图里打开](../#n=def.cohomology)　·　第 1 页 [nodes/def.cohomology.md](./def.cohomology.md)　·　上一页 [nodes/def.cohomology.9.md](./def.cohomology.9.md)
 
 ## 它能推出什么 / 谁在用它（续）
-- 被 [`prop.cycle-boundary-sequences`](../nodes/prop.cycle-boundary-sequences.md) 闭链与边缘的短正合列 用
-- ⇒ [`prop.cycle-boundary-sequences`](../nodes/prop.cycle-boundary-sequences.md) 闭链与边缘的短正合列
-- ⇒ [`prop.acyclic-resolution-computation`](../nodes/prop.acyclic-resolution-computation.md) 零调消解计算导出函子
-- 被 [`prop.cohomology-integration-pairing`](../nodes/prop.cohomology-integration-pairing.md) 闭形式的积分配对 用
-- 被 [`def.cohomology-class`](../nodes/def.cohomology-class.md) 上同调类 用
-- 被 [`def.acyclic-complex`](../nodes/def.acyclic-complex.md) 零调复形 用
-- 被 [`def.characteristic-class`](../nodes/def.characteristic-class.md) 示性类 用
+- 被 [`prop.group-cohom-compute`](../nodes/prop.group-cohom-compute.md) 用标准消解计算群上同调 用
+- ⇒ [`thm.h1-crossed`](../nodes/thm.h1-crossed.md) 一维上同调与交叉同态
+- 被 [`def.de-rham-complex`](../nodes/def.de-rham-complex.md) de Rham 上同调 用
+- 被 [`thm.mayer-vietoris`](../nodes/thm.mayer-vietoris.md) Mayer–Vietoris 正合列（de Rham） 用
+- 被 [`thm.de-rham`](../nodes/thm.de-rham.md) de Rham 定理 用
+- 被 [`def.singular-cohomology`](../nodes/def.singular-cohomology.md) 奇异上同调 用
+- 被 [`prop.chain-homotopy-induced`](../nodes/prop.chain-homotopy-induced.md) 链同伦与诱导映射 用
+- ⇒ [`prop.chain-homotopy-induced`](../nodes/prop.chain-homotopy-induced.md) 链同伦与诱导映射
 
 > 续见 [nodes/def.cohomology.11.md](./def.cohomology.11.md)

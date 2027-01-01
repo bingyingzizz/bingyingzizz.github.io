@@ -3,9 +3,8 @@ English entry · root `../`
 [in graph](../#n=prop.injective-splitting)　·　[Chinese page (authoritative)](./prop.injective-splitting.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement draft · notes reviewed · name derived
 
-layer 22 · proposition · cluster Injective Modules and Divisible Groups (`hom.injective`) · Homological Algebra
+layer 23 · proposition · cluster Injective Modules and Divisible Groups (`hom.injective`) · Homological Algebra
 names: `Injective Splitting` (short) · `Splitting of Monomorphisms into an Injective` (full)
 
 ## Statement · **draft**

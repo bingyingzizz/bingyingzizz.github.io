@@ -3,6 +3,8 @@
 layer 10 · 定义 · 整环与分解 · 抽象代数
 [在星图里打开](../#n=def.domain-gcd)　·　[节点索引](../index.md)
 
+特例 · [最大公因数](./def.gcd.md)
+
 设 $R$ 是整环，$a,b\in R$。若 $d\in R$ 满足 $d\mid a$、$d\mid b$，且对任意 $c\in R$，由 $c\mid a$ 及 $c\mid b$ 可推出 $c\mid d$，则称 $d$ 是 $a,b$ 的一个最大公因子，记作 $d\sim\gcd(a,b)$（选定代表时也写 $d=\gcd(a,b)$）。
 
 ## 为什么成立（入边，证明在 proofs/）

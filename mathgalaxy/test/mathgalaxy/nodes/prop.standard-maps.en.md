@@ -2,7 +2,8 @@
 English entry · root `../`
 [in graph](../#n=prop.standard-maps)　·　[Chinese page (authoritative)](./prop.standard-maps.md)
 
-> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
+> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement reviewed · notes draft · name derived
 
 layer 49 · proposition · cluster Conformal Maps and Normal Families (`analysis.mapping`) · Complex Analysis
 

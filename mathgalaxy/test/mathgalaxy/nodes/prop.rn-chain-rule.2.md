@@ -1,17 +1,8 @@
 # Radon–Nikodym 导数的链式法则　`prop.rn-chain-rule`　·　续页（第 2 页）
 [在星图里打开](../#n=prop.rn-chain-rule)　·　第 1 页 [nodes/prop.rn-chain-rule.md](./prop.rn-chain-rule.md)
 
-## 陈述（续）
-设 $\nu$ 是 $\sigma$有限符号测度、$\mu$ 与 $\lambda$ 是 $\sigma$有限测度，且
-
-$$\nu \ll  \mu, \quad  \mu \ll  \lambda$$
-
-**(a)** 若 $g \in L^1(\nu)$，则 $g \frac{d\nu}{d\mu} \in L^1(\mu)$，且
-
-$$\int g d\nu = \int g \frac{d\nu}{d\mu} d\mu$$
-
-**(b)** 此时 $\nu \ll  \lambda$，且**链式法则**成立：
-
-$$\frac{d\nu}{d\lambda} = \frac{d\nu}{d\mu} \cdot \frac{d\mu}{d\lambda}\quad  (\lambda-\text{a.e.})$$
+## 为什么成立（入边，证明在 proofs/）（续）
+- [`thm.jordan-decomposition`](../nodes/thm.jordan-decomposition.md) Jordan 分解定理 + [`prop.signed-finiteness`](../nodes/prop.signed-finiteness.md) 符号测度与全变差的有限性 + [`prop.ac-and-variations`](../nodes/prop.ac-and-variations.md) 绝对连续与变差 + [`thm.lebesgue-radon-nikodym`](../nodes/thm.lebesgue-radon-nikodym.md) Lebesgue–Radon–Nikodym 定理 + [`prop.rn-change-of-measure`](../nodes/prop.rn-change-of-measure.md) RN 导数换测度公式 + [`prop.integral-zero-iff`](../nodes/prop.integral-zero-iff.md) 积分为零 ⟺ 几乎处处为零
+ + [`def.integral-real`](../nodes/def.integral-real.md) 扩充实值函数的积分：对正负变差分别换元，用 Radon–Nikodym 唯一性合并密度　[proofs/imp.rn-chain-rule.md](../proofs/imp.rn-chain-rule.md)
 
 > 续见 [nodes/prop.rn-chain-rule.3.md](./prop.rn-chain-rule.3.md)

@@ -3,5 +3,5 @@
 
 ## 为什么成立（入边，证明在 proofs/）（续）
  + [`prop.runge-domain-rational-approximation`](../nodes/prop.runge-domain-rational-approximation.md) 区域外极点的有理逼近：Runge 逼近 + 紧集上一致收敛 $\implies$ Mittag-Leffler　[proofs/imp.mittag-leffler.md](../proofs/imp.mittag-leffler.md)
-- [`def.entire-meromorphic`](../nodes/def.entire-meromorphic.md) 整函数与亚纯函数：用到了定义 整函数与亚纯函数　[proofs/def-link.mittag-meromorphic.md](../proofs/def-link.mittag-meromorphic.md)
+- [`def.entire-meromorphic`](../nodes/def.entire-meromorphic.md) 亚纯函数：用到了定义 亚纯函数　[proofs/def-link.mittag-meromorphic.md](../proofs/def-link.mittag-meromorphic.md)
 - [`def.laurent-series`](../nodes/def.laurent-series.md) Laurent 级数：用到了定义 Laurent 级数　[proofs/def-link.mittag-laurent.md](../proofs/def-link.mittag-laurent.md)

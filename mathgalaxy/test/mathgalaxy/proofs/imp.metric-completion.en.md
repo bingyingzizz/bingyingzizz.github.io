@@ -1,6 +1,6 @@
 # imp.metric-completion · implication · draft translation
 
-def.metric-completion + def.complete + def.quotient-set + prop.metric-convergence-equiv + thm.real-complete-metric + prop.limit-arithmetic + def.countable-choice ⇒ thm.metric-completion
+def.metric-completion + def.complete + def.quotient-set + prop.metric-convergence-equiv + thm.real-complete-metric + prop.limit-arithmetic + def.countable-choice + prop.limit-order-preservation ⇒ thm.metric-completion
 
 Take a quotient of Cauchy sequences, then use density to determine the isometry
 

@@ -1,7 +1,7 @@
 # 归纳 $\implies$ 二项式定理
 `imp.binomial` · 推出 · strong 边 · 根 `../`
 
-`def.power` 整数幂 + `thm.induction` 归纳原理与递推定义 + `prop.power-rules` 指数律与幂的单调性 + `prop.binomial-coefficient-laws` 二项式系数的基本性质 → `thm.binomial` 二项式定理
+`def.power` 整数幂 + `thm.induction` 归纳原理与递推定义 + `prop.power-rules` 整数指数律 + `prop.binomial-coefficient-laws` 二项式系数的基本性质 → `thm.binomial` 二项式定理
 
 $n = 0$ 时两边都是 $1$。设对 $n$ 成立。由 $ab=ba$ 知 $a$ 可与任意 $b$ 的非负次幂交换，故
 

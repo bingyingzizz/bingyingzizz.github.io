@@ -1,6 +1,6 @@
 # 互为绝对连续时导数互逆　`cor.rn-inverse`
 $\mu \ll \lambda$ 且 $\lambda \ll \mu \implies (d\mu/d\lambda)(d\lambda/d\mu) = 1$
-layer 39 · 推论 · 符号测度与分解 · 实变函数+数学分析
+layer 40 · 推论 · 符号测度与分解 · 实变函数+数学分析
 [在星图里打开](../#n=cor.rn-inverse)　·　[节点索引](../index.md)
 
 一般结论 · [Radon–Nikodym 导数的链式法则](./prop.rn-chain-rule.md)

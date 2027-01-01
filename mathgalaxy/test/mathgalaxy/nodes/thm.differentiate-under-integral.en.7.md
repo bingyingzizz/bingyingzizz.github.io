@@ -2,14 +2,12 @@
 English entry · root `../`
 [in graph](../#n=thm.differentiate-under-integral)　·　[Chinese page (authoritative)](./thm.differentiate-under-integral.md)
 
-## Incoming relations and proofs
+- [def-link.thm.differentiate-under-integral-derivative](../proofs/def-link.thm.differentiate-under-integral-derivative.en.md) · definition (reviewed)
 
-- [dep.integral41-22](../proofs/dep.integral41-22.en.md) · definition (draft)
+- [dep.integral41-metric-continuity](../proofs/dep.integral41-metric-continuity.en.md) · definition (reviewed)
 
-- [dep.integral41-47](../proofs/dep.integral41-47.en.md) · definition (reviewed)
+- [imp.differentiate-under-integral](../proofs/imp.differentiate-under-integral.en.md) · implication (draft)
 
-- [def-link.thm.differentiate-under-integral-integrable](../proofs/def-link.thm.differentiate-under-integral-integrable.en.md) · definition (reviewed)
 
-- [def-link.thm.differentiate-under-integral-integral-complex](../proofs/def-link.thm.differentiate-under-integral-integral-complex.en.md) · definition (reviewed)
+Cite: `thm.differentiate-under-integral` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 
-> continued in nodes/thm.differentiate-under-integral.en.8.md

@@ -10,9 +10,9 @@
 - thm.hahn-banach　Hahn–Banach 定理　layer 25
 - def.banach-algebra-spectrum　Banach 代数的谱　layer 25
 - prop.weak-star-net　弱星收敛的判据　layer 26
-- thm.neumann-series　Neumann 级数　layer 26
 - prop.bidouble-isometry　到二次对偶的自然映射保范　layer 26
 - prop.strict-convex-criteria　严格凸的等价判据　layer 26
-- thm.banach-algebra-neumann　Banach 代数的 Neumann 级数　layer 26
+- def.banach-spectral-radius　Banach 代数谱半径　layer 26
+- thm.neumann-series　Neumann 级数　layer 27
 
 > 续见 `index/fa.norm.4.md`

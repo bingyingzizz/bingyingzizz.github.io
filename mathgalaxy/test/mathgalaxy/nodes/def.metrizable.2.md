@@ -1,9 +1,9 @@
 # 可度量化空间　`def.metrizable`　·　续页（第 2 页）
 [在星图里打开](../#n=def.metrizable)　·　第 1 页 [nodes/def.metrizable.md](./def.metrizable.md)
 
-## 为什么成立（入边，证明在 proofs/）（续）
-- [`def.metric-space`](../nodes/def.metric-space.md) 距离空间：由恒等映射得可度量化　[proofs/imp.pcp-metric-metrizable.md](../proofs/imp.pcp-metric-metrizable.md)
-- [`def.topology`](../nodes/def.topology.md) 拓扑空间与开集：用到了定义 拓扑空间与开集　[proofs/dep.metrizable-topology.md](../proofs/dep.metrizable-topology.md)
-- [`def.metric-space`](../nodes/def.metric-space.md) 距离空间：用到了定义 距离空间　[proofs/dep.pcp-metric-metrizable.md](../proofs/dep.pcp-metric-metrizable.md)
+## 陈述（续）
+拓扑空间 $(X, \mathcal{T})$ 叫**可度量化的**，如果存在 $X$ 上的距离 $d$，使 $d$ 诱导的拓扑恰是 $\mathcal{T}$：
+
+$$\mathcal{T}_{d} = \mathcal{T},\qquad \mathcal{T}_{d} := \{\, U \subseteq X : \forall x \in U\ \exists r > 0,\ B_{d}(x, r) \subseteq U \,\}.$$
 
 > 续见 [nodes/def.metrizable.3.md](./def.metrizable.3.md)

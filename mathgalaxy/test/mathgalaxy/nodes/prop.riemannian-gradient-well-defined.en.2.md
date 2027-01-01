@@ -7,6 +7,4 @@ Let $(M,g)$ be a Riemannian manifold, possibly with boundary, and let $f\in C^\i
 
 $$\nabla_g f=\sum_{i,j=1}^n g^{ij}\frac{\partial f}{\partial x^j}\frac{\partial}{\partial x^i}.$$
 
-## Incoming relations and proofs
-
 > continued in nodes/prop.riemannian-gradient-well-defined.en.3.md

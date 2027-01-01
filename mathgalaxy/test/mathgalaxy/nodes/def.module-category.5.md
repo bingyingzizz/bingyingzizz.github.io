@@ -4,7 +4,7 @@
 ## 它能推出什么 / 谁在用它（续）
 - 被 [`def.finitely-presented-module`](../nodes/def.finitely-presented-module.md) 有限可表示模 用
 - 被 [`prop.ab6`](../nodes/prop.ab6.md) AB6：滤过余极限与积交换 用
-- 被 [`prop.mitchell-exactness`](../nodes/prop.mitchell-exactness.md) 嵌入定理的细化 用
+- 被 [`prop.mitchell-exactness`](../nodes/prop.mitchell-exactness.md) 全忠实正合函子的性质 用
 - 被 [`prop.zmod-is-ab`](../nodes/prop.zmod-is-ab.md) Z-模就是阿贝尔群 用
 - ⇒ [`prop.zmod-is-ab`](../nodes/prop.zmod-is-ab.md) Z-模就是阿贝尔群
 - 被 [`prop.op-category-is-modules`](../nodes/prop.op-category-is-modules.md) 带算子的对象就是模 用

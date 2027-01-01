@@ -1,6 +1,6 @@
 # imp.L1-measure · implication · reviewed translation
 
-def.convergence-modes + def.convergence-in-measure + prop.markov-integral ⇒ prop.L1-implies-measure
+def.convergence-modes + def.convergence-in-measure + prop.markov-integral + def.lp-norm ⇒ prop.L1-implies-measure
 
 Markov's inequality $\implies L^{1}$ convergence implies convergence in measure
 

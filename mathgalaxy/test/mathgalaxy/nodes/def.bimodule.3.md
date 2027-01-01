@@ -8,6 +8,6 @@
 - 被 [`def.scalar-extension`](../nodes/def.scalar-extension.md) 标量扩张 用
 - 被 [`prop.tensor-functor-properties`](../nodes/prop.tensor-functor-properties.md) 张量积的函子性质 用
 - ⇒ [`thm.balanced-hom-tensor-adjunction`](../nodes/thm.balanced-hom-tensor-adjunction.md) 双模的张量与 Hom 伴随
-- ⇒ [`prop.tensor-associativity`](../nodes/prop.tensor-associativity.md) 双模张量积的结合律
+- ⇒ [`prop.tensor-right-exact`](../nodes/prop.tensor-right-exact.md) 张量函子右正合
 
 > 续见 [nodes/def.bimodule.4.md](./def.bimodule.4.md)

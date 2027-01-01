@@ -8,4 +8,6 @@
 - 被 [`def.refinement`](../nodes/def.refinement.md) 覆盖的加细 用
 - ⇒ [`def.locally-finite-family`](../nodes/def.locally-finite-family.md) 局部有限族
 - 被 [`def.sigma-discrete-family`](../nodes/def.sigma-discrete-family.md) σ-离散族 用
-- ⇒ [`thm.metric-paracompact`](../nodes/thm.metric-paracompact.md) Stone 定理
+- ⇒ [`prop.metric-sigma-discrete-refinement`](../nodes/prop.metric-sigma-discrete-refinement.md) 度量空间开覆盖的可数层离散加细
+
+> 续见 [nodes/def.discrete-family.4.md](./def.discrete-family.4.md)

@@ -1,6 +1,6 @@
-# imp.fubini-integrable · implication · reviewed translation
+# imp.fubini-integrable · implication · draft translation
 
-thm.tonelli + prop.finite-integral-consequences + prop.nonnegative-integral-order + def.integral-complex + prop.L1-vector-space + prop.integrability-criteria + def.integral-real ⇒ thm.fubini-tonelli
+thm.tonelli + prop.finite-integral-consequences + prop.nonnegative-integral-order + def.integral-complex + prop.L1-vector-space + prop.integrability-criteria + def.integral-real + prop.integrable-domination ⇒ thm.fubini-tonelli
 
 First control the absolute value, then integrate the positive and negative parts of the real and imaginary components separately
 

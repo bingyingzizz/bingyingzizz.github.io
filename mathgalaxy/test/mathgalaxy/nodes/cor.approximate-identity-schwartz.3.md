@@ -3,6 +3,5 @@
 
 ## 为什么成立（入边，证明在 proofs/）（续）
  + [`prop.integral-abs-ineq`](../nodes/prop.integral-abs-ineq.md) 积分绝对值不等式：实部与虚部分别估计，再按距离分开估计卷积　[proofs/imp.approximate-identity-schwartz.md](../proofs/imp.approximate-identity-schwartz.md)
-- [`def.schwartz-space`](../nodes/def.schwartz-space.md) Schwartz 空间：用到了定义 Schwartz 空间　[proofs/dep.gaussian-approximation-schwartz.md](../proofs/dep.gaussian-approximation-schwartz.md)
 
 > 续见 [nodes/cor.approximate-identity-schwartz.4.md](./cor.approximate-identity-schwartz.4.md)

@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 
-layer 12 · proposition · cluster Stone and Stonean Spaces (`topo.stone`) · Topology
+layer 14 · proposition · cluster Stone and Stonean Spaces (`topo.stone`) · Topology
 
 ## Statement · **draft**
 The category of Stone spaces is a reflective subcategory of $\mathbf{CHaus}$. The reflection sends a compact Hausdorff space $S$ to its quotient space by connected components $\pi_0(S)$, which is still compact and Hausdorff.

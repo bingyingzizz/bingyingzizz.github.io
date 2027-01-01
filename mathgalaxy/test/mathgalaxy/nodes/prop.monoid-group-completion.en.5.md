@@ -6,6 +6,4 @@ If $M$ is noncommutative, the completion need not be commutative. The free monoi
 
 Group completion adds inverses; abelianization turns an existing group into an abelian group, see `prop.abelianization`.
 
-Viewing $M$ as a one-object category, group completion can also be obtained by inverting all its morphisms, see `prop.localization-paths`.
-
 > continued in nodes/prop.monoid-group-completion.en.6.md

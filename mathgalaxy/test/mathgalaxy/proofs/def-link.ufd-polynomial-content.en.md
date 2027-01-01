@@ -1,7 +1,7 @@
-# def-link.ufd-polynomial-content · definition · reviewed translation
+# def-link.ufd-polynomial-content · definition · draft translation
 
-def.ufd used by def.polynomial-content
+def.gcd-domain used by def.polynomial-content
 
-In the unique factorization domain of coefficients, taking minimum multiplicities of irreducible factors gives a greatest common divisor of the finite coefficient family.
+The coefficient ring is a gcd domain; iterating the existence of binary greatest common divisors through the nonempty finite family of coefficients gives the polynomial content, with zero chosen for an all-zero family.
 
 [Chinese original](./def-link.ufd-polynomial-content.md)

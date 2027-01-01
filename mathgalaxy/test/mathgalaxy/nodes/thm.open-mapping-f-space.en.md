@@ -5,7 +5,7 @@ English entry · root `../`
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 > fields: statement reviewed · notes draft · name derived
 
-layer 25 · theorem · cluster Baire Category and the Three Big Theorems (`fa.baire`) · Functional Analysis
+layer 27 · theorem · cluster Baire Category and the Three Big Theorems (`fa.baire`) · Functional Analysis
 names: `Open mapping theorem for F-spaces` (short) · `Open mapping theorem for maps from F-spaces to topological vector spaces` (full)
 
 > continued in nodes/thm.open-mapping-f-space.en.2.md

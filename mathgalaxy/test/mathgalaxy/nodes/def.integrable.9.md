@@ -3,12 +3,11 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - 被 [`thm.approximation-L1`](../nodes/thm.approximation-L1.md) L¹ 里的逼近 用
+- ⇒ [`prop.integrable-domination`](../nodes/prop.integrable-domination.md) 可积控制判据
+- 被 [`prop.integrable-domination`](../nodes/prop.integrable-domination.md) 可积控制判据 用
+- 被 [`thm.continuity-under-integral`](../nodes/thm.continuity-under-integral.md) 积分号下取极限与参数连续性 用
 - 被 [`cor.dominated-L1-convergence`](../nodes/cor.dominated-L1-convergence.md) 可积控制下的几乎处处收敛蕴含 L¹ 收敛 用
 - 被 [`prop.L1-implies-measure`](../nodes/prop.L1-implies-measure.md) L¹ 收敛 ⟹ 依测度收敛 用
 - 被 [`thm.fubini-complete`](../nodes/thm.fubini-complete.md) 完备化上的 Fubini–Tonelli 定理 用
-- 被 [`thm.fubini-tonelli`](../nodes/thm.fubini-tonelli.md) Fubini 定理 用
-- 被 [`def.rn-derivative`](../nodes/def.rn-derivative.md) Radon–Nikodym 导数 用
-- 被 [`def.integral-signed-measure`](../nodes/def.integral-signed-measure.md) 对符号测度与复测度的积分 用
-- ⇒ [`prop.integral-gives-ac`](../nodes/prop.integral-gives-ac.md) 积分给出绝对连续测度
 
 > 续见 [nodes/def.integrable.10.md](./def.integrable.10.md)

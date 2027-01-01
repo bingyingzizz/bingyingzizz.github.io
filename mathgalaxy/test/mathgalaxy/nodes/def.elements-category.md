@@ -3,7 +3,7 @@
 layer 14 · 定义 · 单满、子对象与像 · 范畴论
 [在星图里打开](../#n=def.elements-category)　·　[节点索引](../index.md)
 
-一般概念 · [范畴](./def.category.md)
+一般概念 · [逗号范畴](./def.comma-category.md)
 
 函子 $F : \mathcal{C} \to \mathbf{Set}$ 的**元素范畴** $\operatorname{el}(F)$ 以
 

@@ -6,8 +6,8 @@
 - 被 [`def.binary-operation`](../nodes/def.binary-operation.md) 二元运算 用
 - 被 [`def.ring-localization`](../nodes/def.ring-localization.md) 交换环的局部化 用
 - 被 [`prop.cartesian-product-is-set-product`](../nodes/prop.cartesian-product-is-set-product.md) 笛卡尔积是集合范畴的积 用
+- ⇒ [`prop.cartesian-product-is-set-product`](../nodes/prop.cartesian-product-is-set-product.md) 笛卡尔积是集合范畴的积
 - 被 [`prop.linear-hom-operations`](../nodes/prop.linear-hom-operations.md) 线性映射的运算 用
 - 被 [`prop.direct-sum-criterion`](../nodes/prop.direct-sum-criterion.md) 直和的唯一分解判据 用
-- 被 [`def.tensor-product-vs`](../nodes/def.tensor-product-vs.md) 张量积（向量空间） 用
 
 > 续见 [nodes/def.cartesian-product.4.md](./def.cartesian-product.4.md)

@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 26 · lemma · cluster Condensed Derived Functors (`cond.cohomology`) · Condensed Mathematics / Homological Algebra
+layer 28 · lemma · cluster Condensed Derived Functors (`cond.cohomology`) · Condensed Mathematics / Homological Algebra
 names: `Čech estimate with real Banach space coefficients` (short) · `Continuous surjections between compact Hausdorff spaces yield 1-bounded acyclic Čech complexes with coefficients in a real Banach space` (full)
 
 > continued in nodes/lem.banach-chaus-cech-bound.en.2.md

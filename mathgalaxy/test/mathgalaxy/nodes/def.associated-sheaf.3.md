@@ -5,6 +5,8 @@
 - 被 [`prop.precanonical-mono-epi`](../nodes/prop.precanonical-mono-epi.md) 单满在层化后不变 用
 - 被 [`cor.section-functor-limits`](../nodes/cor.section-functor-limits.md) 截面函子保小极限 用
 - ⇒ [`prop.associated-sheaf-sections`](../nodes/prop.associated-sheaf-sections.md) 关联层表示截面
+- ⇒ [`prop.associated-sheaf-finite-limits`](../nodes/prop.associated-sheaf-finite-limits.md) 关联层函子保持已有的有限极限
+- 被 [`prop.associated-sheaf-finite-limits`](../nodes/prop.associated-sheaf-finite-limits.md) 关联层函子保持已有的有限极限 用
 - ⇒ [`prop.sheafification-slice-colimit`](../nodes/prop.sheafification-slice-colimit.md) 层化是切片上的余极限
-- 被 [`prop.sheafification-slice-colimit`](../nodes/prop.sheafification-slice-colimit.md) 层化是切片上的余极限 用
-- ⇒ [`prop.cohomology-via-associated-sheaf`](../nodes/prop.cohomology-via-associated-sheaf.md) 用关联层算上同调
+
+> 续见 [nodes/def.associated-sheaf.4.md](./def.associated-sheaf.4.md)

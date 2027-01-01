@@ -13,10 +13,10 @@ layer 24 · 命题 · 同调群 · 拓扑学
 - ⇒ [`prop.degree-laws`](../nodes/prop.degree-laws.md) 度的基本性质
 - ⇒ [`thm.sphere-homology`](../nodes/thm.sphere-homology.md) 球面的同调
 
-- …另有出边，续页见 [第 6 页](./prop.reduced-homology-properties.6.md)
+- …另有出边，续页见 [第 7 页](./prop.reduced-homology-properties.7.md)
 
 ## 为什么成立（入边，证明在 proofs/）
-- …另有入边，续页见 [第 3 页](./prop.reduced-homology-properties.3.md)
+- …另有入边，续页见 [第 4 页](./prop.reduced-homology-properties.4.md)
 
 refs: A. Hatcher, Algebraic Topology, §2.1, p. 110（约化同调的定义与零次分裂，函子性由增广相容性推出）
 

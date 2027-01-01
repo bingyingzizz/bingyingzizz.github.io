@@ -1,6 +1,6 @@
 # imp.convergence-moving-intervals · implication · reviewed translation
 
-def.uniform-convergence + def.ae-convergence + def.almost-uniform-convergence + def.convergence-in-measure + def.convergence-modes + def.integral-simple + prop.nonnegative-integral-order ⇒ prop.convergence-counterexamples
+def.uniform-convergence + def.ae-convergence + def.almost-uniform-convergence + def.convergence-in-measure + def.convergence-modes + def.integral-simple + prop.nonnegative-integral-order + def.lp-norm ⇒ prop.convergence-counterexamples
 
 Comparing interval lengths, function heights, and the number of times each point is covered
 

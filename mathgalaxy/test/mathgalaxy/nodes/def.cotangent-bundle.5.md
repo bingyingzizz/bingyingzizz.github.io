@@ -8,6 +8,4 @@
 - ⇒ [`prop.cotangent-bundle-smooth`](../nodes/prop.cotangent-bundle-smooth.md) 余切丛的换卡公式
 - 被 [`def.tensor-field`](../nodes/def.tensor-field.md) 张量场 用
 - 被 [`prop.lagrangian-graph`](../nodes/prop.lagrangian-graph.md) Lagrange 图判据 用
-- ⇒ [`prop.cotangent-symplectic`](../nodes/prop.cotangent-symplectic.md) 余切丛的典范辛形式
-
-> 续见 [nodes/def.cotangent-bundle.6.md](./def.cotangent-bundle.6.md)
+- 被 [`def.cotangent-tautological-one-form`](../nodes/def.cotangent-tautological-one-form.md) 余切丛的典范一形式 用

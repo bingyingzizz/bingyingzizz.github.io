@@ -6,7 +6,7 @@
 - ⇒ [`prop.derived-series-functorial`](../nodes/prop.derived-series-functorial.md) 导出列与群同态
 - ⇒ [`thm.jordan-holder`](../nodes/thm.jordan-holder.md) Jordan–Hölder 定理
 - ⇒ [`prop.binomial-coefficient-laws`](../nodes/prop.binomial-coefficient-laws.md) 二项式系数的基本性质
-- ⇒ [`prop.power-rules`](../nodes/prop.power-rules.md) 指数律与幂的单调性
+- ⇒ [`prop.power-rules`](../nodes/prop.power-rules.md) 整数指数律
 - ⇒ [`thm.binomial`](../nodes/thm.binomial.md) 二项式定理
 - ⇒ [`thm.bernoulli`](../nodes/thm.bernoulli.md) Bernoulli 不等式
 - ⇒ [`prop.nat-well-order`](../nodes/prop.nat-well-order.md) 自然数的良序性

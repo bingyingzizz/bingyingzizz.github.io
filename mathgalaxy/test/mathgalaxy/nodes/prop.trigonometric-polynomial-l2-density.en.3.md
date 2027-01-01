@@ -8,6 +8,4 @@ English entry · root `../`
 
 - [imp.trigonometric-polynomial-l2-density](../proofs/imp.trigonometric-polynomial-l2-density.en.md) · implication (draft)
 
-
-Cite: `prop.trigonometric-polynomial-l2-density` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/prop.trigonometric-polynomial-l2-density.en.4.md

@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 27 · theorem · cluster Multivariable Differentiation (`analysis.multivariable`) · Mathematical Analysis
+layer 28 · theorem · cluster Multivariable Differentiation (`analysis.multivariable`) · Mathematical Analysis
 names: `Smooth autonomous initial value problems` (short) · `Local solutions of smooth autonomous systems and smooth dependence on initial data` (full)
 
 > continued in nodes/thm.smooth-autonomous-ode.en.2.md

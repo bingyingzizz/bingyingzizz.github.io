@@ -3,12 +3,12 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - ⇒ [`prop.analytic-continuation-homotopy`](../nodes/prop.analytic-continuation-homotopy.md) 同伦路径延拓的终点芽
-- ⇒ [`thm.lifting`](../nodes/thm.lifting.md) 提升定理
+- ⇒ [`thm.lifting`](../nodes/thm.lifting.md) 同伦提升定理
 - ⇒ [`thm.van-kampen-groupoid`](../nodes/thm.van-kampen-groupoid.md) 群胚版 van Kampen 定理
+- ⇒ [`thm.covering-path-lifting`](../nodes/thm.covering-path-lifting.md) 道路提升定理
 - ⇒ [`lem.small-chains`](../nodes/lem.small-chains.md) 小链定理
 - ⇒ [`thm.simplicial-approximation`](../nodes/thm.simplicial-approximation.md) 单纯逼近
 - ⇒ [`thm.equicontinuous-uniform`](../nodes/thm.equicontinuous-uniform.md) 等度连续与一致等度连续
 - ⇒ [`thm.rado`](../nodes/thm.rado.md) Radó 定理
-- ⇒ [`thm.van-kampen`](../nodes/thm.van-kampen.md) van Kampen 定理
 
 > 续见 [nodes/lem.lebesgue-number.5.md](./lem.lebesgue-number.5.md)

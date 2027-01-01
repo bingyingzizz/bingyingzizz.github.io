@@ -10,7 +10,7 @@
 - def.coinduced-module　余诱导模　layer 11
 - thm.baer-criterion　内射的理想判据　layer 11
 - ex.fg-ideal-test-not-injective　有限生成理想检验不足以判定内射　layer 11
-- cor.baer-noetherian　左诺特环上的 Baer 判据　layer 12
+- cor.baer-noetherian　左 Noether 环上的 Baer 判据　layer 12
 - thm.pid-injective-divisible　内射等价于可除　layer 13
 
 > 续见 `index/hom.injective.2.md`

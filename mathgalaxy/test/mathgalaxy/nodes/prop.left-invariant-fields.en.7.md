@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.left-invariant-fields)　·　[Chinese page (authoritative)](./prop.left-invariant-fields.md)
 
-- [imp.mf-left-invariant](../proofs/imp.mf-left-invariant.en.md) · implication (draft)
+- [dep.left-invariant-fields-group-algebra](../proofs/dep.left-invariant-fields-group-algebra.en.md) · definition (draft)
 
 - [dep.lieg-field-evaluation](../proofs/dep.lieg-field-evaluation.en.md) · definition (reviewed)
 

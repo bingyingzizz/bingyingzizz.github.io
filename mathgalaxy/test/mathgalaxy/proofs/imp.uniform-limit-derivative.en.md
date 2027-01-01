@@ -1,6 +1,6 @@
 # imp.uniform-limit-derivative · implication · draft translation
 
-def.uniform-convergence + thm.mvt + thm.uniform-limit-continuous + prop.uniform-cauchy-criterion + thm.derivative-rules + prop.differentiable-implies-continuous + thm.cauchy-criterion + prop.limit-arithmetic + prop.uniform-sup-criterion + def.derivative + thm.triangle ⇒ thm.uniform-limit-derivative
+def.uniform-convergence + thm.mvt + thm.uniform-limit-continuous + prop.uniform-cauchy-criterion + thm.derivative-rules + prop.differentiable-implies-continuous + thm.cauchy-criterion + prop.limit-arithmetic + prop.uniform-sup-criterion + def.derivative + thm.triangle + prop.limit-order-preservation ⇒ thm.uniform-limit-derivative
 
 Controlling differences of functions by the mean value theorem, then estimating difference quotients
 

@@ -1,6 +1,6 @@
 # 初等变换与初等矩阵　`def.elementary-matrix`
 初等变换与初等矩阵
-layer 9 · 定义 · 矩阵与行列式 · 抽象代数
+layer 10 · 定义 · 矩阵与行列式 · 抽象代数
 [在星图里打开](../#n=def.elementary-matrix)　·　[节点索引](../index.md)
 
 相关性质与结果 · [初等矩阵如何作用在行与列上](./prop.elementary-action.md)

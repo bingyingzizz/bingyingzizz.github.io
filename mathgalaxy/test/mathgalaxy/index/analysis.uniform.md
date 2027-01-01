@@ -11,7 +11,6 @@
 - def.power-series　幂级数　layer 22
 - def.uniform-cauchy　一致 Cauchy 列　layer 23
 - thm.uniform-limit-continuous　一致收敛保连续　layer 23
-- thm.dini　Dini 定理　layer 23
 - def.exp-function　指数函数　layer 23
 - def.trig-function　正弦与余弦　layer 23
 

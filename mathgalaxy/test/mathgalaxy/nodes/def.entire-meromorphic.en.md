@@ -1,14 +1,12 @@
-# entire and meromorphic functions　`def.entire-meromorphic`
+# Meromorphic function　`def.entire-meromorphic`
 English entry · root `../`
 [in graph](../#n=def.entire-meromorphic)　·　[Chinese page (authoritative)](./def.entire-meromorphic.md)
 
-> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
+> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 
 layer 25 · definition · cluster Cauchy Theory (`analysis.cauchy`) · Complex Analysis
 
-## Statement · **reviewed**
-A function holomorphic on the entire complex plane is called an **entire function**.
-
+## Statement · **draft**
 Let $\Omega$ be a domain. If $P\subseteq\Omega$ has no accumulation point in $\Omega$, $f$ is holomorphic on $\Omega\setminus P$, and each point of $P$ is a pole, then $f$ is **meromorphic** on $\Omega$.
 
 By convention its value at a pole is $\infty$.

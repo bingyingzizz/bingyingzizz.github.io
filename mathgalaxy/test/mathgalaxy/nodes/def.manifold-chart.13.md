@@ -7,7 +7,7 @@
 - 被 [`def.form-on-manifold`](../nodes/def.form-on-manifold.md) 微分形式 用
 - 被 [`def.cotangent-bundle`](../nodes/def.cotangent-bundle.md) 余切丛 用
 - 被 [`prop.sphere2-disk-complement`](../nodes/prop.sphere2-disk-complement.md) 球面挖盘后是闭圆盘 用
-- ⇒ [`lem.free-proper-quotient-manifold`](../nodes/lem.free-proper-quotient-manifold.md) 自由真不连续作用的光滑商
+- ⇒ [`lem.free-proper-quotient-manifold`](../nodes/lem.free-proper-quotient-manifold.md) 有限群自由光滑作用的商流形
 - 被 [`prop.immersion-local-form`](../nodes/prop.immersion-local-form.md) 浸入与淹没的局部标准形 用
 
 > 续见 [nodes/def.manifold-chart.14.md](./def.manifold-chart.14.md)

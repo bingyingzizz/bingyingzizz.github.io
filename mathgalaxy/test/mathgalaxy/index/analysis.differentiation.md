@@ -4,8 +4,8 @@
 中心天体 def.maximal-function　·　24 个节点　·　根 `../`　·　续页 `index/analysis.differentiation.2.md`
 
 - def.lower-semicontinuous　下半连续函数　layer 20
-- prop.lsc-borel-measurable　下半连续函数 Borel 可测　layer 23
 - def.lebesgue-measure-euclidean　欧氏空间的 Lebesgue 测度　layer 24
+- prop.lsc-borel-measurable　下半连续函数 Borel 可测　layer 24
 - def.shrinks-nicely　可缩族　layer 25
 - def.regular-measure　正则 Borel 测度　layer 26
 - def.locally-integrable　局部可积　layer 27

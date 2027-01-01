@@ -8,6 +8,6 @@
 - 被 [`prop.duality-isometry`](../nodes/prop.duality-isometry.md) 对偶等距：范数相等 用
 - 被 [`thm.riesz-sigma-finite`](../nodes/thm.riesz-sigma-finite.md) σ-有限测度空间上的 Lᵖ 对偶表示 用
 - 被 [`thm.riesz-representation-lp`](../nodes/thm.riesz-representation-lp.md) Riesz 表示定理（Lᵖ 空间） 用
-- 被 [`prop.pontryagin-finite-dim-banach`](../nodes/prop.pontryagin-finite-dim-banach.md) 有限维实空间的 Pontryagin 对偶 用
+- 被 [`prop.pontryagin-finite-dim-banach`](../nodes/prop.pontryagin-finite-dim-banach.md) 实赋范空间的 Pontryagin 对偶 用
 
 > 续见 [nodes/def.dual-banach.4.md](./def.dual-banach.4.md)

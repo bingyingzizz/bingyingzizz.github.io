@@ -1,7 +1,7 @@
 # 加法与阿贝尔范畴 / Additive and Abelian Categories（hom.ab）· 节点清单（第 4/4 页）
 根 `../`　·　第 1 页 `index/hom.ab.md`　·　上一页 `index/hom.ab.3.md`
 
-- prop.mitchell-exactness　嵌入定理的细化　layer 20
+- prop.mitchell-exactness　全忠实正合函子的性质　layer 20
 - thm.snake-lemma　蛇引理　layer 21
 - thm.five-lemma　五引理　layer 21
 - prop.split-exact-biproduct　分裂引理　layer 21

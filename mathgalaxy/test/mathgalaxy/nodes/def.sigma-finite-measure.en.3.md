@@ -4,10 +4,4 @@ English entry · root `../`
 
 For the role of this condition in uniqueness of extension see `thm.caratheodory-uniqueness`.
 
-## Incoming relations and proofs
-
-- [dep.sigma-finite-measure-measure](../proofs/dep.sigma-finite-measure-measure.en.md) · definition (draft)
-
-
-Cite: `def.sigma-finite-measure` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/def.sigma-finite-measure.en.4.md

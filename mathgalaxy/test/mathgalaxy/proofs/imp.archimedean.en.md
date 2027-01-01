@@ -1,6 +1,6 @@
 # imp.archimedean · implication · draft translation
 
-def.ordered-field + def.bound + prop.rational-embedding + prop.order-rules + cor.archimedean-epsilon ⇒ lem.archimedean
+def.ordered-field + def.bound + prop.rational-embedding + prop.order-rules + prop.archimedean-ordered-field-rational-density ⇒ lem.archimedean
 
 Completeness $\implies$ the Archimedean property and density of $\mathbb{Q}$
 

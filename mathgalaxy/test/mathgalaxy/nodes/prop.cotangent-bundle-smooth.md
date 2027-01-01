@@ -8,11 +8,11 @@ layer 39 · 命题 · 流形与向量丛 · 微分几何
 
 在 $n$ 维光滑流形上，余切丛的坐标图给出秩 $n$ 的光滑实向量丛结构，故总空间为 $2n$ 维。坐标由 $x$ 换到 $y$ 时，余向量分量列左乘 $(J^{-1})^{\mathsf T}$，其中 $J=\partial y/\partial x$。光滑截面恰为光滑一形式。
 
-## 它能推出什么 / 谁在用它
-- ⇒ [`prop.cotangent-symplectic`](../nodes/prop.cotangent-symplectic.md) 余切丛的典范辛形式
-
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [第 2 页](./prop.cotangent-bundle-smooth.2.md)
+
+## 它能推出什么 / 谁在用它
+- …另有出边，续页见 [第 4 页](./prop.cotangent-bundle-smooth.4.md)
 
 refs: L. W. Tu, An Introduction to Manifolds, 2nd ed. (Universitext), §17.3
 

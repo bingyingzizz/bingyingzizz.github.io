@@ -3,6 +3,8 @@
 layer 20 · 定义 · 可测函数与收敛 · 实变函数+数学分析
 [在星图里打开](../#n=def.simple-function)　·　[节点索引](../index.md)
 
+一般概念 · [可测函数](./def.measurable-function.md)
+
 可测函数 $\varphi : X \to \mathbb{C}$ 是**简单函数**，当且仅当它只取**有限多个值**。等价地，它可以写成
 
 $$\varphi = \sum_{j=1}^{n} a_j \chi_{E_j}$$
@@ -17,7 +19,6 @@ $$\varphi = \sum_{j=1}^{n} a_j \chi_{E_j}$$
 
 refs: Rudi Weikard, Real Analysis, MA 645/646 (2024), §1.1.5, p. 2（非负情形）；Folland, Real Analysis, §2.2
 
-## 说明
-用原像将定义域按函数的不同取值分块。简单函数的积分见 `def.integral-simple`，逐点逼近见 `thm.simple-approximation`。
+> 说明见 `notes/def.simple-function.md`
 
 引用：`def.simple-function`（内容 v1.0.0）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

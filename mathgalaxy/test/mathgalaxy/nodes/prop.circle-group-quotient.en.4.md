@@ -1,4 +1,4 @@
-# The circle group is $\mathbb R/\mathbb Z$, compact, path connected and divisible　`prop.circle-group-quotient`
+# The circle group is $\mathbb R/\mathbb Z$, compact and path-connected　`prop.circle-group-quotient`
 English entry · root `../`
 [in graph](../#n=prop.circle-group-quotient)　·　[Chinese page (authoritative)](./prop.circle-group-quotient.md)
 

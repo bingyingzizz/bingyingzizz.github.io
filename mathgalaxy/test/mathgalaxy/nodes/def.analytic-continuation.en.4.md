@@ -1,13 +1,7 @@
-# analytical continuation　`def.analytic-continuation`
+# Analytic continuation: single-valued extension, continuation chains along paths, and complete analytic functions　`def.analytic-continuation`
 English entry · root `../`
 [in graph](../#n=def.analytic-continuation)　·　[Chinese page (authoritative)](./def.analytic-continuation.md)
 
-- [dep.holomorphic-to-analytic-continuation](../proofs/dep.holomorphic-to-analytic-continuation.en.md) · definition (draft)
+ called the **terminal germ** given by this chain.
 
-- [dep.q22q23-continuation-element](../proofs/dep.q22q23-continuation-element.en.md) · definition (reviewed)
-
-- [dep.q22q23-continuation-germ](../proofs/dep.q22q23-continuation-germ.en.md) · definition (reviewed)
-
-
-Cite: `def.analytic-continuation` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/def.analytic-continuation.en.5.md

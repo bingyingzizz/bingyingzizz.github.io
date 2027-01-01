@@ -2,8 +2,6 @@
 English entry · root `../`
 [in graph](../#n=thm.maurer-cartan)　·　[Chinese page (authoritative)](./thm.maurer-cartan.md)
 
-In particular $[\omega\wedge\omega](X,Y)=2\,[\omega(X),\omega(Y)]$. Thus the $n$ equations above combine into the **Maurer–Cartan equation**
-
 $$\mathrm{d}\omega + \frac{1}{2}[\omega\wedge\omega] = 0.$$
 
 ## Notes · **reviewed**

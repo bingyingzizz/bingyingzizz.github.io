@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 
-layer 25 · theorem · cluster Baire Category and the Three Big Theorems (`fa.baire`) · Functional Analysis
+layer 27 · theorem · cluster Baire Category and the Three Big Theorems (`fa.baire`) · Functional Analysis
 
 ## Statement · **draft**
 Let $E$ be a Banach space, $F$ a normed space over the same scalar field, and $u\in B(E,F)$. Write $B_E=\{x:\|x\|\le1\}$ and $B_F=\{y:\|y\|\le1\}$ for their respective closed unit balls.

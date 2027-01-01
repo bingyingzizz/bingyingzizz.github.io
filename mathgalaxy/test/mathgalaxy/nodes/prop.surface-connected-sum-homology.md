@@ -1,6 +1,6 @@
 # 连通和的定向性与一阶同调秩　`prop.surface-connected-sum-homology`
 任意坐标盘和粘合选择下的连通和不变量
-layer 35 · 命题 · 曲面的地形 · 拓扑学
+layer 37 · 命题 · 曲面的地形 · 拓扑学
 [在星图里打开](../#n=prop.surface-connected-sum-homology)　·　[节点索引](../index.md)
 
 

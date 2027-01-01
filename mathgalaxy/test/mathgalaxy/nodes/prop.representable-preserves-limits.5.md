@@ -3,7 +3,7 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - ⇒ [`prop.injective-iff-acyclic`](../nodes/prop.injective-iff-acyclic.md) 内射与零调的等价
-- ⇒ [`prop.associated-sheaf-sections`](../nodes/prop.associated-sheaf-sections.md) 关联层表示截面
+- ⇒ [`prop.associated-sheaf-finite-limits`](../nodes/prop.associated-sheaf-finite-limits.md) 关联层函子保持已有的有限极限
 - ⇒ [`prop.free-abelian-sheaf-adjunction`](../nodes/prop.free-abelian-sheaf-adjunction.md) 自由阿贝尔层的构造与投射性
 - ⇒ [`prop.localization-functor-exact`](../nodes/prop.localization-functor-exact.md) 右分式局部化保有限极限
 - ⇒ [`prop.cech-properties`](../nodes/prop.cech-properties.md) Čech 函子的性质

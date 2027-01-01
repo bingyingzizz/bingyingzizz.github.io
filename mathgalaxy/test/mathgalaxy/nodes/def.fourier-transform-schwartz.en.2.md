@@ -2,17 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.fourier-transform-schwartz)　·　[Chinese page (authoritative)](./def.fourier-transform-schwartz.md)
 
-## Notes · **reviewed**
-The transform here is defined only on $\mathcal S(\mathbb R)$.
+The integral is a Lebesgue integral. Absolute convergence for every $\xi$ follows from `prop.fourier-transform-well-defined`.
+
+## Notes · **draft**
+This entry treats only the Schwartz special case. By `lem.schwartz-integrable-bounded`, every Schwartz function belongs to $L^1(\mathbb R)$, and the general definition `def.fourier-transform-l1` has exactly the same normalization and integral formula. Thus this is a restriction of the general Fourier transform; the Schwartz output property still requires a separate proof.
 
 ## Incoming relations and proofs
 
-- [dep.fourier-schwartz-exp](../proofs/dep.fourier-schwartz-exp.en.md) · definition (draft)
-
-- [def-link.schwartz-space-fourier-transform-schwartz](../proofs/def-link.schwartz-space-fourier-transform-schwartz.en.md) · definition (reviewed)
-
-- [def-link.integral-complex-fourier-transform-schwartz](../proofs/def-link.integral-complex-fourier-transform-schwartz.en.md) · definition (draft)
-
-
-Cite: `def.fourier-transform-schwartz` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/def.fourier-transform-schwartz.en.3.md

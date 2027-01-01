@@ -1,10 +1,14 @@
-# arithmetic of limits and preservation of order　`prop.limit-arithmetic`
+# Arithmetic of limits and absolute value　`prop.limit-arithmetic`
 English entry · root `../`
 [in graph](../#n=prop.limit-arithmetic)　·　[Chinese page (authoritative)](./prop.limit-arithmetic.md)
 
-- $x_n \pm y_n \to x \pm y$, $c\,x_n \to c\,x$, $x_n y_n \to xy$;
-- If $y \ne 0$, then for sufficiently large $n$, $y_n \ne 0$, and $x_n / y_n \to x / y$;
-- $|x_n| \to |x|$;
-- **Order preservation:** if some $N_0$ exists such that $n \ge N_0$ implies $x_n \le y_n$, then $x \le y$.
+For the function version, suppose $f,g$ at an accumulation point $x_0$ of their common domain have finite limits $A,B$ respectively. Replacing the two sequences by $f,g$ and the sequence limits by $A,B$ preserves the conclusions.
+
+## Notes · **draft**
+For order preservation of real limits and the example of strict inequalities, see `prop.limit-order-preservation`.
+
+## Incoming relations and proofs
+
+- [def-link.sequence-limit-limit-arithmetic](../proofs/def-link.sequence-limit-limit-arithmetic.en.md) · definition (reviewed)
 
 > continued in nodes/prop.limit-arithmetic.en.3.md

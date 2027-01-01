@@ -3,6 +3,7 @@
 layer 21 · 定义 · 乘积测度与 Fubini · 实变函数+数学分析
 [在星图里打开](../#n=def.product-measure)　·　[节点索引](../index.md)
 
+一般概念 · [测度](./def.measure.md)
 相关性质与结果 · [乘积测度的构造与唯一性](./thm.product-measure-construction.md) · [乘积测度由截口给出](./thm.product-measure-sections.md) · [乘积测度未必完备](./prop.product-incomplete.md)
 
 

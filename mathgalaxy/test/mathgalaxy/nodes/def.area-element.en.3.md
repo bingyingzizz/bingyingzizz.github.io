@@ -2,17 +2,8 @@
 English entry · root `../`
 [in graph](../#n=def.area-element)　·　[Chinese page (authoritative)](./def.area-element.md)
 
-## Notes · **reviewed**
-The cylinder parametrization $r(u,v)=(\cos u,\sin u,v)$ on $(0,4\pi)\times(0,1)$ has parametrized area $4\pi$ and geometric area $2\pi$. For the change-of-chart law see `prop.surface-area-change`.
+**Relation to general volume density.** The Gram identity for the cross product gives
+$$\|r_u\times r_v\|^2=EG-F^2=\det(g_{ij}).$$
+Regularity makes the right-hand side positive. Thus the area density on the parameter domain is precisely the induced-metric density formula, with no orientation of the surface required; for a smooth regular immersion, this is the two-dimensional instance of `def.submanifold-volume` and `def.volume-density`. The original definition also permits a $C^2$ parametrized surface, whose induced metric is at least $C^1$; the formula still holds directly. Only after choosing an orientation and using a compatibly oriented parameter chart is 
 
-## Incoming relations and proofs
-
-- [dep.def-area-element-regular-surface](../proofs/dep.def-area-element-regular-surface.en.md) · definition (draft)
-
-- [dep.cross-area-element](../proofs/dep.cross-area-element.en.md) · definition (draft)
-
-- [dep.tu-I-area](../proofs/dep.tu-I-area.en.md) · definition (draft)
-
-
-Cite: `def.area-element` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/def.area-element.en.4.md

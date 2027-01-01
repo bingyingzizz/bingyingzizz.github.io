@@ -7,7 +7,5 @@
 - 被 [`thm.spectral-matrix-real`](../nodes/thm.spectral-matrix-real.md) 实对称矩阵谱定理 用
 - 被 [`prop.unitary-matrix-criteria`](../nodes/prop.unitary-matrix-criteria.md) 酉矩阵与正交矩阵的判据 用
 - 被 [`thm.polar-decomposition`](../nodes/thm.polar-decomposition.md) 极分解 用
-- ⇒ [`thm.spectral-matrix-real`](../nodes/thm.spectral-matrix-real.md) 实对称矩阵谱定理
 - 被 [`def.orthogonally-similar`](../nodes/def.orthogonally-similar.md) 正交相似 用
-
-> 续见 [nodes/def.orthogonal-matrix.4.md](./def.orthogonal-matrix.4.md)
+- 被 [`thm.qr-decomposition`](../nodes/thm.qr-decomposition.md) QR 分解 用

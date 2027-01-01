@@ -1,6 +1,8 @@
 # imp.stolz-cesaro · implication · draft translation
 
-**$0/0$ form.** $y_n$ is strictly increasing and tends to zero, so $y_n<0$. In (1) fix $n\ge N$ and let $m\to\infty$. By the arithmetic and order-preservation rules of `prop.limit-arithmetic`,
+If only a one-sided bound is given, the corresponding side of (1) still holds.
+
+**$0/0$ form.** $y_n$ is strictly increasing and tends to zero, so $y_n<0$. In (1) fix $n\ge N$ and let $m\to\infty$. By the arithmetic rules of `prop.limit-arithmetic` and `prop.limit-order-preservation`,
 
 $$-\alpha y_n\le-x_n\le-\beta y_n.$$
 

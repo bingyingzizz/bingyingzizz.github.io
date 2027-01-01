@@ -3,6 +3,6 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - ⇒ [`prop.finite-set-laws`](../nodes/prop.finite-set-laws.md) 有限集的基本性质
-- ⇒ [`prop.power-rules`](../nodes/prop.power-rules.md) 指数律与幂的单调性
+- ⇒ [`prop.power-rules`](../nodes/prop.power-rules.md) 整数指数律
 - ⇒ [`prop.nat-order-arithmetic`](../nodes/prop.nat-order-arithmetic.md) 自然数的序与运算
 - ⇒ [`thm.int-ring`](../nodes/thm.int-ring.md) ℤ 是交换整环

@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>群作用与置换（Group Actions and Permutations）· 星团 · 数学星图 MathGalaxy</title>
-<meta name="description" content="群作用与置换 / Group Actions and Permutations：56 个概念。造出「让群去搬东西」这套机器：群作用（轨道 / 稳定子）→ 轨道–稳定子定理 → 类方程 → Lagrange 定理 → 置换群 Sn 与循环分解 → 符号与交错群 An → Cayley 定理 → 循环群 → Sylo…">
+<meta name="description" content="群作用与置换 / Group Actions and Permutations：57 个概念。造出「让群去搬东西」这套机器：群作用（轨道 / 稳定子）→ 轨道–稳定子定理 → 类方程 → Lagrange 定理 → 置换群 Sn 与循环分解 → 符号与交错群 An → Cayley 定理 → 循环群 → Sylo…">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.group-action.html">
 <meta name="theme-color" content="#0b0e14">
 <link rel="stylesheet" href="../../assets/katex.min.css">
@@ -35,7 +35,7 @@
   <p class="eyebrow">抽象代数 · Abstract Algebra · 星团 cluster</p>
   <h1>群作用与置换 <span lang="en">Group Actions and Permutations</span></h1>
   <p class="lede">造出「让群去搬东西」这套机器：群作用（轨道 / 稳定子）→ **轨道–稳定子定理** → 类方程 → Lagrange 定理 → 置换群 <span class="mx">$S_n$</span> 与循环分解 → 符号与交错群 <span class="mx">$A_n$</span> → Cayley 定理 → 循环群 → Sylow 定理。核心一句话：**数轨道的大小 = 算稳定子的指数**。</p>
-  <p class="at-meta"><code>algebra.group-action</code> · 56 个概念 concepts · 49 个证明页 proof pages ·
+  <p class="at-meta"><code>algebra.group-action</code> · 57 个概念 concepts · 50 个证明页 proof pages ·
     <a href="../#c=algebra.group-action">在星图中打开 · open in map</a></p>
   <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
 </header>
@@ -243,6 +243,13 @@
   
   <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.divides.html">整除</a> · <a href="../nodes/def.group-order.html">群的阶与元素的阶</a> · <a href="../nodes/def.subgroup.html">子群</a> · <a href="../nodes/def.cyclic-group.html">循环群</a></p>
 </li>
+<li class="an" id="prop.finite-group-power-order">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.finite-group-power-order.html">有限群元素的阶整除群阶</a><span class="an-en" lang="en">Order of an element divides the order of a finite group</span><code>prop.finite-group-power-order</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 为<a class="pn-xlink" data-xlink="def.group" href="../nodes/def.group.html" title="群">有限群</a>，<span class="mx">$g\in G$</span>。则 <span class="mx">$\operatorname{ord}(g)\mid |G|$</span>，从而</p><div class="mx mx-d">$$g^{|G|}=e.$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.cyclic-model.html">循环子群与元素的阶</a> + <a href="../nodes/thm.lagrange.html">Lagrange 定理</a> <a class="pf" href="../proofs/imp.finite-group-power-order.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
 <li class="an" id="prop.normalizer-maximal">
   <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.normalizer-maximal.html">正规化子的最大性</a><span class="an-en" lang="en">Normalizer: largest subgroup in which a given subgroup is normal</span><code>prop.normalizer-maximal</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
   <div class="an-stm"><p><a class="pn-xlink" data-xlink="def.group" href="../nodes/def.group.html" title="群">群</a> <span class="mx">$G$</span> 的任意<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a> <span class="mx">$S$</span> 的<a class="pn-xlink" data-xlink="def.normalizer" href="../nodes/def.normalizer.html" title="正规化子">正规化子</a>都是<a class="pn-xlink" data-xlink="def.subgroup" href="../nodes/def.subgroup.html" title="子群">子群</a>。若 <span class="mx">$H\le G$</span>，则 <span class="mx" data-mg-linked-tex="\href{../nodes/def.normalizer.html}{N_G(H)}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.normalizer.html&quot;,&quot;target&quot;:&quot;def.normalizer&quot;}]">$N_G(H)$</span> 是使 <span class="mx">$H$</span> <a class="pn-xlink" data-xlink="def.normal-subgroup" href="../nodes/def.normal-subgroup.html" title="正规子群">正规的</a>最大中间子群。特别地，<span class="mx" data-mg-linked-tex="H\href{../nodes/def.normal-subgroup.html}{\trianglelefteq} G" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.normal-subgroup.html&quot;,&quot;target&quot;:&quot;def.normal-subgroup&quot;}]">$H\trianglelefteq G$</span> 当且仅当 <span class="mx">$N_G(H)=G$</span>。</p></div>
@@ -433,7 +440,7 @@
   <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.orbit.html">轨道</a> · <a href="../nodes/def.finite-field.html">有限域</a> · <a href="../nodes/def.invariant-factor.html">Smith 标准形与不变因子</a> · <a href="../nodes/def.group-order.html">群的阶与元素的阶</a> · <a href="../nodes/def.invertible-matrix.html">可逆矩阵</a> · <a href="../nodes/def.centralizer.html">中心化子</a></p>
 </li>
 </ol>
-<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">49</span></h2>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">50</span></h2>
 <ul class="pf-list">
 <li data-kind="implication"><a class="pf-id" href="../proofs/imp.dihedral-class-equation.html">imp.dihedral-class-equation</a> <span class="pf-rel"><a href="../nodes/prop.dihedral-normal-form.html">二面体群的正规形</a> <span class="op">+</span> <a href="../nodes/thm.class-equation.html">类方程</a> <span class="op">⟹</span> <a href="../nodes/ex.dihedral-class-equation.html">二面体群的类方程</a></span></li>
 <li data-kind="implication"><a class="pf-id" href="../proofs/imp.left-coset-action.html">imp.left-coset-action</a> <span class="pf-rel"><a href="../nodes/def.normal-subgroup.html">正规子群</a> <span class="op">+</span> <a href="../nodes/def.group-action.html">群作用</a> <span class="op">+</span> <a href="../nodes/def.orbit.html">轨道</a> <span class="op">+</span> <a href="../nodes/def.stabilizer.html">稳定子</a> <span class="op">+</span> <a href="../nodes/lem.stabilizers-in-orbit-conjugate.html">同一轨道上的稳定子共轭</a> <span class="op">⟹</span> <a href="../nodes/lem.left-coset-action.html">左陪集上的作用与稳定子</a></span></li>
@@ -466,6 +473,7 @@
 <li data-kind="implication"><a class="pf-id" href="../proofs/imp.sylow.html">imp.sylow</a> <span class="pf-rel"><a href="../nodes/prop.sylow-containment.html">Sylow 子群的包含性与共轭性</a> <span class="op">+</span> <a href="../nodes/prop.normalizer-maximal.html">正规化子的最大性</a> <span class="op">+</span> <a href="../nodes/thm.orbit-stabilizer.html">轨道–稳定子定理</a> <span class="op">+</span> <a href="../nodes/thm.lagrange.html">Lagrange 定理</a> <span class="op">+</span> <a href="../nodes/lem.p-group-fixed-count.html">有限 p 群作用的不动点同余</a> <span class="op">⟹</span> <a href="../nodes/thm.sylow.html">Sylow 定理</a></span></li>
 <li data-kind="implication"><a class="pf-id" href="../proofs/dep.centralizer-stab.html">dep.centralizer-stab</a> <span class="pf-rel"><a href="../nodes/def.stabilizer.html">稳定子</a> <span class="op">+</span> <a href="../nodes/def.group-action.html">群作用</a> <span class="op">+</span> <a href="../nodes/def.centralizer.html">中心化子</a> <span class="op">+</span> <a href="../nodes/def.orbit.html">轨道</a> <span class="op">⟹</span> <a href="../nodes/prop.centralizer-stabilizer.html">共轭作用的稳定子</a></span></li>
 <li data-kind="implication"><a class="pf-id" href="../proofs/imp.p-group-subgroups.html">imp.p-group-subgroups</a> <span class="pf-rel"><a href="../nodes/lem.left-coset-action.html">左陪集上的作用与稳定子</a> <span class="op">+</span> <a href="../nodes/lem.p-group-fixed-count.html">有限 p 群作用的不动点同余</a> <span class="op">+</span> <a href="../nodes/prop.normalizer-maximal.html">正规化子的最大性</a> <span class="op">+</span> <a href="../nodes/thm.lagrange.html">Lagrange 定理</a> <span class="op">⟹</span> <a href="../nodes/lem.p-group-subgroups.html">p-群的真子群严格小于其正规化子</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.finite-group-power-order.html">imp.finite-group-power-order</a> <span class="pf-rel"><a href="../nodes/prop.cyclic-model.html">循环子群与元素的阶</a> <span class="op">+</span> <a href="../nodes/thm.lagrange.html">Lagrange 定理</a> <span class="op">⟹</span> <a href="../nodes/prop.finite-group-power-order.html">有限群元素的阶整除群阶</a></span></li>
 <li data-kind="derived"><a class="pf-id" href="../proofs/imp.derived-lagrange-from-sylow.html">imp.derived-lagrange-from-sylow</a> <span class="pf-rel"><a href="../nodes/thm.fundamental-arithmetic.html">算术基本定理</a> <span class="op">+</span> <a href="../nodes/prop.sylow-existence.html">Sylow 子群的存在性</a> <span class="op">+</span> <a href="../nodes/prop.sylow-containment.html">Sylow 子群的包含性与共轭性</a> <span class="op">⟹</span> <a href="../nodes/thm.lagrange.html">Lagrange 定理</a></span></li>
 <li data-kind="implication"><a class="pf-id" href="../proofs/imp.gl3f2-conjugacy-classes.html">imp.gl3f2-conjugacy-classes</a> <span class="pf-rel"><a href="../nodes/prop.matrix-invertibility.html">方阵可逆的秩与核判据</a> <span class="op">+</span> <a href="../nodes/prop.companion-cyclic.html">友矩阵的循环向量与两个多项式</a> <span class="op">+</span> <a href="../nodes/prop.invariant-factor-polynomials.html">从不变因子读出特征多项式和极小多项式</a> <span class="op">+</span> <a href="../nodes/prop.char-poly-basic.html">特征多项式的系数与根</a> <span class="op">+</span> <a href="../nodes/thm.ring-first-isomorphism.html">环的第一同构定理</a> <span class="op">+</span> <a href="../nodes/thm.rational-canonical-form.html">有理标准形</a> <span class="op">+</span> <a href="../nodes/prop.centralizer-stabilizer.html">共轭作用的稳定子</a> <span class="op">+</span> <a href="../nodes/thm.orbit-stabilizer.html">轨道–稳定子定理</a> <span class="op">+</span> <a href="../nodes/cor.poly-quotient-crt.html">多项式商环的中国剩余分解</a> <span class="op">+</span> <a href="../nodes/prop.poly-quotient-field-iff-irreducible.html">不可约与商环成域</a> <span class="op">+</span> <a href="../nodes/prop.polynomial-quotient-basis.html">多项式商环的余式基</a> <span class="op">+</span> <a href="../nodes/cor.prime-order-cyclic.html">素数阶群的非单位元都是生成元</a> <span class="op">+</span> <a href="../nodes/thm.division-algorithm.html">带余除法</a> <span class="op">+</span> <a href="../nodes/prop.low-degree-root-test.html">二、三次多项式的无根判据</a> <span class="op">+</span> <a href="../nodes/def.ring-hom.html">环同态</a> <span class="op">+</span> <a href="../nodes/def.principal-ideal.html">主理想</a> <span class="op">+</span> <a href="../nodes/prop.quotient-ring-construction.html">商环的运算与自然投影</a> <span class="op">+</span> <a href="../nodes/def.quotient-ring.html">商环</a> <span class="op">+</span> <a href="../nodes/def.ring-unit.html">环的可逆元</a> <span class="op">⟹</span> <a href="../nodes/ex.gl3f2-conjugacy-classes.html">GL(3,2) 的六个共轭类</a></span></li>
 <li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-burnside.html">imp.mg4h1-burnside</a> <span class="pf-rel"><a href="../nodes/prop.action-partition.html">轨道构成划分</a> <span class="op">+</span> <a href="../nodes/thm.orbit-stabilizer.html">轨道–稳定子定理</a> <span class="op">⟹</span> <a href="../nodes/thm.burnside.html">Burnside 计数引理</a></span></li>
@@ -488,8 +496,8 @@
 <nav class="at-pn"><a href="algebra.multilinear.html">← 多重线性与张量</a><a href="./">目录 Atlas</a><a href="algebra.solvable.html">合成列与可解群 →</a></nav>
 </main>
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>d6a7ba4e0a</code> ·
-     3443 nodes / 14273 edges ·
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>e5912d7a46</code> ·
+     3483 nodes / 14402 edges ·
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
   <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
      <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·

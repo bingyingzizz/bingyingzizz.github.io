@@ -3,5 +3,3 @@
 
 ## 为什么成立（入边，证明在 proofs/）（续）
 - [`def.riemann-sphere`](../nodes/def.riemann-sphere.md) 扩充复平面与球极投影：用到了定义 扩充复平面与球极投影　[proofs/dep.sphere-invariance.md](../proofs/dep.sphere-invariance.md)
-
-> 续见 [nodes/prop.cross-ratio-invariant.4.md](./prop.cross-ratio-invariant.4.md)

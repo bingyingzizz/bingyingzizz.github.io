@@ -5,9 +5,9 @@
 - ⇒ [`thm.abel-endpoint`](../nodes/thm.abel-endpoint.md) Abel 第二定理
 - ⇒ [`thm.fundamental-algebra`](../nodes/thm.fundamental-algebra.md) 代数基本定理
 - ⇒ [`prop.differentiable-implies-continuous`](../nodes/prop.differentiable-implies-continuous.md) 可导 ⟹ 连续
+- ⇒ [`thm.geometric-series`](../nodes/thm.geometric-series.md) 几何级数
 - ⇒ [`prop.contour-sum-estimate`](../nodes/prop.contour-sum-estimate.md) 围道积分的分割和与长度估计
 - ⇒ [`thm.fundamental-algebra`](../nodes/thm.fundamental-algebra.md) 代数基本定理
 - ⇒ [`prop.contour-length-estimate`](../nodes/prop.contour-length-estimate.md) 围道积分长度估计
-- ⇒ [`thm.fundamental-algebra`](../nodes/thm.fundamental-algebra.md) 代数基本定理
 
 > 续见 [nodes/prop.complex-triangle.5.md](./prop.complex-triangle.5.md)

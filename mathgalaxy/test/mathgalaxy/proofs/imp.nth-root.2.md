@@ -1,7 +1,7 @@
 # 确界原理 + 二项式 $\implies$ n 次方根存在
 `imp.nth-root` · 推出 · strong 边 · 根 `../`
 
-`def.bound` 界与确界 + `prop.order-rules` 序与四则运算 + `prop.power-rules` 指数律与幂的单调性 + `prop.nonnegative-power-monotone` 非负底数的正整数幂严格递增 + `thm.binomial` 二项式定理 + `thm.bernoulli` Bernoulli 不等式 → `thm.nth-root` n 次方根
+`def.bound` 界与确界 + `prop.order-rules` 序与四则运算 + `prop.power-rules` 整数指数律 + `prop.nonnegative-power-monotone` 非负底数的正整数幂严格递增 + `thm.binomial` 二项式定理 + `thm.bernoulli` Bernoulli 不等式 → `thm.nth-root` n 次方根
 
 $$(b+h)^{n} = \sum_{k=0}^{n} \binom{n}{k} b^{n-k} h^{k} \le b^{n} + h \sum_{k=1}^{n} \binom{n}{k} b^{n-k} \le b^{n} + h(b+1)^{n} < a,$$
 

@@ -12,4 +12,6 @@ layer 32 · 命题 · 曲面论 · 微分几何
 
 refs: do Carmo, Differential Geometry of Curves and Surfaces, §2-7, pp. 104–105, Proposition 1
 
+> 说明见 `notes/prop.surface-orientation.md`
+
 引用：`prop.surface-orientation`（内容 v1.0.0）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

@@ -7,4 +7,3 @@
 - ⇒ [`prop.surface-curvature-coordinates`](../nodes/prop.surface-curvature-coordinates.md) 主曲率的坐标计算
 - ⇒ [`thm.euler-formula-surface`](../nodes/thm.euler-formula-surface.md) Euler 公式
 - ⟺ [`thm.spectral-matrix-real`](../nodes/thm.spectral-matrix-real.md) 实对称矩阵谱定理
-- ⇒ [`thm.spectral-matrix-real`](../nodes/thm.spectral-matrix-real.md) 实对称矩阵谱定理
