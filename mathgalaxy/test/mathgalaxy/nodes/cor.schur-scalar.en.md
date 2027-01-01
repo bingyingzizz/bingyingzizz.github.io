@@ -5,7 +5,7 @@ English entry · root `../`
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 > fields: statement reviewed · notes draft · name derived
 
-layer 29 · corollary · cluster Algebra Representations and Structure Theory (`algebra.algebra-representations`) · Abstract Algebra
+layer 30 · corollary · cluster Algebra Representations and Structure Theory (`algebra.algebra-representations`) · Abstract Algebra
 names: `Schur scalar corollary` (short) · `Schur corollary over algebraically closed fields` (full)
 
 ## Statement · **reviewed**

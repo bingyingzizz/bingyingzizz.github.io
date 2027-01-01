@@ -1,6 +1,6 @@
 # 曲面面积元的 Gram 公式与换卡律　`prop.surface-area-change`
 曲面面积元的 Gram 公式与换卡律
-layer 30 · 命题 · 曲面论 · 微分几何
+layer 31 · 命题 · 曲面论 · 微分几何
 [在星图里打开](../#n=prop.surface-area-change)　·　[节点索引](../index.md)
 
 所属主题 · [面积元](./def.area-element.md)

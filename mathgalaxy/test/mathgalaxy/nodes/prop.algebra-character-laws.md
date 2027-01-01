@@ -1,6 +1,6 @@
 # 代数特征标的同构不变性与可加性　`prop.algebra-character-laws`
 代数特征标的同构不变性与可加性
-layer 31 · 命题 · 群与代数表示 · 抽象代数
+layer 32 · 命题 · 群与代数表示 · 抽象代数
 [在星图里打开](../#n=prop.algebra-character-laws)　·　[节点索引](../index.md)
 
 所属主题 · [代数的特征标](./def.character.md)

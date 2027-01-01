@@ -9,6 +9,7 @@ layer 42 · 定理 · 向量场与 Lie 结构 · 微分几何
 
 ## 它能推出什么 / 谁在用它
 - ⇒ [`thm.lie-subgroup-subalgebra`](../nodes/thm.lie-subgroup-subalgebra.md) 子代数对应的连通 Lie 子群
+- ⇒ [`lem.maximal-integral-leaf-weakly-embedded`](../nodes/lem.maximal-integral-leaf-weakly-embedded.md) 极大积分叶的弱嵌入性质
 
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [第 3 页](./thm.frobenius.3.md)

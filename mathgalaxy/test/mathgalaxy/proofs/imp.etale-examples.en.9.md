@@ -1,5 +1,5 @@
-# imp.etale-examples · implication · reviewed translation
+# imp.etale-examples · implication · draft translation
 
-tinuous, i.e. locally constant.
+uous, i.e. locally constant.
 
 > continued in proofs/imp.etale-examples.en.10.md

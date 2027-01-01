@@ -15,7 +15,7 @@ layer 21 · 定理 · 矩阵与行列式 · 抽象代数
 ## 它能推出什么 / 谁在用它
 - …另有出边，续页见 [第 6 页](./thm.det-exists-unique.6.md)
 
-> 参考文献与外部资料 [第 8 页](./thm.det-exists-unique.8.md)
+> 参考文献与外部资料 [第 7 页](./thm.det-exists-unique.7.md)
 
 > 说明见 `notes/thm.det-exists-unique.md`
 

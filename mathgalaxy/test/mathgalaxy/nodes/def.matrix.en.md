@@ -2,13 +2,12 @@
 English entry · root `../`
 [in graph](../#n=def.matrix)　·　[Chinese page (authoritative)](./def.matrix.md)
 
-> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
+> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement draft · notes reviewed · name derived
 
 layer 8 · definition · cluster Matrices and Determinants (`algebra.matrix`) · Abstract Algebra
 
-## Statement · **reviewed**
-Let $K$ be a ring with identity, such as a field, and let $m, n \ge 1$. An $m \times n$ **matrix** is a rectangular array of elements of $K$:
-
-$$A = (a_{ij}) = \begin{pmatrix} a_{11} & \cdots & a_{1n} \\ \vdots & & \vdots \\ a_{m1} & \cdots & a_{mn} \end{pmatrix}, \qquad a_{ij} \in K$$
+## Statement · **draft**
+Let $K$ be a ring with identity, such as a field, and let $m,n\ge0$ be integers. An $m\times n$ **matrix** is a function $(i,j)\mapsto a_{ij}$ from the index set $\{1,\ldots,m\}\times\{1,\ldots,n\}$ to $K$. When both dimensions are positive, it can be displayed as a rectangular array of elements of $K$:
 
 > continued in nodes/def.matrix.en.2.md

@@ -4,6 +4,6 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 28 · proposition · cluster Multilinear Algebra and Tensors (`algebra.multilinear`) · Abstract Algebra
+layer 29 · proposition · cluster Multilinear Algebra and Tensors (`algebra.multilinear`) · Abstract Algebra
 
 > continued in nodes/prop.gram-determinant.en.2.md

@@ -9,6 +9,7 @@ layer 11 · 命题 · 内积空间与正交性 · 抽象代数
 
 ## 它能推出什么 / 谁在用它
 - ⇒ [`thm.spectral-matrix-real`](../nodes/thm.spectral-matrix-real.md) 实对称矩阵谱定理
+- ⇒ [`thm.spectral-matrix-real`](../nodes/thm.spectral-matrix-real.md) 实对称矩阵谱定理
 
 - …另有出边，续页见 [第 4 页](./prop.transpose-laws.4.md)
 

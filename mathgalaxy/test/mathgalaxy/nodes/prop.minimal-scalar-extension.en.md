@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 
-layer 30 · proposition · cluster Eigenvalues and Jordan Form (`algebra.spectral`) · Abstract Algebra
+layer 31 · proposition · cluster Eigenvalues and Jordan Form (`algebra.spectral`) · Abstract Algebra
 
 ## Statement · **draft**
 Let $L/K$ be a field extension. When $A\in M_n(K)$ is viewed as a matrix over $L$, its minimal polynomial remains $\mu_A$.

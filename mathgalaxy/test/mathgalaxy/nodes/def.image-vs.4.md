@@ -2,7 +2,6 @@
 [在星图里打开](../#n=def.image-vs)　·　第 1 页 [nodes/def.image-vs.md](./def.image-vs.md)　·　上一页 [nodes/def.image-vs.3.md](./def.image-vs.3.md)
 
 ## 它能推出什么 / 谁在用它（续）
-- 被 [`prop.matrix-invertibility`](../nodes/prop.matrix-invertibility.md) 方阵可逆的秩与核判据 用
 - 被 [`thm.rank-row-col`](../nodes/thm.rank-row-col.md) 行秩 = 列秩 用
 - ⇒ [`thm.linear-system-solutions`](../nodes/thm.linear-system-solutions.md) 线性方程组的解结构
 - 被 [`prop.generalized-multiplicity`](../nodes/prop.generalized-multiplicity.md) 广义特征子空间的维数与核的稳定 用

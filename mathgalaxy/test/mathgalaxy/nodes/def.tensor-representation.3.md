@@ -6,3 +6,6 @@
 - 被 [`prop.character-operations`](../nodes/prop.character-operations.md) 特征标的运算 用
 - 被 [`def.symmetric-power-representation`](../nodes/def.symmetric-power-representation.md) 对称平方表示 用
 - 被 [`def.exterior-power-representation`](../nodes/def.exterior-power-representation.md) 外平方表示 用
+- ⇒ [`prop.hom-conjugation-tensor-dual`](../nodes/prop.hom-conjugation-tensor-dual.md) Hom 共轭表示的对偶张量实现
+
+> 续见 [nodes/def.tensor-representation.4.md](./def.tensor-representation.4.md)

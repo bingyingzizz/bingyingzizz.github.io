@@ -1,6 +1,6 @@
 # 中心单代数的矩阵形式　`cor.central-simple-wedderburn`
 中心单代数的矩阵形式
-layer 31 · 推论 · 代数表示与结构分解 · 抽象代数
+layer 32 · 推论 · 代数表示与结构分解 · 抽象代数
 [在星图里打开](../#n=cor.central-simple-wedderburn)　·　[节点索引](../index.md)
 
 所属主题 · [中心单代数](./def.central-simple-algebra.md)

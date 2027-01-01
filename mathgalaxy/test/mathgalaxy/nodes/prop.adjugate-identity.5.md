@@ -3,6 +3,7 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - ⇒ [`lem.matrix-inverse-regularity`](../nodes/lem.matrix-inverse-regularity.md) 可逆矩阵取逆的连续性与光滑性
+- ⇒ [`prop.det-unit-invertible`](../nodes/prop.det-unit-invertible.md) 行列式为单位与矩阵可逆
 - ⇒ [`thm.cayley-hamilton`](../nodes/thm.cayley-hamilton.md) Cayley–Hamilton 定理
 - ⇒ [`thm.inverse-function`](../nodes/thm.inverse-function.md) 逆映射定理
 - ⇒ [`prop.integral-closure-basic`](../nodes/prop.integral-closure-basic.md) 整闭包与整性的传递性

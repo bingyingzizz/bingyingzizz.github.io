@@ -5,7 +5,7 @@ English entry · root `../`
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 > fields: abstract draft · statement reviewed · notes draft · name derived
 
-layer 41 · theorem · cluster Intrinsic Geometry (`diffgeom.intrinsic`) · Differential Geometry
+layer 42 · theorem · cluster Intrinsic Geometry (`diffgeom.intrinsic`) · Differential Geometry
 
 ## Abstract · **draft**
 Let $M$ be a compact oriented smooth Riemannian surface, possibly with piecewise smooth regular boundary, such that the two directed unit tangents at a corner are not opposite. Then

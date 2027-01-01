@@ -4,6 +4,13 @@ English entry · root `../`
 
 $$n(\gamma_{0}, a) = n(\gamma_{1}, a).$$
 
-Corollary (the homotopy form of Cauchy's theorem): if $f$ is holomorphic on a region $\Omega$, and $\gamma_{0}, \gamma_{1}$ are homotopic piecewise $C^{1}$ closed curves in $\Omega$, then $\displaystyle\oint_{\gamma_{0}} f\,\mathrm{d}z = \oint_{\gamma_{1}} f\,\mathrm{d}z$.
+## Notes · **draft**
+This is the special case of `thm.holomorphic-integral-homotopy` with $f(z)=1/(z-a)$. Intermediate loops of the homotopy need only be continuous.
+
+If the homotopy may pass through $a$, a positively oriented circle centered at $a$ can contract to a different point, so the winding number need no longer be preserved.
+
+## Incoming relations and proofs
+
+- [dep.homotopy-maps-to-winding-homotopy](../proofs/dep.homotopy-maps-to-winding-homotopy.en.md) · definition (reviewed)
 
 > continued in nodes/thm.winding-homotopy.en.3.md

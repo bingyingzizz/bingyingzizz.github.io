@@ -1,6 +1,6 @@
 # 单代数的 Wedderburn 结构定理　`thm.wedderburn-simple`
 单代数的 Wedderburn 结构定理
-layer 30 · 定理 · 代数表示与结构分解 · 抽象代数
+layer 31 · 定理 · 代数表示与结构分解 · 抽象代数
 [在星图里打开](../#n=thm.wedderburn-simple)　·　[节点索引](../index.md)
 
 一般结论 · [Wedderburn–Artin 定理](./thm.wedderburn-artin.md)

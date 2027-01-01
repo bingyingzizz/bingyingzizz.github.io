@@ -1,6 +1,6 @@
 # 从不变因子读出特征多项式和极小多项式　`prop.invariant-factor-polynomials`
 从不变因子读出特征多项式和极小多项式
-layer 33 · 命题 · 特征值与 Jordan 型 · 抽象代数
+layer 34 · 命题 · 特征值与 Jordan 型 · 抽象代数
 [在星图里打开](../#n=prop.invariant-factor-polynomials)　·　[节点索引](../index.md)
 
 所属主题 · [Smith 标准形与不变因子](./def.invariant-factor.md)

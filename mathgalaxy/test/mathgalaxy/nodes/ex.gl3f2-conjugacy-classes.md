@@ -1,6 +1,6 @@
 # GL(3,2) 的六个共轭类　`ex.gl3f2-conjugacy-classes`
 GL(3,2) 的六个共轭类
-layer 34 · 例 · 群作用与置换 · 抽象代数
+layer 35 · 例 · 群作用与置换 · 抽象代数
 [在星图里打开](../#n=ex.gl3f2-conjugacy-classes)　·　[节点索引](../index.md)
 
 群 $\mathrm{GL}_3(\mathbb{F}_2)$ 的阶为 $168$，恰有 $6$ 个共轭类。按不变因子列出各类的元素阶、中心化子阶与类大小：

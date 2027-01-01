@@ -1,7 +1,5 @@
-# imp.adic-comparison-left-adjoint · implication · stale translation
+# imp.adic-comparison-left-adjoint · implication · draft translation
 
-最后，$j^*$ 逐图由导出基变换给出，保小余极限，因而可达且正合。已证它保小极限，故由 HTT 5.5.2.9(2) 得到全局左伴随 $j_!$。
+**Descent over an affine base.** Take $Y=\operatorname{Spec}R$. Then $X$ admits a finite affine cover. Any two affine opens $U,V$ have affine intersection because separatedness gives a closed immersion of the intersection into $U\times_Y V$. Write $U_r$ for the relative chart and $U_a$ for the absolute chart, with $X_r,X_a$ denoting the corresponding full spaces. Relative charts are restricted by requiring the generic point to lie in the open, whereas absolute charts use the closed point of the valuation ring. Thus we cannot simply assume $j^{-1}U_r=U_a$.
 
-The comparison open immersion here changes the integrality condition. For comparison, consider the principal open immersion of schemes $\operatorname{Spec}A[1/t]\to\operatorname{Spec}A$ for a finitely generated $\mathbb Z$-algebra $A$. Page 73 of the lectures gives the solid base change formula $(\prod_I A)\otimes_{A_{\blacksquare}}A[1/t]_{\blacksquare}\cong\prod_I A[1/t]$. Localization of ordinary modules generally fails to commute with infinite products.
-
-[Chinese original](./imp.adic-comparison-left-adjoint.md)
+> continued in proofs/imp.adic-comparison-left-adjoint.en.19.md

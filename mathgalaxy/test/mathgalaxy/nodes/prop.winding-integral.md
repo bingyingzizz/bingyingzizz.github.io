@@ -9,7 +9,7 @@ layer 38 · 命题 · 复变函数基础 · 复变函数
 $$n(\gamma,a)=\frac{\theta(1)-\theta(0)}{2\pi}\in\mathbb Z.$$
 
 ## 它能推出什么 / 谁在用它
-- ⇒ [`thm.cauchy-integral-formula`](../nodes/thm.cauchy-integral-formula.md) Cauchy 积分公式
+- ⇒ [`prop.residue-primitive`](../nodes/prop.residue-primitive.md) 去心圆盘上的原函数判据
 
 - …另有出边，续页见 [第 5 页](./prop.winding-integral.5.md)
 

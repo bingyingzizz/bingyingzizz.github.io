@@ -3,4 +3,4 @@
 
 `def.noetherian-module` Noether 模 → `prop.character-ext-tor` 有限自由消解与特征对偶
 
-左诺特指底环作为自身的左模是 Noether 模。
+左 Noether 条件指底环作为自身的左模是 Noether 模。

@@ -7,8 +7,7 @@
 - 被 [`thm.maximal-flow`](../nodes/thm.maximal-flow.md) 极大流定理 用
 - 被 [`def.tensor-pullback`](../nodes/def.tensor-pullback.md) 张量场的拉回 用
 - 被 [`def.integral-curve`](../nodes/def.integral-curve.md) 积分曲线 用
-- 被 [`prop.lens-space-smooth-manifold`](../nodes/prop.lens-space-smooth-manifold.md) 透镜空间的光滑结构 用
-- 被 [`lem.free-proper-quotient-manifold`](../nodes/lem.free-proper-quotient-manifold.md) 自由真不连续作用的光滑商 用
-- 被 [`def.pullback-form-manifold`](../nodes/def.pullback-form-manifold.md) 流形上微分形式的拉回 用
+- ⇒ [`lem.maximal-integral-leaf-weakly-embedded`](../nodes/lem.maximal-integral-leaf-weakly-embedded.md) 极大积分叶的弱嵌入性质
+- 被 [`lem.maximal-integral-leaf-weakly-embedded`](../nodes/lem.maximal-integral-leaf-weakly-embedded.md) 极大积分叶的弱嵌入性质 用
 
 > 续见 [nodes/def.smooth-map.6.md](./def.smooth-map.6.md)

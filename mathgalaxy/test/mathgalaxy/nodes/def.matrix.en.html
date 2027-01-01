@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Matrix · MathGalaxy</title>
-<meta name="description" content="Let K be a ring with identity, such as a field, and let m, n ≥ 1 . An m × n matrix is a rectangular array of elements of K : A = (aij) = beginpmatrix a11…">
+<meta name="description" content="Let K be a ring with identity, such as a field, and let m,n≥0 be integers. An m× n matrix is a function (i,j)↦ aij from the index set {1,…,m}×{1,…,n} to K…">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.matrix.en.html">
 <link rel="alternate" hreflang="zh-CN" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.matrix.html">
 <link rel="alternate" hreflang="en" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.matrix.en.html">
@@ -13,13 +13,13 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="MathGalaxy">
 <meta property="og:title" content="Matrix">
-<meta property="og:description" content="Let K be a ring with identity, such as a field, and let m, n ≥ 1 . An m × n matrix is a rectangular array of elements of K : A = (aij) = beginpmatrix a11…">
+<meta property="og:description" content="Let K be a ring with identity, such as a field, and let m,n≥0 be integers. An m× n matrix is a function (i,j)↦ aij from the index set {1,…,m}×{1,…,n} to K…">
 <meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.matrix.en.html">
 <meta property="og:locale" content="en">
 <meta property="og:locale:alternate" content="zh_CN">
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#E08A3C">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.matrix.en.html#concept","name":"Matrix","alternateName":"矩阵","description":"Let K be a ring with identity, such as a field, and let m, n ≥ 1 . An m × n matrix is a rectangular array of elements of K : A = (aij) = beginpmatrix a11…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.matrix.en.html","inLanguage":"en","license":"https://creativecommons.org/licenses/by/4.0/","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"定义, 线性代数"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.matrix.en.html#concept","name":"Matrix","alternateName":"矩阵","description":"Let K be a ring with identity, such as a field, and let m,n≥0 be integers. An m× n matrix is a function (i,j)↦ aij from the index set {1,…,m}×{1,…,n} to K…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.matrix.en.html","inLanguage":"en","license":"https://creativecommons.org/licenses/by/4.0/","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"定义, 线性代数"}]}</script>
 <link rel="stylesheet" href="../../assets/katex.min.css">
 <link rel="stylesheet" href="../../assets/reading-site.css">
 <script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
@@ -63,11 +63,11 @@
       <li>Matrices and Determinants</li>
     </ul>
     <p class="idline"><code>def.matrix</code></p>
-    <p class="status-note">Reviewed by a second Codex agent. The Chinese text remains authoritative.</p>
+    <p class="status-note">Machine-drafted and pending author review. The Chinese text is authoritative.</p>
   </header>
 
   
-  <section class="sec statement"><h2>Statement</h2><p>Let <span class="mx">$K$</span> be a <a class="pn-xlink" data-xlink="def.ring" href="def.ring.en.html" title="ring">ring with identity</a>, such as a <a class="pn-xlink" data-xlink="def.field" href="def.field.en.html" title="field">field</a>, and let <span class="mx">$m, n \ge 1$</span>. An <span class="mx">$m \times n$</span> <strong>matrix</strong> is a rectangular array of elements of <span class="mx">$K$</span>:</p><div class="mx mx-d">$$A = (a_{ij}) = \begin{pmatrix} a_{11} &amp; \cdots &amp; a_{1n} \\ \vdots &amp; &amp; \vdots \\ a_{m1} &amp; \cdots &amp; a_{mn} \end{pmatrix}, \qquad a_{ij} \in K$$</div><p>(Here <span class="mx">$i$</span> is the row index and <span class="mx">$j$</span> the column index, both starting at <span class="mx">$1$</span>.) The set of all <span class="mx">$m \times n$</span> matrices is denoted by <span class="mx">$M_{m \times n}(K)$</span>, and the square case by <span class="mx">$M_n(K) := M_{n \times n}(K)$</span>.</p><p>For <span class="mx">$A$</span>, its <span class="mx">$j$</span>th <strong>column</strong> is a column in <span class="mx">$K^{m}$</span>, and its <span class="mx">$i$</span>th <strong>row</strong> is a row in <span class="mx">$K^{n}$</span>.</p></section>
+  <section class="sec statement"><h2>Statement</h2><p>Let <span class="mx">$K$</span> be a <a class="pn-xlink" data-xlink="def.ring" href="def.ring.en.html" title="ring">ring with identity</a>, such as a <a class="pn-xlink" data-xlink="def.field" href="def.field.en.html" title="field">field</a>, and let <span class="mx">$m,n\ge0$</span> be integers. An <span class="mx">$m\times n$</span> <strong>matrix</strong> is a function <span class="mx">$(i,j)\mapsto a_{ij}$</span> from the index set <span class="mx">$\{1,\ldots,m\}\times\{1,\ldots,n\}$</span> to <span class="mx">$K$</span>. When both dimensions are positive, it can be displayed as a rectangular array of elements of <span class="mx">$K$</span>:</p><div class="mx mx-d">$$A = (a_{ij}) = \begin{pmatrix} a_{11} &amp; \cdots &amp; a_{1n} \\ \vdots &amp; &amp; \vdots \\ a_{m1} &amp; \cdots &amp; a_{mn} \end{pmatrix}, \qquad a_{ij} \in K$$</div><p>(Here <span class="mx">$i$</span> is the row index and <span class="mx">$j$</span> the column index, both starting at <span class="mx">$1$</span>.) The set of all <span class="mx">$m \times n$</span> matrices is denoted by <span class="mx">$M_{m \times n}(K)$</span>, and the square case by <span class="mx">$M_n(K) := M_{n \times n}(K)$</span>.</p><p>For <span class="mx">$A$</span>, its <span class="mx">$j$</span>th <strong>column</strong> (<span class="mx">$1\le j\le n$</span>) is a column in <span class="mx">$K^m$</span>, and its <span class="mx">$i$</span>th <strong>row</strong> (<span class="mx">$1\le i\le m$</span>) is a row in <span class="mx">$K^n$</span>. If <span class="mx">$m=0$</span> or <span class="mx">$n=0$</span>, the index set is empty; there is a unique matrix of that shape, called an empty matrix. The set <span class="mx">$K^0$</span> consists of the single empty coordinate tuple.</p></section>
   
   <section class="sec notes"><h2>Notes</h2><p>Matrix indices are written in row-then-column order. If <span class="mx">$K$</span> is a <a class="pn-xlink" data-xlink="def.field" href="def.field.en.html" title="field">field</a>, rows and columns are ordinary <a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.en.html" title="vector space">vectors</a>. Over a general ring, addition and multiplication are still computed according to <a class="pn-xlink" data-xlink="def.matrix-operations" href="def.matrix-operations.en.html" title="addition and multiplication of matrices">addition and multiplication of matrices</a>, with the order of factors in a product preserved.</p></section>
 
@@ -81,7 +81,7 @@
     <p>
       <a href="../#n=def.matrix">Open in the map</a>　·　
       <a href="def.matrix.html" hreflang="zh-CN">Full entry in Chinese</a>　·　
-      <a href="../all.html">All 3432 concepts</a>　·　
+      <a href="../all.html">All 3443 concepts</a>　·　
       <a href="../en/">English overview</a>
     </p>
   </section>
@@ -89,7 +89,7 @@
 </main>
 
 <footer class="np-foot">
-  <p>MathGalaxy · content v1.0.0 · snapshot <code>a684132efc</code> · English text is a draft translation; the Chinese text is authoritative</p>
+  <p>MathGalaxy · content v1.0.0 · snapshot <code>d6a7ba4e0a</code> · English text is a draft translation; the Chinese text is authoritative</p>
   <p>Content <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, engine MIT ·
      <a href="../LICENSE.txt">license</a> · generated from the same graph as the Chinese page</p>
 </footer>

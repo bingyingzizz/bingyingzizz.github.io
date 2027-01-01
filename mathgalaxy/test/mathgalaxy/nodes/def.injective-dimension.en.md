@@ -2,8 +2,8 @@
 English entry · root `../`
 [in graph](../#n=def.injective-dimension)　·　[Chinese page (authoritative)](./def.injective-dimension.md)
 
-> English: **stale** · outdated or unverified fields omitted: notes; the Chinese page is authoritative.
-> fields: statement reviewed · notes stale · name derived
+> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement reviewed · notes draft · name derived
 
 layer 22 · definition · cluster Resolutions and Dimensions (`hom.resolution`) · Homological Algebra
 

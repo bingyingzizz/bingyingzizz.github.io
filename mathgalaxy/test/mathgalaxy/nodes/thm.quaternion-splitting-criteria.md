@@ -1,6 +1,6 @@
 # 四元数代数分裂的判据　`thm.quaternion-splitting-criteria`
 四元数代数分裂的判据
-layer 32 · 定理 · 代数表示与结构分解 · 抽象代数
+layer 33 · 定理 · 代数表示与结构分解 · 抽象代数
 [在星图里打开](../#n=thm.quaternion-splitting-criteria)　·　[节点索引](../index.md)
 
 所属主题 · [广义四元数代数](./def.quaternion-algebra.md)

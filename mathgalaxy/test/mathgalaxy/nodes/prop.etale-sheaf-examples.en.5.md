@@ -7,7 +7,7 @@ The first cover has source and target each consisting of one topological point. 
 
 ## Incoming relations and proofs
 
-- [imp.etale-examples](../proofs/imp.etale-examples.en.md) · implication (reviewed)
+- [imp.etale-examples](../proofs/imp.etale-examples.en.md) · implication (draft)
 
 - [def-link.etalesheaf-examples](../proofs/def-link.etalesheaf-examples.en.md) · definition (draft)
 

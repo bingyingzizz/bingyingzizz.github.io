@@ -1,6 +1,6 @@
 # 分式线性变换的分类　`prop.mobius-classification`
 分式线性变换的分类：椭圆、抛物、双曲与斜驶
-layer 25 · 命题 · 共形映射与正规族 · 复变函数
+layer 27 · 命题 · 共形映射与正规族 · 复变函数
 [在星图里打开](../#n=prop.mobius-classification)　·　[节点索引](../index.md)
 
 所属主题 · [分式线性变换](./def.mobius.md)

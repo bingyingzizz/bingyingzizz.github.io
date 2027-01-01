@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 29 · proposition · cluster Inner Product Spaces and Orthogonality (`algebra.inner`) · Abstract Algebra
+layer 30 · proposition · cluster Inner Product Spaces and Orthogonality (`algebra.inner`) · Abstract Algebra
 names: `Properties of the cross product` (short) · `Determinant characterization, norm and orthogonal transformations of the cross product` (full)
 
 ## Statement · **reviewed**

@@ -1,6 +1,6 @@
 # 特征标表的加权行正交关系　`prop.character-table-rows`
 特征标表的加权行正交关系
-layer 34 · 命题 · 特征标与特征标表 · 抽象代数
+layer 35 · 命题 · 特征标与特征标表 · 抽象代数
 [在星图里打开](../#n=prop.character-table-rows)　·　[节点索引](../index.md)
 
 所属主题 · [特征标表](./def.character-table.md)

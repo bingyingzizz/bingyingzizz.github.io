@@ -2,8 +2,8 @@
 English entry · root `../`
 [in graph](../#n=thm.lambek)　·　[Chinese page (authoritative)](./thm.lambek.md)
 
-> English: **stale** · outdated or unverified fields omitted: notes; the Chinese page is authoritative.
-> fields: statement reviewed · notes stale · name derived
+> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement reviewed · notes draft · name derived
 
 layer 25 · theorem · cluster Flat Modules (`hom.flat`) · Homological Algebra
 

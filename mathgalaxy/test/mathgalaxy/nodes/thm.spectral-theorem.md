@@ -3,17 +3,17 @@
 layer 39 · 定理 · 内积空间与正交性 · 抽象代数
 [在星图里打开](../#n=thm.spectral-theorem)　·　[节点索引](../index.md)
 
+特例 · [实对称矩阵谱定理](./thm.spectral-matrix-real.md)
+
 
 > 陈述续见 [第 2 页](./thm.spectral-theorem.2.md)
 
 
-## 它能推出什么 / 谁在用它
-- ⇒ [`cor.spectral-normal`](../nodes/cor.spectral-normal.md) 谱定理（复正规）
-
-- …另有出边，续页见 [第 8 页](./thm.spectral-theorem.8.md)
-
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [第 5 页](./thm.spectral-theorem.5.md)
+
+## 它能推出什么 / 谁在用它
+- …另有出边，续页见 [第 8 页](./thm.spectral-theorem.8.md)
 
 ## English abstract · reviewed by Astra/6b31ee37-f20c-83e9-9e94-a5b7b6dc11de (2026-12-28) · Chinese is authoritative
 > English abstract 续见 [第 3 页](./thm.spectral-theorem.3.md)

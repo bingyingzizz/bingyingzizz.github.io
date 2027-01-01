@@ -3,3 +3,4 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - ⇒ [`prop.operator-algebra`](../nodes/prop.operator-algebra.md) 算子乘法的范数不等式
+- ⇒ [`prop.hom-conjugation-invariants`](../nodes/prop.hom-conjugation-invariants.md) Hom 共轭表示的不变量

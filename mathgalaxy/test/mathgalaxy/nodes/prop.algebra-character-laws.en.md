@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 31 · proposition · cluster Group and Algebra Representations (`algebra.representation`) · Abstract Algebra
+layer 32 · proposition · cluster Group and Algebra Representations (`algebra.representation`) · Abstract Algebra
 names: `Invariance and additivity of algebra characters` (short) · `Isomorphism invariance and additivity of characters of algebra representations` (full)
 
 > continued in nodes/prop.algebra-character-laws.en.2.md

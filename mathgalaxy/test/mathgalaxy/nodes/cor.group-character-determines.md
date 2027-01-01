@@ -1,6 +1,6 @@
 # 群特征标决定表示　`cor.group-character-determines`
 特征零时群特征标决定有限群的有限维表示
-layer 33 · 推论 · 特征标与特征标表 · 抽象代数
+layer 34 · 推论 · 特征标与特征标表 · 抽象代数
 [在星图里打开](../#n=cor.group-character-determines)　·　[节点索引](../index.md)
 
 一般结论 · [特征标决定半单表示](./thm.character-determines-semisimple.md)

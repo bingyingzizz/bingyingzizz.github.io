@@ -3,6 +3,8 @@
 layer 11 · 定理 · 多项式与因式分解 · 抽象代数
 [在星图里打开](../#n=thm.division-algorithm)　·　[节点索引](../index.md)
 
+一般结论 · [首项系数为单位的多项式带余除法](./thm.unit-leading-polynomial-division.md)
+
 设 $K$ 是域，$f,g\in K[x]$ 且 $g\ne0$。则存在唯一的商 $q\in K[x]$ 和余式 $r\in K[x]$，满足
 $$f=qg+r,$$
 其中 $r=0$，或 $r\ne0$ 且 $\deg r<\deg g$。

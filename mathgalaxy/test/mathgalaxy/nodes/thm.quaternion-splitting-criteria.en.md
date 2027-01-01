@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 32 · theorem · cluster Algebra Representations and Structure Theory (`algebra.algebra-representations`) · Abstract Algebra
+layer 33 · theorem · cluster Algebra Representations and Structure Theory (`algebra.algebra-representations`) · Abstract Algebra
 
 ## Statement · **reviewed**
 Let $F$ be a field of characteristic different from $2$. Take $a,b\in F^{\times}$ and set $D=(a,b)_F$. The following are equivalent.

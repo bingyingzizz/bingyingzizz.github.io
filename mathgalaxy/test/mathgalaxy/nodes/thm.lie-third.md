@@ -1,6 +1,6 @@
 # Lie 第三定理　`thm.lie-third`
 Lie 第三定理
-layer 44 · 定理 · Lie 群 · 微分几何
+layer 45 · 定理 · Lie 群 · 微分几何
 [在星图里打开](../#n=thm.lie-third)　·　[节点索引](../index.md)
 
 

@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 
-layer 30 · corollary · cluster Linear Maps and Rank (`algebra.linmap`) · Abstract Algebra
+layer 31 · corollary · cluster Linear Maps and Rank (`algebra.linmap`) · Abstract Algebra
 names: `diagonal form of an idempotent operator` (short) · `Diagonal form of an idempotent operator` (full)
 
 > continued in nodes/cor.idempotent-diagonal.en.2.md

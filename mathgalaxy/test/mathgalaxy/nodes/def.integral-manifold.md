@@ -4,15 +4,13 @@ layer 30 · 定义 · 向量场与 Lie 结构 · 微分几何
 [在星图里打开](../#n=def.integral-manifold)　·　[节点索引](../index.md)
 
 一般概念 · [浸入子流形](./def.immersed-submanifold.md)
-相关性质与结果 · [从平坦坐标拼出极大积分叶](./lem.flat-distribution-leaves.md) · [积分流形上的括号](./lem.integral-manifold-involutive.md)
+相关性质与结果 · [从平坦坐标拼出极大积分叶](./lem.flat-distribution-leaves.md) · [积分流形上的括号](./lem.integral-manifold-involutive.md) · [极大积分叶的弱嵌入性质](./lem.maximal-integral-leaf-weakly-embedded.md)
 
 
 > 陈述续见 [第 2 页](./def.integral-manifold.2.md)
 
 
 ## 为什么成立（入边，证明在 proofs/）
-- [`def.tangent-distribution`](../nodes/def.tangent-distribution.md) 切分布：用到了定义 切分布　[proofs/dep.mf2-distribution-integral.md](../proofs/dep.mf2-distribution-integral.md)
-
 - …另有入边，续页见 [第 4 页](./def.integral-manifold.4.md)
 
 ## 它能推出什么 / 谁在用它

@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [dep.duality-tor](../proofs/dep.duality-tor.en.md) · definition (reviewed)
 
-- [imp.f-shriek-base-change](../proofs/imp.f-shriek-base-change.en.md) · implication (stale)
+- [imp.f-shriek-base-change](../proofs/imp.f-shriek-base-change.en.md) · implication (draft)
 
 
 Cite: `prop.f-shriek-base-change` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

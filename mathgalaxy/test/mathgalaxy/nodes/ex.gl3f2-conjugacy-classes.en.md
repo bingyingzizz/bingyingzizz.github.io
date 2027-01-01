@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 
-layer 34 · example · cluster Group Actions and Permutations (`algebra.group-action`) · Abstract Algebra
+layer 35 · example · cluster Group Actions and Permutations (`algebra.group-action`) · Abstract Algebra
 
 ## Statement · **draft**
 The group $\mathrm{GL}_3(\mathbb{F}_2)$ has order $168$ and exactly $6$ conjugacy classes. Listed by invariant factors, the element order, centralizer order and class size for each class are:

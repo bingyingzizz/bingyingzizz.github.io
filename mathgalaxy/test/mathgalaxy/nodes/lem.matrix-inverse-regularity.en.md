@@ -4,6 +4,6 @@ English entry · root `../`
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 
-layer 28 · lemma · cluster Matrices and Determinants (`algebra.matrix`) · Abstract Algebra
+layer 29 · lemma · cluster Matrices and Determinants (`algebra.matrix`) · Abstract Algebra
 
 > continued in nodes/lem.matrix-inverse-regularity.en.2.md

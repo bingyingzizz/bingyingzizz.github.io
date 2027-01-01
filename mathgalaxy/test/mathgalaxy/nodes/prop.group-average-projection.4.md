@@ -3,3 +3,4 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - ⇒ [`prop.group-average-acyclic`](../nodes/prop.group-average-acyclic.md) 平均法消去高次群上同调
+- ⇒ [`lem.fixed-space-dimension`](../nodes/lem.fixed-space-dimension.md) 不动点维数与特征标

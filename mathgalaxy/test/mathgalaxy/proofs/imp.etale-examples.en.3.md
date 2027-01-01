@@ -1,5 +1,5 @@
-# imp.etale-examples · implication · reviewed translation
+# imp.etale-examples · implication · draft translation
 
-edness fails.
+ess fails.
 
 > continued in proofs/imp.etale-examples.en.4.md

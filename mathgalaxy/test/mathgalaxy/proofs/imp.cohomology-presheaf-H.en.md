@@ -1,6 +1,6 @@
 # imp.cohomology-presheaf-H · implication · draft translation
 
-def.right-derived-functor + def.sheaf-cohomology + def.presheaf-valued + thm.topos-abelian-grothendieck + prop.grothendieck-enough-injectives + thm.k-plus-injectives ⇒ prop.cohomology-presheaf-H
+def.right-derived-functor + def.sheaf-cohomology + def.presheaf-valued + thm.topos-abelian-grothendieck + prop.grothendieck-enough-injectives + thm.k-plus-injectives + thm.functor-category-pointwise-limits ⇒ prop.cohomology-presheaf-H
 
 Evaluation is exact in the presheaf category
 

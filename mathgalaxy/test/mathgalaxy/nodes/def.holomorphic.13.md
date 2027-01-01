@@ -4,7 +4,7 @@
 ## 它能推出什么 / 谁在用它（续）
 - 被 [`prop.single-valued-branch`](../nodes/prop.single-valued-branch.md) 单值支的存在判据 用
 - 被 [`cor.holomorphic-disk-fixed-point`](../nodes/cor.holomorphic-disk-fixed-point.md) 全纯自映射的闭圆盘不动点 用
-- 被 [`thm.winding-homotopy`](../nodes/thm.winding-homotopy.md) 绕数的同伦不变性 用
+- 被 [`thm.holomorphic-integral-homotopy`](../nodes/thm.holomorphic-integral-homotopy.md) 全纯积分的同伦不变性 用
 - 被 [`thm.montel`](../nodes/thm.montel.md) Montel 定理 用
 - 被 [`thm.open-mapping`](../nodes/thm.open-mapping.md) 开映射定理 用
 - 被 [`thm.riemann-mapping`](../nodes/thm.riemann-mapping.md) Riemann 映射定理 用

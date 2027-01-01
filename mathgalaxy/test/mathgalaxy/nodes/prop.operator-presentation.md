@@ -1,6 +1,6 @@
 # 算子模的表示矩阵与不变因子　`prop.operator-presentation`
 算子模的表示矩阵与不变因子
-layer 29 · 命题 · 特征值与 Jordan 型 · 抽象代数
+layer 30 · 命题 · 特征值与 Jordan 型 · 抽象代数
 [在星图里打开](../#n=prop.operator-presentation)　·　[节点索引](../index.md)
 
 设 $K$ 为域，$A\in M_n(K)$，令 $R=K[x]$，在 $V_A=K^n$ 上规定 $xv=Av$。若 $d_1\mid\cdots\mid d_s$ 是 $xI-A$ 的非常数首一不变因子，则有 $R$ 模同构

@@ -1,6 +1,6 @@
 # LU 分解　`thm.lu-decomposition`
 LU 分解：把消元写成两个三角矩阵
-layer 28 · 定理 · 矩阵分解与最小二乘 · 抽象代数
+layer 29 · 定理 · 矩阵分解与最小二乘 · 抽象代数
 [在星图里打开](../#n=thm.lu-decomposition)　·　[节点索引](../index.md)
 
 

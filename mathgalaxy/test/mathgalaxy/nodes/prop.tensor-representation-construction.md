@@ -12,6 +12,8 @@ layer 24 · 命题 · 群与代数表示 · 抽象代数
 ## 它能推出什么 / 谁在用它
 - ⇒ [`prop.character-operations`](../nodes/prop.character-operations.md) 特征标的运算
 
+- …另有出边，续页见 [第 7 页](./prop.tensor-representation-construction.7.md)
+
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [第 3 页](./prop.tensor-representation-construction.3.md)
 

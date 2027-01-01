@@ -1,6 +1,6 @@
 # 算子极小多项式的存在唯一性与整除判据　`prop.operator-minimal-polynomial`
 算子极小多项式的存在唯一性与整除判据
-layer 29 · 命题 · 特征值与 Jordan 型 · 抽象代数
+layer 30 · 命题 · 特征值与 Jordan 型 · 抽象代数
 [在星图里打开](../#n=prop.operator-minimal-polynomial)　·　[节点索引](../index.md)
 
 所属主题 · [极小多项式](./def.minimal-poly.md)

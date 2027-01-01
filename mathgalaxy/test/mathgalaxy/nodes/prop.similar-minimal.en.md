@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 
-layer 30 · proposition · cluster Eigenvalues and Jordan Form (`algebra.spectral`) · Abstract Algebra
+layer 31 · proposition · cluster Eigenvalues and Jordan Form (`algebra.spectral`) · Abstract Algebra
 
 ## Statement · **draft**
 If $B=P^{-1}AP$, then $f(B)=P^{-1}f(A)P$ for every polynomial $f$. In particular, $A,B$ have the same minimal polynomial.

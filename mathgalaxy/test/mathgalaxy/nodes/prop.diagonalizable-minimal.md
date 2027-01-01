@@ -1,6 +1,6 @@
 # 用极小多项式判定可对角化　`prop.diagonalizable-minimal`
 用极小多项式判定可对角化
-layer 30 · 命题 · 特征值与 Jordan 型 · 抽象代数
+layer 31 · 命题 · 特征值与 Jordan 型 · 抽象代数
 [在星图里打开](../#n=prop.diagonalizable-minimal)　·　[节点索引](../index.md)
 
 相关性质与结果 · [代数闭包上的可对角化判据](./cor.diagonalizable-over-closure.md)

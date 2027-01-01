@@ -7,4 +7,6 @@
 - 被 [`cor.group-character-determines`](../nodes/cor.group-character-determines.md) 群特征标决定表示 用
 - ⇒ [`lem.iso-factorization`](../nodes/lem.iso-factorization.md) 同构因子引理
 - 被 [`thm.schur-lemma`](../nodes/thm.schur-lemma.md) Schur 引理 用
-- ⇒ [`prop.character-inner-product-hom`](../nodes/prop.character-inner-product-hom.md) 特征标配对与 Hom 维数
+- ⇒ [`prop.hom-conjugation-invariants`](../nodes/prop.hom-conjugation-invariants.md) Hom 共轭表示的不变量
+
+> 续见 [nodes/def.representation-morphism.8.md](./def.representation-morphism.8.md)

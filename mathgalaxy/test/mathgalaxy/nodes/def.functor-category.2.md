@@ -1,8 +1,7 @@
 # 函子范畴　`def.functor-category`　·　续页（第 2 页）
 [在星图里打开](../#n=def.functor-category)　·　第 1 页 [nodes/def.functor-category.md](./def.functor-category.md)
 
-## 为什么成立（入边，证明在 proofs/）（续）
-- [`def.functor`](../nodes/def.functor.md) 函子：用到了定义 函子　[proofs/dep.q10-functor-category-functor.md](../proofs/dep.q10-functor-category-functor.md)
-- [`def.natural-transformation`](../nodes/def.natural-transformation.md) 自然变换：用到了定义 自然变换　[proofs/dep.q10-functor-category-natural.md](../proofs/dep.q10-functor-category-natural.md)
+## 陈述（续）
+给定范畴 $\mathcal C,\mathcal D$，函子范畴 $\operatorname{Fun}(\mathcal C,\mathcal D)$ 的对象是从 $\mathcal C$ 到 $\mathcal D$ 的函子，态射是自然变换，恒等自然变换与复合均逐对象定义。在能容纳这些数据的宇宙内取此范畴。
 
 > 续见 [nodes/def.functor-category.3.md](./def.functor-category.3.md)

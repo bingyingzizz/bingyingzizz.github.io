@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>预层与米田（Presheaves and Yoneda）· 星团 · 数学星图 MathGalaxy</title>
-<meta name="description" content="预层与米田 / Presheaves and Yoneda：23 个概念。造出「表示」这套语言：预层范畴是落点，米田引理说自然变换集与 F(X) 一一对应，稠密性定理说每个预层都是可表示预层的余极限。">
+<meta name="description" content="预层与米田 / Presheaves and Yoneda：24 个概念。造出「表示」这套语言：预层范畴是落点，米田引理说自然变换集与 F(X) 一一对应，稠密性定理说每个预层都是可表示预层的余极限。">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/cat.yoneda.html">
 <meta name="theme-color" content="#0b0e14">
 <link rel="stylesheet" href="../../assets/katex.min.css">
@@ -35,7 +35,7 @@
   <p class="eyebrow">范畴论 · Category Theory · 星团 cluster</p>
   <h1>预层与米田 <span lang="en">Presheaves and Yoneda</span></h1>
   <p class="lede">造出「表示」这套语言：预层范畴是落点，米田引理说自然变换集与 <span class="mx">$F(X)$</span> 一一对应，稠密性定理说每个预层都是可表示预层的余极限。</p>
-  <p class="at-meta"><code>cat.yoneda</code> · 23 个概念 concepts · 16 个证明页 proof pages ·
+  <p class="at-meta"><code>cat.yoneda</code> · 24 个概念 concepts · 17 个证明页 proof pages ·
     <a href="../#c=cat.yoneda">在星图中打开 · open in map</a></p>
   <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
 </header>
@@ -81,6 +81,13 @@
   <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.object-slice-category.html">切片范畴</a> + <a href="../nodes/def.final-initial.html">终对象 / 始对象</a> <a class="pf" href="../proofs/imp.object-slice-terminal.html" title="证明 · proof">⊢</a></p>
   
   <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.final-initial.html">终对象 / 始对象</a></p>
+</li>
+<li class="an" id="thm.functor-category-pointwise-limits">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.functor-category-pointwise-limits.html">函子范畴的逐对象极限与余极限</a><span class="an-en" lang="en">Pointwise limits and colimits in functor categories</span><code>thm.functor-category-pointwise-limits</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal C,J$</span> 为小范畴，<span class="mx">$\mathcal D$</span> 为局部小范畴。给定图 <span class="mx">$F:J\to\operatorname{Fun}(\mathcal C,\mathcal D)$</span>。若对每个 <span class="mx">$X\in\mathcal C$</span>，图 <span class="mx">$F(-)(X)$</span> 在 <span class="mx">$\mathcal D$</span> 中存在<a class="pn-xlink" data-xlink="def.limit" href="../nodes/def.limit.html" title="极限/余极限">极限</a>（分别为<a class="pn-xlink" data-xlink="def.limit" href="../nodes/def.limit.html" title="极限/余极限">余极限</a>），则 <span class="mx">$F$</span> 在<a class="pn-xlink" data-xlink="def.functor-category" href="../nodes/def.functor-category.html" title="函子范畴">函子范畴</a>中存在极限（分别为余极限），且可以逐对象计算：</p><div class="mx mx-d">$$(\varprojlim_{j} F(j))(X)\cong\varprojlim_{j}F(j)(X),\qquad (\varinjlim_{j} F(j))(X)\cong\varinjlim_{j}F(j)(X). $$</div><p>每个同构只需对应一侧的存在性假设。特别地，若 <span class="mx">$\mathcal D$</span> 具有所有 <span class="mx">$J$</span> 形极限（分别为余极限），函子范畴也有它们，而且每个求值<a class="pn-xlink" data-xlink="def.functor" href="../nodes/def.functor.html" title="函子">函子</a>保持它们。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.functor-category.html">函子范畴</a> + <a href="../nodes/def.limit.html">极限/余极限</a> + <a href="../nodes/def.natural-transformation.html">自然变换</a> + <a href="../nodes/prop.limit-cone-unique.html">极限锥之间的唯一同构</a> <a class="pf" href="../proofs/imp.functor-category-pointwise-limits.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.functor-category.html">函子范畴</a> · <a href="../nodes/def.limit.html">极限/余极限</a> · <a href="../nodes/def.natural-transformation.html">自然变换</a></p>
 </li>
 <li class="an" id="thm.presheaf-limits-colimits">
   <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.presheaf-limits-colimits.html">预层范畴的极限与余极限</a><span class="an-en" lang="en">Limits and colimits in presheaf categories</span><code>thm.presheaf-limits-colimits</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
@@ -202,7 +209,7 @@
   <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.polynomial-ring-over-ring.html">交换环上的多项式环</a> · <a href="../nodes/def.quotient-ralgebra.html">商代数</a> · <a href="../nodes/def.quotient-ring.html">商环</a> · <a href="../nodes/def.category-of-algebras.html">R-代数范畴</a> · <a href="../nodes/def.representable.html">表示函子</a></p>
 </li>
 </ol>
-<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">16</span></h2>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">17</span></h2>
 <ul class="pf-list">
 <li data-kind="implication"><a class="pf-id" href="../proofs/imp.presheaf-projective-failure.html">imp.presheaf-projective-failure</a> <span class="pf-rel"><a href="../nodes/lem.presheaf-mono-pointwise.html">预层态射的单满按点检验</a> <span class="op">+</span> <a href="../nodes/prop.set-mono-epi.html">集合范畴中的单态射与满态射</a> <span class="op">+</span> <a href="../nodes/def.projective-object.html">投射 / 内射对象</a> <span class="op">⟹</span> <a href="../nodes/ex.presheaf-projective-failure.html">逐点投射的预层未必投射</a></span></li>
 <li data-kind="implication"><a class="pf-id" href="../proofs/imp.yoneda-criterion.html">imp.yoneda-criterion</a> <span class="pf-rel"><a href="../nodes/lem.yoneda.html">米田引理</a> <span class="op">+</span> <a href="../nodes/def.representable.html">表示函子</a> <span class="op">+</span> <a href="../nodes/prop.natural-iso-pointwise.html">自然变换的逐点可逆判据</a> <span class="op">⟹</span> <a href="../nodes/thm.represented-criterion.html">表示的两个定义等价</a></span></li>
@@ -212,6 +219,7 @@
 <li data-kind="implication"><a class="pf-id" href="../proofs/imp.object-slice-terminal.html">imp.object-slice-terminal</a> <span class="pf-rel"><a href="../nodes/def.object-slice-category.html">切片范畴</a> <span class="op">+</span> <a href="../nodes/def.final-initial.html">终对象 / 始对象</a> <span class="op">⟹</span> <a href="../nodes/prop.object-slice-terminal.html">切片范畴的终对象</a></span></li>
 <li data-kind="implication"><a class="pf-id" href="../proofs/imp.object-coslice-initial.html">imp.object-coslice-initial</a> <span class="pf-rel"><a href="../nodes/def.object-coslice-category.html">余切片范畴</a> <span class="op">+</span> <a href="../nodes/def.final-initial.html">终对象 / 始对象</a> <span class="op">⟹</span> <a href="../nodes/prop.object-coslice-initial.html">余切片范畴的始对象</a></span></li>
 <li data-kind="implication"><a class="pf-id" href="../proofs/imp.fp-abelian-set-hom-equivalence.html">imp.fp-abelian-set-hom-equivalence</a> <span class="pf-rel"><a href="../nodes/def.finitely-presented.html">有限可表示对象</a> <span class="op">+</span> <a href="../nodes/def.finitely-presented-abelian.html">阿贝尔范畴中的有限可表示对象</a> <span class="op">+</span> <a href="../nodes/prop.filtered-finite-cocones.html">滤过性的有限余锥判据</a> <span class="op">+</span> <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴 Ab</a> <span class="op">⟹</span> <a href="../nodes/prop.fp-abelian-set-hom-equivalence.html">有限可表示对象的群值与集合值判据等价</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.functor-category-pointwise-limits.html">imp.functor-category-pointwise-limits</a> <span class="pf-rel"><a href="../nodes/def.functor-category.html">函子范畴</a> <span class="op">+</span> <a href="../nodes/def.limit.html">极限/余极限</a> <span class="op">+</span> <a href="../nodes/def.natural-transformation.html">自然变换</a> <span class="op">+</span> <a href="../nodes/prop.limit-cone-unique.html">极限锥之间的唯一同构</a> <span class="op">⟹</span> <a href="../nodes/thm.functor-category-pointwise-limits.html">函子范畴的逐对象极限与余极限</a></span></li>
 <li data-kind="implication"><a class="pf-id" href="../proofs/imp.solution-functor-representable.html">imp.solution-functor-representable</a> <span class="pf-rel"><a href="../nodes/def.polynomial-ring-over-ring.html">交换环上的多项式环</a> <span class="op">+</span> <a href="../nodes/prop.quotient-ralgebra-universal.html">商代数的良定义与泛性质</a> <span class="op">+</span> <a href="../nodes/def.representable.html">表示函子</a> <span class="op">⟹</span> <a href="../nodes/prop.solution-functor-representable.html">解集函子可表示</a></span></li>
 <li data-kind="implication"><a class="pf-id" href="../proofs/def-link.univuniq-yoneda.html">def-link.univuniq-yoneda</a> <span class="pf-rel"><a href="../nodes/def.representable.html">表示函子</a> <span class="op">⟹</span> <a href="../nodes/prop.universal-unique-iso.html">万有元素唯一到唯一同构</a></span></li>
 <li data-kind="implication"><a class="pf-id" href="../proofs/imp.forgetful-representable.html">imp.forgetful-representable</a> <span class="pf-rel"><a href="../nodes/def.adjoint.html">伴随函子</a> <span class="op">+</span> <a href="../nodes/def.representable.html">表示函子</a> <span class="op">⟹</span> <a href="../nodes/prop.forgetful-representable.html">有自由函子时的可表示性</a></span></li>
@@ -224,8 +232,8 @@
 <nav class="at-pn"><a href="cat.algebra.html">← 范畴里的代数结构</a><a href="./">目录 Atlas</a><a href="cat.adjoint.html">伴随与反射 →</a></nav>
 </main>
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>a684132efc</code> ·
-     3432 nodes / 14230 edges ·
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>d6a7ba4e0a</code> ·
+     3443 nodes / 14273 edges ·
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
   <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
      <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·

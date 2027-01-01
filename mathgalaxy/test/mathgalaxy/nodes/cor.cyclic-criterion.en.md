@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 34 · corollary · cluster Eigenvalues and Jordan Form (`algebra.spectral`) · Abstract Algebra
+layer 35 · corollary · cluster Eigenvalues and Jordan Form (`algebra.spectral`) · Abstract Algebra
 
 ## Statement · **reviewed**
 A finite-dimensional operator $T$ admits a cyclic vector if and only if $\mu_T=\chi_T$.

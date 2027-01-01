@@ -1,6 +1,6 @@
 # 复向量丛的复定向良定义　`prop.complex-bundle-real-orientation`
 正秩复向量丛的底层实丛具有典范定向
-layer 26 · 命题 · 流形与向量丛 · 微分几何
+layer 27 · 命题 · 流形与向量丛 · 微分几何
 [在星图里打开](../#n=prop.complex-bundle-real-orientation)　·　[节点索引](../index.md)
 
 所属主题 · [定向向量丛](./def.oriented-vector-bundle.md)

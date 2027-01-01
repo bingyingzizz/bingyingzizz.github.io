@@ -1,6 +1,6 @@
 # 曲面片上适配标架的存在性　`prop.adapted-frame-exists`
 正则参数曲面片上的适配标架
-layer 30 · 命题 · 活动标架与结构方程 · 微分几何
+layer 31 · 命题 · 活动标架与结构方程 · 微分几何
 [在星图里打开](../#n=prop.adapted-frame-exists)　·　[节点索引](../index.md)
 
 所属主题 · [适配标架](./def.adapted-frame.md)

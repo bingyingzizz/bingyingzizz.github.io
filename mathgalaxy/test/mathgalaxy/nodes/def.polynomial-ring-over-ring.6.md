@@ -2,10 +2,10 @@
 [在星图里打开](../#n=def.polynomial-ring-over-ring)　·　第 1 页 [nodes/def.polynomial-ring-over-ring.md](./def.polynomial-ring-over-ring.md)　·　上一页 [nodes/def.polynomial-ring-over-ring.5.md](./def.polynomial-ring-over-ring.5.md)
 
 ## 它能推出什么 / 谁在用它（续）
-- 被 [`thm.hensel-p-adic-simple-root`](../nodes/thm.hensel-p-adic-simple-root.md) Hensel 引理：p 进单根提升 用
-- 被 [`prop.primitive-normalization`](../nodes/prop.primitive-normalization.md) 多项式的本原化与数乘唯一性 用
-- 被 [`cor.ufd-polynomial-several-variables`](../nodes/cor.ufd-polynomial-several-variables.md) 多元多项式环的唯一分解性 用
-- 被 [`ex.gcd-without-bezout`](../nodes/ex.gcd-without-bezout.md) 有最大公因子却没有 Bézout 表示 用
-- 被 [`lem.monic-factor-integer`](../nodes/lem.monic-factor-integer.md) 整系数首一多项式的有理首一因子是整系数的 用
+- 被 [`prop.unit-leading-polynomial-quotient-basis`](../nodes/prop.unit-leading-polynomial-quotient-basis.md) 单位首项多项式商环的自由基 用
+- 被 [`prop.symmetric-power-finite-free-basis`](../nodes/prop.symmetric-power-finite-free-basis.md) 有限自由模对称幂的单项式基 用
+- ⇒ [`prop.symmetric-power-finite-free-basis`](../nodes/prop.symmetric-power-finite-free-basis.md) 有限自由模对称幂的单项式基
+- 被 [`def.integral-closure-in-ring`](../nodes/def.integral-closure-in-ring.md) 环中的整闭包 用
+- 被 [`def.etale-morphism`](../nodes/def.etale-morphism.md) 平展态射 用
 
 > 续见 [nodes/def.polynomial-ring-over-ring.7.md](./def.polynomial-ring-over-ring.7.md)

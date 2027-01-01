@@ -1,4 +1,4 @@
-# imp.character-dual-dimensions · implication · stale translation
+# imp.character-dual-dimensions · implication · draft translation
 
 prop.character-cogenerator + prop.character-tor-ext + prop.character-ext-tor + prop.flat-dimension-tor + prop.tor-opposite + prop.id-vanishing + prop.cyclic-dimension-tests ⇒ prop.character-dual-dimensions
 

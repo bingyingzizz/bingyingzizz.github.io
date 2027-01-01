@@ -1,6 +1,6 @@
 # 曲面定向的三种等价描述　`prop.surface-orientation`
 曲面定向的三种等价描述
-layer 31 · 命题 · 曲面论 · 微分几何
+layer 32 · 命题 · 曲面论 · 微分几何
 [在星图里打开](../#n=prop.surface-orientation)　·　[节点索引](../index.md)
 
 所属主题 · [R³ 中的可定向曲面](./def.orientable-surface.md)

@@ -19,7 +19,7 @@ $$D\bigl((\mathcal{O}_X, \mathcal{O}_X^+)_\blacksquare\bigr),$$
 ## 它能推出什么 / 谁在用它
 - …另有出边，续页见 [第 5 页](./thm.adic-gluing.5.md)
 
-refs: Peter Scholze, Lectures on Condensed Mathematics (Bonn, 2019), Theorem 9.8, Propositions 10.1–10.2, Lemma 10.3 and Proposition 10.5, pp. 65–70
+refs: Peter Scholze, Lectures on Condensed Mathematics (Bonn, 2019), Theorem 9.8, Propositions 10.1–10.2, Lemmas 10.3–10.4 and Proposition 10.5, pp. 65–70
 
 > 说明见 `notes/thm.adic-gluing.md`
 

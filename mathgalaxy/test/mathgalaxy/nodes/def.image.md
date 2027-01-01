@@ -4,7 +4,7 @@ layer 15 · 定义 · 单满、子对象与像 · 范畴论
 [在星图里打开](../#n=def.image)　·　[节点索引](../index.md)
 
 特例 · [群同态的像](./def.group-image.md) · [模同态的像](./def.module-image.md)
-进一步的特例 · [线性映射的像](./def.image-vs.md)
+进一步的特例 · [线性映射的像](./def.image-vs.md) · [列空间](./def.column-space.md)
 
 
 > 陈述续见 [第 2 页](./def.image.2.md)

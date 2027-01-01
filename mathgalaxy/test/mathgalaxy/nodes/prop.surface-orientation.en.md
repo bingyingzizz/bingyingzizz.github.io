@@ -4,6 +4,6 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 31 · proposition · cluster Theory of Surfaces (`diffgeom.surface`) · Differential Geometry
+layer 32 · proposition · cluster Theory of Surfaces (`diffgeom.surface`) · Differential Geometry
 
 > continued in nodes/prop.surface-orientation.en.2.md

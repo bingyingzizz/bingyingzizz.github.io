@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 31 · corollary · cluster Algebra Representations and Structure Theory (`algebra.algebra-representations`) · Abstract Algebra
+layer 32 · corollary · cluster Algebra Representations and Structure Theory (`algebra.algebra-representations`) · Abstract Algebra
 
 ## Statement · **reviewed**
 Let $A$ be a central simple algebra over a field $F$. Then $A\cong M_n(\Delta)$ where $\Delta$ is a finite-dimensional division algebra with center $F$. If $F$ is algebraically closed, then $A\cong M_n(F)$.

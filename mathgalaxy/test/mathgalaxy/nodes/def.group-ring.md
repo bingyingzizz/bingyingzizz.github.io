@@ -3,7 +3,7 @@
 layer 13 · 定义 · 群上同调 · 同调代数+抽象代数
 [在星图里打开](../#n=def.group-ring)　·　[节点索引](../index.md)
 
-相关性质与结果 · [群环取逆与反环](./prop.group-ring-inversion.md)
+相关性质与结果 · [群环取逆与反环](./prop.group-ring-inversion.md) · [群代数中心的类和基](./prop.group-algebra-class-sum-basis.md)
 
 设 $R$ 是交换含幺环、$G$ 是群。**群环** $R[G]$ 的元素是**形式有限和**
 

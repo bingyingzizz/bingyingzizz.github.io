@@ -5,4 +5,4 @@
 - ⇒ [`ex.flat-not-projective`](../nodes/ex.flat-not-projective.md) 平坦但不投射
 - ⇒ [`ex.polynomial-residue-pd`](../nodes/ex.polynomial-residue-pd.md) 二元多项式环的剩余域
 - ⇒ [`prop.pd-vanishing`](../nodes/prop.pd-vanishing.md) 投射维数与消失
-- ⇒ [`prop.character-inner-product-hom`](../nodes/prop.character-inner-product-hom.md) 特征标配对与 Hom 维数
+- ⇒ [`prop.hom-conjugation-tensor-dual`](../nodes/prop.hom-conjugation-tensor-dual.md) Hom 共轭表示的对偶张量实现

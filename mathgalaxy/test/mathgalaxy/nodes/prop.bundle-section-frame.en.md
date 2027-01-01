@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 
-layer 30 · proposition · cluster Manifolds and Vector Bundles (`diffgeom.manifold`) · Differential Geometry
+layer 31 · proposition · cluster Manifolds and Vector Bundles (`diffgeom.manifold`) · Differential Geometry
 names: `Global frame criterion` (short) · `Module structure of sections and triviality of vector bundles` (full)
 
 > continued in nodes/prop.bundle-section-frame.en.2.md

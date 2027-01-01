@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 44 · theorem · cluster Lie Groups (`diffgeom.lieg`) · Differential Geometry
+layer 45 · theorem · cluster Lie Groups (`diffgeom.lieg`) · Differential Geometry
 
 ## Statement · **reviewed**
 For every finite-dimensional real Lie algebra $\mathfrak g$ there exists a simply connected Lie group $G$ and a Lie algebra isomorphism $\operatorname{Lie}(G)\cong\mathfrak g$. Here $\operatorname{Lie}(G)$ is $T_eG$ with the Lie bracket determined by left-invariant vector fields (see `prop.left-invariant-fields`).

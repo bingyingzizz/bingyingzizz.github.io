@@ -1,6 +1,6 @@
 # 顶次余向量与定向　`prop.vector-space-orientation-top-form`
 非零顶次余向量的正倍类刻画定向
-layer 28 · 命题 · 向量空间与基 · 抽象代数
+layer 29 · 命题 · 向量空间与基 · 抽象代数
 [在星图里打开](../#n=prop.vector-space-orientation-top-form)　·　[节点索引](../index.md)
 
 所属主题 · [向量空间的定向](./def.vector-space-orientation.md)

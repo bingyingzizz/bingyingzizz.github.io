@@ -1,6 +1,6 @@
 # 特征标配对与 Hom 维数　`prop.character-inner-product-hom`
 特征标配对给出等变映射空间的维数在域中的像
-layer 32 · 命题 · 特征标与特征标表 · 抽象代数
+layer 33 · 命题 · 特征标与特征标表 · 抽象代数
 [在星图里打开](../#n=prop.character-inner-product-hom)　·　[节点索引](../index.md)
 
 设 $G$ 是有限群，$F$ 为域，且 $|G|\cdot1_F\ne0$，$V_1,V_2$ 是有限维表示，特征标分别为 $\chi_{V_1},\chi_{V_2}$。则在 $F$ 中

@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 27 · proposition · cluster Matrices and Determinants (`algebra.matrix`) · Abstract Algebra
+layer 28 · proposition · cluster Matrices and Determinants (`algebra.matrix`) · Abstract Algebra
 names: `nonzero determinant and invertibility` (short) · `Nonzero determinant and invertibility` (full)
 
 ## Statement · **reviewed**

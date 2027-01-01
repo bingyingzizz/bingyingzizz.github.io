@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 31 · theorem · cluster Eigenvalues and Jordan Form (`algebra.spectral`) · Abstract Algebra
+layer 32 · theorem · cluster Eigenvalues and Jordan Form (`algebra.spectral`) · Abstract Algebra
 
 ## Statement · **reviewed**
 Let $\dim V = n < \infty$, $T : V \to V$ linear. Suppose the **characteristic polynomial of $T$ splits completely over $K$**, with $\lambda_1, \ldots, \lambda_m$ all its distinct eigenvalues in $K$ and $E_{\lambda_i}$ the eigenspace of $\lambda_i$. The following are equivalent:

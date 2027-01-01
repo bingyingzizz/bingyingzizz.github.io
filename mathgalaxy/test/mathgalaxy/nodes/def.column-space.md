@@ -3,6 +3,8 @@
 layer 13 · 定义 · 矩阵与行列式 · 抽象代数
 [在星图里打开](../#n=def.column-space)　·　[节点索引](../index.md)
 
+一般概念 · [线性映射的像](./def.image-vs.md)
+
 设 $K$ 为域， $A \in M_{m \times n}(K)$，列向量为 $c_1, \ldots, c_n \in K^{m}$。它们张成的子空间
 
 $\operatorname{Col}(A) := \operatorname{span}\{c_1, \ldots, c_n\} = \{\, A x : x \in K^{n} \,\} \subseteq K^{m}$
@@ -17,7 +19,6 @@ $\operatorname{Col}(A) := \operatorname{span}\{c_1, \ldots, c_n\} = \{\, A x : x
 
 refs: Horn–Johnson, Matrix Analysis, 2nd ed., §0.2.7, p. 8（域上的列空间与行空间）；K. Hoffman and R. Kunze, Linear Algebra, 2nd ed., §3.1, proof of Theorem 3, p. 72（列空间与列秩）
 
-## 说明
-求列空间的一组基时，按主元列的位置回到原矩阵取列，见 `thm.rref-unique`。
+> 说明见 `notes/def.column-space.md`
 
 引用：`def.column-space`（内容 v1.0.0）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

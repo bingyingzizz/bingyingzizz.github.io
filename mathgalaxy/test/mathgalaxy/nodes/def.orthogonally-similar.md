@@ -3,11 +3,11 @@
 layer 23 · 定义 · 内积空间与正交性 · 抽象代数
 [在星图里打开](../#n=def.orthogonally-similar)　·　[节点索引](../index.md)
 
+一般概念 · [相似](./def.similarity.md)
+
 实方阵 $A,B$ 正交相似，是指存在正交矩阵 $Q$ 使 $B=Q^{\mathsf T}AQ=Q^{-1}AQ$。复方阵酉相似，是指存在酉矩阵 $U$ 使 $B=U^{\dagger}AU=U^{-1}AU$。
 
 ## 为什么成立（入边，证明在 proofs/）
-- [`def.similarity`](../nodes/def.similarity.md) 相似：用到了定义 相似　[proofs/dep.orthsim-similarity.md](../proofs/dep.orthsim-similarity.md)
-
 - …另有入边，续页见 [第 2 页](./def.orthogonally-similar.2.md)
 
 ## 它能推出什么 / 谁在用它

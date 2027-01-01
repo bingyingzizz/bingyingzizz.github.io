@@ -7,7 +7,7 @@
 - 被 [`lem.jordan`](../nodes/lem.jordan.md) Jordan 引理 用
 - 被 [`prop.single-valued-branch`](../nodes/prop.single-valued-branch.md) 单值支的存在判据 用
 - 被 [`prop.winding-integral`](../nodes/prop.winding-integral.md) 绕数的积分表示 用
-- 被 [`thm.winding-homotopy`](../nodes/thm.winding-homotopy.md) 绕数的同伦不变性 用
+- 被 [`thm.holomorphic-integral-homotopy`](../nodes/thm.holomorphic-integral-homotopy.md) 全纯积分的同伦不变性 用
 - ⇒ [`prop.winding-components`](../nodes/prop.winding-components.md) 绕数在补集分支上恒定
 - ⇒ [`prop.winding-integral`](../nodes/prop.winding-integral.md) 绕数的积分表示
 

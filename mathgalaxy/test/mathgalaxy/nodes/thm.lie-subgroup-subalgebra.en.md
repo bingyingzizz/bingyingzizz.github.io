@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 43 · theorem · cluster Lie Groups (`diffgeom.lieg`) · Differential Geometry
+layer 44 · theorem · cluster Lie Groups (`diffgeom.lieg`) · Differential Geometry
 names: `Connected Lie subgroup corresponding to a subalgebra` (short) · `Each Lie subalgebra corresponds to a unique connected Lie subgroup` (full)
 
 ## Statement · **reviewed**

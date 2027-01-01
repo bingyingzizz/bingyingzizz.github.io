@@ -3,11 +3,10 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - ⇒ [`thm.rouche`](../nodes/thm.rouche.md) Rouché 定理
-- ⇒ [`thm.winding-homotopy`](../nodes/thm.winding-homotopy.md) 绕数的同伦不变性
 - ⇒ [`thm.borsuk-ulam`](../nodes/thm.borsuk-ulam.md) Borsuk–Ulam 定理（二维）
+- ⇒ [`thm.holomorphic-integral-homotopy`](../nodes/thm.holomorphic-integral-homotopy.md) 全纯积分的同伦不变性
 - ⇒ [`thm.schwarz-reflection`](../nodes/thm.schwarz-reflection.md) Schwarz 反射原理
 - ⇒ [`thm.runge`](../nodes/thm.runge.md) Runge 逼近定理
 - ⇒ [`thm.montel-omitted-values`](../nodes/thm.montel-omitted-values.md) Montel 漏值判据
-- ⇒ [`prop.analytic-continuation-homotopy`](../nodes/prop.analytic-continuation-homotopy.md) 同伦路径延拓的终点芽
 
 > 续见 [nodes/thm.uniform-continuity-compact.8.md](./thm.uniform-continuity-compact.8.md)

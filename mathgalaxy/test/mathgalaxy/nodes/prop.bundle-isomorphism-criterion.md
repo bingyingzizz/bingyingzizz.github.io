@@ -1,6 +1,6 @@
 # 丛同构的逐纤维判据　`prop.bundle-isomorphism-criterion`
 逐纤维可逆的向量丛同态是丛同构
-layer 29 · 命题 · 流形与向量丛 · 微分几何
+layer 30 · 命题 · 流形与向量丛 · 微分几何
 [在星图里打开](../#n=prop.bundle-isomorphism-criterion)　·　[节点索引](../index.md)
 
 所属主题 · [向量丛同态](./def.vector-bundle-morphism.md)

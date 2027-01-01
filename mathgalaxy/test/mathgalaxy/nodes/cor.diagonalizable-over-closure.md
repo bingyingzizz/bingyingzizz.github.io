@@ -1,6 +1,6 @@
 # 代数闭包上的可对角化判据　`cor.diagonalizable-over-closure`
 代数闭包上的可对角化判据
-layer 31 · 推论 · 特征值与 Jordan 型 · 抽象代数
+layer 32 · 推论 · 特征值与 Jordan 型 · 抽象代数
 [在星图里打开](../#n=cor.diagonalizable-over-closure)　·　[节点索引](../index.md)
 
 所属主题 · [用极小多项式判定可对角化](./prop.diagonalizable-minimal.md)

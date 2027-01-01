@@ -7,3 +7,5 @@
 - ⇒ [`prop.ab-axioms-examples`](../nodes/prop.ab-axioms-examples.md) AB 公理的例子表
 - ⇒ [`prop.resolution-homotopy`](../nodes/prop.resolution-homotopy.md) 消解的同伦唯一性
 - ⇒ [`thm.long-exact-pair`](../nodes/thm.long-exact-pair.md) 对的长正合列
+
+> 续见 [nodes/prop.module-category-properties.12.md](./prop.module-category-properties.12.md)

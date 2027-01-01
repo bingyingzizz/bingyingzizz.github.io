@@ -1,6 +1,6 @@
 # 重数与特征标配对　`cor.character-multiplicity`
 特征标配对给出重数在系数域中的像
-layer 34 · 推论 · 特征标与特征标表 · 抽象代数
+layer 35 · 推论 · 特征标与特征标表 · 抽象代数
 [在星图里打开](../#n=cor.character-multiplicity)　·　[节点索引](../index.md)
 
 所属主题 · [特征标配对](./def.character-inner-product.md)

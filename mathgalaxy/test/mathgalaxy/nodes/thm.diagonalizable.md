@@ -1,6 +1,6 @@
 # 可对角化判据　`thm.diagonalizable`
 可对角化的几个等价条件
-layer 31 · 定理 · 特征值与 Jordan 型 · 抽象代数
+layer 32 · 定理 · 特征值与 Jordan 型 · 抽象代数
 [在星图里打开](../#n=thm.diagonalizable)　·　[节点索引](../index.md)
 
 

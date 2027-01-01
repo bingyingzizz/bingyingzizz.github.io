@@ -1,6 +1,6 @@
 # 可逆矩阵取逆的连续性与光滑性　`lem.matrix-inverse-regularity`
 可逆矩阵取逆的连续性与光滑性
-layer 28 · 引理 · 矩阵与行列式 · 抽象代数
+layer 29 · 引理 · 矩阵与行列式 · 抽象代数
 [在星图里打开](../#n=lem.matrix-inverse-regularity)　·　[节点索引](../index.md)
 
 所属主题 · [可逆矩阵](./def.invertible-matrix.md)

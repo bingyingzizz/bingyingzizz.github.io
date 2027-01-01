@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>光滑映射到极大积分叶的光滑因子分解（Weak embedding property of maximal integral leaves） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设光滑流形 M 上的光滑常秩切分布 mathcal D 对合， i:H↪ M 是任一极大连通积分叶，带有积分片构造的固有光滑结构。对任意光滑流形 N 和光滑映射 f:N→ M ，若 f(N)⊆ i(H) ，则存在唯一光滑映射 bar f:N→ H 使 i∘bar f=f 。 · English: Weak embedding property of maximal integral leaves">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/lem.maximal-integral-leaf-weakly-embedded.html">
+<link rel="alternate" type="text/markdown" href="lem.maximal-integral-leaf-weakly-embedded.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" hreflang="en" href="lem.maximal-integral-leaf-weakly-embedded.en.html">
+<link rel="alternate" hreflang="zh-CN" href="lem.maximal-integral-leaf-weakly-embedded.html">
+<link rel="alternate" hreflang="x-default" href="lem.maximal-integral-leaf-weakly-embedded.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="光滑映射到极大积分叶的光滑因子分解（Weak embedding property of maximal integral leaves） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设光滑流形 M 上的光滑常秩切分布 mathcal D 对合， i:H↪ M 是任一极大连通积分叶，带有积分片构造的固有光滑结构。对任意光滑流形 N 和光滑映射 f:N→ M ，若 f(N)⊆ i(H) ，则存在唯一光滑映射 bar f:N→ H 使 i∘bar f=f 。 · English: Weak embedding property of maximal integral leaves">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/lem.maximal-integral-leaf-weakly-embedded.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C2703F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/lem.maximal-integral-leaf-weakly-embedded.html#concept","name":"极大积分叶的弱嵌入性质","alternateName":"Weak embedding property of maximal integral leaves","description":"设光滑流形 M 上的光滑常秩切分布 mathcal D 对合， i:H↪ M 是任一极大连通积分叶，带有积分片构造的固有光滑结构。对任意光滑流形 N 和光滑映射 f:N→ M ，若 f(N)⊆ i(H) ，则存在唯一光滑映射 bar f:N→ H 使 i∘bar f=f 。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/lem.maximal-integral-leaf-weakly-embedded.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"分布, 极大积分叶, 弱嵌入, 光滑映射"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"向量场与 Lie 结构","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.vector.html"},{"@type":"ListItem","position":4,"name":"极大积分叶的弱嵌入性质","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/lem.maximal-integral-leaf-weakly-embedded.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#C2703F">
+
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="lem.maximal-integral-leaf-weakly-embedded.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.vector.html">向量场与 Lie 结构</a><span class="sep">›</span><span aria-current="page">极大积分叶的弱嵌入性质</span></span>
+</nav>
+
+<main id="main" class="wrap">
+
+  <header class="np-head">
+    <h1>极大积分叶的弱嵌入性质<span class="en" lang="en">Weak embedding property of maximal integral leaves</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=lem.maximal-integral-leaf-weakly-embedded">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="lem.maximal-integral-leaf-weakly-embedded.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3443 个概念</a>
+    </p>
+    <p class="full">光滑映射到极大积分叶的光滑因子分解</p>
+    <ul class="facts"><li>引理</li><li>依赖深度 layer 43</li><li>微分几何</li><li>向量场与 Lie 结构</li></ul>
+    <p class="idline"><code>lem.maximal-integral-leaf-weakly-embedded</code> · 分布 · 极大积分叶 · 弱嵌入 · 光滑映射</p>
+    <p class="aka"><span class="aka-k">又称</span>极大积分叶的弱嵌入<span class="aka-s">·</span>weakly embedded leaf<span class="aka-s">·</span>smooth factorization into a leaf</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设光滑流形 <span class="mx">$M$</span> 上的光滑常秩切分布 <span class="mx">$\mathcal D$</span> 对合，<span class="mx">$i:H\hookrightarrow M$</span> 是任一极大连通积分叶，带有积分片构造的固有光滑结构。对任意光滑流形 <span class="mx">$N$</span> 和<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a> <span class="mx">$f:N\to M$</span>，若 <span class="mx">$f(N)\subseteq i(H)$</span>，则存在唯一光滑映射 <span class="mx">$\bar f:N\to H$</span> 使 <span class="mx">$i\circ\bar f=f$</span>。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.integral-manifold.html">积分流形</a></section>
+<section class="sec notes"><h2>说明</h2><p>这个性质称为叶的弱嵌入性质。它不要求叶的固有拓扑等于环境流形诱导的子空间拓扑，也不意味着叶是嵌入子流形。见 <a class="pn-xlink" data-xlink="def.integral-manifold" href="def.integral-manifold.html" title="积分流形">积分流形</a> 与 <a class="pn-xlink" data-xlink="lem.flat-distribution-leaves" href="lem.flat-distribution-leaves.html" title="从平坦坐标拼出极大积分叶">从平坦坐标拼出极大积分叶</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$\mathcal D$</span> be an involutive smooth tangent distribution of constant rank on a <a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.en.html" title="Smooth Manifold">smooth manifold</a> <span class="mx">$M$</span>, and let <span class="mx">$i:H\hookrightarrow M$</span> be any maximal connected integral leaf with its intrinsic smooth structure constructed from plaques. For every smooth manifold <span class="mx">$N$</span> and <a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.en.html" title="Smooth Map">smooth map</a> <span class="mx">$f:N\to M$</span> with <span class="mx">$f(N)\subseteq i(H)$</span>, there is a unique smooth map <span class="mx">$\bar f:N\to H$</span> satisfying <span class="mx">$i\circ\bar f=f$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>This is called the weak embedding property of a leaf. It does not require the intrinsic topology on the leaf to agree with the subspace topology induced from the ambient manifold, nor does it imply that the leaf is an embedded submanifold. See <a class="pn-xlink" data-xlink="def.integral-manifold" href="def.integral-manifold.en.html" title="integral manifold">integral manifold</a> and <a class="pn-xlink" data-xlink="lem.flat-distribution-leaves" href="lem.flat-distribution-leaves.en.html" title="Maximal integral leaves">Maximal integral leaves</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.lieg-subalgebra">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.left-invariant-fields.html">左不变场的求值与括号</a> <span class="plus">+</span> <a href="prop.involutive-frame.html">对合性的局部标架判据</a> <span class="plus">+</span> <a href="thm.frobenius.html">Frobenius 定理</a> <span class="plus">+</span> <a href="lem.flat-distribution-leaves.html">从平坦坐标拼出极大积分叶</a> <span class="plus">+</span> <a href="prop.lie-group-hom-differential.html">Lie 群同态的微分</a> <span class="plus">+</span> <a href="prop.differential-chain-rule.html">切映射的链式法则</a> <span class="plus">+</span> <a href="thm.inverse-function.html">逆映射定理</a> <span class="plus">+</span> <a href="def.lie-subgroup.html">Lie 子群</a> <span class="arrow">⟹</span> <a href="thm.lie-subgroup-subalgebra.html">子代数对应的连通 Lie 子群</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">9 前提</span><a class="edge-perma" href="../proofs/imp.lieg-subalgebra.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">取左不变分布过单位元的极大积分叶</div>
+<div data-conclusion="thm.lie-subgroup-subalgebra"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$G$</span> 是 <a class="pn-xlink" data-xlink="def.lie-group" href="def.lie-group.html" title="Lie 群">Lie 群</a>，<a class="pn-xlink" data-xlink="prop.left-invariant-fields" href="prop.left-invariant-fields.html" title="左不变场的求值与括号"><span class="mx">$\mathfrak h\subseteq\operatorname{Lie}(G)$</span></a> 是 <a class="pn-xlink" data-xlink="def.lie-algebra" href="def.lie-algebra.html" title="Lie 代数">Lie 子代数</a>。则存在唯一的<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通</a> <a class="pn-xlink" data-xlink="def.lie-subgroup" href="def.lie-subgroup.html" title="Lie 子群">Lie 子群</a> <span class="mx">$H\subseteq G$</span>，其包含映射 <span class="mx">$i:H\to G$</span> 满足</p><div class="mx mx-d">$$\mathrm di_e\bigl(\operatorname{Lie}(H)\bigr)=\mathfrak h.$$</div><p>唯一性同时指<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>、拓扑与光滑结构。</p></div></div>
+  <div class="proof"><p><strong>左不变分布。</strong> 对 <span class="mx">$x\in G$</span> 令 <span class="mx">$D_x=\mathrm d(L_x)_e(\mathfrak h)$</span>。取 <span class="mx">$\mathfrak h$</span> 的基 <span class="mx">$v_1,\ldots,v_k$</span>，由 <a class="pn-xlink" data-xlink="prop.left-invariant-fields" href="prop.left-invariant-fields.html" title="左不变场的求值与括号">左不变场的求值与括号</a>，它们生成的<a class="pn-xlink" data-xlink="def.left-invariant-field" href="def.left-invariant-field.html" title="左不变向量场">左不变向量场</a> <span class="mx">$\tilde v_1,\ldots,\tilde v_k$</span> 是 <span class="mx">$D$</span> 的光滑整体标架，且 <span class="mx">$[\tilde v_i,\tilde v_j]$</span> 由 <span class="mx">$[v_i,v_j]\in\mathfrak h$</span> 生成，仍取值于 <span class="mx">$D$</span>。由 <a class="pn-xlink" data-xlink="prop.involutive-frame" href="prop.involutive-frame.html" title="对合性的局部标架判据">对合性的局部标架判据</a>，<span class="mx">$D$</span> <a class="pn-xlink" data-xlink="def.involutive-distribution" href="def.involutive-distribution.html" title="对合分布">对合</a>。由 <a class="pn-xlink" data-xlink="thm.frobenius" href="thm.frobenius.html" title="Frobenius 定理">Frobenius 定理</a> 的<a class="pn-xlink" data-xlink="def.integral-manifold" href="def.integral-manifold.html" title="积分流形">平坦坐标</a>和 <a class="pn-xlink" data-xlink="lem.flat-distribution-leaves" href="lem.flat-distribution-leaves.html" title="从平坦坐标拼出极大积分叶">从平坦坐标拼出极大积分叶</a>，过 <span class="mx">$e$</span> 有唯一的极大<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通</a><a class="pn-xlink" data-xlink="def.integral-manifold" href="def.integral-manifold.html" title="积分流形">积分流形</a> <span class="mx">$H$</span>，即过 <span class="mx">$e$</span> 的叶，它以平坦坐标盒中的积分片为图卡。</p><p><strong><span class="mx">$H$</span> 是<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。</strong> 由链式法则，每个左平移都保持 <span class="mx">$D$</span>，它又是微分同胚，故把叶映成叶。若 <span class="mx">$h\in H$</span>，则 <span class="mx">$hH$</span> 是过 <span class="mx">$h$</span> 的叶，所以 <span class="mx">$hH=H$</span>。于是 <span class="mx">$H$</span> 对乘法封闭。又因 <span class="mx">$e\in H=hH$</span>，存在 <span class="mx">$h_1\in H$</span> 使 <span class="mx">$hh_1=e$</span>，即 <span class="mx">$h^{-1}\in H$</span>。</p><p><strong>到叶的映射。</strong> 由 <a class="pn-xlink" data-xlink="lem.maximal-integral-leaf-weakly-embedded" href="lem.maximal-integral-leaf-weakly-embedded.html" title="极大积分叶的弱嵌入性质">极大积分叶的弱嵌入性质</a>，任意光滑映射 <span class="mx">$f:N\to G$</span> 若 <span class="mx">$f(N)\subseteq H$</span>，则唯一诱导光滑映射 <span class="mx">$N\to H$</span>。</p><p>把它用于 <span class="mx">$H\times H\to G$</span>、<span class="mx">$(a,b)\mapsto ab$</span> 和 <span class="mx">$H\to G$</span>、<span class="mx">$a\mapsto a^{-1}$</span>，知 <span class="mx">$H$</span> 的乘法与取逆光滑。包含映射 <span class="mx">$i$</span> 是<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">浸入</a>，所以 <span class="mx">$H$</span> 是连通 <a class="pn-xlink" data-xlink="def.lie-subgroup" href="def.lie-subgroup.html" title="Lie 子群">Lie 子群</a>。由 <a class="pn-xlink" data-xlink="prop.lie-group-hom-differential" href="prop.lie-group-hom-differential.html" title="Lie 群同态的微分">Lie 群同态的微分</a>，<span class="mx">$\mathrm di_e$</span> 是单的 <a class="pn-xlink" data-xlink="def.lie-algebra" href="def.lie-algebra.html" title="Lie 代数">Lie 代数</a>同态，它的像是 <span class="mx">$D_e=\mathfrak h$</span>。</p><p><strong>唯一性。</strong> 设 <span class="mx">$K$</span> 是另一个满足条件的连通 Lie 子群，<span class="mx">$j:K\to G$</span> 是包含映射。对 <span class="mx">$k\in K$</span>，由 <span class="mx">$j\circ L_k=L_k\circ j$</span> 和链式法则，<span class="mx">$\mathrm dj_k(T_kK)=\mathrm d(L_k)_e(\mathfrak h)=D_k$</span>。所以 <span class="mx">$K$</span> 是过 <span class="mx">$e$</span> 的连通积分流形，由极大性 <span class="mx">$K\subseteq H$</span>。按上一步，包含映射 <span class="mx">$K\to H$</span> 光滑，它的微分单射，两边维数相同，由 <a class="pn-xlink" data-xlink="thm.inverse-function" href="thm.inverse-function.html" title="逆映射定理">逆映射定理</a> 它是<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">局部微分同胚</a>。于是 <span class="mx">$K$</span> 是 <span class="mx">$H$</span> 的开子群，它的其他<a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.html" title="正规子群">陪集</a>也开，由 <span class="mx">$H$</span> 连通得 <span class="mx">$K=H$</span>。双射的局部微分同胚是微分同胚，故两者的拓扑与光滑结构也相同。</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.maximal-integral-leaf-weakly-embedded">
+  <div class="edge-line"><span class="edge-head"><a href="thm.frobenius.html">Frobenius 定理</a>、<a href="lem.flat-distribution-leaves.html">从平坦坐标拼出极大积分叶</a>、<a href="def.smooth-map.html">光滑映射</a>、<a href="def.connected.html">连通与连通分量</a>、<a href="def.second-countable.html">第二可数空间</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.maximal-integral-leaf-weakly-embedded.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用叶的第二可数性与横向坐标像的连通性</div>
+<div data-conclusion="lem.maximal-integral-leaf-weakly-embedded"><strong>结论</strong><div lang="zh-CN"><p>设光滑流形 <span class="mx">$M$</span> 上的光滑常秩切分布 <span class="mx">$\mathcal D$</span> 对合，<span class="mx">$i:H\hookrightarrow M$</span> 是任一极大连通积分叶，带有积分片构造的固有光滑结构。对任意光滑流形 <span class="mx">$N$</span> 和<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a> <span class="mx">$f:N\to M$</span>，若 <span class="mx">$f(N)\subseteq i(H)$</span>，则存在唯一光滑映射 <span class="mx">$\bar f:N\to H$</span> 使 <span class="mx">$i\circ\bar f=f$</span>。</p></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="thm.frobenius" href="thm.frobenius.html" title="Frobenius 定理">Frobenius 定理</a> 和 <a class="pn-xlink" data-xlink="lem.flat-distribution-leaves" href="lem.flat-distribution-leaves.html" title="从平坦坐标拼出极大积分叶">从平坦坐标拼出极大积分叶</a>，每点附近有<a class="pn-xlink" data-xlink="def.integral-manifold" href="def.integral-manifold.html" title="积分流形">平坦坐标盒</a>，且<a class="pn-xlink" data-xlink="lem.flat-distribution-leaves" href="lem.flat-distribution-leaves.html" title="从平坦坐标拼出极大积分叶">极大叶</a>具有由<a class="pn-xlink" data-xlink="def.integral-manifold" href="def.integral-manifold.html" title="积分流形">积分片</a>构造的<a class="pn-xlink" data-xlink="def.second-countable" href="def.second-countable.html" title="第二可数空间">第二可数</a>流形拓扑。盒中与 <span class="mx">$H$</span> 相交的每一张积分片都含在 <span class="mx">$H$</span> 中，并且在 <span class="mx">$H$</span> 中开；这些积分片两两不交。第二可数空间中两两不交的非空<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>族至多可数：给每个开集选择一个包含在其中的非空基本开集，不同开集对应不同的基本开集。因此这些积分片的<a class="pn-xlink" data-xlink="def.integral-manifold" href="def.integral-manifold.html" title="积分流形">横向坐标</a>只有至多可数个值。</p><p>任取 <span class="mx">$y\in N$</span>，在 <span class="mx">$y$</span> 处取<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通</a>的开邻域 <span class="mx">$U$</span>，使 <span class="mx">$f(U)$</span> 落入某个平坦坐标盒。<span class="mx">$f$</span> 的横向坐标映射在 <span class="mx">$U$</span> 上连续，像连通且至多可数。若像含两个不同点，则某个坐标投影是含两个不同<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>的连通集，从而包含一个非退化区间，矛盾。故横向坐标恒定；余维为零时这也显然成立。于是 <span class="mx">$f(U)$</span> 落在单张积分片中，在叶的积分片图卡下，因子映射的坐标就是原映射的前 <span class="mx">$k$</span> 个光滑坐标，故因子映射在 <span class="mx">$U$</span> 上光滑。任意 <span class="mx">$y$</span> 均如此；由于 <span class="mx">$i$</span> 单射，因子映射在集合层面已唯一。</p></div>
+  <div class="edge-note"><p>设光滑流形 <span class="mx">$M$</span> 上的光滑常秩切分布 <span class="mx">$\mathcal D$</span> 对合，<span class="mx">$i:H\hookrightarrow M$</span> 是任一极大<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通</a>积分叶，带有<a class="pn-xlink" data-xlink="def.integral-manifold" href="def.integral-manifold.html" title="积分流形">积分片</a>构造的固有光滑结构。对任意光滑流形 <span class="mx">$N$</span> 和<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a> <span class="mx">$f:N\to M$</span>，若 <span class="mx">$f(N)\subseteq i(H)$</span>，则存在唯一光滑映射 <span class="mx">$\bar f:N\to H$</span> 使 <span class="mx">$i\circ\bar f=f$</span>。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.q28-leaf-weak-embedded-integral">
+  <div class="edge-line"><span class="edge-head"><a href="def.integral-manifold.html">积分流形</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论使用极大连通积分叶。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q28-leaf-weak-embedded-involutive">
+  <div class="edge-line"><span class="edge-head"><a href="def.involutive-distribution.html">对合分布</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>切分布假定对合。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q28-leaf-weak-embedded-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.smooth-map.html">光滑映射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>因子映射及原映射都是<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>J. M. Lee, Introduction to Smooth Manifolds, 2nd ed., Proposition 19.16, p. 500, Theorem 19.21 and Lemma 19.22, pp. 502–505（积分片及极大叶结构；沿用现有证明的依据）</li><li>J. M. Lee, Introduction to Smooth Manifolds, 2nd ed., Lemma 19.24 and Theorems 19.25–19.26, pp. 506–507（原 Lie 子群证明所列依据；此处拆出到叶的因子映射论证）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">43 个</span></h2><ul class="sibs"><li><a href="def.lie-algebra.html">Lie 代数</a><span class="lay">layer 10</span></li><li><a href="prop.commutator-lie-algebra.html">交换子 Lie 代数</a><span class="lay">layer 11</span></li><li><a href="ex-sl2-commutator.html">sl₂ 的交换子</a><span class="lay">layer 12</span></li><li><a href="def.differential-map.html">切映射</a><span class="lay">layer 27</span></li><li><a href="def.vector-field.html">向量场</a><span class="lay">layer 27</span></li><li><a href="def.integral-curve.html">积分曲线</a><span class="lay">layer 28</span></li><li><a href="def.lie-bracket.html">Lie 括号</a><span class="lay">layer 28</span></li><li><a href="def.related-vector-fields.html">相关向量场</a><span class="lay">layer 28</span></li><li><a href="def.tangent-distribution.html">切分布</a><span class="lay">layer 28</span></li><li><a href="def.flow.html">流</a><span class="lay">layer 29</span></li><li><a href="def.involutive-distribution.html">对合分布</a><span class="lay">layer 29</span></li><li><a href="def.tensor-field.html">张量场</a><span class="lay">layer 29</span></li><li><a href="def.integral-manifold.html">积分流形</a><span class="lay">layer 30</span></li><li><a href="def.interior-product.html">内乘</a><span class="lay">layer 30</span></li><li><a href="def.maximal-flow.html">极大流</a><span class="lay">layer 30</span></li><li><a href="def.tensor-contraction.html">缩并</a><span class="lay">layer 30</span></li><li><a href="def.tensor-pullback.html">张量场的拉回</a><span class="lay">layer 30</span></li><li><a href="thm.flow-local.html">局部流</a><span class="lay">layer 30</span></li><li><a href="def.lie-derivative.html">Lie 导数</a><span class="lay">layer 31</span></li><li><a href="prop.interior-product-laws.html">内乘的反导子律与坐标公式</a><span class="lay">layer 31</span></li><li><a href="thm.maximal-flow.html">极大流定理</a><span class="lay">layer 31</span></li><li><a href="thm.flow-complete.html">流完备性</a><span class="lay">layer 32</span></li><li><a href="lem.flat-distribution-leaves.html">从平坦坐标拼出极大积分叶</a><span class="lay">layer 33</span></li><li><a href="prop.differential-chain-rule.html">切映射的链式法则</a><span class="lay">layer 36</span></li><li><a href="prop.distribution-local-frame.html">切分布的局部标架判据</a><span class="lay">layer 38</span></li><li><a href="prop.tensor-bundle-smooth.html">张量丛的换卡公式</a><span class="lay">layer 38</span></li><li><a href="prop.vector-field-derivation.html">光滑向量场与导子</a><span class="lay">layer 38</span></li><li><a href="prop.distribution-one-form-kernel.html">余维一分布与一形式的核</a><span class="lay">layer 39</span></li><li><a href="prop.lie-bracket-coordinate.html">Lie 括号的坐标公式</a><span class="lay">layer 39</span></li><li><a href="prop.tensor-contraction-laws.html">缩并的良定义性与运算律</a><span class="lay">layer 39</span></li><li><a href="prop.tensor-pullback-laws.html">张量拉回的运算律</a><span class="lay">layer 39</span></li><li><a href="prop.exterior-derivative-one-form.html">一形式外微分的括号公式</a><span class="lay">layer 40</span></li><li><a href="prop.flow-lie-derivative.html">沿流拉回的时间导数</a><span class="lay">layer 40</span></li><li><a href="prop.involutive-frame.html">对合性的局部标架判据</a><span class="lay">layer 40</span></li><li><a href="prop.related-vector-fields.html">相关向量场的括号</a><span class="lay">layer 40</span></li><li><a href="prop.vector-fields-lie-algebra.html">光滑向量场的 Lie 代数</a><span class="lay">layer 40</span></li><li><a href="lem.integral-manifold-involutive.html">积分流形上的括号</a><span class="lay">layer 41</span></li><li><a href="prop.codimension-one-involutive.html">余维一分布的对合判据</a><span class="lay">layer 41</span></li><li><a href="prop.lie-derivative-laws.html">Lie 导数的张量运算律与交换子公式</a><span class="lay">layer 41</span></li><li><a href="prop.commuting-flows.html">交换向量场与流</a><span class="lay">layer 42</span></li><li><a href="thm.cartan-formula.html">Cartan 公式</a><span class="lay">layer 42</span></li><li><a href="thm.frobenius.html">Frobenius 定理</a><span class="lay">layer 42</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=lem.maximal-integral-leaf-weakly-embedded">在星图里打开「极大积分叶的弱嵌入性质」</a>　·　
+      <a href="../browse/diffgeom.vector.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="lem.maximal-integral-leaf-weakly-embedded.md">Markdown 原文</a>　·　
+      <a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>d6a7ba4e0a</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>lem.maximal-integral-leaf-weakly-embedded</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

@@ -1,6 +1,6 @@
 # 不动点维数与特征标　`lem.fixed-space-dimension`
 特征标的平均值是不动子空间维数在域中的像
-layer 31 · 引理 · 特征标与特征标表 · 抽象代数
+layer 32 · 引理 · 特征标与特征标表 · 抽象代数
 [在星图里打开](../#n=lem.fixed-space-dimension)　·　[节点索引](../index.md)
 
 所属主题 · [群特征标](./def.group-character.md)

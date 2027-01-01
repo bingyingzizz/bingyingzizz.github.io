@@ -9,6 +9,6 @@
 - ⇒ [`prop.det-block-triangular`](../nodes/prop.det-block-triangular.md) 分块三角矩阵的行列式
 - ⇒ [`prop.det-laplace`](../nodes/prop.det-laplace.md) Laplace 展开
 - ⇒ [`thm.smith-normal-form`](../nodes/thm.smith-normal-form.md) Smith 标准形
-- ⇒ [`prop.nilpotent-criteria`](../nodes/prop.nilpotent-criteria.md) 幂零算子的特征多项式判据
+- ⇒ [`prop.det-unit-invertible`](../nodes/prop.det-unit-invertible.md) 行列式为单位与矩阵可逆
 
 > 续见 [nodes/def.determinant.9.md](./def.determinant.9.md)

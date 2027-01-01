@@ -3,3 +3,4 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - ⇒ [`thm.frobenius`](../nodes/thm.frobenius.md) Frobenius 定理
+- ⇒ [`lem.maximal-integral-leaf-weakly-embedded`](../nodes/lem.maximal-integral-leaf-weakly-embedded.md) 极大积分叶的弱嵌入性质

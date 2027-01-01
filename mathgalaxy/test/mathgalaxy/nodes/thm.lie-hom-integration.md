@@ -1,6 +1,6 @@
 # Lie 代数同态的积分　`thm.lie-hom-integration`
 单连通 Lie 群上的同态由单位元处的微分决定
-layer 44 · 定理 · Lie 群 · 微分几何
+layer 45 · 定理 · Lie 群 · 微分几何
 [在星图里打开](../#n=thm.lie-hom-integration)　·　[节点索引](../index.md)
 
 设 $G,H$ 是 Lie 群，$G$ 单连通。对每个 Lie 代数同态 $u:\operatorname{Lie}(G)\to\operatorname{Lie}(H)$，存在唯一的光滑群同态 $F:G\to H$ 满足 $\mathrm dF_e=u$。

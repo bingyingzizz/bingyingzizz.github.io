@@ -1,9 +1,9 @@
 # imp.fixed-space-dimension · implication · draft translation
 
-cor.idempotent-diagonal + prop.trace-basic + def.group-representation + def.group-character + def.character-inner-product + def.invariant-functor + def.characteristic ⇒ lem.fixed-space-dimension
+cor.idempotent-diagonal + prop.trace-basic + def.group-representation + def.group-character + def.character-inner-product + def.invariant-functor + def.characteristic + prop.group-average-projection ⇒ lem.fixed-space-dimension
 
 Average the group action to obtain an idempotent projection
 
-For the given representation put $P=|G|^{-1}\sum_{g\in G}\rho(g)$. For any $h\in G$, left multiplication by $h$ permutes the summation indices, so $\rho(h)P=|G|^{-1}\sum_g\rho(hg)=P$. Thus the image lies in the fixed subspace $V^G$. For $v\in V^G$ every term satisfies $\rho(g)v=v$, so $Pv=v$. This proves both $\operatorname{im}P=V^G$ and $P^2=P$.
+Put $P=|G|^{-1}\sum_{g\in G}\rho(g)$. Since the order of the finite group is nonzero and therefore invertible in $F$, `prop.group-average-projection` shows that $P$ is an idempotent projection with $\operatorname{im}P=V^G$.
 
 > continued in proofs/imp.fixed-space-dimension.en.2.md

@@ -9,7 +9,7 @@ layer 11 · 命题 · 整环与分解 · 抽象代数
 对左 $R$-模 $M$，下列条件等价：(1) $M$ 是 Noether 模；(2) $M$ 的任意非空子模族都有极大元；(3) $M$ 的每个子模都有限生成。
 
 ## 它能推出什么 / 谁在用它
-- ⇒ [`cor.baer-noetherian`](../nodes/cor.baer-noetherian.md) 左诺特环上的 Baer 判据
+- ⇒ [`cor.baer-noetherian`](../nodes/cor.baer-noetherian.md) 左 Noether 环上的 Baer 判据
 
 - …另有出边，续页见 [第 5 页](./prop.noetherian-module-equivalences.5.md)
 

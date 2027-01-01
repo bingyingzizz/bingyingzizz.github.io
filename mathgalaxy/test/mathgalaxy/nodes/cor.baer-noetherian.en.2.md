@@ -2,16 +2,8 @@
 English entry · root `../`
 [in graph](../#n=cor.baer-noetherian)　·　[Chinese page (authoritative)](./cor.baer-noetherian.md)
 
-- [dep.baernoeth-injective](../proofs/dep.baernoeth-injective.en.md) · definition (draft)
+## Statement · **draft**
+Let $R$ be left Noetherian, meaning $R$ is a unital ring and is a Noetherian module over itself on the left. Let $I$ be a left $R$-module. Then $I$ is injective if and only if for every finitely generated left ideal $J\subseteq R$ and every $R$-linear map $f:J\to I$, there exists $x\in I$ such that
+$$f(a)=ax\qquad(\forall a\in J).$$
 
-- [dep.baernoeth-noetherian](../proofs/dep.baernoeth-noetherian.en.md) · definition (stale)
-
-- [dep.baernoeth-ideal](../proofs/dep.baernoeth-ideal.en.md) · definition (draft)
-
-- [dep.baernoeth-fg](../proofs/dep.baernoeth-fg.en.md) · definition (draft)
-
-- [imp.baer-noetherian](../proofs/imp.baer-noetherian.en.md) · implication (draft)
-
-
-Cite: `cor.baer-noetherian` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/cor.baer-noetherian.en.3.md

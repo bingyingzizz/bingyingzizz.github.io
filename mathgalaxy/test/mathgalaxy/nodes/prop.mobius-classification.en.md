@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 25 · proposition · cluster Conformal Maps and Normal Families (`analysis.mapping`) · Complex Analysis
+layer 27 · proposition · cluster Conformal Maps and Normal Families (`analysis.mapping`) · Complex Analysis
 
 ## Statement · **reviewed**
 Let $T(z) = (az + b)/(cz + d)$ with $ad - bc \ne 0$ and assume $T$ is not the identity. Write $\tau := a + d$ and $\Delta := ad - bc$. Then $T$ has one or two fixed points on $\widehat{\mathbb{C}}$ and is classified by $\tau^{2}/\Delta$, which depends only on $T$ and is invariant under conjugation.

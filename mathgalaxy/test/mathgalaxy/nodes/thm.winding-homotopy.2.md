@@ -6,6 +6,4 @@
 
 $$n(\gamma_{0}, a) = n(\gamma_{1}, a).$$
 
-推论（Cauchy 定理的同伦形式）：$f$ 在区域 $\Omega$ 上全纯，$\gamma_{0}, \gamma_{1}$ 是 $\Omega$ 内同伦的分段 $C^{1}$ 闭曲线，则 $\displaystyle\oint_{\gamma_{0}} f\,\mathrm{d}z = \oint_{\gamma_{1}} f\,\mathrm{d}z$。
-
 > 续见 [nodes/thm.winding-homotopy.3.md](./thm.winding-homotopy.3.md)

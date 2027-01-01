@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 41 · theorem · cluster Topological Applications of Complex Analysis (`analysis.topology-app`) · Complex Analysis
+layer 42 · theorem · cluster Topological Applications of Complex Analysis (`analysis.topology-app`) · Complex Analysis
 
 ## Statement · **reviewed**
 For every continuous map $f : S^{2} \to \mathbb{R}^{2}$ there is $x \in S^{2}$ such that

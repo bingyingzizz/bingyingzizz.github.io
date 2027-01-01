@@ -2,14 +2,12 @@
 English entry · root `../`
 [in graph](../#n=def.orthogonally-similar)　·　[Chinese page (authoritative)](./def.orthogonally-similar.md)
 
+Both relations are special cases of ordinary `def.similarity`: in the real case $Q^{\mathsf T}=Q^{-1}$, and in the complex case $U^{\dagger}=U^{-1}$, so both transformations are conjugation by the corresponding invertible matrix. Ordinary similarity, conversely, does not require the change-of-basis matrix to be orthogonal or unitary.
+
+## Incoming relations and proofs
+
 - [dep.orthsim-similarity](../proofs/dep.orthsim-similarity.en.md) · definition (reviewed)
 
 - [dep.orthsim-congruent](../proofs/dep.orthsim-congruent.en.md) · definition (reviewed)
 
-- [dep.orthsim-unitary](../proofs/dep.orthsim-unitary.en.md) · definition (reviewed)
-
-- [dep.q05-orthogonal-def-orthogonally-similar](../proofs/dep.q05-orthogonal-def-orthogonally-similar.en.md) · definition (draft)
-
-
-Cite: `def.orthogonally-similar` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/def.orthogonally-similar.en.4.md

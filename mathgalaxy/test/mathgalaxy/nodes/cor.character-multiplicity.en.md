@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 
-layer 34 · corollary · cluster Characters and Character Tables (`algebra.character-theory`) · Abstract Algebra
+layer 35 · corollary · cluster Characters and Character Tables (`algebra.character-theory`) · Abstract Algebra
 names: `Character mult` (short) · `Multiplicity Formula for Characters` (full)
 
 > continued in nodes/cor.character-multiplicity.en.2.md

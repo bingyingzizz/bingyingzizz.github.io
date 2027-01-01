@@ -1,5 +1,5 @@
 # imp.lieg-subalgebra · implication · draft translation
 
-Apply this to $H\times H\to G$, $(a,b)\mapsto ab$ and $H\to G$, $a\mapsto a^{-1}$ to see that multiplication and inversion on $H$ are smooth. The inclusion $i$ is an immersion, so $H$ is a connected Lie subgroup. By `prop.lie-group-hom-differential`, $\mathrm di_e$ is an injective Lie algebra homomorphism with image $D_e=\mathfrak h$.
+**Uniqueness.** Let $K$ be another connected Lie subgroup satisfying the condition and $j:K\to G$ its inclusion. For $k\in K$, by $j\circ L_k=L_k\circ j$ and the chain rule, $\mathrm dj_k(T_kK)=\mathrm d(L_k)_e(\mathfrak h)=D_k$. Thus $K$ is a connected integral manifold through $e$, and maximality gives $K\subseteq H$. By the preceding step the inclusion $K\to H$ is smooth; its differential is injective, the dimensions agree, and by `thm.inverse-function` it is a local diffeomorphism. Hence $K$ is an open subgroup of $H$ and the other cosets are open as well. Connectedness of $H$ gives $K=H$. A bijective local diffeomorphism is a diffeomorphism; hence their topologies and smooth structures coincide.
 
-> continued in proofs/imp.lieg-subalgebra.en.6.md
+[Chinese original](./imp.lieg-subalgebra.md)

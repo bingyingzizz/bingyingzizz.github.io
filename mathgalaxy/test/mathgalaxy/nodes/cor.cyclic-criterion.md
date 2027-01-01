@@ -1,6 +1,6 @@
 # 循环向量存在的多项式判据　`cor.cyclic-criterion`
 循环向量存在的多项式判据
-layer 34 · 推论 · 特征值与 Jordan 型 · 抽象代数
+layer 35 · 推论 · 特征值与 Jordan 型 · 抽象代数
 [在星图里打开](../#n=cor.cyclic-criterion)　·　[节点索引](../index.md)
 
 所属主题 · [循环子空间](./def.cyclic-subspace.md)

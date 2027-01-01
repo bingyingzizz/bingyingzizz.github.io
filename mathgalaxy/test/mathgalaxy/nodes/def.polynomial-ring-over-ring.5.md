@@ -2,11 +2,11 @@
 [在星图里打开](../#n=def.polynomial-ring-over-ring)　·　第 1 页 [nodes/def.polynomial-ring-over-ring.md](./def.polynomial-ring-over-ring.md)　·　上一页 [nodes/def.polynomial-ring-over-ring.4.md](./def.polynomial-ring-over-ring.4.md)
 
 ## 它能推出什么 / 谁在用它（续）
-- 被 [`def.etale-morphism`](../nodes/def.etale-morphism.md) 平展态射 用
-- 被 [`def.locally-finite-type-scheme-morphism`](../nodes/def.locally-finite-type-scheme-morphism.md) 局部有限型概形态射 用
-- 被 [`ex.divisible-not-injective`](../nodes/ex.divisible-not-injective.md) 可除但不内射的模 用
-- 被 [`ex.torsionfree-not-flat`](../nodes/ex.torsionfree-not-flat.md) 无挠但不平坦 用
-- 被 [`ex.polynomial-residue-pd`](../nodes/ex.polynomial-residue-pd.md) 二元多项式环的剩余域 用
-- ⇒ [`thm.hensel-p-adic-simple-root`](../nodes/thm.hensel-p-adic-simple-root.md) Hensel 引理：p 进单根提升
+- 被 [`prop.root-bound`](../nodes/prop.root-bound.md) 根的个数不超过次数 用
+- 被 [`thm.factor-theorem`](../nodes/thm.factor-theorem.md) 因式定理与根 用
+- ⇒ [`thm.factor-theorem`](../nodes/thm.factor-theorem.md) 因式定理与根
+- ⇒ [`thm.unit-leading-polynomial-division`](../nodes/thm.unit-leading-polynomial-division.md) 首项系数为单位的多项式带余除法
+- ⇒ [`prop.unit-leading-polynomial-quotient-basis`](../nodes/prop.unit-leading-polynomial-quotient-basis.md) 单位首项多项式商环的自由基
+- 被 [`thm.unit-leading-polynomial-division`](../nodes/thm.unit-leading-polynomial-division.md) 首项系数为单位的多项式带余除法 用
 
 > 续见 [nodes/def.polynomial-ring-over-ring.6.md](./def.polynomial-ring-over-ring.6.md)

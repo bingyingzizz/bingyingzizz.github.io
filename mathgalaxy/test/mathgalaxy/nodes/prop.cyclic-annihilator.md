@@ -1,6 +1,6 @@
 # 循环子空间的基与向量零化理想　`prop.cyclic-annihilator`
 循环子空间的基与向量零化理想
-layer 30 · 命题 · 特征值与 Jordan 型 · 抽象代数
+layer 31 · 命题 · 特征值与 Jordan 型 · 抽象代数
 [在星图里打开](../#n=prop.cyclic-annihilator)　·　[节点索引](../index.md)
 
 所属主题 · [循环子空间](./def.cyclic-subspace.md)

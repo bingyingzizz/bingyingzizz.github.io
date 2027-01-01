@@ -1,6 +1,6 @@
 # 不可约特征标的正交性　`thm.character-orthogonality`
 不可约特征标两两正交归一
-layer 33 · 定理 · 特征标与特征标表 · 抽象代数
+layer 34 · 定理 · 特征标与特征标表 · 抽象代数
 [在星图里打开](../#n=thm.character-orthogonality)　·　[节点索引](../index.md)
 
 特例 · [Dirichlet 特征标的正交性](./cor.dirichlet-orthogonality.md)

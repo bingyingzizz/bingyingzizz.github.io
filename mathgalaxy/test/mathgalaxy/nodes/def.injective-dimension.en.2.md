@@ -4,16 +4,7 @@ English entry · root `../`
 
 with each $I^{k}$ injective. The **injective dimension** of $M$, denoted $\operatorname{id}_{R} M$, is the least $n$ for which this holds (or $\infty$ if none exists).
 
-Notes available on the Chinese page.
+## Notes · **draft**
+For $n=0$, $M$ itself must be injective. Compared with projective dimension, the arrows are reversed, and the second variable is constrained when computing Ext; see `prop.id-vanishing` and `thm.ext-balanced`.
 
-## Incoming relations and proofs
-
-- [def-link.injdim-res](../proofs/def-link.injdim-res.en.md) · definition (reviewed)
-
-- [dep.flatdim-injectivedim](../proofs/dep.flatdim-injectivedim.en.md) · definition (draft)
-
-- [def-link.opposite-ring-injective-dimension](../proofs/def-link.opposite-ring-injective-dimension.en.md) · definition (reviewed)
-
-
-Cite: `def.injective-dimension` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/def.injective-dimension.en.3.md

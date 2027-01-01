@@ -1,7 +1,7 @@
-# dep.holomorphic-to-winding-homotopy · definition · reviewed translation
+# dep.holomorphic-to-winding-homotopy · definition · draft translation
 
-def.holomorphic used by thm.winding-homotopy
+def.holomorphic used by thm.holomorphic-integral-homotopy
 
-The integral-invariance corollary requires holomorphicity on a domain containing the entire deformation.
+The function is holomorphic on the open set containing the entire homotopy image.
 
 [Chinese original](./dep.holomorphic-to-winding-homotopy.md)

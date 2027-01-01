@@ -1,6 +1,6 @@
 # 叉积的运算律　`prop.cross-product-laws`
 叉积的行列式刻画、模长与正交变换
-layer 29 · 命题 · 内积空间与正交性 · 抽象代数
+layer 30 · 命题 · 内积空间与正交性 · 抽象代数
 [在星图里打开](../#n=prop.cross-product-laws)　·　[节点索引](../index.md)
 
 所属主题 · [叉积](./def.cross-product.md)

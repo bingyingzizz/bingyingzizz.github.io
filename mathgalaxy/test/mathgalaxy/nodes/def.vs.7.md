@@ -7,8 +7,8 @@
 - 被 [`def.vector-space-orientation`](../nodes/def.vector-space-orientation.md) 向量空间的定向 用
 - 被 [`thm.character-basis`](../nodes/thm.character-basis.md) 不可约特征标是类函数空间的基 用
 - ⇒ [`prop.character-table-rows`](../nodes/prop.character-table-rows.md) 特征标表的加权行正交关系
+- ⇒ [`prop.group-algebra-class-sum-basis`](../nodes/prop.group-algebra-class-sum-basis.md) 群代数中心的类和基
+- 被 [`prop.group-algebra-class-sum-basis`](../nodes/prop.group-algebra-class-sum-basis.md) 群代数中心的类和基 用
 - 被 [`thm.vsbasis`](../nodes/thm.vsbasis.md) 基扩充定理 用
-- ⇒ [`thm.tower-degree`](../nodes/thm.tower-degree.md) 有限扩张的塔式次数公式
-- 被 [`thm.simple-algebraic-degree`](../nodes/thm.simple-algebraic-degree.md) 单生成代数扩张的次数公式 用
 
 > 续见 [nodes/def.vs.8.md](./def.vs.8.md)

@@ -1,6 +1,6 @@
 # 扩域保持矩阵的极小多项式　`prop.minimal-scalar-extension`
 扩域保持矩阵的极小多项式
-layer 30 · 命题 · 特征值与 Jordan 型 · 抽象代数
+layer 31 · 命题 · 特征值与 Jordan 型 · 抽象代数
 [在星图里打开](../#n=prop.minimal-scalar-extension)　·　[节点索引](../index.md)
 
 所属主题 · [极小多项式](./def.minimal-poly.md)

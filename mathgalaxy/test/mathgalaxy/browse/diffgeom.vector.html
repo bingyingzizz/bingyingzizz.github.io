@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>向量场与 Lie 结构（Vector Fields and Lie Structures）· 星团 · 数学星图 MathGalaxy</title>
-<meta name="description" content="向量场与 Lie 结构 / Vector Fields and Lie Structures：42 个概念。在流形上做「微分」的那一套：向量场与 Lie 括号 → 流与流的不变量（Lie 导数、内乘、Cartan 公式）→ 张量场与缩并 → 切分布、对合分布与 Frobenius 定理 → Lie 代数。">
+<meta name="description" content="向量场与 Lie 结构 / Vector Fields and Lie Structures：43 个概念。在流形上做「微分」的那一套：向量场与 Lie 括号 → 流与流的不变量（Lie 导数、内乘、Cartan 公式）→ 张量场与缩并 → 切分布、对合分布与 Frobenius 定理 → Lie 代数。">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.vector.html">
 <meta name="theme-color" content="#0b0e14">
 <link rel="stylesheet" href="../../assets/katex.min.css">
@@ -35,7 +35,7 @@
   <p class="eyebrow">微分几何 · Differential Geometry · 星团 cluster</p>
   <h1>向量场与 Lie 结构 <span lang="en">Vector Fields and Lie Structures</span></h1>
   <p class="lede">在流形上做「微分」的那一套：向量场与 Lie 括号 → 流与流的不变量（Lie 导数、内乘、Cartan 公式）→ 张量场与缩并 → 切分布、对合分布与 Frobenius 定理 → Lie 代数。</p>
-  <p class="at-meta"><code>diffgeom.vector</code> · 42 个概念 concepts · 27 个证明页 proof pages ·
+  <p class="at-meta"><code>diffgeom.vector</code> · 43 个概念 concepts · 28 个证明页 proof pages ·
     <a href="../#c=diffgeom.vector">在星图中打开 · open in map</a></p>
   <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
 </header>
@@ -334,8 +334,15 @@
   
   <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.involutive-distribution.html">对合分布</a> · <a href="../nodes/def.integral-manifold.html">积分流形</a> · <a href="../nodes/def.manifold-chart.html">图卡</a> · <a href="../nodes/def.tangent-distribution.html">切分布</a> · <a href="../nodes/def.immersed-submanifold.html">浸入子流形</a></p>
 </li>
+<li class="an" id="lem.maximal-integral-leaf-weakly-embedded">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.maximal-integral-leaf-weakly-embedded.html">极大积分叶的弱嵌入性质</a><span class="an-en" lang="en">Weak embedding property of maximal integral leaves</span><code>lem.maximal-integral-leaf-weakly-embedded</code><span class="lay" title="依赖深度 dependency depth">L43</span></div>
+  <div class="an-stm"><p>设光滑流形 <span class="mx">$M$</span> 上的光滑常秩切分布 <span class="mx">$\mathcal D$</span> 对合，<span class="mx">$i:H\hookrightarrow M$</span> 是任一极大连通积分叶，带有积分片构造的固有光滑结构。对任意光滑流形 <span class="mx">$N$</span> 和<a class="pn-xlink" data-xlink="def.smooth-map" href="../nodes/def.smooth-map.html" title="光滑映射">光滑映射</a> <span class="mx">$f:N\to M$</span>，若 <span class="mx">$f(N)\subseteq i(H)$</span>，则存在唯一光滑映射 <span class="mx">$\bar f:N\to H$</span> 使 <span class="mx">$i\circ\bar f=f$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.frobenius.html">Frobenius 定理</a> + <a href="../nodes/lem.flat-distribution-leaves.html">从平坦坐标拼出极大积分叶</a> + <a href="../nodes/def.smooth-map.html">光滑映射</a> + <a href="../nodes/def.connected.html">连通与连通分量</a> + <a href="../nodes/def.second-countable.html">第二可数空间</a> <a class="pf" href="../proofs/imp.maximal-integral-leaf-weakly-embedded.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.integral-manifold.html">积分流形</a> · <a href="../nodes/def.involutive-distribution.html">对合分布</a> · <a href="../nodes/def.smooth-map.html">光滑映射</a></p>
+</li>
 </ol>
-<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">27</span></h2>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">28</span></h2>
 <ul class="pf-list">
 <li data-kind="implication"><a class="pf-id" href="../proofs/imp.mf-diff-chain-rule.html">imp.mf-diff-chain-rule</a> <span class="pf-rel"><a href="../nodes/def.differential-map.html">切映射</a> <span class="op">+</span> <a href="../nodes/def.smooth-map.html">光滑映射</a> <span class="op">+</span> <a href="../nodes/prop.tangent-space-coordinates.html">切空间的坐标基与导子刻画</a> <span class="op">+</span> <a href="../nodes/def.jacobian.html">Jacobi 矩阵</a> <span class="op">+</span> <a href="../nodes/thm.chain-rule-multi.html">多元链式法则</a> <span class="op">+</span> <a href="../nodes/prop.smooth-map-local-composition.html">光滑映射的局部判据与复合</a> <span class="op">⟹</span> <a href="../nodes/prop.differential-chain-rule.html">切映射的链式法则</a></span></li>
 <li data-kind="implication"><a class="pf-id" href="../proofs/imp.mf-bracket-properties.html">imp.mf-bracket-properties</a> <span class="pf-rel"><a href="../nodes/def.lie-bracket.html">Lie 括号</a> <span class="op">+</span> <a href="../nodes/def.vector-field.html">向量场</a> <span class="op">+</span> <a href="../nodes/prop.vector-field-derivation.html">光滑向量场与导子</a> <span class="op">+</span> <a href="../nodes/prop.tangent-space-coordinates.html">切空间的坐标基与导子刻画</a> <span class="op">+</span> <a href="../nodes/thm.mixed-partials.html">混合偏导相等</a> <span class="op">⟹</span> <a href="../nodes/prop.lie-bracket-coordinate.html">Lie 括号的坐标公式</a></span></li>
@@ -362,14 +369,15 @@
 <li data-kind="implication"><a class="pf-id" href="../proofs/imp.maximal-flow.html">imp.maximal-flow</a> <span class="pf-rel"><a href="../nodes/def.maximal-flow.html">极大流</a> <span class="op">+</span> <a href="../nodes/thm.flow-local.html">局部流</a> <span class="op">⟹</span> <a href="../nodes/thm.maximal-flow.html">极大流定理</a></span></li>
 <li data-kind="implication"><a class="pf-id" href="../proofs/imp.distribution-one-form-kernel.html">imp.distribution-one-form-kernel</a> <span class="pf-rel"><a href="../nodes/prop.distribution-local-frame.html">切分布的局部标架判据</a> <span class="op">+</span> <a href="../nodes/thm.rank-nullity.html">秩-零化度定理</a> <span class="op">+</span> <a href="../nodes/def.form-on-manifold.html">微分形式</a> <span class="op">+</span> <a href="../nodes/prop.det-invertible.html">行列式非零与可逆性</a> <span class="op">+</span> <a href="../nodes/prop.adjugate-identity.html">古典伴随矩阵恒等式</a> <span class="op">⟹</span> <a href="../nodes/prop.distribution-one-form-kernel.html">余维一分布与一形式的核</a></span></li>
 <li data-kind="implication"><a class="pf-id" href="../proofs/imp.tensor-pullback-laws.html">imp.tensor-pullback-laws</a> <span class="pf-rel"><a href="../nodes/def.tensor-pullback.html">张量场的拉回</a> <span class="op">+</span> <a href="../nodes/prop.differential-chain-rule.html">切映射的链式法则</a> <span class="op">+</span> <a href="../nodes/prop.tensor-bundle-smooth.html">张量丛的换卡公式</a> <span class="op">⟹</span> <a href="../nodes/prop.tensor-pullback-laws.html">张量拉回的运算律</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.maximal-integral-leaf-weakly-embedded.html">imp.maximal-integral-leaf-weakly-embedded</a> <span class="pf-rel"><a href="../nodes/thm.frobenius.html">Frobenius 定理</a> <span class="op">+</span> <a href="../nodes/lem.flat-distribution-leaves.html">从平坦坐标拼出极大积分叶</a> <span class="op">+</span> <a href="../nodes/def.smooth-map.html">光滑映射</a> <span class="op">+</span> <a href="../nodes/def.connected.html">连通与连通分量</a> <span class="op">+</span> <a href="../nodes/def.second-countable.html">第二可数空间</a> <span class="op">⟹</span> <a href="../nodes/lem.maximal-integral-leaf-weakly-embedded.html">极大积分叶的弱嵌入性质</a></span></li>
 <li data-kind="implication"><a class="pf-id" href="../proofs/imp.sl2-commutator.html">imp.sl2-commutator</a> <span class="pf-rel"><a href="../nodes/def.matrix-operations.html">矩阵的加法与乘法</a> <span class="op">+</span> <a href="../nodes/prop.commutator-lie-algebra.html">交换子 Lie 代数</a> <span class="op">⟹</span> <a href="../nodes/ex-sl2-commutator.html">sl₂ 的交换子</a></span></li>
 <li data-kind="implication"><a class="pf-id" href="../proofs/imp.commutator-lie-algebra.html">imp.commutator-lie-algebra</a> <span class="pf-rel"><a href="../nodes/def.lie-algebra.html">Lie 代数</a> <span class="op">+</span> <a href="../nodes/def.algebra-over-ring.html">环上的代数</a> <span class="op">⟹</span> <a href="../nodes/prop.commutator-lie-algebra.html">交换子 Lie 代数</a></span></li>
 </ul></section>
 <nav class="at-pn"><a href="diffgeom.characteristic.html">← 丛的示性类</a><a href="./">目录 Atlas</a><a href="diffgeom.form.html">微分形式、积分与 de Rham →</a></nav>
 </main>
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>a684132efc</code> ·
-     3432 nodes / 14230 edges ·
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>d6a7ba4e0a</code> ·
+     3443 nodes / 14273 edges ·
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
   <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
      <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·

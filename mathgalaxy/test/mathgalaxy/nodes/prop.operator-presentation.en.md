@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 
-layer 29 · proposition · cluster Eigenvalues and Jordan Form (`algebra.spectral`) · Abstract Algebra
+layer 30 · proposition · cluster Eigenvalues and Jordan Form (`algebra.spectral`) · Abstract Algebra
 names: `Presentation matrix and invariant factors of the module associated with a linear operator` (short) · `Presentation matrix and invariant factors of an operator module` (full)
 
 > continued in nodes/prop.operator-presentation.en.2.md

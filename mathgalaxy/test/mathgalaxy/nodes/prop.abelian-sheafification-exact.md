@@ -13,7 +13,7 @@ $$a:\widehat{\mathcal C}(\mathbf{Ab})\longrightarrow\widetilde{\mathcal C}(\math
 - …另有入边，续页见 [第 2 页](./prop.abelian-sheafification-exact.2.md)
 
 ## 它能推出什么 / 谁在用它
-- …另有出边，续页见 [第 5 页](./prop.abelian-sheafification-exact.5.md)
+- …另有出边，续页见 [第 6 页](./prop.abelian-sheafification-exact.6.md)
 
 refs: B. Le Stum, An introduction to condensed mathematics (10 March 2025), Theorem 3.2.8, p. 66 and Exercise 5.16, p. 106
 

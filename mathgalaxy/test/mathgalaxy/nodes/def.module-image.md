@@ -5,6 +5,7 @@ layer 10 · 定义 · 模、子模与商模 · 抽象代数
 
 一般概念 · [像 / 余像](./def.image.md)
 特例 · [线性映射的像](./def.image-vs.md)
+进一步的特例 · [列空间](./def.column-space.md)
 
 设 $R$ 是含幺环，$f:M\to N$ 是左 $R$-模同态。所有能写成 $f(x)$ 的元素组成 $f$ 的**像**。
 $$\operatorname{im}f=f(M)=\{f(x):x\in M\}\subseteq N.$$

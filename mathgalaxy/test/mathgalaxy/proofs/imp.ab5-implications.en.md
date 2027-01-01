@@ -1,6 +1,6 @@
 # imp.ab5-implications · implication · draft translation
 
-thm.topos-abelian-grothendieck + prop.grothendieck-complete + def.ab-axioms + def.abelian-sheaf + thm.sheafification + prop.stalk-of-sheafification + prop.ab-limits-forgetful + prop.abelian-sheafification-exact + def.kernel-cokernel + def.abelian-presheaf ⇒ prop.ab5-implications
+thm.topos-abelian-grothendieck + prop.grothendieck-complete + def.ab-axioms + def.abelian-sheaf + thm.sheafification + prop.stalk-of-sheafification + prop.ab-limits-forgetful + prop.abelian-sheafification-exact + def.kernel-cokernel + def.abelian-presheaf + thm.functor-category-pointwise-limits ⇒ prop.ab5-implications
 
 Constructing a family of sections with no simultaneous local lift
 

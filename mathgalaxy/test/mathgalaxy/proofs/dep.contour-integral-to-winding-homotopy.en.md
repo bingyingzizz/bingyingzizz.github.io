@@ -1,7 +1,7 @@
-# dep.contour-integral-to-winding-homotopy · definition · reviewed translation
+# dep.contour-integral-to-winding-homotopy · definition · draft translation
 
-def.contour-integral used by thm.winding-homotopy
+def.contour-integral used by thm.holomorphic-integral-homotopy
 
-The homotopy form of Cauchy's theorem compares integrals of the same integrand over two closed paths.
+Compare contour integrals of the same holomorphic function along the two closed curves.
 
 [Chinese original](./dep.contour-integral-to-winding-homotopy.md)

@@ -1,6 +1,6 @@
 # 特征标决定半单表示　`thm.character-determines-semisimple`
 特征标决定半单表示
-layer 32 · 定理 · 代数表示与结构分解 · 抽象代数
+layer 33 · 定理 · 代数表示与结构分解 · 抽象代数
 [在星图里打开](../#n=thm.character-determines-semisimple)　·　[节点索引](../index.md)
 
 特例 · [群特征标决定表示](./cor.group-character-determines.md)

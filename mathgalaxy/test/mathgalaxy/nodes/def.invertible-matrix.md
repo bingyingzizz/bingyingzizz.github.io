@@ -3,7 +3,7 @@
 layer 10 · 定义 · 矩阵与行列式 · 抽象代数
 [在星图里打开](../#n=def.invertible-matrix)　·　[节点索引](../index.md)
 
-相关性质与结果 · [行列式非零与可逆性](./prop.det-invertible.md) · [方阵可逆的秩与核判据](./prop.matrix-invertibility.md) · [逆矩阵的唯一性与乘积求逆](./prop.matrix-inverse-laws.md) · [可逆矩阵取逆的连续性与光滑性](./lem.matrix-inverse-regularity.md)
+相关性质与结果 · [行列式非零与可逆性](./prop.det-invertible.md) · [方阵可逆的秩与核判据](./prop.matrix-invertibility.md) · [逆矩阵的唯一性与乘积求逆](./prop.matrix-inverse-laws.md) · [可逆矩阵取逆的连续性与光滑性](./lem.matrix-inverse-regularity.md) · [行列式为单位与矩阵可逆](./prop.det-unit-invertible.md)
 
 
 > 陈述续见 [第 2 页](./def.invertible-matrix.2.md)

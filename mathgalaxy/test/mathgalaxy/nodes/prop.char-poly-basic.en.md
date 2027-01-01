@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 
-layer 28 · proposition · cluster Eigenvalues and Jordan Form (`algebra.spectral`) · Abstract Algebra
+layer 29 · proposition · cluster Eigenvalues and Jordan Form (`algebra.spectral`) · Abstract Algebra
 
 ## Statement · **draft**
 Let $T$ be an endomorphism of an $n$-dimensional space over a field $K$. $\chi_T$ is basis-independent and monic of degree $n$, with constant term $(-1)^n\det T$. If $n>0$, its next-to-leading coefficient is $-\operatorname{tr} T$. Its roots in $K$ are precisely the eigenvalues of $T$.

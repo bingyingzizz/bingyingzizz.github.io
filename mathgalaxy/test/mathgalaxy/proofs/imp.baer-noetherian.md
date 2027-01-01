@@ -1,7 +1,7 @@
 # 左理想都是正则左模的子模，因而都有限生成
 `imp.baer-noetherian` · 推出 · strong 边 · 根 `../`
 
-`thm.baer-criterion` 内射的理想判据 + `prop.noetherian-module-equivalences` Noether 模的等价刻画 → `cor.baer-noetherian` 左诺特环上的 Baer 判据
+`thm.baer-criterion` 内射的理想判据 + `prop.noetherian-module-equivalences` Noether 模的等价刻画 → `cor.baer-noetherian` 左 Noether 环上的 Baer 判据
 
 若 $I$ 内射，`thm.baer-criterion` 对每个左理想给出所需的 $x$，对有限生成左理想自然也成立。
 

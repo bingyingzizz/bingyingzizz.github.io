@@ -4,6 +4,6 @@ English entry · root `../`
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 
-layer 34 · proposition · cluster Characters and Character Tables (`algebra.character-theory`) · Abstract Algebra
+layer 35 · proposition · cluster Characters and Character Tables (`algebra.character-theory`) · Abstract Algebra
 
 > continued in nodes/prop.character-table-rows.en.2.md

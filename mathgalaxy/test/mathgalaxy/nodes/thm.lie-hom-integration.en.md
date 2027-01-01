@@ -5,7 +5,7 @@ English entry · root `../`
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 > fields: statement reviewed · notes draft · name derived
 
-layer 44 · theorem · cluster Lie Groups (`diffgeom.lieg`) · Differential Geometry
+layer 45 · theorem · cluster Lie Groups (`diffgeom.lieg`) · Differential Geometry
 
 ## Statement · **reviewed**
 Let $G,H$ be Lie groups and $G$ simply connected. For each Lie algebra homomorphism $u:\operatorname{Lie}(G)\to\operatorname{Lie}(H)$ there exists a unique smooth group homomorphism $F:G\to H$ satisfying $\mathrm dF_e=u$.

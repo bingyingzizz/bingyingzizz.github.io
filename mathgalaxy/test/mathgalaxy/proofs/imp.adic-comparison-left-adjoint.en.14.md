@@ -1,7 +1,5 @@
-# imp.adic-comparison-left-adjoint · implication · stale translation
+# imp.adic-comparison-left-adjoint · implication · draft translation
 
-对任意 $M$，有限覆盖的各非空指标交记作 $V$，则
-$$M\simeq\varprojlim_V k_{V*}(M|_{V_r}).$$
-从任一对象映入即为映射空间的下降。对一族 $M_\lambda$ 取乘积可先把乘积移入此极限，再移入每个右伴随 $k_{V*}$；这并不要求限制到 $V_r$ 保乘积。因而要证从 $X_r$ 限制到 $U_a$ 保乘积，只须检验它与每个 $k_{V*}$ 的复合保乘积，因限制正合且上式为有限极限。
+It suffices to check products after forgetting, since the forgetful functor is conservative and preserves limits. For a perfect complex over $P$, say $Q$, consider $M\mapsto L(M\otimes_A^L Q)$. The tensor product here is a solid complex with an action of $C$. For $Q=P$ it is simply a direct sum of copies of the underlying solid complex indexed by monomials. The general case follows by finite cones, shifts, and retracts. By the formula for the analytic structure on a discrete ring, membership in $\mathcal D(C,\mathbb Z)$ is characterized by solidity of the underlying complex. Indeed, $\mathbb Z[S]^\blacksquare$ is torsion-free and $C$ is free over $\mathbb Z$, so for derived Hom out of 
 
 > continued in proofs/imp.adic-comparison-left-adjoint.en.15.md

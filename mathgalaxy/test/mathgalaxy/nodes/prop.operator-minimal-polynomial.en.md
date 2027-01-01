@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 29 · proposition · cluster Eigenvalues and Jordan Form (`algebra.spectral`) · Abstract Algebra
+layer 30 · proposition · cluster Eigenvalues and Jordan Form (`algebra.spectral`) · Abstract Algebra
 
 ## Statement · **reviewed**
 The minimal polynomial of a finite-dimensional linear operator $T$ exists and is unique. Its annihilator ideal satisfies

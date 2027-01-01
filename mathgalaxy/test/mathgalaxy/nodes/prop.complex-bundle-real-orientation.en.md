@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 26 · proposition · cluster Manifolds and Vector Bundles (`diffgeom.manifold`) · Differential Geometry
+layer 27 · proposition · cluster Manifolds and Vector Bundles (`diffgeom.manifold`) · Differential Geometry
 names: `Complex vector bundles have a well-defined complex orientation` (short) · `The underlying real bundle of a complex vector bundle of positive rank has a canonical orientation` (full)
 
 > continued in nodes/prop.complex-bundle-real-orientation.en.2.md

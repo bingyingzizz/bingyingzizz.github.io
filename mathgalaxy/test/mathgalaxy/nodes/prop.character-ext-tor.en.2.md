@@ -2,16 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.character-ext-tor)　·　[Chinese page (authoritative)](./prop.character-ext-tor.md)
 
-- [dep.charext-tor](../proofs/dep.charext-tor.en.md) · definition (draft)
+## Statement · **draft**
+Use `def.character-module`, retaining the same notation below. Let $L$ be a left $R$-module having a free resolution of finite rank in each degree. For every left module $M$ and $i\ge0$, take the character dual $(-)^+=\operatorname{Hom}_{\mathbb Z}(-,\mathbb Q/\mathbb Z)$, where the right action on $M^+$ is $(\chi r)(m)=\chi(rm)$. There is a natural isomorphism
+$$\operatorname{Ext}^i_R(L,M)^+\cong\operatorname{Tor}_i^R(M^+,L).$$
+If $R$ is left Noetherian, every finitely generated left module satisfies the resolution hypothesis above.
 
-- [dep.charext-ext](../proofs/dep.charext-ext.en.md) · definition (draft)
-
-- [imp.character-ext-tor](../proofs/imp.character-ext-tor.en.md) · implication (stale)
-
-- [dep.charext-resolution](../proofs/dep.charext-resolution.en.md) · definition (draft)
-
-- [dep.charext-noetherian](../proofs/dep.charext-noetherian.en.md) · definition (stale)
-
-
-Cite: `prop.character-ext-tor` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/prop.character-ext-tor.en.3.md

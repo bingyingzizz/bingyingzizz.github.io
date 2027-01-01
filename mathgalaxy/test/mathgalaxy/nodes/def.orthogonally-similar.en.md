@@ -2,7 +2,8 @@
 English entry · root `../`
 [in graph](../#n=def.orthogonally-similar)　·　[Chinese page (authoritative)](./def.orthogonally-similar.md)
 
-> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
+> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement reviewed · notes draft · name derived
 
 layer 23 · definition · cluster Inner Product Spaces and Orthogonality (`algebra.inner`) · Abstract Algebra
 

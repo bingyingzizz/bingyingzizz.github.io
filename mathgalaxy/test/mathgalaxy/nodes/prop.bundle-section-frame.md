@@ -1,6 +1,6 @@
 # 整体标架判据　`prop.bundle-section-frame`
 截面的模结构与向量丛的平凡性
-layer 30 · 命题 · 流形与向量丛 · 微分几何
+layer 31 · 命题 · 流形与向量丛 · 微分几何
 [在星图里打开](../#n=prop.bundle-section-frame)　·　[节点索引](../index.md)
 
 所属主题 · [丛的截面](./def.bundle-section.md)

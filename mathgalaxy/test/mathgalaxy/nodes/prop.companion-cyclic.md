@@ -1,6 +1,6 @@
 # 友矩阵的循环向量与两个多项式　`prop.companion-cyclic`
 友矩阵的循环向量与两个多项式
-layer 31 · 命题 · 特征值与 Jordan 型 · 抽象代数
+layer 32 · 命题 · 特征值与 Jordan 型 · 抽象代数
 [在星图里打开](../#n=prop.companion-cyclic)　·　[节点索引](../index.md)
 
 所属主题 · [友矩阵](./def.companion-matrix.md)

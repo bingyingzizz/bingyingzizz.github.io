@@ -1,6 +1,6 @@
 # 代数闭域上的 Schur 推论　`cor.schur-scalar`
 代数闭域上的 Schur 推论
-layer 29 · 推论 · 代数表示与结构分解 · 抽象代数
+layer 30 · 推论 · 代数表示与结构分解 · 抽象代数
 [在星图里打开](../#n=cor.schur-scalar)　·　[节点索引](../index.md)
 
 设 $F$ 代数闭，$V$ 是 $A$ 的有限维不可约表示。则 $\operatorname{End}_A(V)=F\cdot\operatorname{id}_V$，即每个 $A$-自同态都是纯量。

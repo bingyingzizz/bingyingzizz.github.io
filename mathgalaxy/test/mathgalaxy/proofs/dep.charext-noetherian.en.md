@@ -1,7 +1,7 @@
-# dep.charext-noetherian · definition · stale translation
+# dep.charext-noetherian · definition · draft translation
 
 def.noetherian-module used by prop.character-ext-tor
 
-[Chinese original] 左诺特指底环作为自身的左模是 Noether 模。
+Left Noetherian means the base ring is a Noetherian module over itself on the left.
 
 [Chinese original](./dep.charext-noetherian.md)

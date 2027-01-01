@@ -3,3 +3,5 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - 被 [`def.levi-civita-connection`](../nodes/def.levi-civita-connection.md) Levi-Civita 联络 用
+- ⇒ [`prop.affine-connection-bundle-equivalence`](../nodes/prop.affine-connection-bundle-equivalence.md) 切丛联络与仿射联络等价
+- 被 [`prop.affine-connection-bundle-equivalence`](../nodes/prop.affine-connection-bundle-equivalence.md) 切丛联络与仿射联络等价 用

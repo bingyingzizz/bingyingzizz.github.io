@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 31 · corollary · cluster Eigenvalues and Jordan Form (`algebra.spectral`) · Abstract Algebra
+layer 32 · corollary · cluster Eigenvalues and Jordan Form (`algebra.spectral`) · Abstract Algebra
 
 ## Statement · **reviewed**
 A finite-dimensional operator is diagonalizable over the algebraic closure if and only if its minimal polynomial has no repeated roots in the algebraic closure.

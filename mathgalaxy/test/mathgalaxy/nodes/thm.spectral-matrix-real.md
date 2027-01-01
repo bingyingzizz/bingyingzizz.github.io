@@ -3,15 +3,19 @@
 layer 39 · 定理 · 内积空间与正交性 · 抽象代数
 [在星图里打开](../#n=thm.spectral-matrix-real)　·　[节点索引](../index.md)
 
+一般结论 · [谱定理（实对称）](./thm.spectral-theorem.md)
+
 对 $A\in M_n(\mathbb R)$，$A^{\mathsf T}=A$ 当且仅当存在实正交矩阵 $Q$ 使 $Q^{\mathsf T}AQ$ 为实对角矩阵。
 
-## 为什么成立（入边，证明在 proofs/）
-- [`thm.schur-triangularization`](../nodes/thm.schur-triangularization.md) Schur 三角化 + [`prop.conjugate-transpose-laws`](../nodes/prop.conjugate-transpose-laws.md) 共轭转置的运算律 + [`prop.transpose-laws`](../nodes/prop.transpose-laws.md) 转置的运算律：实 Schur 形中的共轭对块不能出现　[proofs/imp.real-matrix-schur.md](../proofs/imp.real-matrix-schur.md)
-
-- …另有入边，续页见 [第 2 页](./thm.spectral-matrix-real.2.md)
-
 ## 它能推出什么 / 谁在用它
-- …另有出边，续页见 [第 3 页](./thm.spectral-matrix-real.3.md)
+- ⇒ [`thm.svd`](../nodes/thm.svd.md) 奇异值分解
+- ⇒ [`prop.positive-spectrum`](../nodes/prop.positive-spectrum.md) 正定与半正定的谱判据
+- ⇒ [`prop.positive-square-root`](../nodes/prop.positive-square-root.md) 半正定平方根的存在与唯一性
+
+- …另有出边，续页见 [第 5 页](./thm.spectral-matrix-real.5.md)
+
+## 为什么成立（入边，证明在 proofs/）
+- …另有入边，续页见 [第 2 页](./thm.spectral-matrix-real.2.md)
 
 refs: S. Axler, Linear Algebra Done Right, 4th ed., Theorem 7.29, Real Spectral Theorem
 

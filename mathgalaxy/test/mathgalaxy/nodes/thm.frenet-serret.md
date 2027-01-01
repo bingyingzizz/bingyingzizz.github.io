@@ -1,6 +1,6 @@
 # Frenet–Serret 公式　`thm.frenet-serret`
 Frenet–Serret 公式
-layer 30 · 定理 · 活动标架与结构方程 · 微分几何
+layer 31 · 定理 · 活动标架与结构方程 · 微分几何
 [在星图里打开](../#n=thm.frenet-serret)　·　[节点索引](../index.md)
 
 设 $\gamma:I\to\mathbb R^3$ 是单位速 $C^2$ 曲线，曲率 $\kappa$ 处处为正，主法向 $N=T'/\kappa$ 属于 $C^1$。则其 Frenet 标架满足

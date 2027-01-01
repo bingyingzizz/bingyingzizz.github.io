@@ -7,7 +7,7 @@ layer 32 · 命题 · 平坦模 · 同调代数
 
 取 `def.character-module`（下文仍使用原有记号）。设 $L$ 为有逐项有限秩自由消解的左 $R$-模。对每个左模 $M$ 及 $i\ge0$，取特征对偶 $(-)^+=\operatorname{Hom}_{\mathbb Z}(-,\mathbb Q/\mathbb Z)$，其中 $M^+$ 的右作用为 $(\chi r)(m)=\chi(rm)$。有自然同构
 $$\operatorname{Ext}^i_R(L,M)^+\cong\operatorname{Tor}_i^R(M^+,L).$$
-若 $R$ 左诺特，则每个有限生成左模都满足上述消解条件。
+若 $R$ 左 Noether，则每个有限生成左模都满足上述消解条件。
 
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [第 2 页](./prop.character-ext-tor.2.md)

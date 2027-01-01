@@ -1,8 +1,9 @@
 # 多项式商环的余式基　`prop.polynomial-quotient-basis`
 多项式商环的余式基
-layer 21 · 命题 · 多项式与因式分解 · 抽象代数
+layer 22 · 命题 · 多项式与因式分解 · 抽象代数
 [在星图里打开](../#n=prop.polynomial-quotient-basis)　·　[节点索引](../index.md)
 
+一般结论 · [单位首项多项式商环的自由基](./prop.unit-leading-polynomial-quotient-basis.md)
 所属主题 · [多项式环](./def.polynomial-ring.md)
 
 设 $K$ 是域，$f\in K[x]$ 的次数为 $d\ge1$。记 $\alpha=x+(f)$。把 $c\in K$ 视为常数多项式，映射 $c\mapsto c+(f)$ 将 $K$ 嵌入 $K[x]/(f)$，而 $1,\alpha,\ldots,\alpha^{d-1}$ 是该商环的一组 $K$-基，且 $f(\alpha)=0$。这里不要求 $f$ 不可约。

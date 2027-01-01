@@ -1,8 +1,9 @@
 # 绕数的同伦不变性　`thm.winding-homotopy`
 同伦的闭曲线有相同的绕数（Cauchy 定理的同伦形式）
-layer 40 · 定理 · 复变函数基础 · 复变函数
+layer 41 · 定理 · 复变函数基础 · 复变函数
 [在星图里打开](../#n=thm.winding-homotopy)　·　[节点索引](../index.md)
 
+一般结论 · [全纯积分的同伦不变性](./thm.holomorphic-integral-homotopy.md)
 所属主题 · [绕数](./def.winding-number.md)
 
 
@@ -11,9 +12,8 @@ layer 40 · 定理 · 复变函数基础 · 复变函数
 
 ## 它能推出什么 / 谁在用它
 - ⇒ [`thm.gauss-bonnet`](../nodes/thm.gauss-bonnet.md) Gauss–Bonnet 定理
-- ⇒ [`thm.no-retraction-disk`](../nodes/thm.no-retraction-disk.md) 圆周不是闭圆盘的收缩子空间
 
-- …另有出边，续页见 [第 6 页](./thm.winding-homotopy.6.md)
+- …另有出边，续页见 [第 4 页](./thm.winding-homotopy.4.md)
 
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [第 3 页](./thm.winding-homotopy.3.md)

@@ -1,6 +1,6 @@
 # Gauss–Bonnet 定理　`thm.gauss-bonnet`
 Gauss–Bonnet 定理与 Euler 示性数
-layer 41 · 定理 · 内蕴几何 · 微分几何
+layer 42 · 定理 · 内蕴几何 · 微分几何
 [在星图里打开](../#n=thm.gauss-bonnet)　·　[节点索引](../index.md)
 
 

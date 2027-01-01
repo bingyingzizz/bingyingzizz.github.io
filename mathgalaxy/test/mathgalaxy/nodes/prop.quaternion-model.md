@@ -1,6 +1,6 @@
 # 四元数代数的构造与唯一性　`prop.quaternion-model`
 四元数代数的构造与唯一性
-layer 22 · 命题 · 代数表示与结构分解 · 抽象代数
+layer 23 · 命题 · 代数表示与结构分解 · 抽象代数
 [在星图里打开](../#n=prop.quaternion-model)　·　[节点索引](../index.md)
 
 所属主题 · [广义四元数代数](./def.quaternion-algebra.md)

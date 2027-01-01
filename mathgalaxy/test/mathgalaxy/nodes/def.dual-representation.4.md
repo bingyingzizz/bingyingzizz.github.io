@@ -4,3 +4,5 @@
 ## 它能推出什么 / 谁在用它（续）
 - 被 [`prop.character-operations`](../nodes/prop.character-operations.md) 特征标的运算 用
 - ⇒ [`prop.character-operations`](../nodes/prop.character-operations.md) 特征标的运算
+- ⇒ [`prop.hom-conjugation-tensor-dual`](../nodes/prop.hom-conjugation-tensor-dual.md) Hom 共轭表示的对偶张量实现
+- 被 [`prop.hom-conjugation-tensor-dual`](../nodes/prop.hom-conjugation-tensor-dual.md) Hom 共轭表示的对偶张量实现 用

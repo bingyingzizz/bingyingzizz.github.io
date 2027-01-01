@@ -6,11 +6,9 @@
 - 被 [`def.division-ring`](../nodes/def.division-ring.md) 除环 用
 - 被 [`prop.formal-series-laws`](../nodes/prop.formal-series-laws.md) 形式幂级数的运算 用
 - 被 [`thm.lagrange-inversion`](../nodes/thm.lagrange-inversion.md) Lagrange 反演公式 用
-- 被 [`def.ufd`](../nodes/def.ufd.md) 唯一分解整环 用
-- 被 [`prop.ufd-prime-criterion`](../nodes/prop.ufd-prime-criterion.md) 唯一分解的素元判据 用
-- 被 [`prop.accp-factorization`](../nodes/prop.accp-factorization.md) 主理想升链条件保证不可约分解 用
-- 被 [`def.associate-elements`](../nodes/def.associate-elements.md) 相伴元 用
-- 被 [`def.prime-element`](../nodes/def.prime-element.md) 素元 用
-- 被 [`def.irreducible-element`](../nodes/def.irreducible-element.md) 不可约元 用
+- ⇒ [`prop.det-unit-invertible`](../nodes/prop.det-unit-invertible.md) 行列式为单位与矩阵可逆
+- 被 [`prop.det-unit-invertible`](../nodes/prop.det-unit-invertible.md) 行列式为单位与矩阵可逆 用
+- ⇒ [`thm.unit-leading-polynomial-division`](../nodes/thm.unit-leading-polynomial-division.md) 首项系数为单位的多项式带余除法
+- 被 [`thm.unit-leading-polynomial-division`](../nodes/thm.unit-leading-polynomial-division.md) 首项系数为单位的多项式带余除法 用
 
 > 续见 [nodes/def.ring-unit.3.md](./def.ring-unit.3.md)

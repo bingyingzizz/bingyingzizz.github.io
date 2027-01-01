@@ -1,6 +1,6 @@
 # 幂等算子的对角形　`cor.idempotent-diagonal`
 幂等算子的对角形
-layer 30 · 推论 · 线性映射与秩 · 抽象代数
+layer 31 · 推论 · 线性映射与秩 · 抽象代数
 [在星图里打开](../#n=cor.idempotent-diagonal)　·　[节点索引](../index.md)
 
 所属主题 · [幂等](./def.idempotent.md)

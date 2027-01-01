@@ -1,6 +1,6 @@
 # 有理标准形　`thm.rational-canonical-form`
 有理标准形与相似分类
-layer 32 · 定理 · 特征值与 Jordan 型 · 抽象代数
+layer 33 · 定理 · 特征值与 Jordan 型 · 抽象代数
 [在星图里打开](../#n=thm.rational-canonical-form)　·　[节点索引](../index.md)
 
 设 $A\in M_n(K)$，$d_1\mid\cdots\mid d_s$ 是 $xI-A$ 的非常数首一不变因子。则

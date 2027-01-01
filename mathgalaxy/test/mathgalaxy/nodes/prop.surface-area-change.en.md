@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
-layer 30 · proposition · cluster Theory of Surfaces (`diffgeom.surface`) · Differential Geometry
+layer 31 · proposition · cluster Theory of Surfaces (`diffgeom.surface`) · Differential Geometry
 names: `Surface area element and coordinate change` (short) · `Gram formula and coordinate-change law for the surface area element` (full)
 
 > continued in nodes/prop.surface-area-change.en.2.md

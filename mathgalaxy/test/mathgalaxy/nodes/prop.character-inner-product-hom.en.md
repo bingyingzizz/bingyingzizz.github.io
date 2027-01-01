@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 
-layer 32 · proposition · cluster Characters and Character Tables (`algebra.character-theory`) · Abstract Algebra
+layer 33 · proposition · cluster Characters and Character Tables (`algebra.character-theory`) · Abstract Algebra
 names: `Hom via characters` (short) · `Character Inner Product and Hom Dimension` (full)
 
 > continued in nodes/prop.character-inner-product-hom.en.2.md

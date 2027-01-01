@@ -5,7 +5,7 @@
 - 被 [`prop.flat-equivalences`](../nodes/prop.flat-equivalences.md) 平坦的等价说法 用
 - 被 [`thm.lambek`](../nodes/thm.lambek.md) 只需有限生成理想 用
 - 被 [`thm.baer-criterion`](../nodes/thm.baer-criterion.md) 内射的理想判据 用
-- 被 [`cor.baer-noetherian`](../nodes/cor.baer-noetherian.md) 左诺特环上的 Baer 判据 用
+- 被 [`cor.baer-noetherian`](../nodes/cor.baer-noetherian.md) 左 Noether 环上的 Baer 判据 用
 - 被 [`ex.fg-ideal-test-not-injective`](../nodes/ex.fg-ideal-test-not-injective.md) 有限生成理想检验不足以判定内射 用
 - 被 [`prop.cyclic-dimension-tests`](../nodes/prop.cyclic-dimension-tests.md) 循环模检测维数 用
 - 被 [`ex.polynomial-residue-pd`](../nodes/ex.polynomial-residue-pd.md) 二元多项式环的剩余域 用

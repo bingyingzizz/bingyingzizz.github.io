@@ -8,6 +8,6 @@
 - 被 [`thm.baer-criterion`](../nodes/thm.baer-criterion.md) 内射的理想判据 用
 - 被 [`thm.mod-enough-injectives`](../nodes/thm.mod-enough-injectives.md) 足够多内射对象 用
 - ⇒ [`prop.injective-splitting`](../nodes/prop.injective-splitting.md) 内射的单射可裂
-- 被 [`cor.baer-noetherian`](../nodes/cor.baer-noetherian.md) 左诺特环上的 Baer 判据 用
+- 被 [`cor.baer-noetherian`](../nodes/cor.baer-noetherian.md) 左 Noether 环上的 Baer 判据 用
 
 > 续见 [nodes/def.injective-module.6.md](./def.injective-module.6.md)

@@ -2,11 +2,10 @@
 English entry · root `../`
 [in graph](../#n=thm.winding-homotopy)　·　[Chinese page (authoritative)](./thm.winding-homotopy.md)
 
-## Notes · **reviewed**
-The intermediate loops of the homotopy need only be continuous and may not admit contour integrals. The proof subdivides the parameter square into small cells and uses segments joining the images of vertices to compare the integrals at the two ends. No partial derivatives of the homotopy are required.
+- [dep.winding-number-to-winding-homotopy](../proofs/dep.winding-number-to-winding-homotopy.en.md) · definition (reviewed)
 
-If the homotopy may pass through $a$, a positively oriented circle centered at $a$ can contract to a different point, so the winding number need no longer be preserved.
+- [e7.implication](../proofs/e7.implication.en.md) · implication (draft)
 
-## Incoming relations and proofs
 
-> continued in nodes/thm.winding-homotopy.en.4.md
+Cite: `thm.winding-homotopy` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+

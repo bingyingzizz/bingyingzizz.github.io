@@ -1,9 +1,7 @@
 # imp.matrix-linear-map · implication · draft translation
 
-$$(S \circ T)(v_j) = S\Bigl( \sum_i a_{ij} w_i \Bigr) = \sum_i a_{ij} S(w_i) = \sum_i a_{ij} \sum_k b_{ki} u_k = \sum_k \Bigl( \sum_i b_{ki} a_{ij} \Bigr) u_k$$
+If $v=\sum_j x_jv_j$, then $T(v)=\sum_i(\sum_j a_{ij}x_j)w_i$. The expression in parentheses is entry $i$ of the product of the matrix and the coordinate column, giving the coordinate formula for the image.
 
-The expression in parentheses is exactly $(BA)_{kj}$, so $[S \circ T] = BA$. ∎
+For arbitrary linear maps $T,U_0:V\to W$ and scalar $c$, by linearity of the coordinate isomorphism, the coordinate column of $(T+cU_0)(v_j)$ is the coordinate column of $T(v_j)$ plus the coordinate column of $U_0(v_j)$ multiplied by $c$. Comparing columns proves linearity of matrix representation.
 
-The ordered basis of the codomain determines the coordinates of each image vector, and the ordered basis of the domain determines the order of these coordinate columns.
-
-[Chinese original](./imp.matrix-linear-map.md)
+> continued in proofs/imp.matrix-linear-map.en.5.md

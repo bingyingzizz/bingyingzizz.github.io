@@ -10,6 +10,8 @@ English entry · root `../`
 
 - [dep.ln-spectral-old](../proofs/dep.ln-spectral-old.en.md) · equivalence (draft)
 
+- [imp.real-matrix-spectral-specialization](../proofs/imp.real-matrix-spectral-specialization.en.md) · implication (draft)
+
 
 Cite: `thm.spectral-matrix-real` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

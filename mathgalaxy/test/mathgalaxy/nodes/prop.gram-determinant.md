@@ -1,6 +1,6 @@
 # Gram 行列式与正交化　`prop.gram-determinant`
 Gram 行列式与正交化
-layer 28 · 命题 · 多重线性与张量 · 抽象代数
+layer 29 · 命题 · 多重线性与张量 · 抽象代数
 [在星图里打开](../#n=prop.gram-determinant)　·　[节点索引](../index.md)
 
 所属主题 · [Gram 矩阵](./def.gram-matrix.md)

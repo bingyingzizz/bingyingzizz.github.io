@@ -2,7 +2,7 @@
 [在星图里打开](../#n=def.noetherian-module)　·　第 1 页 [nodes/def.noetherian-module.md](./def.noetherian-module.md)　·　上一页 [nodes/def.noetherian-module.2.md](./def.noetherian-module.2.md)
 
 ## 它能推出什么 / 谁在用它（续）
-- 被 [`cor.baer-noetherian`](../nodes/cor.baer-noetherian.md) 左诺特环上的 Baer 判据 用
+- 被 [`cor.baer-noetherian`](../nodes/cor.baer-noetherian.md) 左 Noether 环上的 Baer 判据 用
 - ⇒ [`prop.character-ext-tor`](../nodes/prop.character-ext-tor.md) 有限自由消解与特征对偶
 - 被 [`prop.character-ext-tor`](../nodes/prop.character-ext-tor.md) 有限自由消解与特征对偶 用
 - 被 [`prop.character-dual-dimensions`](../nodes/prop.character-dual-dimensions.md) 特征对偶与维数 用

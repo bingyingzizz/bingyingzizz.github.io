@@ -1,6 +1,6 @@
 # 相似矩阵有相同的极小多项式　`prop.similar-minimal`
 相似矩阵有相同的极小多项式
-layer 30 · 命题 · 特征值与 Jordan 型 · 抽象代数
+layer 31 · 命题 · 特征值与 Jordan 型 · 抽象代数
 [在星图里打开](../#n=prop.similar-minimal)　·　[节点索引](../index.md)
 
 所属主题 · [相似](./def.similarity.md)

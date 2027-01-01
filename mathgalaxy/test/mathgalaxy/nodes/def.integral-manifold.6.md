@@ -7,3 +7,4 @@
 - 被 [`thm.frobenius`](../nodes/thm.frobenius.md) Frobenius 定理 用
 - ⇒ [`lem.integral-manifold-involutive`](../nodes/lem.integral-manifold-involutive.md) 积分流形上的括号
 - 被 [`lem.integral-manifold-involutive`](../nodes/lem.integral-manifold-involutive.md) 积分流形上的括号 用
+- 被 [`lem.maximal-integral-leaf-weakly-embedded`](../nodes/lem.maximal-integral-leaf-weakly-embedded.md) 极大积分叶的弱嵌入性质 用

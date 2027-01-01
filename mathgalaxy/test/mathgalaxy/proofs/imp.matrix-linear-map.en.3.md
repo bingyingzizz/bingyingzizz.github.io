@@ -1,7 +1,7 @@
 # imp.matrix-linear-map · implication · draft translation
 
-For arbitrary linear maps $T,U_0:V\to W$ and scalar $c$, by linearity of the coordinate isomorphism, the coordinate column of $(T+cU_0)(v_j)$ is the coordinate column of $T(v_j)$ plus the coordinate column of $U_0(v_j)$ multiplied by $c$. Comparing columns proves linearity of matrix representation.
+Linear maps form a vector space under pointwise operations, and the composite of two linear maps is linear. Matrix addition and scalar multiplication are entrywise, and the vector-space axioms follow entrywise from the laws of scalar operations.
 
-**Composition corresponds to multiplication:** let $T : V \to W$ and $S : W \to U$. Suppose the matrix of $S$ relative to $\mathcal{C}, \mathcal{E}$ is $B$ (where $\mathcal E=(u_1,\ldots,u_{\dim U})$), and that of $T$ relative to $\mathcal{B}, \mathcal{C}$ is $A$. Then
+Write $\mathcal B=(v_1,\ldots,v_n)$ and $\mathcal C=(w_1,\ldots,w_m)$. By the coordinate isomorphism, column $j$ of the matrix uniquely specifies the vector $\sum_i a_{ij}w_i$. Send $v_j$ to this vector; specifying values on a basis uniquely determines a linear map $T$. Thus every matrix comes from exactly one linear map.
 
 > continued in proofs/imp.matrix-linear-map.en.4.md
