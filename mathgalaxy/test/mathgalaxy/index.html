@@ -13173,7 +13173,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       var c = opts.cam, d = opts.dpr(), t = now - born;
       var live = !opts.reduce && t < SPARK_MS;
       var stale = 1 - opts.fresh();
-      var s = [key, c.k, c.tx, c.ty, c.viewW, c.viewH, d, stale.toFixed(2), opts.dark() ? 1 : 0].join('|');
+      var s = [key, c.k, c.tx, c.ty, c.viewW, c.viewH, d, stale.toFixed(2), opts.dark() ? 1 : 0, renderer.staticRev()].join('|');
       if (!live && s === drawn) return false;
       /* app 的一帧和这里自己的一帧会落在同一次刷新里：同一帧、同一状态只画一遍 */
       var at = document.timeline ? document.timeline.currentTime : now;
