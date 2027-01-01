@@ -12478,11 +12478,11 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       /* 片的像素量 = 一条带（bandPx × 画布宽），与整张轮的单帧负荷同口径；
          余量撑不住这么多帧时按整张轮同一条规矩放大（⛔ 至多 3 倍）。 */
       var area0 = bandPx * s.w;
-      var pieces = slicePieces(plan.rects, area0);
+      var pieces = shoreUrgent ? plan.rects : slicePieces(plan.rects, area0);
       var fit = Math.max(1, Math.floor(Math.max(0, slack0 - maxEst()) / (speedEst() + slackFall)) + 1);
       var first = under.ready ? viewFirst(plan.rects, r, s, k, dpr) : null;
       if (first) pieces = first.pieces;
-      if (pieces.length > fit && !under.ready) pieces = slicePieces(plan.rects, area0 * Math.min(3, pieces.length / fit));
+      if (!shoreUrgent && pieces.length > fit && !under.ready) pieces = slicePieces(plan.rects, area0 * Math.min(3, pieces.length / fit));
       var t0 = now();
       try {
         copyOverlap(cv, els[cur], plan);
@@ -12783,6 +12783,95 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
         ⇒ 每 tick 的位移被放大成几十像素，11 条带的轮跑不过「旧图的余量」⇒ 收尾必追赶
         （= 老那一刀，实测 5~6 条带一次画完 ⇒ 33~70ms 单帧）。链子自己 requestAnimationFrame
         就一定还有下一帧（相机静止时也是），每帧只脏一条带。 */
+
+    // Same-scale regional panning. Never commit a target whose vertical clip
+    // would retire the only layer covering the left or right of the viewport.
+    var shoreUrgent=false, shore={recenter:0,retire:0,rebase:0,rejoin:0,reject:0,keep:0,rush:0,shift:0,whole:0,fallback:0};
+    function shorePan(pick) {
+      if (!enabled || frozen || fade || under.ready || !snap.ready || snap.mode!=='region' ||
+          snap.k!==last.k || snap.dpr!==last.dpr || snap.key!==seenKey || cur<0 ||
+          deferStatic() || !valid || valid.epoch!==epoch || valid.srev!==staticRev() ||
+          valid.rev!==snap.rev || valid.idx!==cur || pending || (round &&
+          (round.mode!=='region' || round.k!==last.k || round.dpr!==last.dpr ||
+           round.soft || round.early || round.key!==seenKey || roundInputStale(round)))) return false;
+      var oldOK=rectCoversView(snap.rect), bad=round && !rectCoversView(round.rect);
+      if (oldOK && !bad) return false;
+      if (bad) {
+        shore.reject++; stats.cancelled++; buildGen++;
+        setClip(round.target,hiddenClip(round.target),0);
+        setClip(cur,0,0); round=null;
+        if (chainId) { global.cancelAnimationFrame(chainId); chainId=0; }
+        if (oldOK) {
+          shore.keep++;
+          if (opt.onSwap) opt.onSwap();
+          return true;
+        }
+      }
+      if (round) {
+        // Target still covers. Finish missing strips before showing this pose.
+        shore.rush++; stats.rushed++; bandStep(true);
+      } else {
+        pick=pick || rectFor(last.k,last.tx,last.ty,last.dpr,last.vw,last.vh);
+        if (!pick || pick.mode!=='region') return false;
+        var s=sizeFor(pick.r,last.k,last.dpr,pick.mode);
+        var plan=!tooBig(pick,s) && !uncoverable(pick,pick.r) &&
+          reusePlan(pick,s,last.k,last.dpr,seenKey,1-cur);
+        // Reuse only when the copied source still contains the viewport
+        // center. Distinguish a border reveal from a new center of view.
+        // Use the actual aligned copy footprint (excluding feather), not
+        // the old viewport or the total area of the padded canvas.
+        var cx=((last.vw*0.5-last.tx)/last.k-pick.r.minX)*s.scale;
+        var cy=((last.vh*0.5-last.ty)/last.k-pick.r.minY)*s.scale;
+        if (plan && !(cx>=plan.ox && cy>=plan.oy &&
+                      cx<plan.ox+plan.ow && cy<plan.oy+plan.oh)) {
+          shore.recenter++;
+          plan=null;
+        }
+        if (plan) {
+          shoreUrgent=true;
+          try {
+            if (startRound(pick,last.k,last.dpr,seenKey)) {
+              shore.shift++;
+              if (round) bandStep(true);
+              if (round) { shore.whole++; runBake(); }
+            } else { shore.whole++; runBake(); }
+          } finally { shoreUrgent=false; }
+        } else { shore.whole++; runBake(); }
+      }
+      if (!snap.ready || !rectCoversView(snap.rect)) {
+        shore.fallback++;
+        if (opt.onSwap) opt.onSwap();
+      }
+      return true;
+    }
+    // Called before an in-progress round can change either clip. A zoomed
+    // regional target may have stopped covering even when the old image holds.
+    // Never leave a partially hidden source or commit that obsolete target.
+    function jettyRepair(){
+      if(!round||frozen||under.ready||round.early||round.view||fade||!snap.ready||cur<0||
+         roundInputStale(round)||deferStatic()||round.mode!=='region'&&snap.mode!=='region')return false;
+      var oldOK=holds(snap.mode,snap.rect,snap.dpr),nextOK=holds(round.mode,round.rect,round.dpr);
+      if(oldOK&&nextOK)return false;
+      if(oldOK&&valid&&valid.idx===cur&&valid.rev===snap.rev&&valid.srev===staticRev()&&valid.epoch===epoch){
+        shore.retire++;stats.cancelled++;buildGen++;
+        setClip(round.target,hiddenClip(round.target),0);
+        setClip(cur,0,0);
+        round=null;
+        if(chainId){global.cancelAnimationFrame(chainId);chainId=0}
+        settleWanted=true;
+        if(opt.onSwap)opt.onSwap();
+        return true
+      }
+      // Do not borrow pixels at another scale or from a dirty generation.
+      // Same emergency path as a tick with no pending round and no coverage.
+      shore.rebase++;
+      runBake();
+      if(!enabled||!snap.ready||!holds(snap.mode,snap.rect,snap.dpr)){
+        shore.fallback++;hide();
+        if(opt.onSwap)opt.onSwap()
+      }
+      return true
+    }
     function chainStep() {
       chainId = 0;
       if (!round) return;
@@ -12792,9 +12881,15 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       var t0 = now();
       if (round.lastT) { round.gapSum += t0 - round.lastT; round.gapN++; }
       round.lastT = t0;
+      if(opt.onSwap&&!under.ready&&!round.early&&!round.view&&
+        (snap.mode==='region'||round.mode==='region')&&
+        (last.k!==camRef.k||last.vw!==camRef.viewW||last.vh!==camRef.viewH)){
+        shore.rejoin++;opt.onSwap();return
+      }
       var moved = syncCam(camRef, last.dpr, false);   // 速度只由 app 的 tick 采样（见 syncCam）
       if (moved) applyTransform();          // 机位变了：先落位，交接才按最新位置算
       if (!round) return;
+      if (shorePan(null)||jettyRepair()) return;
       var late = !holds(round.mode, round.rect, round.dpr) || !holds(snap.mode, snap.rect, snap.dpr);
       if (late) stats.rushed++;
       bandStep(late);                       // late ⇒ 剩下的带一次画完（应急）
@@ -12867,6 +12962,12 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       /* 新操作优先：选中 / 筛选又变了 ⇒ 还没露面的那一轮直接作废，不让旧结果盖到新操作上 */
       if (round && round.soft && round.act !== seenAct) { round = null; stats.cancelled++; }
       dim(!!seenFoc && (snap.foc || '') !== seenFoc);
+      if ((!stale && shorePan(pick)) || jettyRepair()) {
+        if (!enabled || !snap.ready || !holds(snap.mode,snap.rect,snap.dpr)) { hide(); return false; }
+        if (cur>=0) els[cur].style.display='';
+        underWant(opt && opt.under);
+        return true;
+      }
       if (round) startChain();                      // 带由链子画（见 chainStep）；这里只保证链子在跑
 
       if (!round && !(opt && opt.wait && under.ready)) {
@@ -12930,6 +13031,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
         }
       }
 
+      if(!enabled||!snap.ready){hide();return false}
       underWant(opt && opt.under);
       /* 显示层：现行那一代必须显示着（两代都常显，这里只是兜底） */
       if (cur >= 0 && els[cur] && els[cur].style.display === 'none') els[cur].style.display = '';
@@ -13047,7 +13149,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
              整张重画一份做对照。⛔ 生产路径不读回像素。 */
           snapRect: snap.ready && snap.rect ? { minX: snap.rect.minX, minY: snap.rect.minY, maxX: snap.rect.maxX, maxY: snap.rect.maxY } : null,
           snapScale: snap.scale, snapK: snap.k,
-          bandPx: bandPx, inRound: !!round, fades: stats.fades || 0, fading: !!fade, dimmed: dimOn, live: cur, emerg: stats.emerg, 同步日志: slog, 轮日志: rlog,
+          shore: Object.assign({},shore), bandPx: bandPx, inRound: !!round, fades: stats.fades || 0, fading: !!fade, dimmed: dimOn, live: cur, emerg: stats.emerg, 同步日志: slog, 轮日志: rlog,
           speed: Math.round(speed), zoomMs: zoomMs, 距上次出图: Math.round(now() - lastBakeT), 分配日志: rlLog, 掉: Math.round(slackFall),
           不可能: failKey,
           worldK: +worldKMax(snap.dpr || last.dpr).toFixed(4), maxSide: maxSide(), tier: ti,
