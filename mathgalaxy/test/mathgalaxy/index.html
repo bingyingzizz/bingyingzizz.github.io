@@ -12158,6 +12158,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
     }
     /** 手势中：只落位。带轮原地暂停（目标还藏着，进度留着），停稳后接着画 */
     function place(cam, dpr) {
+      releaseWake();
       frozen = true;
       syncCam(cam, dpr, false);
       applyTransform();
@@ -12301,6 +12302,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
        用在：首烘 / 世界图 / 换档 / 换尺寸 / 追赶（轮甩掉了）/ 手动 bakeNow。
        区域模式下的**例行重烘**走带轮（见 startRound / bandStep）。 */
     function runBake() {
+      releaseWake();
       pending = false;
       if (lifted || liftA) unlift();
       if (round) stats.cancelled++;          // 在飞的轮被同步全烘顶掉（Task 3C 读数）
@@ -13045,6 +13047,86 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
               · **覆盖不够就照烘**：`!adequate()`（换档 / 真露洞）与 `lowSlack`
                 （余量撑不到一轮跑完）两条一律放行；缩放手势的 zoomMs 节流也保留。
             ⛔ 别把 lazy 做成「整帧不 tick」—— 那就是把落位也省掉了。 */
+    // Native-pixel, single visible static plane. Same-k held pan only.
+    var wake=null,ws={inside:0,commits:0,repeats:0,strips:0,pixels:0,fromBase:0,fromLast:0,fail:0};
+    function releaseWake(){
+      if(!wake)return;
+      group.style.display=wake.display;
+      var cv=wake.cv;wake=null;
+      cv.remove();cv.width=cv.height=1
+    }
+    function readyWake(){
+      return enabled&&reuseOn&&snap.ready&&cur>=0&&!frozen&&!round&&!fade&&!pending&&
+        snap.mode==='region'&&snap.k===last.k&&snap.dpr===last.dpr&&snap.scale===last.k*last.dpr&&
+        snap.key===seenKey&&snap.act===seenAct&&(snap.foc||'')===focusStamp()&&
+        valid&&valid.idx===cur&&valid.rev===snap.rev&&valid.epoch===epoch&&valid.srev===staticRev()&&
+        !deferStatic()&&group&&els[cur]&&els[cur].style.display!=='none'&&
+        els[cur].__mgClip==='inset(0.00px 0px 0.00px 0px)'
+    }
+    function wakePan(){
+      if(!opt.panHeld||!opt.panHeld()||!readyWake())return false;
+      var r=snap.rect,d=last.dpr,s=snap.scale,k=last.k,src=els[cur],f=Math.ceil(r.f||0);
+      var x=Math.round((r.minX*k+last.tx)*d),y=Math.round((r.minY*k+last.ty)*d);
+      var w=Math.ceil(last.vw*d),h=Math.ceil(last.vh*d);
+      if(w<1||h<1||w>maxSide()||h>maxSide()||w*h>16777216)return false;
+      if(wake&&(wake.rev!==snap.rev||wake.w!==w||wake.h!==h||wake.bad))releaseWake();
+      if(x+f<=0&&y+f<=0&&x+src.width-f>=w&&y+src.height-f>=h){
+        releaseWake();ws.inside++;return true
+      }
+      var q=wake,cv,g;
+      try{
+        var base=src.getContext('2d');
+        if(!base||base.isContextLost&&base.isContextLost())return false;
+        if(!q){
+          cv=global.document.createElement('canvas');
+          cv.width=w;cv.height=h;cv.setAttribute('data-mg','wake-viewport');
+          cv.style.cssText='position:absolute;left:0;top:0;pointer-events:none;transform-origin:0 0;display:none;width:'+(w/d)+'px;height:'+(h/d)+'px;';
+          g=cv.getContext('2d');if(!g)return false;
+          q=wake={cv:cv,g:g,rev:snap.rev,w:w,h:h,display:group.style.display||'',live:false,bad:false};
+          cv.addEventListener('contextlost',function(){if(wake===q){q.bad=true;if(opt.onSwap)opt.onSwap()}});
+          host.insertBefore(cv,group)
+        }
+        g=q.g;cv=q.cv;
+        if(g.isContextLost&&g.isContextLost())return false;
+        if(q.live&&q.x===x&&q.y===y){ws.repeats++;return true}
+        var left=[[0,0,w,h]],plan=[],area=0;
+        // Subtract device-pixel rectangles. The first copy is an overlap-safe
+        // canvas self-blit. Subsequent copies sample only the original source.
+        function supply(el,dx,dy,margin,kind){
+          var holes=[],i;
+          function keep(l,t,r,b){if(l<r&&t<b)holes.push([l,t,r,b])}
+          for(i=0;i<left.length;i++){
+            var z=left[i],l=Math.max(z[0],dx+margin),t=Math.max(z[1],dy+margin);
+            var R=Math.min(z[2],dx+el.width-margin),B=Math.min(z[3],dy+el.height-margin);
+            if(l>=R||t>=B){holes.push(z);continue}
+            var a=R-l,b=B-t;
+            g.save();
+            try{
+              g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;g.imageSmoothingEnabled=false;
+              g.beginPath();g.rect(l,t,a,b);g.clip();g.globalCompositeOperation='copy';
+              g.drawImage(el,l-dx,t-dy,a,b,l,t,a,b)
+            }finally{g.restore()}
+            plan.push([kind,l,t,a,b,l-dx,t-dy]);area+=a*b;
+            if(kind===1)ws.fromLast+=a*b;else ws.fromBase+=a*b;
+            keep(z[0],z[1],z[2],t);keep(z[0],B,z[2],z[3]);keep(z[0],t,l,B);keep(R,t,z[2],B)
+          }
+          left=holes
+        }
+        if(q.live)supply(cv,x-q.x,y-q.y,0,1);
+        if(left.length)supply(src,x,y,f,2);
+        var rx=r.minX-x/s,ry=r.minY-y/s,box={minX:rx,minY:ry,maxX:rx+w/s,maxY:ry+h/s};
+        for(var i=0;i<left.length;i++){
+          var z=left[i],a=z[2]-z[0],b=z[3]-z[1];
+          renderer.drawStatic(g,s,box,{x0:z[0],y0:z[1],w:a,h:b},k);
+          plan.push([3,z[0],z[1],a,b]);ws.strips++;ws.pixels+=a*b;area+=a*b
+        }
+        if(area!==w*h||q.bad||!readyWake()||g.isContextLost&&g.isContextLost())throw Error('wake changed');
+        q.x=x;q.y=y;q.rx=rx;q.ry=ry;q.live=true;q.plan=plan;
+        // All before the foreground renderer and the same compositor commit.
+        cv.style.display='';group.style.display='none';ws.commits++;return true
+      }catch(err){ws.fail++;ws.error=String(err).slice(0,120);return false}
+    }
+    function optPan(){return !!(opt.panHeld&&opt.panHeld())}
     function tick(cam, dpr, paintKey, opt) {
       var lazy = !!(opt && opt.lazy);
       if (paintKey != null) seenKey = paintKey;   // 同步全烘（runBake）要写「此刻的」key
@@ -13053,7 +13135,8 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       if (!els[0]) attach();
       dpr = Math.max(1, dpr || 1);
       var k = cam.k;
-      var moved = syncCam(cam, dpr, true);           // 一帧只在这里采样一次
+      var moved = syncCam(cam, dpr, true);
+      if(wake&&(!optPan()||!readyWake()))releaseWake();           // 一帧只在这里采样一次
       if (!enabled) { hide(); return false; }
       invalidateUnderGeneration();
       if (round && roundInputStale(round)) { discardStaleRound(true); return false; }
@@ -13083,6 +13166,8 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       /* 新操作优先：选中 / 筛选又变了 ⇒ 还没露面的那一轮直接作废，不让旧结果盖到新操作上 */
       if (round && round.soft && round.act !== seenAct) { round = null; stats.cancelled++; }
       dim(!!seenFoc && (snap.foc || '') !== seenFoc);
+      if(!stale&&pick.mode==='region'&&wakePan())return true;
+      releaseWake();
       if ((!stale && shorePan(pick)) || jettyRepair()) {
         if (!enabled || !snap.ready || !holds(snap.mode,snap.rect,snap.dpr)) { hide(); return false; }
         if (cur>=0) els[cur].style.display='';
@@ -13204,6 +13289,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
     }
 
     function hide() {
+      releaseWake();
       for (var i = 0; i < 2; i++) if (els[i] && els[i].style.display !== 'none') els[i].style.display = 'none';
       if (under.el) under.el.style.visibility = 'hidden';
       if (round) stats.cancelled++;
@@ -13275,7 +13361,9 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
           不可能: failKey,
           worldK: +worldKMax(snap.dpr || last.dpr).toFixed(4), maxSide: maxSide(), tier: ti,
           worldPx: worldPxMax, worldSide: worldSideMax, worldPad: worldPadPx,
-          covered: snap.ready ? rectCoversView(snap.rect) : false,
+          baseCovered:snap.ready&&rectCoversView(snap.rect),
+          wake:Object.assign({plane:wake&&wake.live&&!wake.bad?{w:wake.w,h:wake.h,x:wake.x,y:wake.y,rx:wake.rx,ry:wake.ry,plan:wake.plan}:null},ws),
+          covered: !!(wake&&wake.live&&!wake.bad&&wake.rev===snap.rev&&readyWake())||(snap.ready&&rectCoversView(snap.rect)),
           under: underPx ? { ready: under.ready, w: under.w, h: under.h, scale: +under.scale.toFixed(4), hole: under.hole } : null, frozen: frozen,
           slack: snap.ready ? Math.round(slackOf(snap.rect)) : null,
           size: snap.ready ? Math.round((snap.rect.maxX - snap.rect.minX) * snap.scale) + 'x'
@@ -13878,9 +13966,8 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
         if (!moved && Math.abs(p.x - downAt.x) + Math.abs(p.y - downAt.y) > 4) {
           moved = true;
           canvas.classList.add('dragging');
-          if (touching) glide(true);
         }
-        if (moved) { gliding_(); view.cam.panBy(dx, dy); lastPoint = p; gesture(); if (e.pointerType === "mouse") { view.mousePanK = view.cam.k; hooks.draw(); } else requestDraw(); }
+        if (moved) { gliding_(); view.cam.panBy(dx, dy); lastPoint = p; gesture(); if (!gliding) { view.mousePanK = view.cam.k; hooks.draw(); } else requestDraw(); }
         return;
       }
 
@@ -13937,7 +14024,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
         }
         mode = 'idle';
         lastPinch = null;
-        if (tap) scheduleHover(p);        // 触摸拖完没有「悬停」这回事：别在松手的一刻再做一次命中检测
+        if (tap && !(touching && moved)) scheduleHover(p);        // 触摸拖完没有「悬停」这回事：别在松手的一刻再做一次命中检测
       } else if (pointers.size === 1) {
         mode = 'pan';
         lastPoint = Array.from(pointers.values())[0];
@@ -13952,6 +14039,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
     }
 
     function onPointerCancel(e) {
+      if(view.mousePanK!=null)requestDraw();
       view.mousePanK = null;
       pointers.delete(e.pointerId);
       if (pointers.size === 0) { mode = 'idle'; base = null; canvas.classList.remove('dragging'); setDragState(false); glide(false); }
