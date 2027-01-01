@@ -10654,7 +10654,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
           /* ⑤ **层还在不在**：离屏 canvas 不在 DOM 里，浏览器内存吃紧时可以把它回收成
              一张空白画布，而缓存里的 count 还说自己有内容 ⇒ 以前会一直贴一张空图，
              屏幕上一个字都没有。这里按实物（1×1 的戳）验，验不过就落到重算。 */
-          if (!far && !stopped && view.mousePanK !== c.k && labelLayerAlive()) { replayLabels(dx, dy); return; }
+          if (!far && !stopped && labelLayerAlive()) { replayLabels(dx, dy); return; }
         }
       }
       /* 重算。
@@ -12478,11 +12478,11 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       /* 片的像素量 = 一条带（bandPx × 画布宽），与整张轮的单帧负荷同口径；
          余量撑不住这么多帧时按整张轮同一条规矩放大（⛔ 至多 3 倍）。 */
       var area0 = bandPx * s.w;
-      var pieces = shoreUrgent ? plan.rects : slicePieces(plan.rects, area0);
+      var pieces = slicePieces(plan.rects, area0);
       var fit = Math.max(1, Math.floor(Math.max(0, slack0 - maxEst()) / (speedEst() + slackFall)) + 1);
       var first = under.ready ? viewFirst(plan.rects, r, s, k, dpr) : null;
       if (first) pieces = first.pieces;
-      if (!shoreUrgent && pieces.length > fit && !under.ready) pieces = slicePieces(plan.rects, area0 * Math.min(3, pieces.length / fit));
+      if (pieces.length > fit && !under.ready) pieces = slicePieces(plan.rects, area0 * Math.min(3, pieces.length / fit));
       var t0 = now();
       try {
         copyOverlap(cv, els[cur], plan);
@@ -12581,17 +12581,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
         stats.bands++;
         /* 有低清全图垫着就不赶时间：一条超过 30ms 就把后面的条切细，快了再放回来。手指随时可能又落下来 */
         if (round.soft && under.ready && !rush) softH = round.bandH = Math.max(48, Math.min(round.bandH0, Math.round(round.bandH * Math.max(0.4, Math.min(1.5, 24 / Math.max(ms, 1))))));
-        if (!round.soft) {
-          if (opt.panHeld && opt.panHeld() && !fade && !under.ready &&
-              round.old === cur && cur >= 0 && snap.ready && valid && valid.idx === cur &&
-              valid.rev === snap.rev && valid.epoch === epoch && valid.srev === staticRev() &&
-              snap.mode === 'region' && round.mode === 'region' &&
-              snap.k === last.k && round.k === last.k && snap.key === seenKey && round.key === seenKey &&
-              snap.dpr === last.dpr && round.dpr === last.dpr && rectCoversView(snap.rect)) {
-            setClip(round.target, hiddenClip(round.target), 0);
-            setClip(cur, 0, 0);
-          } else clearHandedOff(y0, h);
-        }
+        if (!round.soft) clearHandedOff(y0, h);
         round.y = y0 + h; round.i++;
         if (round.y >= round.h) { stats.lastBands = round.n; finishRound(); return; }
         /* ⭐ 显式要下一帧（静止时没有下一帧）。soft 轮的图还藏着，画面没变，由 chainStep 自己接着走，不必整帧重画 */
@@ -12793,95 +12783,6 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
         ⇒ 每 tick 的位移被放大成几十像素，11 条带的轮跑不过「旧图的余量」⇒ 收尾必追赶
         （= 老那一刀，实测 5~6 条带一次画完 ⇒ 33~70ms 单帧）。链子自己 requestAnimationFrame
         就一定还有下一帧（相机静止时也是），每帧只脏一条带。 */
-
-    // Same-scale regional panning. Never commit a target whose vertical clip
-    // would retire the only layer covering the left or right of the viewport.
-    var shoreUrgent=false, shore={recenter:0,retire:0,rebase:0,rejoin:0,reject:0,keep:0,rush:0,shift:0,whole:0,fallback:0};
-    function shorePan(pick) {
-      if (!enabled || frozen || fade || under.ready || !snap.ready || snap.mode!=='region' ||
-          snap.k!==last.k || snap.dpr!==last.dpr || snap.key!==seenKey || cur<0 ||
-          deferStatic() || !valid || valid.epoch!==epoch || valid.srev!==staticRev() ||
-          valid.rev!==snap.rev || valid.idx!==cur || pending || (round &&
-          (round.mode!=='region' || round.k!==last.k || round.dpr!==last.dpr ||
-           round.soft || round.early || round.key!==seenKey || roundInputStale(round)))) return false;
-      var oldOK=rectCoversView(snap.rect), bad=round && !rectCoversView(round.rect);
-      if (oldOK && !bad) return false;
-      if (bad) {
-        shore.reject++; stats.cancelled++; buildGen++;
-        setClip(round.target,hiddenClip(round.target),0);
-        setClip(cur,0,0); round=null;
-        if (chainId) { global.cancelAnimationFrame(chainId); chainId=0; }
-        if (oldOK) {
-          shore.keep++;
-          if (opt.onSwap) opt.onSwap();
-          return true;
-        }
-      }
-      if (round) {
-        // Target still covers. Finish missing strips before showing this pose.
-        shore.rush++; stats.rushed++; bandStep(true);
-      } else {
-        pick=pick || rectFor(last.k,last.tx,last.ty,last.dpr,last.vw,last.vh);
-        if (!pick || pick.mode!=='region') return false;
-        var s=sizeFor(pick.r,last.k,last.dpr,pick.mode);
-        var plan=!tooBig(pick,s) && !uncoverable(pick,pick.r) &&
-          reusePlan(pick,s,last.k,last.dpr,seenKey,1-cur);
-        // Reuse only when the copied source still contains the viewport
-        // center. Distinguish a border reveal from a new center of view.
-        // Use the actual aligned copy footprint (excluding feather), not
-        // the old viewport or the total area of the padded canvas.
-        var cx=((last.vw*0.5-last.tx)/last.k-pick.r.minX)*s.scale;
-        var cy=((last.vh*0.5-last.ty)/last.k-pick.r.minY)*s.scale;
-        if (plan && !(cx>=plan.ox && cy>=plan.oy &&
-                      cx<plan.ox+plan.ow && cy<plan.oy+plan.oh)) {
-          shore.recenter++;
-          plan=null;
-        }
-        if (plan) {
-          shoreUrgent=true;
-          try {
-            if (startRound(pick,last.k,last.dpr,seenKey)) {
-              shore.shift++;
-              if (round) bandStep(true);
-              if (round) { shore.whole++; runBake(); }
-            } else { shore.whole++; runBake(); }
-          } finally { shoreUrgent=false; }
-        } else { shore.whole++; runBake(); }
-      }
-      if (!snap.ready || !rectCoversView(snap.rect)) {
-        shore.fallback++;
-        if (opt.onSwap) opt.onSwap();
-      }
-      return true;
-    }
-    // Called before an in-progress round can change either clip. A zoomed
-    // regional target may have stopped covering even when the old image holds.
-    // Never leave a partially hidden source or commit that obsolete target.
-    function jettyRepair(){
-      if(!round||frozen||under.ready||round.early||round.view||fade||!snap.ready||cur<0||
-         roundInputStale(round)||deferStatic()||round.mode!=='region'&&snap.mode!=='region')return false;
-      var oldOK=holds(snap.mode,snap.rect,snap.dpr),nextOK=holds(round.mode,round.rect,round.dpr);
-      if(oldOK&&nextOK)return false;
-      if(oldOK&&valid&&valid.idx===cur&&valid.rev===snap.rev&&valid.srev===staticRev()&&valid.epoch===epoch){
-        shore.retire++;stats.cancelled++;buildGen++;
-        setClip(round.target,hiddenClip(round.target),0);
-        setClip(cur,0,0);
-        round=null;
-        if(chainId){global.cancelAnimationFrame(chainId);chainId=0}
-        settleWanted=true;
-        if(opt.onSwap)opt.onSwap();
-        return true
-      }
-      // Do not borrow pixels at another scale or from a dirty generation.
-      // Same emergency path as a tick with no pending round and no coverage.
-      shore.rebase++;
-      runBake();
-      if(!enabled||!snap.ready||!holds(snap.mode,snap.rect,snap.dpr)){
-        shore.fallback++;hide();
-        if(opt.onSwap)opt.onSwap()
-      }
-      return true
-    }
     function chainStep() {
       chainId = 0;
       if (!round) return;
@@ -12891,18 +12792,9 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       var t0 = now();
       if (round.lastT) { round.gapSum += t0 - round.lastT; round.gapN++; }
       round.lastT = t0;
-      if(opt.onSwap&&!under.ready&&!round.early&&!round.view&&
-        (snap.mode==='region'||round.mode==='region')&&
-        (last.k!==camRef.k||last.vw!==camRef.viewW||last.vh!==camRef.viewH)){
-        shore.rejoin++;opt.onSwap();return
-      }
-      var panPending = opt.panHeld && opt.panHeld() && last.k === camRef.k &&
-        last.vw === camRef.viewW && last.vh === camRef.viewH &&
-        (last.tx !== camRef.tx || last.ty !== camRef.ty);
-      var moved = !panPending && syncCam(camRef, last.dpr, false);   // 速度只由 app 的 tick 采样（见 syncCam）
+      var moved = syncCam(camRef, last.dpr, false);   // 速度只由 app 的 tick 采样（见 syncCam）
       if (moved) applyTransform();          // 机位变了：先落位，交接才按最新位置算
       if (!round) return;
-      if (shorePan(null)||jettyRepair()) return;
       var late = !holds(round.mode, round.rect, round.dpr) || !holds(snap.mode, snap.rect, snap.dpr);
       if (late) stats.rushed++;
       bandStep(late);                       // late ⇒ 剩下的带一次画完（应急）
@@ -12975,12 +12867,6 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       /* 新操作优先：选中 / 筛选又变了 ⇒ 还没露面的那一轮直接作废，不让旧结果盖到新操作上 */
       if (round && round.soft && round.act !== seenAct) { round = null; stats.cancelled++; }
       dim(!!seenFoc && (snap.foc || '') !== seenFoc);
-      if ((!stale && shorePan(pick)) || jettyRepair()) {
-        if (!enabled || !snap.ready || !holds(snap.mode,snap.rect,snap.dpr)) { hide(); return false; }
-        if (cur>=0) els[cur].style.display='';
-        underWant(opt && opt.under);
-        return true;
-      }
       if (round) startChain();                      // 带由链子画（见 chainStep）；这里只保证链子在跑
 
       if (!round && !(opt && opt.wait && under.ready)) {
@@ -13044,7 +12930,6 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
         }
       }
 
-      if(!enabled||!snap.ready){hide();return false}
       underWant(opt && opt.under);
       /* 显示层：现行那一代必须显示着（两代都常显，这里只是兜底） */
       if (cur >= 0 && els[cur] && els[cur].style.display === 'none') els[cur].style.display = '';
@@ -13162,7 +13047,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
              整张重画一份做对照。⛔ 生产路径不读回像素。 */
           snapRect: snap.ready && snap.rect ? { minX: snap.rect.minX, minY: snap.rect.minY, maxX: snap.rect.maxX, maxY: snap.rect.maxY } : null,
           snapScale: snap.scale, snapK: snap.k,
-          shore: Object.assign({},shore), bandPx: bandPx, inRound: !!round, fades: stats.fades || 0, fading: !!fade, dimmed: dimOn, live: cur, emerg: stats.emerg, 同步日志: slog, 轮日志: rlog,
+          bandPx: bandPx, inRound: !!round, fades: stats.fades || 0, fading: !!fade, dimmed: dimOn, live: cur, emerg: stats.emerg, 同步日志: slog, 轮日志: rlog,
           speed: Math.round(speed), zoomMs: zoomMs, 距上次出图: Math.round(now() - lastBakeT), 分配日志: rlLog, 掉: Math.round(slackFall),
           不可能: failKey,
           worldK: +worldKMax(snap.dpr || last.dpr).toFixed(4), maxSide: maxSide(), tier: ti,
@@ -13714,7 +13599,6 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       if (!pointers.size) base = null;
       var p = localPos(e);
       base = base || surface.getBoundingClientRect();
-      view.mousePanK = null;
       touching = e.pointerType === 'touch';
       pointers.set(e.pointerId, p);
       view.cam.stopAnimation();
@@ -13772,7 +13656,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
           canvas.classList.add('dragging');
           if (touching) glide(true);
         }
-        if (moved) { gliding_(); view.cam.panBy(dx, dy); lastPoint = p; gesture(); if (e.pointerType === "mouse") { view.mousePanK = view.cam.k; hooks.draw(); } else requestDraw(); }
+        if (moved) { gliding_(); view.cam.panBy(dx, dy); lastPoint = p; gesture(); requestDraw(); }
         return;
       }
 
@@ -13808,7 +13692,6 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
 
     /* ------------------------------------------------------- 指针抬起 */
     function onPointerUp(e) {
-      view.mousePanK = null;
       var p = localPos(e);
       var wasMode = mode;
       var tap = !gliding;
@@ -13844,7 +13727,6 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
     }
 
     function onPointerCancel(e) {
-      view.mousePanK = null;
       pointers.delete(e.pointerId);
       if (pointers.size === 0) { mode = 'idle'; base = null; canvas.classList.remove('dragging'); setDragState(false); glide(false); }
       else if (pointers.size === 1) { mode = 'pan'; moved = true; lastPoint = Array.from(pointers.values())[0]; }
@@ -13853,7 +13735,6 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
 
     /* ------------------------------------------------------------ 滚轮 */
     function onWheel(e) {
-      view.mousePanK = null;
       e.preventDefault();
       /* 滚轮/双指捏合也是「背后 canvas 每帧在变」的时段 ⇒ 一样关掉浮动层的模糊。
          滚轮没有结束事件，用 260ms 去抖收尾（比手势本身长一点，连续滚动期间不闪回）。 */
@@ -351738,7 +351619,7 @@ window.MG = window.MG || {};
     /* 图例里「导出当前视图（N 点 / K 线）」上一次写进去的数字。
        视角一动这个数就变了，但**图例不能每帧重建** ⇒ 见 syncExportCount()。 */
     var lastExCount = { n: -1, k: -1 };
-    var exCountSig = '', exCountTimer = 0, exPanK = null, exPanPose = '';
+    var exCountSig = '', exCountTimer = 0;
     var cloudTex = null;
     var cloudDirty = true;
     /* 云雾层上一次是按什么参数画的 —— 相机 / 视口 / dpr / 纹理四样都没变就不必再画。
@@ -353163,10 +353044,7 @@ window.MG = window.MG || {};
     var interaction = MG.createInteraction(graphEl, view, {
       surface: viewportEl,
       onGlide: function (on) { if (on) glideStart(); else glideStop(); },
-      draw: function () {
-        if (view.mousePanK === cam.k) exPanK = cam.k;
-        requestDraw();
-      },
+      draw: function () { requestDraw(); },
       hitTest: function (x, y) { return renderer.hitTest(x, y); },
       onPick: function (hit) {
         if (!hit) {            // 点空白：回到全图并收起面板
@@ -353625,24 +353503,12 @@ window.MG = window.MG || {};
           永远不更新（踩过：开页停在 42 点 / 14 线）。 */
     function noteExportCount() {
       var sig = exCamSig();
-      var held = view.mousePanK === cam.k || exPanK === cam.k;
-      exPanK = null;
-      if (held && drawnCam && drawnCam.k === cam.k && drawnCam.tx === cam.tx && drawnCam.ty === cam.ty) {
-        // Commit the original exporter's count with the graph in this frame.
-        // The idle signature rounds subpixel positions. Retain exact positions here.
-        var p = [cam.k, cam.tx, cam.ty, cam.viewW, cam.viewH].join(',');
-        if (exCountTimer) { clearTimeout(exCountTimer); exCountTimer = 0; }
-        exCountSig = sig;
-        if (p !== exPanPose) { exPanPose = p; syncExportCount(false); }
-        return;
-      }
-      exPanPose = '';
       if (sig === exCountSig) return;
       exCountSig = sig;
       if (exCountTimer) clearTimeout(exCountTimer);
       exCountTimer = setTimeout(function () {
         exCountTimer = 0;
-        if (exPanK !== cam.k && view.mousePanK !== cam.k) syncExportCount(false);
+        syncExportCount(false);
       }, 350);
     }
 
@@ -355086,7 +354952,6 @@ window.MG = window.MG || {};
       var reuseMinOn = /(^|[&#?])reusemin=(\d+)/.exec(flags);
       bitmap = MG.createWorldBitmap({
         renderer: renderer, graph: graph,
-        panHeld: function () { return !glide.on && view.mousePanK === cam.k; },
         focusStamp: focusKey, deferStatic: function () { return !!filterEpochTimer; },
         host: viewportEl, beforeEl: fxEl || graphEl,
         /* 手机：世界单图小一档（两代常驻，16MP 的图手机显存吃不消），另备一张低清全图垫底 */
