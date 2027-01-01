@@ -8341,6 +8341,111 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       return out;
     }
 
+    // Axis bins hold full projected endpoint spans. Intersecting their bitsets
+    // preserves source order. The original final visibility + path tests still run.
+    var bins=[null,null], binMeter={builds:0,queries:0,visits:0,total:0,bands:0,pan:0,labels:0,scanned:0,retained:0,removed:0,glows:0,empty:0,none:0,hover:0,selected:0,filtered:0,plainLabels:0,hoverLabels:0,rankMiss:0,elided:0};
+    function binEach(nodes,fn,space){
+      var list=nodes?view.graph.nodes:view.visible, pad=nodes?PAD_NODE:PAD_EDGE;
+      var cam=space||staticCam;
+      if (!cam || cullOff || !(cam.k>0) || (!space && (!cullBox || view.mousePanK!==staticCam.lodK))) return list.forEach(fn);
+      if(!space)binMeter.bands++;
+      var row=bins[+nodes], words=Math.ceil(list.length/32);
+      if(!row||row.epoch!==sigEpoch||row.list!==list||row.n!==list.length||row.graph!==view.graph){
+        var left=new Map(),top=new Map(),allX=new Uint32Array(words),allY=new Uint32Array(words),budget=192;
+        function span(m,all,i,a,b){
+          var p=Math.floor(a/128),q=Math.floor(b/128),bit=1<<(i&31),j=i>>>5;
+          if(!Number.isSafeInteger(p)||!Number.isSafeInteger(q)||q-p>64){all[j]|=bit;return}
+          for(var k=p;k<=q;k++){
+            var u=m.get(k);
+            if(!u){if(!budget){all[j]|=bit;return}budget--;m.set(k,u=new Uint32Array(words))}
+            u[j]|=bit
+          }
+        }
+        for(var i=0;i<list.length;i++){
+          var ids=nodes?[list[i].id]:GU.edgeNodes(list[i]),l=Infinity,t=Infinity,r=-Infinity,b=-Infinity;
+          for(var j=0;j<ids.length;j++){
+            var pt=view.graph.byId[ids[j]];if(!pt)continue;
+            l=Math.min(l,pt.x);r=Math.max(r,pt.x);t=Math.min(t,pt.y);b=Math.max(b,pt.y)
+          }
+          span(left,allX,i,l,r);span(top,allY,i,t,b)
+        }
+        row=bins[+nodes]={epoch:sigEpoch,list:list,n:list.length,graph:view.graph,x:left,y:top,allX:allX,allY:allY,fx:new Uint32Array(words),fy:new Uint32Array(words)};
+        binMeter.builds++
+      }
+      function take(m,out,fallback,a,b,t){
+        out.set(fallback);
+        m.forEach(function(mask,cell){
+          if((cell+1)*128*cam.k+t<a-pad-1||cell*128*cam.k+t>b+pad+1)return;
+          for(var j=0;j<words;j++)out[j]|=mask[j]
+        })
+      }
+      take(row.x,row.fx,row.allX,cullBox?cullBox.x0:0,cullBox?cullBox.x1:W,cam.tx);
+      take(row.y,row.fy,row.allY,cullBox?cullBox.y0:0,cullBox?cullBox.y1:H,cam.ty);
+      binMeter.queries++;binMeter.total+=list.length;
+      for(var j=0;j<words;j++){
+        var bits=row.fx[j]&row.fy[j];
+        while(bits){var idx=32*j+31-Math.clz32(bits&-bits);bits&=bits-1;binMeter.visits++;fn(list[idx],idx)}
+      }
+    }
+    // Only during native mouse drag. No entries survive a foreground draw.
+    var panView=null;
+    function panSet(){
+      var c=view.cam;
+      if(!c||c.k!==view.mousePanK)return null;
+      if(!staticHidden||!glowLive||staticCam||cullBox||cullOff||!labelFast||labelTraceOn||labBad){
+        binMeter.elided++;return null
+      }
+      // The search widget calls onHits([]) on native mousedown, including
+      // when it was closed. Empty records contain no priorities or marks.
+      var hits=view.searchIds,blank=hits&&Object.getPrototypeOf(hits)===null&&Object.keys(hits).length===0;
+      if(blank)binMeter.empty++;
+      if(hits&&!blank||view.topicIds){binMeter.filtered++;return null}
+      if(view.focus)binMeter.selected++;
+      else if(view.hover)binMeter.hover++;
+      else binMeter.none++;
+      var live={points:new Array(view.graph.nodes.length),ids:[]};
+      binEach(true,function(n,i){
+        var x=n.x*c.k+c.tx,y=n.y*c.k+c.ty;
+        if(!inView(x,y,PAD_NODE))return;
+        live.points[i]={x:x,y:y};live.ids.push(i)
+      },c);
+      binMeter.pan++;
+      return live
+    }
+    function glowList(cb) {
+      if(!panView)return view.graph.nodes.forEach(cb);
+      var a=panView.ids,ns=view.graph.nodes;
+      binMeter.glows+=a.length;
+      for(var j=0;j<a.length;j++)cb(ns[a[j]],a[j])
+    }
+    // Keep the global rank (including offscreen ownership), and all in-pad
+    // measurements, core blockers, and on-screen/off-screen budget order.
+    function rankWindow(ns){
+      if(!panView||view.focus||!labelRank||!labelRank.exact||labelRank.nodes.length!==ns.length)return null;
+      var i;
+      for(i=0;i<ns.length;i++)
+        if(labelRank.nodes[i]!==ns[i]||labelRank.prios[i]!==labelPriority(ns[i])){binMeter.rankMiss++;return null}
+      if(view.hover)binMeter.hoverLabels++;else binMeter.plainLabels++;
+      binMeter.labels++;binMeter.scanned+=ns.length;
+      binMeter.retained+=panView.ids.length;binMeter.removed+=ns.length-panView.ids.length;
+      return panView
+    }
+    function narrowOrder(R,order,reserved,st,all,min) {
+      var yes=[],no=[];
+      for(var i=0;i<R.idx.length;i++){
+        var j=R.idx[i],p=order[j];
+        if(p){(p.on?yes:no).push(p);continue}
+        // Outside PAD_NODE => core is zero, onI is zero, no measurements,
+        // and the original cutOff precedes ownership, budget or insertion.
+        var n=R.nodes[j];
+        if(reserved[n.id])st.cutSpecial++;
+        else if(!nodeOk(n.id))st.cutHidden++;
+        else if((isTrunk(n)?Math.max(lodA.nodeName,lodA.trunkName):lodA.nodeName)<=.06)st.cutAlpha++;
+        else if(!isTrunk(n)&&!all&&!n.isHub&&n.degree<min)st.cutTier++;
+        else st.cutOff++
+      }
+      return yes.concat(no)
+    }
     function buildGeometry() {
       var cam = view.cam;
       var geom = Object.create(null);
@@ -8356,7 +8461,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
         trunkWorldSrc = view.visible;
       }
 
-      view.visible.forEach(function (e) {
+      binEach(false,function (e) {
         if (!cullOff && !edgeInView(e)) return;            // 便宜的一票否决：整条线都在视口同一侧之外
         var g = bakeEdges && bakeEdges.get(e.id);
         if (g === undefined || !bakeEdges) {
@@ -8898,7 +9003,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
 
       var tN = performance.now();
       if (lodA.nodeDot > 0.02) {
-        view.graph.nodes.forEach(function (n) { drawNode(n); });
+        binEach(true,function (n) { drawNode(n); });
       }
       prof.nodes += performance.now() - tN;
     }
@@ -8951,7 +9056,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       if (!staticHidden) paintStatic(geoms);   // 位图模式：静态层交给 DOM 图层
 
       var t1 = performance.now();
-      paintDynamic();
+      panView=panSet();try{paintDynamic()}finally{panView=null}
       prof.labels += performance.now() - t1;
       prof.frames++;
     }
@@ -9048,9 +9153,9 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
     /* 光晕实时画（烘焙集里没有它）：与 drawNode 里那段逐字一致，只是独立成一遍 */
     function drawGlows() {
       if (!C.node.glow && !C.node.glowSelected) return;
-      view.graph.nodes.forEach(function (n) {
+      glowList(function (n,i) {
         if (!nodeOk(n.id) || !nodeInView(n)) return;
-        var p = screenOf(n), r = nodeRadius(n);
+        var p = panView?panView.points[i]:screenOf(n), r = nodeRadius(n);
         var a = alphaForNode(n.id) * lodA.nodeDot * (isTrunk(n) ? 1 : lodA.trunkDim);
         if (a <= 0.02) return;
         var isFocus = view.focus && view.focus.type === 'node' && view.focus.id === n.id;
@@ -10885,9 +10990,11 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       ctx.font = baseFont;
       var lazy = fast && !labBad;
       var rankFont = lazy ? ctx.font : null, pending = null;
-      for (oi = 0; oi < allNodes.length; oi++) {
+      var cut=lazy?rankWindow(allNodes):null,pos;
+      for (pos = 0; pos < (cut?cut.ids.length:allNodes.length); pos++) {
+        oi=cut?cut.ids[pos]:pos;
         oN = allNodes[oi];
-        oS = screenOf(oN);
+        oS = cut?cut.points[oi]:screenOf(oN);
         var onI = 0, core = 0;
         if (oS.x > -PAD_NODE && oS.x < W + PAD_NODE && oS.y > -PAD_NODE && oS.y < H + PAD_NODE) {
           var rI = nodeRadius(oN);
@@ -10913,19 +11020,19 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
             onI = (bI.x1 > 0 && bI.x0 < W && bI.y1 > 0 && bI.y0 < H) ? 1 : 0;
           }
         }
-        order.push({
+        order[oi]={
           n: oN, x: oS.x, y: oS.y, core: core,
           on: onI,
-          p: labelPriority(oN) + (prerequisites ? (prerequisites[oN.id] || 0) * 1000 : 0)
-        });
+          p: cut?labelRank.prios[oi]:labelPriority(oN) + (prerequisites ? (prerequisites[oN.id] || 0) * 1000 : 0)
+        };
       }
       if (fast) {
         /* 静态优先级序跨帧复用（逐个节点对象 + 优先级值核对）；屏内/屏外是本帧的，只做稳定划分 */
-        if (labelRankSame(labelRank, order)) labelPathStat.rankHit++;
+        if (cut || labelRankSame(labelRank, order)) labelPathStat.rankHit++;
         else { labelRank = labelRankBuild(order); labelPathStat.rankBuild++; }
         rank = labelRank.exact ? labelRank : null;
       }
-      if (rank) order = labelRankPartition(rank, order);
+      if (rank) { if(!cut) order = labelRankPartition(rank, order); }
       else order.sort(function (a, b) { return (b.on - a.on) || (b.p - a.p); });
 
       var reserved = Object.create(null);
@@ -10938,6 +11045,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       st.cand = 0; st.drawn = 0;
       st.cutBudget = 0; st.cutAvoid = 0; st.cutTier = 0; st.cutOff = 0;
       st.cutAlpha = 0; st.cutHidden = 0; st.cutSpecial = 0;
+      if(cut) order=narrowOrder(rank,order,reserved,st,allNames,minDeg);
       if (labelTraceOn) labelTraceMap = Object.create(null);
       var miss = labelTraceOn ? function (id, why, ex) {
         var rec = { why: why }, q;
@@ -11566,7 +11674,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       screenOf: screenOf,
       labelsSettled: labelsSettled,
       primeNames: primeNames,
-      drawStatic: drawStatic,                              // Phase A：烘焙入口
+      binMeter:binMeter,drawStatic: drawStatic,                              // Phase A：烘焙入口
       setStaticHidden: setStaticHidden,                    // 为真时实时层不画静态部分
       setGlowLive: function (v) { glowLive = !!v; },        // 光晕改由实时层单独画
       setEnvLive: function (v) { envLive = !!v; },          // 包络改由实时层单独画（不进烘焙）
