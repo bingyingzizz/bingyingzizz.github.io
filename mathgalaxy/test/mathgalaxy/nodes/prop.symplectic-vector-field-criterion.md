@@ -3,19 +3,19 @@
 layer 43 · 命题 · 辛流形与 Hamilton 力学 · 微分几何
 [在星图里打开](../#n=prop.symplectic-vector-field-criterion)　·　[节点索引](../index.md)
 
-所属主题 · [辛流形](./def.symplectic-manifold.md)
+> 主题与特例见 [第 2 页](./prop.symplectic-vector-field-criterion.2.md)
 
 
-> 陈述续见 [第 2 页](./prop.symplectic-vector-field-criterion.2.md)
+> 陈述续见 [第 3 页](./prop.symplectic-vector-field-criterion.3.md)
 
-
-## 它能推出什么 / 谁在用它
-- ⇒ [`prop.hamilton-flow`](../nodes/prop.hamilton-flow.md) Hamilton 方程与 Liouville 定理
 
 ## 为什么成立（入边，证明在 proofs/）
-- …另有入边，续页见 [第 3 页](./prop.symplectic-vector-field-criterion.3.md)
+- …另有入边，续页见 [第 4 页](./prop.symplectic-vector-field-criterion.4.md)
 
-refs: McDuff–Salamon, Introduction to Symplectic Topology, 3rd ed., §3.1, pp. 97–100；Ana Cannas da Silva, Lectures on Symplectic Geometry, §§18.1–18.3
+## 它能推出什么 / 谁在用它
+- …另有出边，续页见 [第 8 页](./prop.symplectic-vector-field-criterion.8.md)
+
+> 参考文献与外部资料 [第 9 页](./prop.symplectic-vector-field-criterion.9.md)
 
 > 说明见 `notes/prop.symplectic-vector-field-criterion.md`
 

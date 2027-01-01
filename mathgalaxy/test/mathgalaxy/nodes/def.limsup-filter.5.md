@@ -9,6 +9,6 @@
 - 被 [`def.limsup-liminf`](../nodes/def.limsup-liminf.md) 数列的上、下极限 用
 - ⇒ [`thm.abel-endpoint`](../nodes/thm.abel-endpoint.md) Abel 第二定理
 - 被 [`def.entire-order`](../nodes/def.entire-order.md) 整函数的阶与型 用
-- ⇒ [`thm.prime-number-theorem`](../nodes/thm.prime-number-theorem.md) 素数定理
+- 被 [`prop.entire-order-growth-bound`](../nodes/prop.entire-order-growth-bound.md) 整函数阶的增长界刻画 用
 
 > 续见 [nodes/def.limsup-filter.6.md](./def.limsup-filter.6.md)

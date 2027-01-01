@@ -2,8 +2,8 @@
 English entry · root `../`
 [in graph](../#n=def.mean-curvature)　·　[Chinese page (authoritative)](./def.mean-curvature.md)
 
-## Notes · **reviewed**
-For coordinate formulas and the effect of reversing the normal see `prop.surface-curvature-coordinates`. The curvature product here is the extrinsic definition; when the surface metric has the required regularity, it equals the intrinsic curvature defined by `def.gauss-curvature`, as stated in `thm.gauss-equation`.
+## Notes · **draft**
+For coordinate formulas and the effect of reversing the normal see `prop.surface-curvature-coordinates`. The curvature product here is the extrinsic definition; for a $C^3$ regular surface patch (whose induced metric is $C^2$), it equals the intrinsic curvature defined by `def.gauss-curvature`, as stated in `thm.gauss-equation`.
 
 ## Incoming relations and proofs
 

@@ -2,12 +2,14 @@
 English entry · root `../`
 [in graph](../#n=def.geodesic-curvature)　·　[Chinese page (authoritative)](./def.geodesic-curvature.md)
 
-- [dep.86-gc-orient](../proofs/dep.86-gc-orient.en.md) · definition (draft)
+⚠️ For the distinction from $\kappa$, see the curvature decomposition: $\kappa^{2} = k_{g}^{2}+\kappa_{n}^{2}$. The quantity $k_{g}$ is the signed component of the curvature vector $\vec\kappa$ perpendicular to the unit tangent within the tangent plane, and $\kappa_{n}$ is the normal component.
 
-- [dep.cross-geodesic-curvature](../proofs/dep.cross-geodesic-curvature.en.md) · definition (draft)
+## Incoming relations and proofs
 
-- [dep.arclength-geodesic-curvature](../proofs/dep.arclength-geodesic-curvature.en.md) · definition (draft)
+- [dep.geodesic-gcurv](../proofs/dep.geodesic-gcurv.en.md) · definition (draft)
 
+- [dep.86-gc-affine](../proofs/dep.86-gc-affine.en.md) · definition (draft)
 
-Cite: `def.geodesic-curvature` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+- [dep.86-gc-metric](../proofs/dep.86-gc-metric.en.md) · definition (draft)
 
+> continued in nodes/def.geodesic-curvature.en.9.md

@@ -2,6 +2,6 @@
 English entry · root `../`
 [in graph](../#n=def.orientable-surface)　·　[Chinese page (authoritative)](./def.orientable-surface.md)
 
-The image of a single regular parametrization satisfying the homeomorphism condition above (`def.regular-surface`) is a special case; closed surfaces such as the sphere and torus, however, require several charts.
+he differentials of the parameter changes on overlaps are invertible, so the chain rule makes this image independent of the chart (translate it to the image point to obtain the tangent plane).
 
 > continued in nodes/def.orientable-surface.en.4.md

@@ -2,7 +2,6 @@
 [在星图里打开](../#n=prop.lie-local-diffeomorphism-covering)　·　第 1 页 [nodes/prop.lie-local-diffeomorphism-covering.md](./prop.lie-local-diffeomorphism-covering.md)　·　上一页 [nodes/prop.lie-local-diffeomorphism-covering.3.md](./prop.lie-local-diffeomorphism-covering.3.md)
 
 ## 为什么成立（入边，证明在 proofs/）（续）
-- [`def.group-hom`](../nodes/def.group-hom.md) 群同态：用到了定义 群同态　[proofs/dep.lie-cover-hom.md](../proofs/dep.lie-cover-hom.md)
-- [`def.covering-space`](../nodes/def.covering-space.md) 覆叠空间：用到了定义 覆叠空间　[proofs/dep.lie-cover-covering.md](../proofs/dep.lie-cover-covering.md)
+- [`def.lie-group`](../nodes/def.lie-group.md) Lie 群 + [`prop.differential-chain-rule`](../nodes/prop.differential-chain-rule.md) 切映射的链式法则 + [`thm.inverse-function`](../nodes/thm.inverse-function.md) 逆映射定理 + [`def.covering-space`](../nodes/def.covering-space.md) 覆叠空间 + [`def.connected`](../nodes/def.connected.md) 连通与连通分量：左平移局部微分同胚并用核分解原像　[proofs/imp.lie-local-diffeomorphism-covering.md](../proofs/imp.lie-local-diffeomorphism-covering.md)
 
 > 续见 [nodes/prop.lie-local-diffeomorphism-covering.5.md](./prop.lie-local-diffeomorphism-covering.5.md)

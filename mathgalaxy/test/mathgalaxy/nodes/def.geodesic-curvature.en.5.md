@@ -2,6 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.geodesic-curvature)　·　[Chinese page (authoritative)](./def.geodesic-curvature.md)
 
-**Why it is intrinsic:** covariant acceleration is given by the Levi-Civita connection of the metric, while the rotation $J$ is determined by the metric and orientation. The vector and the absolute value of curvature therefore do not require orientation; the signed value additionally requires orientation and the direction of travel along the curve. Reversing either orientation changes the sign of $k_g$. Normal curvature generally depends on the embedding.
+## Notes · **draft**
+**Sign:** $k_{g}$ depends on orientation. In the embedded case put $T=\dot\gamma$ and $u=JT=n\times T$, so $(T,u,n)$ is positively oriented. If the curve turns toward the side of $u$, then $k_{g} > 0$. Replacing $u$ by $-u$ reverses the sign throughout. Therefore the orientation must be made clear when discussing the integral of $k_{g}$, especially in the Gauss–Bonnet theorem.
 
 > continued in nodes/def.geodesic-curvature.en.6.md

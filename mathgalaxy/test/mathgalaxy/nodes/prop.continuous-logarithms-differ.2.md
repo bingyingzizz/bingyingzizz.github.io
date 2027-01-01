@@ -1,8 +1,7 @@
 # 连通空间上对数分支的差　`prop.continuous-logarithms-differ`　·　续页（第 2 页）
 [在星图里打开](../#n=prop.continuous-logarithms-differ)　·　第 1 页 [nodes/prop.continuous-logarithms-differ.md](./prop.continuous-logarithms-differ.md)
 
-## 为什么成立（入边，证明在 proofs/）（续）
-- [`prop.exp-universal-cover`](../nodes/prop.exp-universal-cover.md) 复指数的万有覆叠 + [`prop.connected-image-closure`](../nodes/prop.connected-image-closure.md) 连通的像与闭包 + [`def.connected`](../nodes/def.connected.md) 连通与连通分量：连续差落在离散的周期格，连通性迫使常值　[proofs/imp.continuous-logarithms-differ.md](../proofs/imp.continuous-logarithms-differ.md)
-- [`def.connected`](../nodes/def.connected.md) 连通与连通分量：用到了定义 连通与连通分量　[proofs/dep.log-diff-connected.md](../proofs/dep.log-diff-connected.md)
+## 陈述（续）
+设 $X$ 为非空连通拓扑空间，$h:X\to\mathbb C\setminus\{0\}$ 连续。若连续函数 $L_1,L_2:X\to\mathbb C$ 满足 $e^{L_1(x)}=e^{L_2(x)}=h(x)$（$x\in X$），则存在唯一整数 $k\in\mathbb Z$，使 $L_1-L_2=2\pi i k$ 在全 $X$ 上成立。
 
 > 续见 [nodes/prop.continuous-logarithms-differ.3.md](./prop.continuous-logarithms-differ.3.md)

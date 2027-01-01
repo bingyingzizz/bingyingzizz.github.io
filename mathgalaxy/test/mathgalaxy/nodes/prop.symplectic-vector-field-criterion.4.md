@@ -2,7 +2,6 @@
 [在星图里打开](../#n=prop.symplectic-vector-field-criterion)　·　第 1 页 [nodes/prop.symplectic-vector-field-criterion.md](./prop.symplectic-vector-field-criterion.md)　·　上一页 [nodes/prop.symplectic-vector-field-criterion.3.md](./prop.symplectic-vector-field-criterion.3.md)
 
 ## 为什么成立（入边，证明在 proofs/）（续）
- + [`def.hamiltonian-vector-field`](../nodes/def.hamiltonian-vector-field.md) Hamilton 向量场：由 Cartan 公式及 Poincaré 引理判定　[proofs/imp.symplectic-vector-field-criterion.md](../proofs/imp.symplectic-vector-field-criterion.md)
-- [`def.exact-form`](../nodes/def.exact-form.md) 恰当形式：用到了定义 恰当形式　[proofs/dep.hamilton-flow-exact-form.md](../proofs/dep.hamilton-flow-exact-form.md)
+- [`def.symplectic-manifold`](../nodes/def.symplectic-manifold.md) 辛流形 + [`prop.flow-lie-derivative`](../nodes/prop.flow-lie-derivative.md) 沿流拉回的时间导数 + [`thm.cartan-formula`](../nodes/thm.cartan-formula.md) Cartan 公式 + [`lem.poincare-lemma`](../nodes/lem.poincare-lemma.md) Poincaré 引理 + [`def.exact-form`](../nodes/def.exact-form.md) 恰当形式
 
 > 续见 [nodes/prop.symplectic-vector-field-criterion.5.md](./prop.symplectic-vector-field-criterion.5.md)

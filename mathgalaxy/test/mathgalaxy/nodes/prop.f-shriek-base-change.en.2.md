@@ -1,4 +1,4 @@
-# base change for the exceptional inverse image　`prop.f-shriek-base-change`
+# twist formula and flat base change for the exceptional inverse image $f^!$　`prop.f-shriek-base-change`
 English entry · root `../`
 [in graph](../#n=prop.f-shriek-base-change)　·　[Chinese page (authoritative)](./prop.f-shriek-base-change.md)
 

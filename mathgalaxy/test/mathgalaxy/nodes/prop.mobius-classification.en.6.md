@@ -2,10 +2,6 @@
 English entry · root `../`
 [in graph](../#n=prop.mobius-classification)　·　[Chinese page (authoritative)](./prop.mobius-classification.md)
 
-- [dep.mobius-to-mobius-classification](../proofs/dep.mobius-to-mobius-classification.en.md) · definition (draft)
+Viewed as orientation-preserving isometries of hyperbolic three-space, the four kinds of fractional linear transformations of $\widehat{\mathbb{C}}$ correspond respectively to rotation about an axis, horocyclic motion, translation along an axis and translation combined with rotation. Some texts include hyperbolic transformations among the loxodromic ones.
 
-- [e102.implication](../proofs/e102.implication.en.md) · implication (draft)
-
-
-Cite: `prop.mobius-classification` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/prop.mobius-classification.en.7.md

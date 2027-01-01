@@ -2,12 +2,10 @@
 English entry · root `../`
 [in graph](../#n=def.prime-end)　·　[Chinese page (authoritative)](./def.prime-end.md)
 
-- [dep.prime-simply](../proofs/dep.prime-simply.en.md) · definition (reviewed)
+If $\Omega$ is bounded and its boundary is a Jordan curve, by `thm.boundary-correspondence` the same Riemann map also extends to a homeomorphism from the usual closure $\overline\Omega$ to the closed unit disk. Composing one extension with the inverse of the other gives a homeomorphism between $\overline\Omega^p$ and $\overline\Omega$ fixing every point of $\Omega$, so prime ends correspond bijectively to boundary points. This need not hold for a general simply connected domain, as the slit example at the start illustrates.
 
-- [dep.sphere-prime-end](../proofs/dep.sphere-prime-end.en.md) · definition (draft)
+## Incoming relations and proofs
 
-- [ana.prime-riemann](../proofs/ana.prime-riemann.en.md) · analogy (draft)
+- [dep.prime-end-quotient](../proofs/dep.prime-end-quotient.en.md) · definition (draft)
 
-
-Cite: `def.prime-end` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/def.prime-end.en.8.md

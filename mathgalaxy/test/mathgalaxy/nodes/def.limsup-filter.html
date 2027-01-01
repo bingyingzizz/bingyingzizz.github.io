@@ -50,7 +50,7 @@
     <p class="np-cta">
       <a class="np-open" href="../#n=def.limsup-filter">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="def.limsup-filter.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3483 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3486 个概念</a>
     </p>
     
     <ul class="facts"><li>定义</li><li>依赖深度 layer 20</li><li>拓扑学</li><li>数学分析</li><li>收敛与紧性</li></ul>
@@ -138,7 +138,7 @@
   <div class="proof"><p>设 <span class="mx">$M=\sup|f|$</span>，<span class="mx">$L=\sup|f'|$</span>（有限，<a class="pn-xlink" data-xlink="lem.schwartz-integrable-bounded" href="lem.schwartz-integrable-bounded.html" title="Schwartz 函数有界且可积">Schwartz 函数有界且可积</a>）。</p><p><strong>复值的<a class="pn-xlink" data-xlink="def.uniform-continuity" href="def.uniform-continuity.html" title="一致连续">一致连续</a>。</strong> 记 <span class="mx">$f=u+iv$</span>，<span class="mx">$u,v$</span> 实值，<span class="mx">$|u'|,|v'|\le|f'|\le L$</span>。对<a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.html" title="函数">实值函数</a>用 <a class="pn-xlink" data-xlink="thm.mvt" href="thm.mvt.html" title="Lagrange 中值定理">Lagrange 中值定理</a>：<span class="mx">$|u(x)-u(y)|\le L|x-y|$</span>，<span class="mx">$|v(x)-v(y)|\le L|x-y|$</span>，故 <span class="mx">$|f(x)-f(y)|\le|u(x)-u(y)|+|v(x)-v(y)|\le2L|x-y|$</span>。因此对任意 <span class="mx">$\varepsilon&gt;0$</span>，取 <span class="mx">$\eta=\varepsilon/(2L+1)$</span>：<span class="mx">$|x-y|&lt;\eta\implies|f(x)-f(y)|&lt;\varepsilon$</span> 对一切 <span class="mx">$x,y$</span>。</p><p><strong>差的表示。</strong> <span class="mx">$K_\delta\in\mathcal S$</span>（<a class="pn-xlink" data-xlink="prop.gaussian-schwartz" href="prop.gaussian-schwartz.html" title="Gauss 函数属于 Schwartz 空间">Gauss 函数属于 Schwartz 空间</a>），由 <a class="pn-xlink" data-xlink="prop.convolution-well-defined" href="prop.convolution-well-defined.html" title="卷积良定">卷积良定</a>(2)，<a class="pn-xlink" data-xlink="prop.convolution-well-defined" href="prop.convolution-well-defined.html" title="卷积良定"><span class="mx">$(f*K_\delta)(x)=\int K_\delta(t)f(x-t)\,\mathrm{d}t$</span></a>。由 <a class="pn-xlink" data-xlink="thm.gaussian-kernels-good" href="thm.gaussian-kernels-good.html" title="Gauss 核是好核">Gauss 核是好核</a>(1)，<span class="mx">$f(x)=\int K_\delta(t)f(x)\,\mathrm{d}t$</span>。两个积分都有限，利用积分的线性性得到</p><div class="mx mx-d">$$(f*K_\delta)(x)-f(x)=\int_{\mathbb R}K_\delta(t)\bigl(f(x-t)-f(x)\bigr)dt .$$</div><p><strong>估计。</strong> 给 <span class="mx">$\varepsilon&gt;0$</span>，取上面的 <span class="mx">$\eta$</span>，使 <span class="mx">$|t|&lt;\eta\implies|f(x-t)-f(x)|&lt;\varepsilon$</span> 对一切 <span class="mx">$x$</span>。由<a class="pn-xlink" data-xlink="prop.integral-abs-ineq" href="prop.integral-abs-ineq.html" title="积分绝对值不等式">积分的绝对值不等式</a>与 <span class="mx">$K_\delta&gt;0$</span>：</p><div class="mx mx-d">$$|(f*K_\delta)(x)-f(x)|\le\int K_\delta(t)|f(x-t)-f(x)|dt\le\varepsilon\int_{|t|&lt;\eta}K_\delta+2M\int_{|t|\ge\eta}K_\delta\le\varepsilon+2M\int_{|t|\ge\eta}K_\delta(t)\,\mathrm{d}t$$</div><p>（质量为 1）。由 <a class="pn-xlink" data-xlink="thm.gaussian-kernels-good" href="thm.gaussian-kernels-good.html" title="Gauss 核是好核">Gauss 核是好核</a>(3)，当 <span class="mx">$\delta\downarrow0$</span> 时最后一项 <span class="mx">$\to0$</span>，且此估计与 <span class="mx">$x$</span> 无关。故 <a class="pn-xlink" data-xlink="def.limsup-filter" href="def.limsup-filter.html" title="上、下极限（滤子/网）"><span class="mx">$\limsup_{\delta\downarrow0}\sup_x|f*K_\delta-f|\le\varepsilon$</span></a>，<span class="mx">$\varepsilon$</span> 任意。∎</p></div>
   
 </li></ul>
-<h3 class="kind-h">定义引用 <span class="n">7</span></h3>
+<h3 class="kind-h">定义引用 <span class="n">8</span></h3>
 <ul class="edges"><li class="edge" data-kind="definition" id="e-def-link.dini-limsup">
   <div class="edge-line"><span class="edge-head"><a href="def.dini-derivative.html">Dini 导数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
   
@@ -156,6 +156,12 @@
   
   
   <div class="edge-note"><p>阶与型均沿正半径趋于正无穷的滤子取上极限，不是数列的尾部。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.limsup-filter-to-entire-order-growth-bound">
+  <div class="edge-line"><span class="edge-head"><a href="prop.entire-order-growth-bound.html">整函数阶的增长界刻画</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>证明使用<a class="pn-xlink" data-xlink="def.limsup-filter" href="def.limsup-filter.html" title="上、下极限（滤子/网）">上极限</a>小于给定阈值时，最终严格小于该阈值的性质。</p></div>
 </li>
 <li class="edge" data-kind="definition" id="e-dep.limsup-basis-general">
   <div class="edge-line"><span class="edge-head"><a href="prop.limsup-filter-basis.html">上下极限可沿滤子基计算</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
@@ -233,7 +239,7 @@
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>e5912d7a46</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>353bf6d4d2</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>def.limsup-filter</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

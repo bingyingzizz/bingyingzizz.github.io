@@ -8,6 +8,6 @@ Examples: with its standard orientation and metric, $\mathbb R^3$ has volume for
 
 - [dep.def-volume-form-orientable-manifold](../proofs/dep.def-volume-form-orientable-manifold.en.md) · definition (draft)
 
-- [dep.mf-riemannian-volume](../proofs/dep.mf-riemannian-volume.en.md) · definition (reviewed)
+- [dep.mf-riemannian-volume](../proofs/dep.mf-riemannian-volume.en.md) · definition (draft)
 
 > continued in nodes/def.volume-form.en.8.md

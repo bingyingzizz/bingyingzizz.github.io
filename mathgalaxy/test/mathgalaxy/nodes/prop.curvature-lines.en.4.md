@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [dep.dg-I-curvlines](../proofs/dep.dg-I-curvlines.en.md) · definition (reviewed)
 
-- [imp.dg-curvlines](../proofs/imp.dg-curvlines.en.md) · implication (reviewed)
+- [imp.dg-curvlines](../proofs/imp.dg-curvlines.en.md) · implication (draft)
 
 
 Cite: `prop.curvature-lines` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

@@ -50,7 +50,7 @@
     <p class="np-cta">
       <a class="np-open" href="../#n=thm.fundamental-arithmetic">在星图中打开 <span aria-hidden="true">→</span></a>
       <a class="np-alt" href="thm.fundamental-arithmetic.en.html" hreflang="en" lang="en">English entry</a>
-      <a class="np-alt" href="../all.html">全部 3483 个概念</a>
+      <a class="np-alt" href="../all.html">全部 3486 个概念</a>
     </p>
     <p class="full">唯一分解：大于一的整数有唯一素因子分解</p>
     <ul class="facts"><li>定理</li><li>依赖深度 layer 20</li><li>数论</li><li>整除与同余</li></ul>
@@ -229,7 +229,7 @@
 <li class="edge" data-kind="implication" id="e-imp.mg4h1-valuation-laws">
   <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.p-adic-valuation.html">有理数上的 p 进赋值</a> <span class="arrow">⟹</span> <a href="lem.valuation-laws.html">p 进赋值的基本性质</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.mg4h1-valuation-laws.html" title="证明页（独立网页）">证明页 ↗</a></div>
   <div class="edge-title">乘积中相加指数，和中提出较小的素数幂</div>
-<div data-conclusion="lem.valuation-laws"><strong>结论</strong><div lang="zh-CN"><p>对<a class="pn-xlink" data-xlink="def.rat" href="def.rat.html" title="有理数 ℚ">有理数</a> <span class="mx">$x,y$</span>，<a class="pn-xlink" data-xlink="def.p-adic-valuation" href="def.p-adic-valuation.html" title="有理数上的 p 进赋值"><span class="mx">$\operatorname{ord}_p(xy)=\operatorname{ord}_p(x)+\operatorname{ord}_p(y)$</span></a> 且 <a class="pn-xlink" data-xlink="def.p-adic-valuation" href="def.p-adic-valuation.html" title="有理数上的 p 进赋值"><span class="mx">$\operatorname{ord}_p(x+y)\ge\min\{\operatorname{ord}_p(x),\operatorname{ord}_p(y)\}$</span></a>，采用 <span class="mx">$+\infty$</span> 的通常约定。</p></div></div>
+<div data-conclusion="lem.valuation-laws"><strong>结论</strong><div lang="zh-CN"><p>固定<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a> <span class="mx">$p$</span>。对<a class="pn-xlink" data-xlink="def.rat" href="def.rat.html" title="有理数 ℚ">有理数</a> <span class="mx">$x,y$</span>，<a class="pn-xlink" data-xlink="def.p-adic-valuation" href="def.p-adic-valuation.html" title="有理数上的 p 进赋值"><span class="mx">$\operatorname{ord}_p(xy)=\operatorname{ord}_p(x)+\operatorname{ord}_p(y)$</span></a> 且 <a class="pn-xlink" data-xlink="def.p-adic-valuation" href="def.p-adic-valuation.html" title="有理数上的 p 进赋值"><span class="mx">$\operatorname{ord}_p(x+y)\ge\min\{\operatorname{ord}_p(x),\operatorname{ord}_p(y)\}$</span></a>。这里约定 <span class="mx">$+\infty$</span> 大于每个<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>，且对 <span class="mx">$a\in\mathbb Z\cup\{+\infty\}$</span> 有 <span class="mx">$a+(+\infty)=(+\infty)+a=+\infty$</span>。</p></div></div>
   <div class="proof"><p>按 <a class="pn-xlink" data-xlink="def.p-adic-valuation" href="def.p-adic-valuation.html" title="有理数上的 p 进赋值">有理数上的 p 进赋值</a>，对非零<a class="pn-xlink" data-xlink="def.rat" href="def.rat.html" title="有理数 ℚ">有理数</a>写 <span class="mx">$x=p^m a/b$</span>、<span class="mx">$y=p^n c/d$</span>，其中 <span class="mx">$a,b,c,d$</span> 均与 <span class="mx">$p$</span> <a class="pn-xlink" data-xlink="def.gcd" href="def.gcd.html" title="最大公因数">互素</a>。由<a class="pn-xlink" data-xlink="thm.fundamental-arithmetic" href="thm.fundamental-arithmetic.html" title="算术基本定理">算术基本定理</a>，<span class="mx">$ac$</span> 和 <span class="mx">$bd$</span> 都不被 <span class="mx">$p$</span> <a class="pn-xlink" data-xlink="def.divides" href="def.divides.html" title="整除">整除</a>，故 <span class="mx">$xy=p^{m+n}ac/(bd)$</span> 的赋值为 <span class="mx">$m+n$</span>。</p><p>不妨设 <span class="mx">$m\le n$</span>。于是</p><div class="mx mx-d">$$x+y=p^m\frac{ad+p^{n-m}bc}{bd}.$$</div><p>分母不被 <span class="mx">$p$</span> 整除。分子若非零，它是<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>，赋值非负，故 <span class="mx">$\operatorname{ord}_p(x+y)\ge m$</span>。分子若为零，左边的赋值为 <span class="mx">$+\infty$</span>，不等式仍成立。</p><p>若 <span class="mx">$x=0$</span> 或 <span class="mx">$y=0$</span>，则 <span class="mx">$\operatorname{ord}_p(xy)=+\infty=\operatorname{ord}_p(x)+\operatorname{ord}_p(y)$</span>，且 <span class="mx">$\operatorname{ord}_p(x+y)=\min\{\operatorname{ord}_p(x),\operatorname{ord}_p(y)\}$</span>，其中也包括两者都为零的情形。</p></div>
   
 </li>
@@ -311,7 +311,7 @@
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>e5912d7a46</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>353bf6d4d2</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>thm.fundamental-arithmetic</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

@@ -2,10 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.mobius-classification)　·　[Chinese page (authoritative)](./prop.mobius-classification.md)
 
-Viewed as orientation-preserving isometries of hyperbolic three-space, the four kinds of fractional linear transformations of $\widehat{\mathbb{C}}$ correspond respectively to rotation about an axis, horocyclic motion, translation along an axis and translation combined with rotation. Some texts include hyperbolic transformations among the loxodromic ones.
-
-## Incoming relations and proofs
-
-- [dep.sphere-to-mobius-classification](../proofs/dep.sphere-to-mobius-classification.en.md) · definition (draft)
+## Notes · **draft**
+The transformation $T$ corresponds to the matrix $\begin{pmatrix} a & b \\ c & d\end{pmatrix}$ up to a nonzero scalar. The expression $\tau^{2}/\Delta = (\lambda_{1} + \lambda_{2})^{2}/(\lambda_{1}\lambda_{2})$ is the function $\lambda + 1/\lambda + 2$ of the eigenvalue ratio $\lambda=\lambda_1/\lambda_2$. Interchanging the two fixed points replaces $\lambda$ by $1/\lambda$.
 
 > continued in nodes/prop.mobius-classification.en.6.md

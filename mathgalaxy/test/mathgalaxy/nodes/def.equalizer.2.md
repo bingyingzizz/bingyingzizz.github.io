@@ -16,7 +16,7 @@
 - 进一步的特例 · [商模](./def.quotient-module.md)
 - 进一步的特例 · [线性映射的核](./def.kernel-image-vs.md)
 - 进一步的特例 · [商空间](./def.quotient-vs.md)
+- 进一步的特例 · [射影线性群](./def.projective-linear-group.md)
 - 进一步的特例 · [剩余类环](./def.zmodn.md)
-- 进一步的特例 · [商表示](./def.quotient-representation.md)
 
 > 续见 [nodes/def.equalizer.3.md](./def.equalizer.3.md)

@@ -2,7 +2,6 @@
 [在星图里打开](../#n=prop.archimedean-ordered-field-rational-density)　·　第 1 页 [nodes/prop.archimedean-ordered-field-rational-density.md](./prop.archimedean-ordered-field-rational-density.md)　·　上一页 [nodes/prop.archimedean-ordered-field-rational-density.3.md](./prop.archimedean-ordered-field-rational-density.3.md)
 
 ## 为什么成立（入边，证明在 proofs/）（续）
- + [`cor.archimedean-epsilon`](../nodes/cor.archimedean-epsilon.md) Archimedes 的 ε 形式与取整：先用倒数估计选择分母，再用取整找分子　[proofs/imp.archimedean-ordered-field-rational-density.md](../proofs/imp.archimedean-ordered-field-rational-density.md)
-- [`def.ordered-field`](../nodes/def.ordered-field.md) 有序域：用到了定义 有序域　[proofs/dep.arch-rational-density-field.md](../proofs/dep.arch-rational-density-field.md)
+- [`def.ordered-field`](../nodes/def.ordered-field.md) 有序域 + [`prop.rational-embedding`](../nodes/prop.rational-embedding.md) 有理数域到有序域的唯一嵌入 + [`prop.order-rules`](../nodes/prop.order-rules.md) 序与四则运算
 
 > 续见 [nodes/prop.archimedean-ordered-field-rational-density.5.md](./prop.archimedean-ordered-field-rational-density.5.md)

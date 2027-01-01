@@ -3,7 +3,7 @@
 layer 26 · 定义 · 解析延拓与整函数 · 复变函数
 [在星图里打开](../#n=def.entire-order)　·　[节点索引](../index.md)
 
-相关性质与结果 · [多项式与指数函数的阶](./prop.entire-order-examples.md)
+相关性质与结果 · [多项式与指数函数的阶](./prop.entire-order-examples.md) · [整函数阶的增长界刻画](./prop.entire-order-growth-bound.md)
 
 
 > 陈述续见 [第 2 页](./def.entire-order.2.md)

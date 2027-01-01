@@ -3,4 +3,4 @@
 
 `def.riemannian-metric` Riemann 度量 → `def.volume-form` 体积形式
 
-黎曼度量 $g$ 决定体积密度的系数 $\sqrt{\det(g_{ij})}$。定向只规定正负，不能单独确定体积的尺度。
+正维时，黎曼体积形式在定向符号为 $\varepsilon$ 的坐标卡中的系数为 $\varepsilon\sqrt{\det(g_{ij})}$，其中尺度由黎曼度量 $g$（`def.riemannian-metric`）的分量确定，符号由定向给出；一般体积形式不需要度量。

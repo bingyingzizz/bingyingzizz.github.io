@@ -2,12 +2,6 @@
 English entry · root `../`
 [in graph](../#n=def.orientable-surface)　·　[Chinese page (authoritative)](./def.orientable-surface.md)
 
-## Incoming relations and proofs
+e Möbius strip has an area density but is nonorientable.
 
-- [dep.tu-surface-orient](../proofs/dep.tu-surface-orient.en.md) · definition (reviewed)
-
-- [dep.tu-area-orient](../proofs/dep.tu-area-orient.en.md) · definition (reviewed)
-
-
-Cite: `def.orientable-surface` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/def.orientable-surface.en.13.md

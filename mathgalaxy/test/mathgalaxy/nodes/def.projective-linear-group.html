@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-reading-shell data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>射影线性群（Projective linear group） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 K 为域、 n≥1 为整数。由 def.invertible-matrix 的一般线性群 GLn(K) ，取非零标量矩阵组成的子群 Z={λ In:λ∈ K^×} 。定义射影线性群为商群 PGLn(K)=GLn(K)/Z. · English: Projective linear group">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.projective-linear-group.html">
+<link rel="alternate" type="text/markdown" href="def.projective-linear-group.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" hreflang="en" href="def.projective-linear-group.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.projective-linear-group.html">
+<link rel="alternate" hreflang="x-default" href="def.projective-linear-group.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="射影线性群（Projective linear group） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 K 为域、 n≥1 为整数。由 def.invertible-matrix 的一般线性群 GLn(K) ，取非零标量矩阵组成的子群 Z={λ In:λ∈ K^×} 。定义射影线性群为商群 PGLn(K)=GLn(K)/Z. · English: Projective linear group">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.projective-linear-group.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.projective-linear-group.html#concept","name":"射影线性群","alternateName":"Projective linear group","description":"设 K 为域、 n≥1 为整数。由 def.invertible-matrix 的一般线性群 GLn(K) ，取非零标量矩阵组成的子群 Z={λ In:λ∈ K^×} 。定义射影线性群为商群 PGLn(K)=GLn(K)/Z.","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.projective-linear-group.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.projective-linear-group","keywords":"定义, 射影线性群, 商群"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"矩阵与行列式","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.matrix.html"},{"@type":"ListItem","position":4,"name":"射影线性群","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.projective-linear-group.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script>
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<a class="skip" href="#main">跳到正文</a>
+<header class="bar" data-root="../../"><div class="bar-in">
+  <a class="brand" href="../../" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <nav class="bar-nav" aria-label="站内导航"><a href="../../mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t">星图</span></a><a href="../../mathgalaxy/browse/" data-k="atlas" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t">目录</span></a><a href="../../people/" data-k="people"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20v-2c0-3.1 3.1-5 7-5s7 1.9 7 5v2"/></svg><span class="t">人物</span></a><a href="../../research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t">研究</span></a><a href="../../read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t">读图</span></a></nav>
+  <a class="bar-find" href="../../mathgalaxy/browse/names.html" data-find aria-label="搜索概念"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t">搜索概念</span><kbd>/</kbd></a>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.projective-linear-group.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</div></header>
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.matrix.html">矩阵与行列式</a><span class="sep">›</span><span aria-current="page">射影线性群</span></span>
+</nav>
+
+<main id="main" class="wrap">
+
+  <header class="np-head">
+    <h1>射影线性群<span class="en" lang="en">Projective linear group</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.projective-linear-group">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.projective-linear-group.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3486 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 16</li><li>抽象代数</li><li>矩阵与行列式</li></ul>
+    <p class="idline"><code>def.projective-linear-group</code> · 定义 · 射影线性群 · 商群</p>
+    <p class="aka"><span class="aka-k">又称</span>射影线性群<span class="aka-s">·</span>PGL<span class="aka-s">·</span>projective linear group</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$K$</span> 为域、<span class="mx">$n\ge1$</span> 为<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>。由 <a class="pn-xlink" data-xlink="def.invertible-matrix" href="def.invertible-matrix.html" title="可逆矩阵">可逆矩阵</a> 的一般线性群 <span class="mx">$\operatorname{GL}_n(K)$</span>，取非零标量矩阵组成的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a> <span class="mx">$Z=\{\lambda I_n:\lambda\in K^\times\}$</span>。定义<strong>射影线性群</strong>为<a class="pn-xlink" data-xlink="def.quotient-group" href="def.quotient-group.html" title="商群">商群</a></p><div class="mx mx-d">$$\operatorname{PGL}_n(K)=\operatorname{GL}_n(K)/Z.$$</div>
+  </section>
+
+  <section class="sec"><h2>一般概念</h2><a href="def.quotient-group.html">商群</a> <details data-case-proof-notes="def.projective-linear-group"><summary>严格包含证明</summary><div class="proof" lang="zh-CN"><p>这是 <a class="pn-xlink" data-xlink="def.quotient-group" href="def.quotient-group.html" title="商群">商群</a> 的特例：标量矩阵在乘法下闭合、有逆，并与任意<a class="pn-xlink" data-xlink="def.invertible-matrix" href="def.invertible-matrix.html" title="可逆矩阵">可逆矩阵</a>交换，因此 <span class="mx">$Z$</span> 是中心中的 <a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.html" title="正规子群">正规子群</a>。当 <span class="mx">$n=1$</span> 时<a class="pn-xlink" data-xlink="def.quotient-group" href="def.quotient-group.html" title="商群">商群</a>平凡。<span class="mx">$n=2, K=\mathbb C$</span> 的具体分式线性变换实现见 <a class="pn-xlink" data-xlink="prop.mobius-group" href="prop.mobius-group.html" title="分式线性变换成群">分式线性变换成群</a>；这里不声称任意维数的射影自同构都由该实现推出。</p></div></details></section>
+<section class="sec notes"><h2>说明</h2><p>这是 <a class="pn-xlink" data-xlink="def.quotient-group" href="def.quotient-group.html" title="商群">商群</a> 的特例：标量矩阵在乘法下闭合、有逆，并与任意<a class="pn-xlink" data-xlink="def.invertible-matrix" href="def.invertible-matrix.html" title="可逆矩阵">可逆矩阵</a>交换，因此 <span class="mx">$Z$</span> 是中心中的 <a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.html" title="正规子群">正规子群</a>。当 <span class="mx">$n=1$</span> 时<a class="pn-xlink" data-xlink="def.quotient-group" href="def.quotient-group.html" title="商群">商群</a>平凡。<span class="mx">$n=2, K=\mathbb C$</span> 的具体分式线性变换实现见 <a class="pn-xlink" data-xlink="prop.mobius-group" href="prop.mobius-group.html" title="分式线性变换成群">分式线性变换成群</a>；这里不声称任意维数的射影自同构都由该实现推出。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$K$</span> be a field and let <span class="mx">$n\ge1$</span> be an integer. In the general linear group <span class="mx">$\operatorname{GL}_n(K)$</span> from <a class="pn-xlink" data-xlink="def.invertible-matrix" href="def.invertible-matrix.en.html" title="invertible matrix">invertible matrix</a>, take the <a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.en.html" title="subgroup">subgroup</a> <span class="mx">$Z=\{\lambda I_n:\lambda\in K^\times\}$</span> of nonzero scalar matrices. Define the <strong>projective linear group</strong> as the <a class="pn-xlink" data-xlink="def.quotient-group" href="def.quotient-group.en.html" title="quotient group">quotient group</a></p><div class="mx mx-d">$$\operatorname{PGL}_n(K)=\operatorname{GL}_n(K)/Z.$$</div><h3>Notes <span class="abs-state">draft</span></h3><p>This is a special case of <a class="pn-xlink" data-xlink="def.quotient-group" href="def.quotient-group.en.html" title="quotient group">quotient group</a>: scalar matrices are closed under multiplication and inversion and commute with every invertible matrix, so <span class="mx">$Z$</span> is a <a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.en.html" title="normal subgroup">normal subgroup</a> contained in the center. When <span class="mx">$n=1$</span>, the <a class="pn-xlink" data-xlink="def.quotient-group" href="def.quotient-group.en.html" title="quotient group">quotient group</a> is trivial. For the concrete Möbius transformation realization when <span class="mx">$n=2, K=\mathbb C$</span>, see <a class="pn-xlink" data-xlink="prop.mobius-group" href="prop.mobius-group.en.html" title="Möbius transformations form a group">Möbius transformations form a group</a>; no conclusion about all projective automorphisms in arbitrary dimension is inferred from that realization.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">定义引用 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.mobius-pgl-realization">
+  <div class="edge-line"><span class="edge-head"><a href="prop.mobius-group.html">分式线性变换成群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>复二维 <a class="pn-xlink" data-xlink="def.projective-linear-group" href="def.projective-linear-group.html" title="射影线性群">射影线性群</a> 的元素以<a class="pn-xlink" data-xlink="def.mobius" href="def.mobius.html" title="分式线性变换">分式线性变换</a>实现。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.pgl-general-linear">
+  <div class="edge-line"><span class="edge-head"><a href="def.invertible-matrix.html">可逆矩阵</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>取 <a class="pn-xlink" data-xlink="def.invertible-matrix" href="def.invertible-matrix.html" title="可逆矩阵">可逆矩阵</a> 的一般线性群。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.pgl-normal-scalars">
+  <div class="edge-line"><span class="edge-head"><a href="def.normal-subgroup.html">正规子群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>非零标量矩阵群为中心<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>，因而是 <a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.html" title="正规子群">正规子群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.pgl-quotient">
+  <div class="edge-line"><span class="edge-head"><a href="def.quotient-group.html">商群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对非零标量矩阵群取 <a class="pn-xlink" data-xlink="def.quotient-group" href="def.quotient-group.html" title="商群">商群</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Ahlfors, Complex Analysis (3rd ed.), Ch. 3 · Linear Transformations（原二维商群表示推广为定义；原书直接范围仍为复二维）</li><li>J. Orloff, Complex Variables with Applications, MIT 18.04 (2018), §10.7, pp. 4–6（原二维商群表示推广为定义；原书直接范围仍为复二维）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">44 个</span></h2><ul class="sibs"><li><a href="def.matrix.html">矩阵</a><span class="lay">layer 8</span></li><li><a href="def.determinant.html">行列式</a><span class="lay">layer 9</span></li><li><a href="def.matrix-operations.html">矩阵的加法与乘法</a><span class="lay">layer 9</span></li><li><a href="def.multilinear-form.html">多重线性型</a><span class="lay">layer 9</span></li><li><a href="def.row-echelon-form.html">行阶梯形</a><span class="lay">layer 9</span></li><li><a href="def.triangular-matrix.html">三角矩阵</a><span class="lay">layer 9</span></li><li><a href="def.alternating-form.html">交错型</a><span class="lay">layer 10</span></li><li><a href="def.elementary-matrix.html">初等变换与初等矩阵</a><span class="lay">layer 10</span></li><li><a href="def.invertible-matrix.html">可逆矩阵</a><span class="lay">layer 10</span></li><li><a href="def.matrix-minor.html">矩阵的子矩阵与子式</a><span class="lay">layer 10</span></li><li><a href="def.equivalent-matrices.html">相抵矩阵（等价矩阵）</a><span class="lay">layer 11</span></li><li><a href="def.matrix-cofactor.html">余子式与代数余子式</a><span class="lay">layer 11</span></li><li><a href="def.principal-minor.html">主子式</a><span class="lay">layer 11</span></li><li><a href="def.reduced-row-echelon-form.html">行简化阶梯形</a><span class="lay">layer 11</span></li><li><a href="prop.elementary-action.html">初等矩阵如何作用在行与列上</a><span class="lay">layer 11</span></li><li><a href="thm.matrix-ring.html">M_n(K) 是环</a><span class="lay">layer 11</span></li><li><a href="def.adjugate-matrix.html">古典伴随矩阵</a><span class="lay">layer 12</span></li><li><a href="def.permutation-matrix.html">置换矩阵</a><span class="lay">layer 12</span></li><li><a href="def.row-space.html">行空间</a><span class="lay">layer 12</span></li><li><a href="prop.matrix-inverse-laws.html">逆矩阵的唯一性与乘积求逆</a><span class="lay">layer 12</span></li><li><a href="def.column-space.html">列空间</a><span class="lay">layer 13</span></li><li><a href="prop.echelon-row-basis.html">阶梯形的非零行给出行空间的基</a><span class="lay">layer 13</span></li><li><a href="thm.rref-unique.html">行简化阶梯形的存在唯一性</a><span class="lay">layer 14</span></li><li><a href="prop.alternating-sign.html">交错性与置换变号</a><span class="lay">layer 20</span></li><li><a href="prop.det-block-triangular.html">分块三角矩阵的行列式</a><span class="lay">layer 20</span></li><li><a href="prop.det-laplace.html">Laplace 展开</a><span class="lay">layer 20</span></li><li><a href="thm.smith-normal-form.html">Smith 标准形</a><span class="lay">layer 20</span></li><li><a href="prop.adjugate-identity.html">古典伴随矩阵恒等式</a><span class="lay">layer 21</span></li><li><a href="thm.det-exists-unique.html">行列式的存在唯一性</a><span class="lay">layer 21</span></li><li><a href="thm.matrix-linear-map.html">线性映射 ⟷ 矩阵</a><span class="lay">layer 21</span></li><li><a href="thm.cramer.html">Cramer 法则</a><span class="lay">layer 22</span></li><li><a href="prop.multilinear-tensor-dual.html">多重线性型与张量幂的对偶</a><span class="lay">layer 24</span></li><li><a href="thm.linear-system-solutions.html">线性方程组的解结构</a><span class="lay">layer 25</span></li><li><a href="prop.matrix-invertibility.html">方阵可逆的秩与核判据</a><span class="lay">layer 26</span></li><li><a href="thm.det-multiplicative.html">行列式的乘性</a><span class="lay">layer 26</span></li><li><a href="prop.det-unit-invertible.html">行列式为单位与矩阵可逆</a><span class="lay">layer 27</span></li><li><a href="prop.elementary-factorization.html">可逆矩阵的初等分解与消元求逆</a><span class="lay">layer 27</span></li><li><a href="thm.change-of-basis.html">基变换与相似</a><span class="lay">layer 27</span></li><li><a href="prop.det-invertible.html">行列式非零与可逆性</a><span class="lay">layer 28</span></li><li><a href="prop.matrix-equivalence-rank.html">矩阵相抵的秩判据与标准形</a><span class="lay">layer 28</span></li><li><a href="lem.matrix-inverse-regularity.html">可逆矩阵取逆的连续性与光滑性</a><span class="lay">layer 29</span></li><li><a href="thm.rank-row-col.html">行秩 = 列秩</a><span class="lay">layer 29</span></li><li><a href="prop.determinant-volume.html">行列式与体积缩放</a><span class="lay">layer 39</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.projective-linear-group">在星图里打开「射影线性群」</a>　·　
+      <a href="../browse/algebra.matrix.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.projective-linear-group.md">Markdown 原文</a>　·　
+      <a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>353bf6d4d2</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.projective-linear-group</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

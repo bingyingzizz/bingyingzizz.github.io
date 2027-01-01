@@ -1,4 +1,4 @@
-# Joukowski 映射　`prop.joukowski`　·　说明
+# Joukowski 映射的性质　`prop.joukowski`　·　说明
 根 `../`
 
 倒数变换使 $J(z)=J(1/z)$，所以不能在整个穿孔平面上取单值逆映射。随 $r$ 下降到 $1$，椭圆短半轴趋于零。

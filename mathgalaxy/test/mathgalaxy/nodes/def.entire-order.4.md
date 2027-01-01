@@ -5,7 +5,6 @@
 - 被 [`prop.entire-order-examples`](../nodes/prop.entire-order-examples.md) 多项式与指数函数的阶 用
 - 被 [`prop.entire-zero-count`](../nodes/prop.entire-zero-count.md) 有限阶整函数的零点计数 用
 - ⇒ [`prop.entire-order-examples`](../nodes/prop.entire-order-examples.md) 多项式与指数函数的阶
-- ⇒ [`prop.entire-zero-count`](../nodes/prop.entire-zero-count.md) 有限阶整函数的零点计数
-- ⇒ [`thm.hadamard-factorization`](../nodes/thm.hadamard-factorization.md) Hadamard 分解定理
 - ⇒ [`thm.picard-little`](../nodes/thm.picard-little.md) Picard 小定理
 - 被 [`thm.hadamard-factorization`](../nodes/thm.hadamard-factorization.md) Hadamard 分解定理 用
+- ⇒ [`prop.entire-order-growth-bound`](../nodes/prop.entire-order-growth-bound.md) 整函数阶的增长界刻画

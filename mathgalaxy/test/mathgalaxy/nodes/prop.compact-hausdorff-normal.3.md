@@ -1,7 +1,7 @@
 # 紧 Hausdorff 空间正规　`prop.compact-hausdorff-normal`　·　续页（第 3 页）
 [在星图里打开](../#n=prop.compact-hausdorff-normal)　·　第 1 页 [nodes/prop.compact-hausdorff-normal.md](./prop.compact-hausdorff-normal.md)　·　上一页 [nodes/prop.compact-hausdorff-normal.2.md](./prop.compact-hausdorff-normal.2.md)
 
-## 为什么成立（入边，证明在 proofs/）（续）
-- [`def.compact`](../nodes/def.compact.md) 紧 + [`def.paracompact`](../nodes/def.paracompact.md) 仿紧空间 + [`thm.paracompact-hausdorff-normal`](../nodes/thm.paracompact-hausdorff-normal.md) 仿紧 Hausdorff 空间正规 + [`def.hausdorff`](../nodes/def.hausdorff.md) Hausdorff 空间：使用仿紧 Hausdorff 空间的正规性　[proofs/imp.compact-hausdorff-normal-via-paracompact.md](../proofs/imp.compact-hausdorff-normal-via-paracompact.md)
+## 陈述（续）
+每个紧 Hausdorff 空间都是正规空间。换言之，它满足 $T_1$，且任意两个不交闭集都有互不相交的开邻域。
 
 > 续见 [nodes/prop.compact-hausdorff-normal.4.md](./prop.compact-hausdorff-normal.4.md)

@@ -1,10 +1,8 @@
 # 可积控制判据　`prop.integrable-domination`　·　续页（第 3 页）
 [在星图里打开](../#n=prop.integrable-domination)　·　第 1 页 [nodes/prop.integrable-domination.md](./prop.integrable-domination.md)　·　上一页 [nodes/prop.integrable-domination.2.md](./prop.integrable-domination.2.md)
 
-## 它能推出什么 / 谁在用它（续）
-- ⇒ [`thm.dct`](../nodes/thm.dct.md) 控制收敛定理
-- ⇒ [`thm.termwise-L1`](../nodes/thm.termwise-L1.md) L¹ 的逐项积分
-- ⇒ [`cor.dominated-L1-convergence`](../nodes/cor.dominated-L1-convergence.md) 可积控制下的几乎处处收敛蕴含 L¹ 收敛
-- ⇒ [`cor.lusin`](../nodes/cor.lusin.md) Лузин 定理
-- ⇒ [`thm.fubini-tonelli`](../nodes/thm.fubini-tonelli.md) Fubini 定理
-- ⇒ [`lem.average-continuous`](../nodes/lem.average-continuous.md) 平均算子联合连续
+## 为什么成立（入边，证明在 proofs/）（续）
+- [`def.ae`](../nodes/def.ae.md) 几乎处处：用到了定义 几乎处处　[proofs/dep.integrable-domination-ae.md](../proofs/dep.integrable-domination-ae.md)
+- [`def.integrable`](../nodes/def.integrable.md) 可积 / L¹：用到了定义 可积 / L¹　[proofs/dep.integrable-domination-integrable.md](../proofs/dep.integrable-domination-integrable.md)
+
+> 续见 [nodes/prop.integrable-domination.4.md](./prop.integrable-domination.4.md)

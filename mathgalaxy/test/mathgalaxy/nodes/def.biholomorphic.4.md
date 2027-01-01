@@ -3,7 +3,7 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - 被 [`prop.standard-maps`](../nodes/prop.standard-maps.md) 标准共形映射 用
-- 被 [`prop.joukowski`](../nodes/prop.joukowski.md) Joukowski 映射 用
+- 被 [`prop.joukowski`](../nodes/prop.joukowski.md) Joukowski 映射的性质 用
 - 被 [`thm.schwarz-christoffel`](../nodes/thm.schwarz-christoffel.md) Schwarz–Christoffel 公式 用
 - 被 [`thm.boundary-correspondence`](../nodes/thm.boundary-correspondence.md) 边界对应定理 用
 - ⇒ [`prop.conformal-short-image-arcs`](../nodes/prop.conformal-short-image-arcs.md) 共形映射下的短像弧

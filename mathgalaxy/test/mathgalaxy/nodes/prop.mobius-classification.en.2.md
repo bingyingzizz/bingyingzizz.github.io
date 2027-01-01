@@ -2,9 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.mobius-classification)　·　[Chinese page (authoritative)](./prop.mobius-classification.md)
 
-1. $\tau^{2}/\Delta \in [0, 4)$. **Elliptic.** Two fixed points, and $T$ is conjugate to a rotation $w\mapsto e^{i\theta}w$ with $e^{i\theta}\ne1$.
-2. $\tau^{2}/\Delta = 4$. **Parabolic.** One fixed point, and $T$ is conjugate to the translation $w\mapsto w+1$.
-3. $\tau^{2}/\Delta \in (4, \infty)$. **Hyperbolic.** Two fixed points, and $T$ is conjugate to $w\mapsto\lambda w$ with $\lambda>0$ and $\lambda\ne1$.
-4. $\tau^{2}/\Delta \in\mathbb{C}\setminus[0,\infty)$. **Loxodromic.** Two fixed points, and $T$ is conjugate to $w\mapsto\lambda w$ with 
+## Statement · **reviewed**
+Let $T(z) = (az + b)/(cz + d)$ with $ad - bc \ne 0$ and assume $T$ is not the identity. Write $\tau := a + d$ and $\Delta := ad - bc$. Then $T$ has one or two fixed points on $\widehat{\mathbb{C}}$ and is classified by $\tau^{2}/\Delta$, which depends only on $T$ and is invariant under conjugation.
 
 > continued in nodes/prop.mobius-classification.en.3.md

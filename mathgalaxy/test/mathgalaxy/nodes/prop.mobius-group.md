@@ -18,7 +18,6 @@ $$\mathrm{PGL}(2,\mathbb C)=\mathrm{GL}(2,\mathbb C)/\{\lambda I:\lambda\in\math
 
 refs: Ahlfors, Complex Analysis (3rd ed.), Ch. 3 · Linear Transformations；J. Orloff, Complex Variables with Applications, MIT 18.04 (2018), §10.7, pp. 4–6
 
-## 说明
-在球面局部坐标中考察全纯性，可进一步得到 `thm.sphere-automorphisms`。
+> 说明见 `notes/prop.mobius-group.md`
 
 引用：`prop.mobius-group`（内容 v1.0.0）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

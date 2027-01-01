@@ -6,16 +6,16 @@
   "license": "CC-BY-4.0",
   "licenseCode": "MIT",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-  "generated": "2027-01-01T12:54:29.094Z",
+  "generated": "2027-01-01T15:06:10.679Z",
   "counts": {
    "regions": 15,
    "clusters": 115,
-   "nodes": 3483,
-   "edges": 14402,
-   "strong": 14348,
+   "nodes": 3486,
+   "edges": 14410,
+   "strong": 14356,
    "weak": 54,
    "derived": 85,
-   "en_pages": 3483
+   "en_pages": 3486
   },
   "readingGuide": {
    "layers": "星系(region) → 星团(cluster) → 恒星(node)",
@@ -79,7 +79,7 @@
    "en": "Abstract Algebra",
    "desc": "群、环、域、模与线性代数；佐恩引理的经典应用场。",
    "color": "#E08A3C",
-   "nodeCount": 920
+   "nodeCount": 921
   },
   {
    "id": "analysis",
@@ -143,7 +143,7 @@
    "en": "Complex Analysis",
    "desc": "全纯函数与 Cauchy–Riemann、Cauchy 定理与积分公式、幂级数与 Laurent 展开、留数定理与围道积分、共形映射与调和函数。",
    "color": "#3E7FB8",
-   "nodeCount": 172
+   "nodeCount": 174
   },
   {
    "id": "diffgeom",
@@ -904,7 +904,7 @@
    "en": "Matrices and Determinants",
    "parent": "algebra",
    "desc": "造出「把线性映射写成数字阵列」的整套工具：矩阵 → 选定基后的线性映射 ⟷ 矩阵 → 基变换与相似 → 初等变换与秩 → 线性方程组的解结构 → **行列式**（交错多重线性的唯一刻画）→ 乘性 → Laplace 展开与 Cramer 法则。",
-   "nodeCount": 43,
+   "nodeCount": 44,
    "nodes": [
     "def.triangular-matrix",
     "def.permutation-matrix",
@@ -948,6 +948,7 @@
     "thm.cramer",
     "lem.matrix-inverse-regularity",
     "prop.det-unit-invertible",
+    "def.projective-linear-group",
     "def.principal-minor"
    ]
   },
@@ -3862,7 +3863,7 @@
    "en": "Conformal Maps and Normal Families",
    "parent": "complex",
    "desc": "一套回答「两块区域什么时候共形等价」的装置：最大模原理 → Schwarz 引理与 Schwarz–Pick → 开映射 → Arzelà–Ascoli 与 Montel（正规族）→ Riemann 映射定理 → Poincaré 圆盘上的双曲度量。",
-   "nodeCount": 38,
+   "nodeCount": 39,
    "nodes": [
     "prop.real-mobius-half-plane",
     "cor.disk-half-plane",
@@ -3901,7 +3902,8 @@
     "def.prime-end",
     "prop.prime-end-neighborhoods",
     "prop.conformal-short-image-arcs",
-    "prop.jordan-small-arc-component"
+    "prop.jordan-small-arc-component",
+    "def.joukowski"
    ]
   },
   {
@@ -3936,7 +3938,7 @@
    "en": "Analytic Continuation and Entire Functions",
    "parent": "complex",
    "desc": "回答「一个函数能被推多远、整函数能长成什么样」：函数元素与沿曲线的延拓 → 单值性定理 → Schwarz 反射 → Runge 逼近；再用量增长的阶与 Jensen 公式把零点数压住，造出 Weierstrass 乘积与 Hadamard 分解，最后落到 Picard 两个定理。",
-   "nodeCount": 22,
+   "nodeCount": 23,
    "nodes": [
     "prop.canonical-product-growth",
     "lem.canonical-product",
@@ -3959,7 +3961,8 @@
     "def.holomorphic-germ",
     "prop.analytic-continuation-homotopy",
     "prop.planar-runge-exhaustion",
-    "prop.runge-domain-rational-approximation"
+    "prop.runge-domain-rational-approximation",
+    "prop.entire-order-growth-bound"
    ]
   },
   {
@@ -14689,7 +14692,7 @@
    "statement": "固定测度空间 $(X,\\mathcal M,\\mu)$。设 $f\\in L^+$ 且 $\\int f<\\infty$。则 $\\{x:f(x)>0\\}$ 是 σ-有限集（即它是可数个有限测度集之并）。",
    "notes": "这里的正值集只要求能被可数个有限测度集覆盖。它本身未必有有限测度，例如实轴上的 $e^{-|x|}$ 处处为正且积分有限。",
    "refs": [
-    "Folland, Real Analysis, Prop. 2.20"
+    "Folland, Real Analysis, Prop. 2.20（既有结论参考，未核原书证明出处；本图原积分有限后果证明的正水平集段拆出，按水平集与积分单调性推导。 / Inherited reference for the result; the origin of the book proof is unverified. Adapted from the positive-level-set part of the earlier graph proof, using level sets and monotonicity of the integral.）"
    ]
   },
   {
@@ -14739,7 +14742,7 @@
    "statement": "固定测度空间 $(X,\\mathcal M,\\mu)$。若扩充实值或复值可测函数 $f$ 的模满足 $|f|\\le |g|$ 几乎处处成立，且同一测度空间上的 $g$ 为可积函数，则 $f$ 也可积。",
    "notes": "控制不等式只需几乎处处成立。",
    "refs": [
-    "Folland, Real Analysis, §2.3"
+    "Folland, Real Analysis, §2.3（既有章节参考，未核原书证明出处；本图原可积性判据证明拆出，直接应用非负积分单调性。 / Inherited chapter reference; the origin of the book proof is unverified. Extracted from the earlier graph proof of the integrability criterion, applying monotonicity of the nonnegative integral directly.）"
    ]
   },
   {
@@ -14793,7 +14796,7 @@
    "statement": "设 $(X,\\mathcal M,\\mu)$ 是测度空间，$f:X\\times[a,b]\\to\\mathbb C$（$-\\infty<a<b<\\infty$），对每个 $t\\in[a,b]$，$f(\\cdot,t)$ 都可测且可积。记\n\n$$F(t):=\\int_X f(x,t)\\,d\\mu(x).$$\n\n固定 $t_0\\in[a,b]$。若存在非负 $g\\in L^1(\\mu)$，且对每个 $t$ 有 $|f(\\cdot,t)|\\le g$ 几乎处处，同时 $f(x,t)\\to f(x,t_0)$ 在 $t\\to t_0$ 时对几乎处处的 $x$ 成立，则 $F(t)\\to F(t_0)$，即 $F$ 在 $t_0$ 连续（区间与复平面都取通常距离）。",
    "notes": "要求与参数无关的可积控制函数。沿任意参数序列取其各控制例外零集的可数并即可，无需存在一个同时适用于不可数个参数的共同控制满测集。这里的积分号下求导定理采用更强的共同满测集条件，见 `thm.differentiate-under-integral`。",
    "refs": [
-    "G. B. Folland, Real Analysis, 2nd ed., Theorem 2.27, p. 56"
+    "G. B. Folland, Real Analysis, 2nd ed., Theorem 2.27, p. 56（既有定理参考，未核原书证明出处；本图原积分号下连续性与求导的合并证明中连续性段拆出，沿任意参数序列使用控制收敛并处理可数例外零集。 / Inherited theorem reference; the origin of the book proof is unverified. Adapted from the continuity part of the earlier combined graph proof of continuity and differentiation under the integral, using dominated convergence along arbitrary parameter sequences and handling countably many exceptional null sets.）"
    ]
   },
   {
@@ -17573,7 +17576,7 @@
    "notes": "对符号测度，$L^1(\\nu)$ 指关于全变差 $|\\nu|$ 可积的函数空间，允许复值函数。即使 $\\nu$ 是 $\\sigma$ 有限正测度，其密度也未必在全空间可积。例如在实轴上取 $\\nu=\\mu$ 为 Lebesgue 测度，则密度 $1$ 的积分为无穷。 三测度的链式法则见 `prop.rn-chain-rule`。",
    "refs": [
     "Rudi Weikard, Real Analysis, MA 645/646 (2024), §4.1.5, p. 29（正测度情形）",
-    "G. B. Folland, Real Analysis, 2nd ed., Theorem 3.8 and Proposition 3.9, pp. 90–91"
+    "G. B. Folland, Real Analysis, 2nd ed., Theorem 3.8 and Proposition 3.9, pp. 90–91（以上均为既有结论参考，未核原书证明出处；本图原换测度与链式法则的合并证明拆出，分别处理正测度简单函数逼近与符号测度 Jordan 分解。 / The references above are inherited for the result; the origin of the book proofs is unverified. Adapted from the earlier combined graph proof of change of measure and the chain rule, separating positive-measure simple-function approximation from the Jordan decomposition of signed measures.）"
    ]
   },
   {
@@ -27899,7 +27902,7 @@
    "refs": [
     "Tao, Analysis I, Ch. 5（实数的构造）",
     "Rudin, Principles of Mathematical Analysis, Ch. 1",
-    "J. Lebl, Basic Analysis I: Introduction to Real Analysis, online edition, Theorem 1.2.4（实数；证明仅使用完备有序域性质）, https://www.jirka.org/ra/html/sec_setofreals.html"
+    "J. Lebl, Basic Analysis I: Introduction to Real Analysis, online edition, Theorem 1.2.4（实数；证明仅使用完备有序域性质）（以上为既有参考，Lebl 定位是实数结论的既有书目依据，不据此认定本条原书证明出处；本图原完备有序域的稠密性证明拆出，取整与倒数估计只用阿基米德性质，推广到不要求完备的有序域。 / Inherited references; the Lebl locator supports the real-number statement, not a verified source of this proof. Adapted from the previous graph proof of density in a complete ordered field: the floor and reciprocal estimates use only the Archimedean property, so completeness is unnecessary.）, https://www.jirka.org/ra/html/sec_setofreals.html"
    ]
   },
   {
@@ -31994,6 +31997,7 @@
     "def.cokernel",
     "def.kernel-image-vs",
     "def.quotient-vs",
+    "def.projective-linear-group",
     "def.zmodn",
     "def.quotient-ralgebra",
     "def.quotient-representation",
@@ -32082,6 +32086,7 @@
     "def.cokernel",
     "def.kernel-image-vs",
     "def.quotient-vs",
+    "def.projective-linear-group",
     "def.zmodn",
     "def.quotient-ralgebra",
     "def.quotient-representation",
@@ -32349,6 +32354,7 @@
     "def.quotient-module",
     "def.kernel-image-vs",
     "def.quotient-vs",
+    "def.projective-linear-group",
     "def.zmodn",
     "def.quotient-representation",
     "def.symmetric-power-representation",
@@ -48651,6 +48657,9 @@
    "label": "商群",
    "title": "商群",
    "specialCaseOf": "def.equalizer",
+   "cases": [
+    "def.projective-linear-group"
+   ],
    "satellites": [
     "prop.quotient-group-construction",
     "prop.quotient-group-universal",
@@ -66121,7 +66130,7 @@
    "statement": "设 $(\\mathcal C,J)$ 是小景，关联层函子 $X\\mapsto X^\\sharp$ 从景中对象到集合层范畴。它保持景中已有的有限极限，即对有限图 $D:I\\to\\mathcal C$，若其极限在 $\\mathcal C$ 中存在，则\n\n$$(\\lim_I D)^\\sharp\\cong\\lim_I D^\\sharp.$$\n\n这里 $D^\\sharp$ 表示逐对象取关联层所得的图。一般关联层函子不保证忠实，也不一定保持余积或可数积。",
    "notes": "若每个对象的空筛都覆盖，层条件强制层逐对象取单点集，任意两支平行箭头都被识别。\n\n在单对象、只有恒等箭头且仅最大筛覆盖的景上，唯一对象是自身的二元余积，但对应的单点集合与自身的余积有两点。\n\n在实直线开集偏序上，规定覆盖族只需覆盖开集中属于 $\\{0\\}$ 的点。拉回就是取交，恒等和复合也满足覆盖公理。不含零的开集有空覆盖，任何层在那里取单点集。任何两个嵌套的零邻域之间，较小者单独覆盖较大者，故限制均为双射。这些层由全空间上的集合决定，任意集合也给出这样的层。\n\n于是由 `prop.associated-sheaf-sections`，含零开集的关联层对应单点集，不含零开集的对应空集。开集 $(-1/n,1/n)$ 在该偏序中的积是交集的内部，即空集，故关联层函子不保这一可数积。",
    "refs": [
-    "Le Stum, An introduction to condensed mathematics (2025-03-10), Definition 3.2.10, p. 67"
+    "Le Stum, An introduction to condensed mathematics (2025-03-10), Definition 3.2.10, p. 67（实读该定义陈述关联层函子左正合；另见 Corollary 3.2.9, p. 66（层化保持有限极限）。本图证明从原关联层截面证明的有限极限段拆出，由米田嵌入与层化的复合直接推出；仅对已有有限极限，不要求站点具有全部有限极限，非原书逐字证明。 / The inspected definition states left exactness of the associated-sheaf functor; see also Corollary 3.2.9, p. 66 (sheafification preserves finite limits). The current graph proof extracts the finite-limit argument from the previous associated-sheaf sections proof and deduces it via Yoneda and sheafification, for finite limits that exist; it is not a verbatim book proof.）"
    ]
   },
   {
@@ -69937,7 +69946,7 @@
    "notes": "底集由有序对组成，两张投影记录各个坐标。由 `prop.limit-cone-unique`，换用另一种实现也只会相差一个保持投影的唯一同构。\n\n这是 `prop.set-top-ab-complete` 的集合分支取两个对象的离散指标范畴所得特例。任意小族集合的积由指标族的笛卡尔积给出。",
    "refs": [
     "Mac Lane, Categories for the Working Mathematician, Ch. I, III",
-    "B. Le Stum, An introduction to condensed mathematics (2025), Definition 1.3.6 and Example 1, p. 22"
+    "B. Le Stum, An introduction to condensed mathematics (2025), Definition 1.3.6 and Example 1, p. 22（实读此定义及例1，原书说明 Set 中的笛卡尔积为范畴积；本图新增证法以集合的一般极限取二对象离散图的特例，原直接证法仍保留。Mac Lane 为既有参考，未重新核实其证明出处。 / The inspected definition and Example 1 identify Cartesian product in Set with the categorical product. The new graph proof specializes the general set-limit formula to a two-object discrete diagram; the original direct proof is retained. The Mac Lane reference is inherited and its proof origin was not reverified.）"
    ]
   },
   {
@@ -73865,7 +73874,7 @@
    "statement": "1. 设实数列 $x_n\\to x$、$y_n\\to y$，其中 $x,y\\in\\mathbb R$。若存在 $N_0$ 使所有 $n\\ge N_0$ 都有 $x_n\\le y_n$，则 $x\\le y$。\n2. 设实值函数 $f,g$ 定义于同一实数集 $D$，$x_0$ 是 $D$ 的聚点，$\\lim_{t\\to x_0}f(t)=A$、$\\lim_{t\\to x_0}g(t)=B$ 均为有限实数。若存在 $\\delta_0>0$，使 $t\\in D$ 且 $0<|t-x_0|<\\delta_0$ 时 $f(t)\\le g(t)$，则 $A\\le B$。同样适用于把 $D$ 限制到某一侧且 $x_0$ 仍为聚点的单侧极限。",
    "notes": "严格不等式取极限后可能变为等式，例如 $0<1/n$。也可能仍然严格，例如两列分别恒为零与一。",
    "refs": [
-    "J. Lebl, Basic Analysis I, v6.3, §2.2, 3.1.9–3.1.13"
+    "J. Lebl, Basic Analysis I, v6.3, §2.2, 3.1.9–3.1.13（既有结论参考，未核原书证明出处；本图原极限四则运算证明的保序段拆出，分别对最终有序数列、共同定义域近聚点的函数以及单侧情形用极限定义证明。 / Inherited reference for the result; the origin of the book proof is unverified. Adapted from the order-preservation part of the earlier graph proof of limit arithmetic, using the limit definition for eventually ordered sequences, functions on a common domain near an accumulation point, and one-sided limits.）"
    ]
   },
   {
@@ -84128,6 +84137,62 @@
    "notes": "域上的非零判据是其特例，见 `prop.det-invertible`。一般交换环中非零并不保证是单位，例如 $\\mathbb Z$ 上的一阶矩阵 $[2]$ 不可逆。",
    "refs": [
     "K. Hoffman and R. Kunze, Linear Algebra, 2nd ed., §5.4, Theorem 4, p. 160（交换环上要求行列式可逆；零阶情形按空积直接验证）"
+   ]
+  },
+  {
+   "id": "def.projective-linear-group",
+   "type": "definition",
+   "label": "射影线性群",
+   "title": "射影线性群",
+   "specialCaseOf": "def.quotient-group",
+   "specialCaseProofInNotes": true,
+   "label_en": "Projective linear group",
+   "title_en": "Projective linear group",
+   "statement_en": "Let $K$ be a field and let $n\\ge1$ be an integer. In the general linear group $\\operatorname{GL}_n(K)$ from `def.invertible-matrix`, take the subgroup $Z=\\{\\lambda I_n:\\lambda\\in K^\\times\\}$ of nonzero scalar matrices. Define the **projective linear group** as the quotient group\n$$\\operatorname{PGL}_n(K)=\\operatorname{GL}_n(K)/Z.$$",
+   "notes_en": "This is a special case of `def.quotient-group`: scalar matrices are closed under multiplication and inversion and commute with every invertible matrix, so $Z$ is a `def.normal-subgroup` contained in the center. When $n=1$, the quotient group is trivial. For the concrete Möbius transformation realization when $n=2, K=\\mathbb C$, see `prop.mobius-group`; no conclusion about all projective automorphisms in arbitrary dimension is inferred from that realization.",
+   "translations": {
+    "en": {
+     "status": "draft",
+     "version": "v1.0.0",
+     "fields": [
+      "statement",
+      "notes",
+      "name"
+     ],
+     "creative": [
+      "statement",
+      "notes"
+     ],
+     "fieldStatus": {
+      "statement": "draft",
+      "notes": "draft",
+      "name": "derived"
+     },
+     "staleFields": [],
+     "basedOn": {
+      "statement": "v1.0.0#94ac4003",
+      "notes": "v1.0.0#b15544e9"
+     }
+    }
+   },
+   "en_page": "nodes/def.projective-linear-group.en.md",
+   "en_html": true,
+   "region": "algebra",
+   "regions": [
+    "algebra"
+   ],
+   "cluster": "algebra.matrix",
+   "layer": 16,
+   "tags": [
+    "定义",
+    "射影线性群",
+    "商群"
+   ],
+   "statement": "设 $K$ 为域、$n\\ge1$ 为整数。由 `def.invertible-matrix` 的一般线性群 $\\operatorname{GL}_n(K)$，取非零标量矩阵组成的子群 $Z=\\{\\lambda I_n:\\lambda\\in K^\\times\\}$。定义**射影线性群**为商群\n$$\\operatorname{PGL}_n(K)=\\operatorname{GL}_n(K)/Z.$$",
+   "notes": "这是 `def.quotient-group` 的特例：标量矩阵在乘法下闭合、有逆，并与任意可逆矩阵交换，因此 $Z$ 是中心中的 `def.normal-subgroup`。当 $n=1$ 时商群平凡。$n=2, K=\\mathbb C$ 的具体分式线性变换实现见 `prop.mobius-group`；这里不声称任意维数的射影自同构都由该实现推出。",
+   "refs": [
+    "Ahlfors, Complex Analysis (3rd ed.), Ch. 3 · Linear Transformations（原二维商群表示推广为定义；原书直接范围仍为复二维）",
+    "J. Orloff, Complex Variables with Applications, MIT 18.04 (2018), §10.7, pp. 4–6（原二维商群表示推广为定义；原书直接范围仍为复二维）"
    ]
   },
   {
@@ -101400,9 +101465,9 @@
    "label": "例外拉回的扭转与基变换",
    "title": "例外拉回 $f^!$ 的扭转公式与平坦基变换",
    "orbitOf": "def.f-shriek",
-   "title_en": "base change for the exceptional inverse image",
+   "title_en": "twist formula and flat base change for the exceptional inverse image $f^!$",
    "statement_en": "Under the hypotheses below, $f^!$ can be constructed from $f^*$ and a fixed **relative dualizing complex** $f^!R$: first pull back by $f^*$, then take the derived tensor product with $f^!R$. Regular closed immersions and smooth maps both give explicitly computable cases.\n\nLet $R_0\\to A_0$ be a map of finite type and finite Tor dimension between Noetherian rings. Given $R_0\\to R$, set $A=A_0\\otimes_{R_0}R$ and $f:R\\to A$. Suppose that the base change of this model is Tor-independent, i.e. $\\operatorname{Tor}^{R_0}_i(A_0,R)=0$ for all $i>0$. This condition ensures that the ordinary tensor product computes derived base change. For instance, the condition holds if $R$ or $A_0$ is flat over $R_0$. Then the natural map\n\n$$f^!R \\otimes^{L}_{A_\\blacksquare} f^* \\longrightarrow f^!$$\n\nis an equivalence of functors. If $g : R \\to S$ is flat and $f' : S \\to B = A \\otimes_R S$ is a base change ($g' : A \\to B$), then\n\n$$g'^* f^! \\;\\simeq\\; f'^! g^* : D(R_\\blacksquare) \\longrightarrow D(B_\\blacksquare).$$",
-   "notes_en": "Proposition 11.4 of the lectures does not list Tor-independence of the model as a separate hypothesis. Here it is explicitly imposed for base change of ordinary rings; see `ex.shriek-tor-obstruction` for the reason. Finite Tor dimension cannot be replaced simply by boundedness of $f^!R$. For example, consider the quotient map $R=k[\\varepsilon]/(\\varepsilon^2)\\to k$. The periodic complex with differentials given by multiplication by $\\varepsilon$ provides an infinite free resolution of $k$ over $R$. Thus $\\operatorname{RHom}_R(k,R)\\simeq k$, but $\\operatorname{RHom}_R(k,k)$ has nonzero cohomology in all nonnegative degrees, whereas $k\\otimes_R^L k$ is concentrated in nonpositive degrees.",
+   "notes_en": "Proposition 11.4 of the lectures does not list Tor-independence of the model as a separate hypothesis. Here it is explicitly imposed for base change of ordinary rings; see `ex.shriek-tor-obstruction` for the reason. Finite Tor dimension cannot be replaced simply by boundedness of $f^!R$. For example, consider the quotient map $R=k[\\varepsilon]/(\\varepsilon^2)\\to k$. The periodic complex with differentials given by multiplication by $\\varepsilon$ provides an infinite free resolution of $k$. Thus $\\operatorname{RHom}_R(k,R)\\simeq k$, but $\\operatorname{RHom}_R(k,k)$ has nonzero cohomology in all nonnegative degrees, whereas $k\\otimes_R^L k$ is concentrated in nonpositive degrees.",
    "translations": {
     "en": {
      "status": "draft",
@@ -103235,7 +103300,7 @@
    "refs": [
     "Cartan–Eilenberg, Homological Algebra, Chapter II, right exactness of the tensor product",
     "Rotman, An Introduction to Homological Algebra (2nd ed.), Chapter 2, exactness properties of the tensor product",
-    "C. A. Weibel, An Introduction to Homological Algebra (1994), Application 2.6.2 and Proposition 2.6.3, pp. 52–53（一般环张量右正合）"
+    "C. A. Weibel, An Introduction to Homological Algebra (1994), Application 2.6.2 and Proposition 2.6.3, pp. 52–53（一般环张量右正合）（实读原书 pp. 52–53：一般环上的张量左伴随且右正合，双模伴随见命题 2.6.3。原书一般伴随正合性证明用 Hom/Yoneda；本图伴随证法改用张量保余核和零态射推出右正合，原直接证法保留。Cartan–Eilenberg、Rotman 是既有参考，未重新核其证明出处。 / Verified pp. 52–53: tensor over an arbitrary ring is a left adjoint and right exact; Proposition 2.6.3 treats the bimodule adjunction. The book proves general adjoint exactness via Hom/Yoneda; this graph proof adapts the method using preservation of cokernels and zero maps. Its original direct proof is retained. Cartan–Eilenberg and Rotman are inherited references, not newly verified proof origins.）"
    ]
   },
   {
@@ -112192,10 +112257,10 @@
    "statement": "度量空间的任意开覆盖都存在开加细，使其是可数个离散族之并。每个离散层的离散性均在整个空间中检验。",
    "notes": "这不是说任一可数层离散加细本身已经局部有限。借助度量仍可进一步修剪各层，得到同时局部有限且可数层离散的开加细，见 `thm.metric-paracompact`。逐尺度加细球覆盖可得到可数层离散基，见 `prop.metric-discrete-base`。",
    "refs": [
-    "Engelking, General Topology, Theorem 4.4.1, pp. 280–281（分层构造部分，同一证明）",
-    "A. H. Stone, Paracompactness and Product Spaces, Bull. Amer. Math. Soc. 54 (1948), 977–982（分层构造部分，同一证明）",
-    "J. R. Munkres, Topology, 2nd ed., Lemma 39.2 and Theorem 41.4 (countably locally finite refinement and paracompactness)（分层构造部分，同一证明）",
-    "R. H. Bing, Metrization of Topological Spaces, Canad. J. Math. 3 (1951), Theorem 3, pp. 178–179 (discrete families)（分层构造部分，同一证明）"
+    "Engelking, General Topology, Theorem 4.4.1, pp. 280–281（既有相关结论参考，未核原书证明出处；本图证明从原度量空间仿紧证明的分层加细段拆出，不声称四部参考文献使用同一证明。 / Inherited reference for related results; original book or article proof origin unverified. Extracted from the layered-refinement part of the prior graph proof of metric paracompactness; no claim that the four references use the same proof.）",
+    "A. H. Stone, Paracompactness and Product Spaces, Bull. Amer. Math. Soc. 54 (1948), 977–982（既有相关结论参考，未核原书证明出处；本图证明从原度量空间仿紧证明的分层加细段拆出，不声称四部参考文献使用同一证明。 / Inherited reference for related results; original book or article proof origin unverified. Extracted from the layered-refinement part of the prior graph proof of metric paracompactness; no claim that the four references use the same proof.）",
+    "J. R. Munkres, Topology, 2nd ed., Lemma 39.2 and Theorem 41.4 (countably locally finite refinement and paracompactness)（既有相关结论参考，未核原书证明出处；本图证明从原度量空间仿紧证明的分层加细段拆出，不声称四部参考文献使用同一证明。 / Inherited reference for related results; original book or article proof origin unverified. Extracted from the layered-refinement part of the prior graph proof of metric paracompactness; no claim that the four references use the same proof.）",
+    "R. H. Bing, Metrization of Topological Spaces, Canad. J. Math. 3 (1951), Theorem 3, pp. 178–179 (discrete families)（既有相关结论参考，未核原书证明出处；本图证明从原度量空间仿紧证明的分层加细段拆出，不声称四部参考文献使用同一证明。 / Inherited reference for related results; original book or article proof origin unverified. Extracted from the layered-refinement part of the prior graph proof of metric paracompactness; no claim that the four references use the same proof.）"
    ]
   },
   {
@@ -112885,10 +112950,10 @@
    "label_en": "Weingarten Map",
    "title_en": "Weingarten Map (Shape Operator)",
    "statement_en": "On a branch of a regular parametrized surface $r$, choose a continuous unit normal $n$ (it is $C^1$ on each branch). Take the total Euclidean differentials of the position and normal. The **Weingarten map**, or **shape operator**, $W$ is a linear operator on the tangent vector space (the direction space of the tangent plane) satisfying\n$$W(\\mathrm dr_p(\\xi))=-\\mathrm dn_p(\\xi),\\qquad \\xi\\in T_pU.$$",
-   "notes_en": "The operator $W$ describes the rate of change of the unit normal when moving in a tangent direction. For example, in `ex.sphere-curvature` consider a sphere of radius $a$, the outward normal is $n=r/a$, so $W=-\\mathrm{id}/a$. Replacing $n$ by $-n$ reverses the sign of $W$ as well. The principal directions of the shape operator determine the normal curvature in any direction; see Euler's formula in surface theory.\n\nOn the tangent vector space the **third fundamental form** is denoted by $III(X,Y)=\\langle W(X),W(Y)\\rangle$. It is the pullback of the spherical metric by the Gauss map, a symmetric positive semidefinite form that need not be an inner product: it is degenerate if $W$ has a nonzero kernel.",
+   "notes_en": "The operator $W$ describes the rate of change of the unit normal when moving in a tangent direction. For example, in `ex.sphere-curvature` consider a sphere of radius $a$, the outward normal is $n=r/a$, so $W=-\\mathrm{id}/a$. Replacing $n$ by $-n$ reverses the sign of $W$ as well. The principal directions of the shape operator determine the normal curvature in any direction; see Euler's formula in surface theory.\n\n**Well-definedness.** Differentiating $\\langle n,n\\rangle=1$ gives $\\langle\\mathrm dn_p(\\xi),n\\rangle=0$, so $\\mathrm dn_p(\\xi)$ lies in the tangent vector space; since $\\mathrm dr_p$ is a linear isomorphism from $T_pU$ onto the tangent vector space, the defining equation determines $W$ uniquely. For the derivation see `prop.weingarten-self-adjoint`.\n\nOn the tangent vector space the **third fundamental form** is denoted by $III(X,Y)=\\langle W(X),W(Y)\\rangle$. It is the pullback of the unit-sphere metric by the Gauss map $n$: after identifying tangent spaces via $\\mathrm dr_p$, the relation $\\mathrm dn_p(\\xi)=-W(\\mathrm dr_p(\\xi))$ gives $III=n^*g_{S^2}$. It is a symmetric positive semidefinite form but need not be an inner product: when $W$ has a nonzero kernel, that is, when $\\det W=0$, the third fundamental form is degenerate.",
    "translations": {
     "en": {
-     "status": "reviewed",
+     "status": "draft",
      "version": "v1.0.0",
      "fields": [
       "statement",
@@ -112901,13 +112966,13 @@
      ],
      "fieldStatus": {
       "statement": "reviewed",
-      "notes": "reviewed",
+      "notes": "draft",
       "name": "derived"
      },
      "staleFields": [],
      "basedOn": {
       "statement": "v1.0.0#798369bd",
-      "notes": "v1.0.0#e835aef8"
+      "notes": "v1.0.0#aedc889e"
      }
     }
    },
@@ -112926,10 +112991,10 @@
     "Weingarten 变换"
    ],
    "statement": "在正则参数曲面 $r$ 的一支上选择连续的单位法向 $n$（它在每一支上为 $C^1$）。位置和法向分别取欧氏全微分。**Weingarten 变换**或**形算子** $W$ 是切向量空间（切平面的方向空间）上的线性算子，满足\n$$W(\\mathrm dr_p(\\xi))=-\\mathrm dn_p(\\xi),\\qquad \\xi\\in T_pU.$$",
-   "notes": "$W$ 描述沿切方向运动时单位法向变化的快慢。以 `ex.sphere-curvature` 中半径 $a$ 的球面为例，外法向是 $n=r/a$，于是 $W=-\\mathrm{id}/a$。把 $n$ 换成 $-n$，$W$ 也随之变号。由形算子的主方向可计算任意方向的法曲率，见曲面论的 Euler 公式。\n\n在切向量空间上，**第三基本形式**记作 $III(X,Y)=\\langle W(X),W(Y)\\rangle$。它是 Gauss 映射把球面度量拉回得到的对称半正定形式，而不一定是内积：$W$ 有非零核时第三基本形式退化。",
+   "notes": "$W$ 描述沿切方向运动时单位法向变化的快慢。以 `ex.sphere-curvature` 中半径 $a$ 的球面为例，外法向是 $n=r/a$，于是 $W=-\\mathrm{id}/a$。把 $n$ 换成 $-n$，$W$ 也随之变号。由形算子的主方向可计算任意方向的法曲率，见曲面论的 Euler 公式。\n\n**良定义。** 由 $\\langle n,n\\rangle=1$ 得 $\\langle\\mathrm dn_p(\\xi),n\\rangle=0$，故 $\\mathrm dn_p(\\xi)$ 落在切向量空间中；又 $\\mathrm dr_p$ 是 $T_pU$ 到切向量空间的线性同构，所以上式唯一确定 $W$。推导见 `prop.weingarten-self-adjoint`。\n\n在切向量空间上，**第三基本形式**记作 $III(X,Y)=\\langle W(X),W(Y)\\rangle$。它是 Gauss 映射 $n$ 把单位球面度量拉回得到的形式：用 $\\mathrm dr_p$ 等同切空间后，由 $\\mathrm dn_p(\\xi)=-W(\\mathrm dr_p(\\xi))$ 得 $III=n^*g_{S^2}$。它是对称半正定形式，但不一定是内积：当 $W$ 有非零核，即 $\\det W=0$ 时，第三基本形式退化。",
    "refs": [
     "M. P. do Carmo, Differential Geometry of Curves and Surfaces (Prentice-Hall, 1976), §3-2, Proposition 1, pp. 140–141",
-    "L. W. Tu, Differential Geometry: Connections, Curvature, and Characteristic Classes (GTM 275), §5.2, Proposition 5.3"
+    "L. W. Tu, Differential Geometry: Connections, Curvature, and Characteristic Classes (GTM 275), §5.2, pp. 30–31 and Proposition 5.3; §9.3, p. 68 (third fundamental form)"
    ]
   },
   {
@@ -113383,11 +113448,11 @@
    ],
    "label_en": "Mean Curvature",
    "title_en": "Mean Curvature",
-   "statement_en": "Let the principal curvatures at a point of an oriented surface be $k_1,k_2$. The **mean curvature** and **extrinsic Gauss curvature** at that point are respectively\n$$H=\\frac{k_1+k_2}{2},\\qquad K=k_1 k_2.$$\nA surface with $H\\equiv0$ is called a minimal surface.",
-   "notes_en": "For coordinate formulas and the effect of reversing the normal see `prop.surface-curvature-coordinates`. The curvature product here is the extrinsic definition; when the surface metric has the required regularity, it equals the intrinsic curvature defined by `def.gauss-curvature`, as stated in `thm.gauss-equation`.",
+   "statement_en": "On a branch of a regular parametrized surface with a chosen unit normal $n$, let the principal curvatures at a point be $k_1,k_2$ (`def.principal-curvature`). The **mean curvature** and **extrinsic Gauss curvature** at that point are respectively\n$$H=\\frac{k_1+k_2}{2},\\qquad K=k_1 k_2.$$\nA surface with $H\\equiv0$ is called a minimal surface.",
+   "notes_en": "For coordinate formulas and the effect of reversing the normal see `prop.surface-curvature-coordinates`. The curvature product here is the extrinsic definition; for a $C^3$ regular surface patch (whose induced metric is $C^2$), it equals the intrinsic curvature defined by `def.gauss-curvature`, as stated in `thm.gauss-equation`.",
    "translations": {
     "en": {
-     "status": "reviewed",
+     "status": "draft",
      "version": "v1.0.0",
      "fields": [
       "statement",
@@ -113399,14 +113464,14 @@
       "notes"
      ],
      "fieldStatus": {
-      "statement": "reviewed",
-      "notes": "reviewed",
+      "statement": "draft",
+      "notes": "draft",
       "name": "derived"
      },
      "staleFields": [],
      "basedOn": {
-      "statement": "v1.0.0#a755ab2e",
-      "notes": "v1.0.0#9c031619"
+      "statement": "v1.0.0#c9f7cef0",
+      "notes": "v1.0.0#8a814e74"
      }
     }
    },
@@ -113424,11 +113489,11 @@
     "平均曲率",
     "Gauss 曲率"
    ],
-   "statement": "设定向曲面在一点的主曲率为 $k_1,k_2$。该点的**平均曲率**和**外蕴 Gauss 曲率**分别为\n$$H=\\frac{k_1+k_2}{2},\\qquad K=k_1 k_2.$$\n$H\\equiv0$ 的曲面称为极小曲面。",
-   "notes": "计算公式和法向反转的影响见 `prop.surface-curvature-coordinates`，这里的曲率乘积是外蕴定义；当曲面度量具有所需正则性时，它与 `def.gauss-curvature` 所定义的内蕴曲率相等，这是 `thm.gauss-equation` 的内容。",
+   "statement": "设正则参数曲面的一支已选定单位法向 $n$，它在一点的主曲率为 $k_1,k_2$（`def.principal-curvature`）。该点的**平均曲率**和**外蕴 Gauss 曲率**分别为\n$$H=\\frac{k_1+k_2}{2},\\qquad K=k_1 k_2.$$\n$H\\equiv0$ 的曲面称为极小曲面。",
+   "notes": "计算公式和法向反转的影响见 `prop.surface-curvature-coordinates`，这里的曲率乘积是外蕴定义；对 $C^3$ 正则曲面片（其诱导度量为 $C^2$），它与 `def.gauss-curvature` 所定义的内蕴曲率相等，这是 `thm.gauss-equation` 的内容。",
    "refs": [
     "M. P. do Carmo, Differential Geometry of Curves and Surfaces (Prentice-Hall, 1976), §3-3, equation (5), p. 156, and §3-5, Proposition 1, p. 199",
-    "L. W. Tu, Differential Geometry: Connections, Curvature, and Characteristic Classes (GTM 275), §5.3, Corollary 5.7"
+    "L. W. Tu, Differential Geometry: Connections, Curvature, and Characteristic Classes (GTM 275), §3.1, pp. 18–19 (mean and Gaussian curvature); §5.3, Proposition 5.6, p. 33 and Corollary 5.7, p. 34"
    ]
   },
   {
@@ -114056,8 +114121,8 @@
    "title": "测地曲率",
    "label_en": "Geodesic Curvature",
    "title_en": "Geodesic Curvature",
-   "statement_en": "Let $S$ be an oriented smooth Riemannian surface, let $\\gamma$ be an arc-length-parametrized $C^2$ curve, and let $J$ be the positive quarter-turn in each oriented tangent plane. The **geodesic curvature vector** and **signed geodesic curvature** are respectively\n$$\\vec\\kappa_g=\\nabla_{\\dot\\gamma}\\dot\\gamma,\\qquad k_g=\\langle\\vec\\kappa_g,J\\dot\\gamma\\rangle.$$\nFor an oriented surface in three-dimensional Euclidean space, choose the corresponding unit normal $n$, giving\n$$J\\dot\\gamma=n\\times\\dot\\gamma,\\qquad \\vec\\kappa_g=(\\ddot\\gamma)^\\top,\\qquad k_g=\\langle\\ddot\\gamma,n\\times\\dot\\gamma\\rangle.$$\nBecause the speed is one, $\\vec\\kappa_g$ is perpendicular to the velocity, and $J\\dot\\gamma$ is the unit vector in the tangent plane perpendicular to the velocity. Thus vanishing of the geodesic curvature is precisely the geodesic criterion:\n$$k_g(\\gamma)\\equiv0\\iff\\nabla_{\\dot\\gamma}\\dot\\gamma\\equiv0.$$",
-   "notes_en": "**Sign:** $k_{g}$ depends on orientation. In the embedded case put $T=\\dot\\gamma$ and $u=JT=n\\times T$, so $(T,u,n)$ is positively oriented. If the curve turns toward the side of $u$, then $k_{g} > 0$. Replacing $u$ by $-u$ reverses the sign throughout. Therefore the orientation must be made clear when discussing the integral of $k_{g}$, especially in the Gauss–Bonnet theorem.\n\n**Why it is intrinsic:** covariant acceleration is given by the Levi-Civita connection of the metric, while the rotation $J$ is determined by the metric and orientation. The vector and the absolute value of curvature therefore do not require orientation; the signed value additionally requires orientation and the direction of travel along the curve. Reversing either orientation changes the sign of $k_g$. Normal curvature generally depends on the embedding.\n\n**In the plane:** $\\nabla$ is just the ordinary derivative, $\\vec\\kappa_{g} = \\ddot\\gamma$, and $k_{g}$ reduces to signed curvature $\\kappa$ (for a circle of radius $r$, $k_{g} = \\pm 1/r$).\n\n**Relation to parallel transport:** $\\vec\\kappa_{g}$ measures how rapidly the tangent vector departs from parallel transport. The condition $\\vec\\kappa_{g}\\equiv0$ says that the tangent vector is parallel along the curve itself, i.e. it is a geodesic.\n\n⚠️ For the distinction from $\\kappa$, see the curvature decomposition: $\\kappa^{2} = k_{g}^{2}+\\kappa_{n}^{2}$. The quantity $k_{g}$ is the signed component of the curvature vector $\\vec\\kappa$ perpendicular to the unit tangent within the tangent plane, and $\\kappa_{n}$ is the normal component.",
+   "statement_en": "Let $S$ be an oriented smooth Riemannian surface with Levi-Civita connection $\\nabla$, let $\\gamma$ be an arc-length-parametrized $C^2$ curve, and let $J$ be the positive quarter-turn in each oriented tangent plane. The **geodesic curvature vector** is the covariant acceleration along $\\gamma$, and the **signed geodesic curvature** is its component along $J\\dot\\gamma$:\n$$\\vec\\kappa_g=\\nabla_{\\dot\\gamma}\\dot\\gamma,\\qquad k_g=\\langle\\vec\\kappa_g,J\\dot\\gamma\\rangle.$$\nFor an oriented embedded surface in three-dimensional Euclidean space with the induced metric, choose the corresponding unit normal $n$. By the established result `prop.surface-induced-connection`, its Levi-Civita connection is given by tangential projection of the Euclidean derivative, so\n$$J\\dot\\gamma=n\\times\\dot\\gamma,\\qquad \\vec\\kappa_g=(\\ddot\\gamma)^\\top,\\qquad k_g=\\langle\\ddot\\gamma,n\\times\\dot\\gamma\\rangle.$$\nBecause the speed is one, $\\vec\\kappa_g$ is perpendicular to the velocity, and $J\\dot\\gamma$ is the unit vector in the tangent plane perpendicular to the velocity. Thus vanishing of the geodesic curvature is precisely the geodesic criterion:\n$$k_g(\\gamma)\\equiv0\\iff\\nabla_{\\dot\\gamma}\\dot\\gamma\\equiv0.$$",
+   "notes_en": "**Sign:** $k_{g}$ depends on orientation. In the embedded case put $T=\\dot\\gamma$ and $u=JT=n\\times T$, so $(T,u,n)$ is positively oriented. If the curve turns toward the side of $u$, then $k_{g} > 0$. Replacing $u$ by $-u$ reverses the sign throughout. Therefore the orientation must be made clear when discussing the integral of $k_{g}$, especially in the Gauss–Bonnet theorem.\n\n**Why it is intrinsic:** covariant acceleration is given by the Levi-Civita connection of the metric, while the rotation $J$ is determined by the metric and orientation. The vector and the absolute value of curvature therefore do not require orientation; the signed value additionally requires orientation and the direction of travel along the curve. Reversing either orientation changes the sign of $k_g$. Normal curvature generally depends on the embedding.\n\n**In the plane:** $\\nabla$ is just the ordinary derivative, $\\vec\\kappa_{g} = \\ddot\\gamma$, and $k_{g}$ reduces to the signed curvature of the plane curve, whose absolute value is the curvature $\\kappa$ (for a circle of radius $r$, $k_{g} = \\pm 1/r$).\n\n**Relation to parallel transport:** $\\vec\\kappa_{g}$ measures how rapidly the tangent vector departs from parallel transport. The condition $\\vec\\kappa_{g}\\equiv0$ says that the tangent vector is parallel along the curve itself, i.e. it is a geodesic.\n\n⚠️ For the distinction from $\\kappa$, see the curvature decomposition: $\\kappa^{2} = k_{g}^{2}+\\kappa_{n}^{2}$. The quantity $k_{g}$ is the signed component of the curvature vector $\\vec\\kappa$ perpendicular to the unit tangent within the tangent plane, and $\\kappa_{n}$ is the normal component.",
    "translations": {
     "en": {
      "status": "draft",
@@ -114073,13 +114138,13 @@
      ],
      "fieldStatus": {
       "statement": "draft",
-      "notes": "reviewed",
+      "notes": "draft",
       "name": "derived"
      },
      "staleFields": [],
      "basedOn": {
-      "statement": "v1.0.0#2e2dc9b5",
-      "notes": "v1.0.0#38ed86cb"
+      "statement": "v1.0.0#3f902fcd",
+      "notes": "v1.0.0#473245ea"
      }
     }
    },
@@ -114097,8 +114162,8 @@
     "内蕴几何",
     "测地曲率"
    ],
-   "statement": "设 $S$ 是定向光滑黎曼曲面，$\\gamma$ 是按弧长参数化的 $C^2$ 曲线，$J$ 为每个定向切平面内的正向直角旋转。**测地曲率向量**与**有符号测地曲率**分别为\n$$\\vec\\kappa_g=\\nabla_{\\dot\\gamma}\\dot\\gamma,\\qquad k_g=\\langle\\vec\\kappa_g,J\\dot\\gamma\\rangle.$$\n对于欧氏三维空间中的定向曲面，取相应单位法向 $n$，便有\n$$J\\dot\\gamma=n\\times\\dot\\gamma,\\qquad \\vec\\kappa_g=(\\ddot\\gamma)^\\top,\\qquad k_g=\\langle\\ddot\\gamma,n\\times\\dot\\gamma\\rangle.$$\n因速率为一，$\\vec\\kappa_g$ 垂直于速度，而 $J\\dot\\gamma$ 是该切平面内垂直于速度的单位向量，故测地曲率恒为零恰好是测地线的判据：\n$$k_g(\\gamma)\\equiv0\\iff\\nabla_{\\dot\\gamma}\\dot\\gamma\\equiv0.$$",
-   "notes": "**符号**：$k_{g}$ 依赖定向。在嵌入情形令 $T=\\dot\\gamma$，$u=JT=n\\times T$，则 $(T,u,n)$ 取正向，曲线往 $u$ 那一侧拐则 $k_{g} > 0$。把 $u$ 换成 $-u$ 就整体反号 —— 讨论「$k_{g}$ 的积分」时必须先把定向说清楚，高斯–博内定理里这件事格外要紧。\n\n**为什么内蕴**：协变加速度由度量的 Levi-Civita 联络给出，而旋转 $J$ 由度量和定向给出。故向量及曲率的绝对值无需定向，有符号值还需定向和曲线行进方向。反转其中任一方向会使 $k_g$ 变号；法曲率一般依赖嵌入。\n\n**平面上**：$\\nabla$ 就是普通导数，$\\vec\\kappa_{g} = \\ddot\\gamma$，$k_{g}$ 退化为有号曲率 $\\kappa$（半径 $r$ 的圆：$k_{g} = \\pm 1/r$）。\n\n**与平行移动的关系**：$\\vec\\kappa_{g}$ 度量「切向量偏离平行移动有多快」；$\\vec\\kappa_{g}\\equiv0$ 就是「切向量沿自身平行」，也就是测地线。\n\n⚠️ 与 $\\kappa$ 的区别见曲率分解那一条：$\\kappa^{2} = k_{g}^{2}+\\kappa_{n}^{2}$。$k_{g}$ 是曲率向量 $\\vec\\kappa$ 在切平面内垂直于单位切向量的有向分量，$\\kappa_{n}$ 是法向分量。",
+   "statement": "设 $S$ 是定向光滑黎曼曲面，$\\nabla$ 为其 Levi-Civita 联络，$\\gamma$ 是按弧长参数化的 $C^2$ 曲线，$J$ 为每个定向切平面内的正向直角旋转。**测地曲率向量**是沿 $\\gamma$ 的协变加速度，**有符号测地曲率**是它在 $J\\dot\\gamma$ 上的分量：\n$$\\vec\\kappa_g=\\nabla_{\\dot\\gamma}\\dot\\gamma,\\qquad k_g=\\langle\\vec\\kappa_g,J\\dot\\gamma\\rangle.$$\n对于欧氏三维空间中的定向嵌入曲面，配以诱导度量并取相应单位法向 $n$。由已经证明的 `prop.surface-induced-connection`，其 Levi-Civita 联络由欧氏导数的切向投影给出，故\n$$J\\dot\\gamma=n\\times\\dot\\gamma,\\qquad \\vec\\kappa_g=(\\ddot\\gamma)^\\top,\\qquad k_g=\\langle\\ddot\\gamma,n\\times\\dot\\gamma\\rangle.$$\n因速率为一，$\\vec\\kappa_g$ 垂直于速度，而 $J\\dot\\gamma$ 是该切平面内垂直于速度的单位向量，故测地曲率恒为零恰好是测地线的判据：\n$$k_g(\\gamma)\\equiv0\\iff\\nabla_{\\dot\\gamma}\\dot\\gamma\\equiv0.$$",
+   "notes": "**符号**：$k_{g}$ 依赖定向。在嵌入情形令 $T=\\dot\\gamma$，$u=JT=n\\times T$，则 $(T,u,n)$ 取正向，曲线往 $u$ 那一侧拐则 $k_{g} > 0$。把 $u$ 换成 $-u$ 就整体反号 —— 讨论「$k_{g}$ 的积分」时必须先把定向说清楚，高斯–博内定理里这件事格外要紧。\n\n**为什么内蕴**：协变加速度由度量的 Levi-Civita 联络给出，而旋转 $J$ 由度量和定向给出。故向量及曲率的绝对值无需定向，有符号值还需定向和曲线行进方向。反转其中任一方向会使 $k_g$ 变号；法曲率一般依赖嵌入。\n\n**平面上**：$\\nabla$ 就是普通导数，$\\vec\\kappa_{g} = \\ddot\\gamma$，$k_{g}$ 退化为平面曲线的有号曲率，其绝对值为曲率 $\\kappa$（半径 $r$ 的圆：$k_{g} = \\pm 1/r$）。\n\n**与平行移动的关系**：$\\vec\\kappa_{g}$ 度量「切向量偏离平行移动有多快」；$\\vec\\kappa_{g}\\equiv0$ 就是「切向量沿自身平行」，也就是测地线。\n\n⚠️ 与 $\\kappa$ 的区别见曲率分解那一条：$\\kappa^{2} = k_{g}^{2}+\\kappa_{n}^{2}$。$k_{g}$ 是曲率向量 $\\vec\\kappa$ 在切平面内垂直于单位切向量的有向分量，$\\kappa_{n}$ 是法向分量。",
    "refs": [
     "do Carmo, Differential Geometry of Curves and Surfaces, 第 4 章「曲面的内蕴几何」· 测地曲率",
     "do Carmo, Differential Forms and Applications, 第 3 章「联络形式」· 测地曲率与联络形式",
@@ -114225,11 +114290,11 @@
    "title": "指数映射与法坐标",
    "label_en": "Exponential Map",
    "title_en": "Exponential Map",
-   "statement_en": "Let $S$ be a smooth $n$-dimensional Riemannian manifold, and let $p\\in S$. For $v\\in T_pS$, write $\\gamma_v:I_v\\to S$ for the maximal geodesic satisfying $\\gamma_v(0)=p$ and $\\dot\\gamma_v(0)=v$. The **exponential map** takes the endpoint of this geodesic at time one:\n$$\\operatorname{Dom}(\\exp_p)=\\{v\\in T_pS:1\\in I_v\\},\\qquad \\exp_p(v)=\\gamma_v(1),\\qquad \\exp_p(0)=p.$$\n\nChoose the local inverse of the exponential map near the origin. Choose an orthonormal basis $e_1,\\ldots,e_n$ of the tangent space. The equation $\\exp_p^{-1}(q)=\\sum_i x^i e_i$ gives coordinates $(x^1,\\ldots,x^n)$ that are called **normal coordinates**. On a two-dimensional surface, changing the Cartesian coordinates of the tangent plane into polar coordinates gives **geodesic polar coordinates**:\n$$q=\\exp_p(\\rho\\cos\\theta\\,e_1+\\rho\\sin\\theta\\,e_2),\\qquad 0<\\rho<\\varepsilon,\\quad 0<\\theta<2\\pi.$$\nThe radius is chosen sufficiently small, and the center and image of the ray along $e_1$ are omitted. Holding the angle fixed, the radial coordinate is just arc length from the center along that geodesic.",
+   "statement_en": "Let $S$ be a smooth $n$-dimensional Riemannian manifold, and let $p\\in S$. For $v\\in T_pS$, write $\\gamma_v:I_v\\to S$ for the maximal geodesic satisfying $\\gamma_v(0)=p$ and $\\dot\\gamma_v(0)=v$. The **exponential map** takes the endpoint of this geodesic at time one:\n$$\\operatorname{Dom}(\\exp_p)=\\{v\\in T_pS:1\\in I_v\\},\\qquad \\exp_p(v)=\\gamma_v(1),\\qquad \\exp_p(0)=p.$$\n\nSuppose an open neighborhood $U\\subset\\operatorname{Dom}(\\exp_p)$ of the zero vector in $T_pS$ such that $\\exp_p|_U$ is a diffeomorphism onto an open neighborhood $V$ of $p$ has been chosen. Choose an orthonormal basis $e_1,\\ldots,e_n$ of the tangent space. For $q\\in V$, the equation $(\\exp_p|_U)^{-1}(q)=\\sum_i x^i e_i$ gives coordinates $(x^1,\\ldots,x^n)$ on $V$ called **normal coordinates**. On a two-dimensional surface, choose $\\varepsilon>0$ such that the open disk of radius $\\varepsilon$ centered at the origin lies in $U$, and change the Cartesian coordinates of the tangent plane into polar coordinates to obtain **geodesic polar coordinates**:\n$$q=\\exp_p(\\rho\\cos\\theta\\,e_1+\\rho\\sin\\theta\\,e_2),\\qquad 0<\\rho<\\varepsilon,\\quad 0<\\theta<2\\pi.$$\nTheir coordinate domain is the image of this disk with the center and the image of the ray along $e_1$ removed. Holding the angle fixed, the radial coordinate is just arc length from the center along that geodesic.",
    "notes_en": "Local existence does not ensure that the geodesic reaches time one. In the open Euclidean unit disk, the geodesic starting at the origin with initial velocity $(2,0)$ reaches the boundary outside the surface at $t=1/2$.\n\nEven when all initial velocities are admissible, the endpoint need not determine the initial velocity uniquely. On the unit sphere, all initial velocities of length $\\pi$ from a fixed point correspond to the same antipodal point.\n\nFor openness of the domain of the exponential map and smoothness of the map see the first part of `lem.gauss-lemma`. For existence of normal coordinates and smoothness of the local inverse see `lem.normal-coord-euclidean`.",
    "translations": {
     "en": {
-     "status": "reviewed",
+     "status": "draft",
      "version": "v1.0.0",
      "fields": [
       "statement",
@@ -114241,13 +114306,13 @@
       "notes"
      ],
      "fieldStatus": {
-      "statement": "reviewed",
+      "statement": "draft",
       "notes": "reviewed",
       "name": "derived"
      },
      "staleFields": [],
      "basedOn": {
-      "statement": "v1.0.0#c8285c0d",
+      "statement": "v1.0.0#68829c2c",
       "notes": "v1.0.0#b087073e"
      }
     }
@@ -114267,7 +114332,7 @@
     "指数映射",
     "法坐标"
    ],
-   "statement": "设 $S$ 是光滑 $n$ 维黎曼流形，$p\\in S$。对 $v\\in T_pS$，记 $\\gamma_v:I_v\\to S$ 为满足 $\\gamma_v(0)=p$、$\\dot\\gamma_v(0)=v$ 的极大测地线。**指数映射**取这条测地线在时刻一的端点：\n$$\\operatorname{Dom}(\\exp_p)=\\{v\\in T_pS:1\\in I_v\\},\\qquad \\exp_p(v)=\\gamma_v(1),\\qquad \\exp_p(0)=p.$$\n\n在原点附近取指数映射的局部逆。选定切空间的标准正交基 $e_1,\\ldots,e_n$，由  $\\exp_p^{-1}(q)=\\sum_i x^i e_i$ 得到的 $(x^1,\\ldots,x^n)$ 称为**法坐标**。在二维曲面情形，把切平面上的直角坐标换成极坐标，就得到**测地极坐标**：\n$$q=\\exp_p(\\rho\\cos\\theta\\,e_1+\\rho\\sin\\theta\\,e_2),\\qquad 0<\\rho<\\varepsilon,\\quad 0<\\theta<2\\pi.$$\n这里半径取得充分小，并删去中心和沿 $e_1$ 的射线的像。固定角度，径向坐标就是从中心沿该测地线量得的弧长。",
+   "statement": "设 $S$ 是光滑 $n$ 维黎曼流形，$p\\in S$。对 $v\\in T_pS$，记 $\\gamma_v:I_v\\to S$ 为满足 $\\gamma_v(0)=p$、$\\dot\\gamma_v(0)=v$ 的极大测地线。**指数映射**取这条测地线在时刻一的端点：\n$$\\operatorname{Dom}(\\exp_p)=\\{v\\in T_pS:1\\in I_v\\},\\qquad \\exp_p(v)=\\gamma_v(1),\\qquad \\exp_p(0)=p.$$\n\n若已选定 $T_pS$ 中零向量的开邻域 $U\\subset\\operatorname{Dom}(\\exp_p)$，使 $\\exp_p|_U$ 是到 $p$ 的开邻域 $V$ 上的微分同胚，则选定切空间的标准正交基 $e_1,\\ldots,e_n$，对 $q\\in V$，由 $(\\exp_p|_U)^{-1}(q)=\\sum_i x^i e_i$ 得到的 $(x^1,\\ldots,x^n)$ 称为 $V$ 上的**法坐标**。在二维曲面情形，取 $\\varepsilon>0$ 使以原点为中心、半径为 $\\varepsilon$ 的开圆盘含于 $U$，把切平面上的直角坐标换成极坐标，就得到**测地极坐标**：\n$$q=\\exp_p(\\rho\\cos\\theta\\,e_1+\\rho\\sin\\theta\\,e_2),\\qquad 0<\\rho<\\varepsilon,\\quad 0<\\theta<2\\pi.$$\n其坐标域是该圆盘的像删去中心和沿 $e_1$ 的射线的像。固定角度，径向坐标就是从中心沿该测地线量得的弧长。",
    "notes": "局部存在性不保证测地线能走到时刻一。在欧氏开单位圆盘内，从原点以初速度 $(2,0)$ 出发，测地线在 $t=1/2$ 就到达了不属于曲面的边界。\n\n即使所有初速度都允许，端点也未必唯一确定初速度。在单位球面上，从同一点出发、长度为 $\\pi$ 的所有初速度都对应同一个对径点。\n\n指数映射定义域的开放性及映射的光滑性见 `lem.gauss-lemma` 的第一段结论。法坐标的存在及局部逆的光滑性见 `lem.normal-coord-euclidean`。",
    "refs": [
     "do Carmo, Differential Geometry of Curves and Surfaces (1976), §4-6, pp. 284–287, Propositions 1–2 and normal coordinates"
@@ -114283,11 +114348,11 @@
    ],
    "label_en": "Gauss's Lemma",
    "title_en": "Gauss's Lemma",
-   "statement_en": "Let $S$ be a smooth Riemannian manifold with $p\\in S$. The domain $\\operatorname{Dom}(\\exp_p)$ of the exponential map is an open set of $T_pS$, and $\\exp_p$ is a smooth map on this domain. Using the natural identification of the tangent space of a vector space, $T_v(T_pS)\\cong T_pS$, for all $v\\in\\operatorname{Dom}(\\exp_p)$ and $w\\in T_v(T_pS)$, we have\n\n$$\\langle (\\mathrm{d}\\exp_{p})_{v}(v),\\,(\\mathrm{d}\\exp_{p})_{v}(w)\\rangle = \\langle v,w\\rangle .$$\n\nThus the differential of the exponential map preserves the lengths of radial vectors, and **radial geodesics are orthogonal to regular geodesic circles**. On a two-dimensional surface near the center, excluding the center, geodesic polar coordinates give\n\n$$I = \\mathrm{d}\\rho^{2}+G(\\rho,\\theta)\\,\\mathrm{d}\\theta^{2},\\qquad \\sqrt{G} = \\rho+O(\\rho^{3}).$$",
-   "notes_en": "Preservation of radial lengths and orthogonality to angular directions are statements about the differential of the exponential map. Within a normal neighborhood, points can be represented by a length $\\rho$ and initial direction $\\theta$. Beyond the cut locus, the initial vector need not be unique; given an initial vector in the domain, however, the exponential map remains single-valued.\n\nFor the higher-order expansion of the angular length coefficient and its connection to curvature see the proof of `prop.geodesic-circle-length`.",
+   "statement_en": "Let $S$ be a smooth Riemannian manifold with $p\\in S$. The domain $\\operatorname{Dom}(\\exp_p)$ of the exponential map is an open set of $T_pS$, and $\\exp_p$ is a smooth map on this domain. Using the natural identification of the tangent space of a vector space, $T_v(T_pS)\\cong T_pS$, for all $v\\in\\operatorname{Dom}(\\exp_p)$ and $w\\in T_v(T_pS)$, we have\n\n$$\\langle (\\mathrm{d}\\exp_{p})_{v}(v),\\,(\\mathrm{d}\\exp_{p})_{v}(w)\\rangle = \\langle v,w\\rangle .$$\n\nThus the differential of the exponential map preserves the lengths of radial vectors and maps vectors orthogonal to $v$ to vectors orthogonal to the radial direction. At a nonzero radial vector, wherever the exponential image of the tangent-space sphere is regular, the radial geodesic is orthogonal to that local image; in a normal neighborhood this is **orthogonality of radial geodesics to geodesic spheres (geodesic circles in dimension two)**. On a two-dimensional surface near the center, excluding the center, geodesic polar coordinates give\n\n$$I = \\mathrm{d}\\rho^{2}+G(\\rho,\\theta)\\,\\mathrm{d}\\theta^{2},\\qquad \\sqrt{G} = \\rho+O(\\rho^{3}).$$",
+   "notes_en": "Preservation of radial lengths and orthogonality to angular directions are statements about the differential of the exponential map. Within a normal neighborhood, points other than the center can be represented by a length $\\rho$ and a unit initial direction; in dimension two the initial direction is the angle $\\theta$. Beyond the cut locus, the initial vector need not be unique; given an initial vector in the domain, however, the exponential map remains single-valued.\n\nFor the higher-order expansion of the angular length coefficient and its connection to curvature see the proof of `prop.geodesic-circle-length`.",
    "translations": {
     "en": {
-     "status": "reviewed",
+     "status": "draft",
      "version": "v1.0.0",
      "fields": [
       "statement",
@@ -114299,14 +114364,14 @@
       "notes"
      ],
      "fieldStatus": {
-      "statement": "reviewed",
-      "notes": "reviewed",
+      "statement": "draft",
+      "notes": "draft",
       "name": "derived"
      },
      "staleFields": [],
      "basedOn": {
-      "statement": "v1.0.0#b555e724",
-      "notes": "v1.0.0#720054d9"
+      "statement": "v1.0.0#dbc735f0",
+      "notes": "v1.0.0#58254b60"
      }
     }
    },
@@ -114325,8 +114390,8 @@
     "高斯引理",
     "测地极坐标"
    ],
-   "statement": "设 $S$ 是光滑黎曼流形，$p\\in S$。指数映射的定义域 $\\operatorname{Dom}(\\exp_p)$ 是 $T_pS$ 中的开集，并且 $\\exp_p$ 在此定义域上是光滑映射。利用向量空间切空间的自然认同 $T_v(T_pS)\\cong T_pS$，对任意 $v\\in\\operatorname{Dom}(\\exp_p)$、$w\\in T_v(T_pS)$，有\n\n$$\\langle (\\mathrm{d}\\exp_{p})_{v}(v),\\,(\\mathrm{d}\\exp_{p})_{v}(w)\\rangle = \\langle v,w\\rangle .$$\n\n因此指数映射的微分保持径向向量的长度，且**径向测地线与正则测地圆正交**。在二维曲面上中心附近去掉中心后，写成测地极坐标就是\n\n$$I = \\mathrm{d}\\rho^{2}+G(\\rho,\\theta)\\,\\mathrm{d}\\theta^{2},\\qquad \\sqrt{G} = \\rho+O(\\rho^{3}).$$",
-   "notes": "径向长度保持与角向正交是关于指数映射微分的结论。在法邻域内，可以用长度 $\\rho$ 与初始方向 $\\theta$ 表示点。越过割迹后，初始向量可能不唯一；给定定义域内的初始向量，指数映射仍为单值。\n\n角向长度系数的高阶展开及其与曲率的关系见 `prop.geodesic-circle-length` 的证明。",
+   "statement": "设 $S$ 是光滑黎曼流形，$p\\in S$。指数映射的定义域 $\\operatorname{Dom}(\\exp_p)$ 是 $T_pS$ 中的开集，并且 $\\exp_p$ 在此定义域上是光滑映射。利用向量空间切空间的自然认同 $T_v(T_pS)\\cong T_pS$，对任意 $v\\in\\operatorname{Dom}(\\exp_p)$、$w\\in T_v(T_pS)$，有\n\n$$\\langle (\\mathrm{d}\\exp_{p})_{v}(v),\\,(\\mathrm{d}\\exp_{p})_{v}(w)\\rangle = \\langle v,w\\rangle .$$\n\n因此指数映射的微分保持径向向量的长度，并把与 $v$ 正交的向量映为与径向正交的向量。在非零径向向量处，切空间球面的指数映射像若在该处正则，则径向测地线与该局部像正交；在法邻域内，这就是**径向测地线与测地球面（二维时为测地圆）正交**。在二维曲面上中心附近去掉中心后，写成测地极坐标就是\n\n$$I = \\mathrm{d}\\rho^{2}+G(\\rho,\\theta)\\,\\mathrm{d}\\theta^{2},\\qquad \\sqrt{G} = \\rho+O(\\rho^{3}).$$",
+   "notes": "径向长度保持与角向正交是关于指数映射微分的结论。在法邻域内，除中心外的点可以用长度 $\\rho$ 与单位初始方向表示，二维时初始方向即角度 $\\theta$。越过割迹后，初始向量可能不唯一；给定定义域内的初始向量，指数映射仍为单值。\n\n角向长度系数的高阶展开及其与曲率的关系见 `prop.geodesic-circle-length` 的证明。",
    "refs": [
     "do Carmo, Differential Geometry of Curves and Surfaces, 第 4 章「曲面的内蕴几何」· 高斯引理与测地极坐标",
     "Petersen, Riemannian Geometry, 「高斯引理与法坐标」一章",
@@ -115763,11 +115828,11 @@
    ],
    "label_en": "Orientable Surface",
    "title_en": "Orientable Surface",
-   "statement_en": "**What this does:** determines whether a consistent front side of the entire surface can be chosen continuously. This determines whether one can choose an oriented area form, global normal and Gauss map consistently, and provides the orientation in the oriented Stokes formula.\n\nFirst clarify the meaning of surface here. A point set $S\\subseteq\\mathbb{R}^{3}$ is a **$C^2$ embedded surface** if it is covered by a family of $C^2$ regular parametrizations $r_{\\alpha} : U_{\\alpha}\\to S$, each a homeomorphism onto a relatively open subset of the surface, whose parameter changes on overlaps and their inverses are all $C^2$ maps. Such a family of parametrizations is called a covering atlas, and each parametrization is a coordinate chart.\n\nThe image of a single regular parametrization satisfying the homeomorphism condition above (`def.regular-surface`) is a special case; closed surfaces such as the sphere and torus, however, require several charts.\n\nIf there exists a **continuous** unit normal vector field $n : S\\to\\mathbb{R}^{3}$ (at each point, $n(p)\\perp T_{p}S$, $\\lVert n(p)\\rVert = 1$), then $S$ is **orientable**, $n$ is an **orientation** of it, and $(S,n)$ is an **oriented surface**. For equivalent criteria see `prop.surface-orientation`.\n**Examples:** spheres, tori, graphs of any $C^2$ function $z=f(x,y)$, and the image of any **global coordinate chart** (a homeomorphism onto its image satisfying the above $C^2$ chart conditions) are orientable. But a single parametrization is not sufficient: the standard parametrization of the Möbius strip without boundary still has $r_{u} \\times r_{v} \\ne 0$, although its image is nonorientable (the relation $r(u+2\\pi, -v) = r(u,v)$ identifies opposite orientations). The **Möbius strip** is nonorientable: going once around the strip reverses the normal.",
+   "statement_en": "**What this does:** determines whether a consistent front side of the entire surface can be chosen continuously. This determines whether one can choose an oriented area form, global normal and Gauss map consistently, and provides the orientation in the oriented Stokes formula.\n\nFirst clarify the meaning of surface here. A point set $S\\subseteq\\mathbb{R}^{3}$ is a **$C^2$ embedded surface** if it is covered by a family of $C^2$ regular parametrizations $r_{\\alpha} : U_{\\alpha}\\to S$, each a homeomorphism onto a relatively open subset of the surface, whose parameter changes on overlaps and their inverses are all $C^2$ maps. Such a family of parametrizations is called a covering atlas, and each parametrization is a coordinate chart. For a point $p\\in S$, define the tangent vector space $T_pS$ as the image of the differential of any coordinate chart containing $p$, at the corresponding parameter point. The differentials of the parameter changes on overlaps are invertible, so the chain rule makes this image independent of the chart (translate it to the image point to obtain the tangent plane).\n\nThe image of a single regular parametrization satisfying the homeomorphism condition above (`def.regular-surface`) is a special case; closed surfaces such as the sphere and torus, however, require several charts.\n\nIf there exists a **continuous** unit normal vector field $n : S\\to\\mathbb{R}^{3}$ (at each point, $n(p)\\perp T_{p}S$, $\\lVert n(p)\\rVert = 1$), then $S$ is **orientable**, $n$ is an **orientation** of it, and $(S,n)$ is an **oriented surface**. For equivalent criteria see `prop.surface-orientation`.\n**Examples:** spheres, tori, graphs of any $C^2$ function $z=f(x,y)$, and the image of any **global coordinate chart** (a homeomorphism onto its image satisfying the above $C^2$ chart conditions) are orientable. But a single parametrization is not sufficient: the standard parametrization of the Möbius strip without boundary still has $r_{u} \\times r_{v} \\ne 0$, although its image is nonorientable (the relation $r(u+2\\pi, -v) = r(u,v)$ identifies opposite orientations). The **Möbius strip** is nonorientable: going once around the strip reverses the normal.",
    "notes_en": "**Why the image of a global coordinate chart is automatically orientable:** $n = (r_{u}\\times r_{v})/\\lVert r_{u}\\times r_{v}\\rVert$ is a global unit normal (the **hypothesis** is that $r$ is a homeomorphism onto its image and satisfies the above $C^2$ chart conditions; a single parametrization is not sufficient, since the standard parametrization of the Möbius strip without boundary also satisfies $r_{u}\\times r_{v} \\ne 0$, while its image is nonorientable). Thus nonorientability can occur only on surfaces requiring several charts and involving orientation-reversing identifications. Orientation is a **global** property, not a pointwise property: at each point there are two possible normals, and the difficulty is choosing them consistently.\n\n**Application:** a closed connected oriented smooth embedded surface has a global Gauss map $n:S\\to S^2$. Kronecker's degree integral formula gives $\\int_S K\\,\\mathrm dA=4\\pi\\deg(n)$ (external reference: Petersen, §2, p.300; degree here is defined using the top-dimensional homology orientation classes of two closed connected oriented surfaces, not just for a self-map of the sphere). The oriented Stokes theorem and `thm.gauss-bonnet` also use compatible boundary orientations.\n\n⚠️ **Integration is still possible on nonorientable surfaces:** $\\mathrm{d}A$ does not change sign, so area is still defined. In general one cannot assign an integral to an ordinary top-degree differential form that depends on consistent orientation, and there is no global unit normal.\n\n**Relation among three descriptions.** In three-dimensional Euclidean space with its standard metric and orientation, a continuous unit normal to the surface determines an orientation, without assuming that the surface is connected. For equivalence of a continuous unit normal, an orientation-preserving atlas, and a unit area form see `prop.surface-orientation`. For a smooth embedded surface, this agrees with the oriented atlas definition of `def.orientable-manifold`. A nowhere-zero 2-form can also determine an orientation by declaring which frames it evaluates positively on. An unsigned area density is insufficient: for example, the Möbius strip has an area density but is nonorientable.",
    "translations": {
     "en": {
-     "status": "reviewed",
+     "status": "draft",
      "version": "v1.0.0",
      "fields": [
       "statement",
@@ -115779,13 +115844,13 @@
       "notes"
      ],
      "fieldStatus": {
-      "statement": "reviewed",
-      "notes": "reviewed",
+      "statement": "draft",
+      "notes": "draft",
       "name": "derived"
      },
      "staleFields": [],
      "basedOn": {
-      "statement": "v1.0.0#9b3cda90",
+      "statement": "v1.0.0#76d19de5",
       "notes": "v1.0.0#fcdaf195"
      }
     }
@@ -115805,8 +115870,8 @@
     "定向",
     "法向场"
    ],
-   "statement": "**在做什么**：判断能不能在整张曲面上连续地选一个「正面」—— 这决定了能否一致地选取有向面积形式、整体法向与 Gauss 映射，并为有向 Stokes 公式提供定向。\n\n先说清「曲面」在这里的意思：点集 $S\\subseteq\\mathbb{R}^{3}$ 叫**$C^2$ 嵌入曲面**，如果它被一族 $C^2$ 正则参数化 $r_{\\alpha} : U_{\\alpha}\\to S$ 覆盖，每个参数化都是到曲面相对开子集的同胚，且重叠处的参数变换及其逆均为 $C^2$ 映射。这样的参数化族称为覆盖图册，其中每个参数化是一个坐标卡。\n\n单张满足上述同胚条件的正则参数化的像（`def.regular-surface`）是特例，但球面、环面这类闭曲面必须用多张卡拼。\n\n若存在**连续**的单位法向量场 $n : S\\to\\mathbb{R}^{3}$（每点 $n(p)\\perp T_{p}S$、$\\lVert n(p)\\rVert = 1$），称 $S$ **可定向**，$n$ 叫它的一个**定向**，$(S,n)$ 叫**定向曲面**。等价判据见 `prop.surface-orientation`。\n**例**：球面、环面、任何 $C^2$ 函数的图 $z=f(x,y)$、任何**整体坐标卡**（到像的同胚，且满足上述 $C^2$ 坐标卡条件）的像，都可定向 —— 但「单张参数化」不够：去掉边界的 Möbius 带的标准参数式 $r_{u} \\times r_{v} \\ne 0$ 仍然给出不可定向的像（$r(u+2\\pi, -v) = r(u,v)$ 把反向识别回去了）。**Möbius 带**不可定向 —— 沿带子走一圈，法向会翻过来。",
-   "notes": "**为什么整体坐标卡的像自动可定向**：$n = (r_{u}\\times r_{v})/\\lVert r_{u}\\times r_{v}\\rVert$ 是整体单位法向（**前提**：$r$ 是到其像的同胚且满足上述 $C^2$ 坐标卡条件 —— 单张参数化不够，去掉边界的 Möbius 带的标准参数式也满足 $r_{u}\\times r_{v} \\ne 0$，像却不可定向）。所以「不可定向」只可能发生在需要多张卡拼、且有反向识别的曲面上 —— 定向是**整体**性质，不是逐点性质（每点都有两个法向可选，难处在于选得一致）。\n\n**应用**：闭连通定向光滑嵌入曲面有整体 Gauss 映射 $n:S\\to S^2$。Kronecker 的度数积分公式给出 $\\int_S K\\,\\mathrm dA=4\\pi\\deg(n)$（外引 Petersen §2，p.300；此处的度由两闭连通定向曲面的顶维同调定向类定义，非仅球面自映射）。有向 Stokes 定理及 `thm.gauss-bonnet` 也使用相容的边界定向。\n\n⚠️ **不可定向曲面上仍能积分**：$\\mathrm{d}A$ 本身不变号，面积照样有定义；一般不能给普通顶次微分形式指定依赖一致定向的积分，也没有整体单位法向。\n\n\n\n**三种描述的关系。** 在带标准度量和定向的三维欧氏空间中，曲面的连续单位法向确定一个定向，无须假设曲面连通。连续单位法向、保向图册与单位面积形式的等价性见 `prop.surface-orientation`。在光滑嵌入曲面的情形，这正与 `def.orientable-manifold` 的定向图册定义相符。处处非零的二形式也能通过指定哪些标架上取值为正来确定定向。无符号的面积密度却不够，例如 Möbius 带有面积密度但不可定向。",
+   "statement": "**在做什么**：判断能不能在整张曲面上连续地选一个「正面」—— 这决定了能否一致地选取有向面积形式、整体法向与 Gauss 映射，并为有向 Stokes 公式提供定向。\n\n先说清「曲面」在这里的意思：点集 $S\\subseteq\\mathbb{R}^{3}$ 叫**$C^2$ 嵌入曲面**，如果它被一族 $C^2$ 正则参数化 $r_{\\alpha} : U_{\\alpha}\\to S$ 覆盖，每个参数化都是到曲面相对开子集的同胚，且重叠处的参数变换及其逆均为 $C^2$ 映射。这样的参数化族称为覆盖图册，其中每个参数化是一个坐标卡。点 $p\\in S$ 处的切向量空间 $T_pS$ 取任一含 $p$ 的坐标卡在对应参数点的微分之像；重叠处参数变换的微分可逆，链式法则保证该像与坐标卡的选取无关（将它平移至像点即得切平面）。\n\n单张满足上述同胚条件的正则参数化的像（`def.regular-surface`）是特例，但球面、环面这类闭曲面必须用多张卡拼。\n\n若存在**连续**的单位法向量场 $n : S\\to\\mathbb{R}^{3}$（每点 $n(p)\\perp T_{p}S$、$\\lVert n(p)\\rVert = 1$），称 $S$ **可定向**，$n$ 叫它的一个**定向**，$(S,n)$ 叫**定向曲面**。等价判据见 `prop.surface-orientation`。\n**例**：球面、环面、任何 $C^2$ 函数的图 $z=f(x,y)$、任何**整体坐标卡**（到像的同胚，且满足上述 $C^2$ 坐标卡条件）的像，都可定向 —— 但「单张参数化」不够：去掉边界的 Möbius 带的标准参数式 $r_{u} \\times r_{v} \\ne 0$ 仍然给出不可定向的像（$r(u+2\\pi, -v) = r(u,v)$ 把反向识别回去了）。**Möbius 带**不可定向 —— 沿带子走一圈，法向会翻过来。",
+   "notes": "**为什么整体坐标卡的像自动可定向**：$n = (r_{u}\\times r_{v})/\\lVert r_{u}\\times r_{v}\\rVert$ 是整体单位法向（**前提**：$r$ 是到其像的同胚且满足上述 $C^2$ 坐标卡条件 —— 单张参数化不够，去掉边界的 Möbius 带的标准参数式也满足 $r_{u}\\times r_{v} \\ne 0$，像却不可定向）。所以「不可定向」只可能发生在需要多张卡拼、且有反向识别的曲面上 —— 定向是**整体**性质，不是逐点性质（每点都有两个法向可选，难处在于选得一致）。\n\n**应用**：闭连通定向光滑嵌入曲面有整体 Gauss 映射 $n:S\\to S^2$。Kronecker 的度数积分公式给出 $\\int_S K\\,\\mathrm dA=4\\pi\\deg(n)$（外引 Petersen §2，p.300；此处的度由两闭连通定向曲面的顶维同调定向类定义，非仅球面自映射）。有向 Stokes 定理及 `thm.gauss-bonnet` 也使用相容的边界定向。\n\n⚠️ **不可定向曲面上仍能积分**：$\\mathrm{d}A$ 本身不变号，面积照样有定义；一般不能给普通顶次微分形式指定依赖一致定向的积分，也没有整体单位法向。\n\n**三种描述的关系。** 在带标准度量和定向的三维欧氏空间中，曲面的连续单位法向确定一个定向，无须假设曲面连通。连续单位法向、保向图册与单位面积形式的等价性见 `prop.surface-orientation`。在光滑嵌入曲面的情形，这正与 `def.orientable-manifold` 的定向图册定义相符。处处非零的二形式也能通过指定哪些标架上取值为正来确定定向。无符号的面积密度却不够，例如 Möbius 带有面积密度但不可定向。",
    "refs": [
     "do Carmo, Differential Geometry of Curves and Surfaces, §2-7, pp. 104–105, Proposition 1",
     "L. W. Tu, An Introduction to Manifolds, 2nd ed. (Universitext), §§21.3–21.5",
@@ -118704,7 +118769,7 @@
    "label_en": "Isolated Singularity",
    "title_en": "Isolated Singularity and Its Types",
    "statement_en": "A function holomorphic on a punctured disk can be classified by its limiting behavior toward the center.\n\nLet $f$ be holomorphic on the punctured neighborhood $B(a, \\varepsilon) \\setminus \\{a\\}$; call $a$ an **isolated singularity** of $f$. There are three classes according to its behavior as $z \\to a$:\n\n**(1) Removable singularity:** $\\lim_{z \\to a} f(z) = w_0 \\in \\mathbb{C}$ exists;\n\n**(2) Pole:** $\\lim_{z \\to a} f(z) = \\infty$;\n\n**(3) Essential singularity:** $\\lim_{z \\to a} f(z)$ does not exist as a finite value and is not $\\infty$.\n\nIf $a$ is a pole, the positive integer $m$ for which $(z-a)^m f(z)$ has a finite nonzero limit at $a$ is its order. For existence and uniqueness see `prop.laurent-singularity`.",
-   "notes_en": "The classification uses limits on the `def.riemann-sphere`. For the principal-part criterion see `prop.laurent-singularity` and for the range near essential singularities see `thm.casorati-weierstrass`. For example, $1/\\sin(1/z)$ has poles $1/(k\\pi)$ (nonzero integers $k$) accumulating at the origin. Thus the origin is not an isolated singularity of any of the three types.",
+   "notes_en": "The classification uses limits on the `def.riemann-sphere`. For the principal-part criterion see `prop.laurent-singularity` and for the range near essential singularities see `thm.casorati-weierstrass`. For example, $1/\\sin(1/z)$ has poles $1/(k\\pi)$ (nonzero integers $k$) accumulating at the origin. Hence the function is holomorphic on no punctured neighborhood of the origin, so the origin is not an isolated singularity and belongs to none of the three types.",
    "translations": {
     "en": {
      "status": "draft",
@@ -118726,7 +118791,7 @@
      "staleFields": [],
      "basedOn": {
       "statement": "v1.0.0#3987f387",
-      "notes": "v1.0.0#b3483b18"
+      "notes": "v1.0.0#3d13a2f4"
      }
     }
    },
@@ -118745,7 +118810,7 @@
     "本性奇点"
    ],
    "statement": "若一个函数在去心圆盘上全纯，可以按它趋近中心时的极限行为分类。\n\n设 $f$ 在去心邻域 $B(a, \\varepsilon) \\setminus \\{a\\}$ 上全纯，称 $a$ 是 $f$ 的**孤立奇点**。按 $z \\to a$ 时的行为分三类：\n\n**(1) 可去奇点**：$\\lim_{z \\to a} f(z) = w_0 \\in \\mathbb{C}$ 存在；\n\n**(2) 极点**：$\\lim_{z \\to a} f(z) = \\infty$；\n\n**(3) 本性奇点**：$\\lim_{z \\to a} f(z)$ 不存在，也不为 $\\infty$。\n\n若 $a$ 是极点，称使 $(z-a)^m f(z)$ 在 $a$ 处有非零有限极限的正整数 $m$ 为极点的阶。其存在性与唯一性见 `prop.laurent-singularity`。",
-   "notes": "分类使用 `def.riemann-sphere` 中的极限。主部判据见 `prop.laurent-singularity`，本性奇点附近的值域见 `thm.casorati-weierstrass`。例如 $1/\\sin(1/z)$ 有极点 $1/(k\\pi)$（非零整数 $k$）聚到原点，因此原点不属于这三类。",
+   "notes": "分类使用 `def.riemann-sphere` 中的极限。主部判据见 `prop.laurent-singularity`，本性奇点附近的值域见 `thm.casorati-weierstrass`。例如 $1/\\sin(1/z)$ 有极点 $1/(k\\pi)$（非零整数 $k$）聚到原点。于是该函数在原点的任何去心邻域上都不全纯，原点不是孤立奇点，不属于上述三类中的任何一类。",
    "refs": [
     "王晓光《复变函数》，高等教育出版社，2025，§21.4",
     "Ahlfors, Complex Analysis, 3rd ed., Ch. 4, §3.2, pp. 127–129"
@@ -127688,8 +127753,9 @@
    "statement": "设 $p:P\\to G$ 是光滑 Lie 群同态，$G$ 连通，且单位元处的微分 $\\mathrm dp_e$ 为线性同构。则 $p$ 是满射局部微分同胚，也是覆叠映射；它的核是闭离散子群。",
    "notes": "不要求定义域连通或靶群单连通。单连通的靶能推出连通定义域上的覆叠同构，这一额外步骤用于 `thm.lie-hom-integration`。",
    "refs": [
-    "J. M. Lee, Introduction to Smooth Manifolds, 2nd ed., Theorem 20.19 and Corollary 20.20, pp. 530–531（原书用 Lie 代数作用证明）",
-    "P. Etingof, 18.745: Lie Groups and Lie Algebras, I, lecture notes (PDF of 20 May 2021), Theorem 8.2, p. 46, Proposition 8.13, p. 50（图像子代数与覆叠的证法，原文只列出要点）"
+    "J. M. Lee, Introduction to Smooth Manifolds, 2nd ed., Theorem 20.19 and Corollary 20.20, pp. 530–531（原书用 Lie 代数作用证明）（实读此定理及推论为 Lie 同态积分和单连通群同构背景，并非本条覆叠命题的原书证明。 / These inspected results concern integration of Lie homomorphisms and simply connected group isomorphism, not the source of the present covering proof.）",
+    "P. Etingof, 18.745: Lie Groups and Lie Algebras, I, lecture notes (PDF of 20 May 2021), Theorem 8.2, p. 46, Proposition 8.13, p. 50（既有背景参考，本次未重新核其原文及证明范围，不据此认定本条证明出处。 / Inherited background reference; the original text and its proof scope were not reverified, and it is not claimed as the origin of the current proof.）",
+    "J. M. Lee, Introduction to Smooth Manifolds, 2nd ed., Theorem 21.31, p. 557（实读原书，两端 Lie 群均连通时的覆叠、局部微分同胚及单位元微分同构的等价刻画，证明用离散核商与开子群。本图命题从原 Lie 同态积分证明的覆叠段拆出并补全闭离散核，直接用核平移构造覆叠片，只要求靶群连通，源群可不连通；不归为 Lee 原书的一般情形或同一证明。 / Verified theorem for two connected Lie groups: equivalence of covering, local diffeomorphism and an isomorphism on the derivative at the identity, using the discrete-kernel quotient and the open subgroup argument. The graph proof adapts the covering part of the earlier Lie integration proof, establishes the closed discrete kernel and constructs sheets by kernel translates; only the target is required connected, so this is neither the general result stated in Lee nor the same proof.）"
    ]
   },
   {
@@ -128111,7 +128177,7 @@
      },
      "staleFields": [],
      "basedOn": {
-      "statement": "v1.0.0#6419a83c",
+      "statement": "v1.0.0#f438e6fc",
       "notes": "v1.0.0#4638f6cb"
      }
     }
@@ -128130,7 +128196,7 @@
     "零点的阶",
     "孤立性"
    ],
-   "statement": "设 $f$ 在区域 $\\Omega$ 上全纯、$f(z_{0}) = 0$ 且 $f$ 在 $z_{0}$ 的每个邻域内都不恒为零。则存在**唯一**的整数 $m \\ge 1$ 与在 $z_{0}$ 附近全纯的 $g$，使\n\n$$f(z) = (z - z_{0})^{m}\\, g(z), \\qquad g(z_{0}) \\ne 0.$$\n\n$m$ 叫 $z_{0}$ 处零点的**阶**。于是 $z_{0}$ 是 $f$ 的孤立零点，并且非恒零全纯函数的零点集在 $\\Omega$ 内**没有聚点**。在此假设下，$f$ 在 $z_0$ 有 $m$ 阶零点，当且仅当 $1/f$ 在该点有 $m$ 阶极点。",
+   "statement": "设 $f$ 在区域 $\\Omega$ 上全纯、$f(z_{0}) = 0$ 且 $f$ 在 $z_{0}$ 的每个邻域内都不恒为零。则存在**唯一**的整数 $m \\ge 1$ 与 $z_{0}$ 处唯一的全纯函数芽 $g$，使\n\n$$f(z) = (z - z_{0})^{m}\\, g(z), \\qquad g(z_{0}) \\ne 0.$$\n\n$m$ 叫 $z_{0}$ 处零点的**阶**。于是 $z_{0}$ 是 $f$ 的孤立零点，并且非恒零全纯函数的零点集在 $\\Omega$ 内**没有聚点**。在此假设下，$f$ 在 $z_0$ 有 $m$ 阶零点，当且仅当 $1/f$ 在该点有 $m$ 阶极点。",
    "notes": "零点阶数是 Taylor 展开中首个非零项的指数。区域的连通性不可省：在两个不交圆盘上分别取常值零和一，整个函数不是恒零，零点却不孤立。",
    "refs": [
     "王晓光《复变函数》，高等教育出版社，2025，§11.3",
@@ -129225,7 +129291,7 @@
    "refs": [
     "王晓光《复变函数》，高等教育出版社，2025，§10.2",
     "Ahlfors, Complex Analysis (3rd ed.), Ch. 5 §1.1",
-    "Stein–Shakarchi, Complex Analysis, Ch. 2, Theorems 5.2–5.3"
+    "Stein–Shakarchi, Complex Analysis, Ch. 2, Theorems 5.2–5.3（以上均为既有结论参考，未核原书证明出处；本图从原 Weierstrass 收敛证明的 Cauchy 高阶导数估计段拆出，补空紧集及有限部分和应用。 / The references above are inherited for the result; original book proof origins are unverified. The graph proof extracts the Cauchy higher-derivative estimate from the earlier Weierstrass convergence proof, adds the empty-compact case and applies it to finite partial sums.）"
    ]
   },
   {
@@ -129279,7 +129345,7 @@
    "statement": "指数映射 $\\exp:\\mathbb C\\to\\mathbb C\\setminus\\{0\\}$ 是万有覆叠。若 $w\\ne0$ 且 $e^u=w$，则 $\\exp^{-1}(w)=u+2\\pi i\\mathbb Z$。",
    "notes": "这利用指数的特殊全局结构，不是任意局部双全纯映射都是覆叠。局部逆见 `prop.exp-local-inverse`。",
    "refs": [
-    "王晓光《复变函数》，高等教育出版社，2025，§15.3",
+    "王晓光《复变函数》，高等教育出版社，2025，§15.3（以上为既有结论参考，未核原书证明出处；本图从原指数局部逆证明的水平带和割平面覆叠段拆出，补明满射并用复平面凸性给出固定端点的直线同伦。 / The two references are inherited for the result; their original proof origins are unverified. The current graph proof extracts the strip and slit-plane covering argument from the prior exponential local inverse proof, makes surjectivity explicit, and uses convexity of the plane for a straight-line homotopy fixing endpoints.）",
     "Ahlfors, Complex Analysis (3rd ed.), Ch. 2 §§3.1, 3.4"
    ]
   },
@@ -129328,7 +129394,7 @@
    "statement": "设 $X$ 为非空连通拓扑空间，$h:X\\to\\mathbb C\\setminus\\{0\\}$ 连续。若连续函数 $L_1,L_2:X\\to\\mathbb C$ 满足 $e^{L_1(x)}=e^{L_2(x)}=h(x)$（$x\\in X$），则存在唯一整数 $k\\in\\mathbb Z$，使 $L_1-L_2=2\\pi i k$ 在全 $X$ 上成立。",
    "notes": "当 $X$ 不连通时，差在各连通分支上常值，且对应整数函数局部常值，不必在全空间恒定。空空间上任何整数均满足恒等式，故唯一性需要非空。全纯对数的定义见 `def.holomorphic-logarithm`。",
    "refs": [
-    "王晓光《复变函数》，高等教育出版社，2025，§15.3",
+    "王晓光《复变函数》，高等教育出版社，2025，§15.3（以上为既有结论参考，未核原书证明出处；本图从原指数局部逆证明末尾连续对数差段拆出，以覆叠纤维及连通像的离散性推出，非空性保证相差整数唯一。 / The two references are inherited for the result; their original proof origins are unverified. Extracted from the final difference-of-continuous-logarithms part of the previous exponential local inverse proof, using the covering fiber and the discreteness of the connected image. Nonemptiness ensures uniqueness of the integer.）",
     "Ahlfors, Complex Analysis (3rd ed.), Ch. 2 §§3.1, 3.4"
    ]
   },
@@ -129762,11 +129828,12 @@
    "label": "整函数的阶与型",
    "title": "整函数的阶与型：最大模的增长指标",
    "satellites": [
-    "prop.entire-order-examples"
+    "prop.entire-order-examples",
+    "prop.entire-order-growth-bound"
    ],
    "title_en": "order and type of an entire function",
    "statement_en": "Let $f$ be entire. Its **order** is defined by the limit superior as the radius tends to positive infinity:\n\n$$\\rho := \\limsup_{r \\to \\infty} \\frac{\\log^{+} \\log^{+} M(r)}{\\log r},\\qquad M(r) := \\max_{|z| = r} |f(z)|.$$\n\nwhere $\\log^{+} x = \\log\\max(x,1)\\ (x\\ge0)$. If $0 < \\rho < \\infty$, define its **type** by\n\n$$\\sigma := \\limsup_{r \\to \\infty} \\frac{\\log^{+} M(r)}{r^{\\rho}} \\in [0, \\infty].$$",
-   "notes_en": "The expression $\\log^+$ assigns order $0$ to constant entire functions, including the zero function. If $\\rho$ is finite, then for any $s>\\rho$ one has $\\log^+ M(r)\\le r^s$ for all sufficiently large $r$: apply the definition of order as a limit superior directly to $s$. Conversely, if $\\log^+ M(r)\\le Cr^s$ holds for all sufficiently large $r$ ($C>0$, $s>0$), then $\\rho\\le s$. Thus the order also equals the infimum of positive exponents admitting an exponential growth bound; it does not follow that the same kind of bound must hold at the critical exponent itself.",
+   "notes_en": "The expression $\\log^+$ assigns order $0$ to constant entire functions, including the zero function. For the growth-bound characterization of order and its proof, see `prop.entire-order-growth-bound`.",
    "translations": {
     "en": {
      "status": "draft",
@@ -129788,7 +129855,7 @@
      "staleFields": [],
      "basedOn": {
       "statement": "v1.0.0#9ae2f249",
-      "notes": "v1.0.0#6fa52f57"
+      "notes": "v1.0.0#dc91d733"
      }
     }
    },
@@ -129807,7 +129874,7 @@
     "Hadamard"
    ],
    "statement": "设 $f$ 是整函数。它的**阶**用半径趋于正无穷时的上极限定义为\n\n$$\\rho := \\limsup_{r \\to \\infty} \\frac{\\log^{+} \\log^{+} M(r)}{\\log r},\\qquad M(r) := \\max_{|z| = r} |f(z)|.$$\n\n其中 $\\log^{+} x = \\log\\max(x,1)\\ (x\\ge0)$。若 $0 < \\rho < \\infty$，再定义**型**\n\n$$\\sigma := \\limsup_{r \\to \\infty} \\frac{\\log^{+} M(r)}{r^{\\rho}} \\in [0, \\infty].$$",
-   "notes": "用 $\\log^+$ 的写法约定常值整函数（包括零函数）的阶为 $0$。若 $\\rho$ 有限，则任意 $s>\\rho$ 都有 $\\log^+ M(r)\\le r^s$ 对充分大的 $r$ 成立：直接把阶的上极限定义应用于 $s$ 即可。反过来，若对充分大的 $r$ 有 $\\log^+ M(r)\\le Cr^s$（$C>0$，$s>0$），则 $\\rho\\le s$。所以阶也等于允许指数增长界的正指数下确界；不能据此断言在临界指数处一定满足同样的界。",
+   "notes": "用 $\\log^+$ 的写法约定常值整函数（包括零函数）的阶为 $0$。阶的增长界刻画及其证明见 `prop.entire-order-growth-bound`。",
    "refs": [
     "Yum-Tong Siu, Weierstrass and Hadamard Factorization of Entire Functions, Harvard Math 213a (Fall 2024), p. 4（增长阶的等价定义）",
     "R. Gardner, Complex Analysis notes, XI.2 The Genus and Order of an Entire Function, p. 5, Prop. XI.2.15 and Definition (2017 revision), https://faculty.etsu.edu/gardnerr/5510/notes/XI-2.pdf#page=5（最大模阶与型；常值情形采用本图 log+ 约定）"
@@ -130622,6 +130689,61 @@
    "refs": [
     "UC San Diego, Math 220, Winter 2026, Lecture 24, p. 2, Runge C, https://mathweb.ucsd.edu/~doprea/220w26/lec24.pdf#page=2",
     "Stony Brook University, MAT 536, Spring 2024, Theorem 4.27, https://www.math.stonybrook.edu/~bishop/classes/math536.S24/chap4.pdf#page=57"
+   ]
+  },
+  {
+   "id": "prop.entire-order-growth-bound",
+   "type": "proposition",
+   "label": "整函数阶的增长界刻画",
+   "title": "整函数阶的增长界刻画",
+   "orbitOf": "def.entire-order",
+   "label_en": "Order via growth bounds",
+   "title_en": "Growth-bound characterization of the order of an entire function",
+   "statement_en": "Let $f$ be entire with order $\\rho$, and let $M(r)$ be its maximum modulus on the circle $|z|=r$. If $\\rho<\\infty$, then for every $s>\\rho$, all sufficiently large $r$ satisfy $\\log^{+}M(r)\\le r^s$. Conversely, if there exist $C>0$ and $s>0$ such that all sufficiently large $r$ satisfy $\\log^{+}M(r)\\le Cr^s$, then $\\rho\\le s$.\n\nHence $\\rho$ equals the infimum of positive exponents $s$ admitting such a growth bound; if there are no such exponents, the infimum is taken to be $\\infty$, and in that case $\\rho=\\infty$.",
+   "notes_en": "The guaranteed exponent is strictly greater than the order $\\rho$; this does not imply the same growth bound at the critical exponent $s=\\rho$.",
+   "translations": {
+    "en": {
+     "status": "draft",
+     "version": "v1.0.0",
+     "fields": [
+      "statement",
+      "notes",
+      "name"
+     ],
+     "creative": [
+      "statement",
+      "notes"
+     ],
+     "fieldStatus": {
+      "statement": "draft",
+      "notes": "draft",
+      "name": "derived"
+     },
+     "staleFields": [],
+     "basedOn": {
+      "statement": "v1.0.0#397af67f",
+      "notes": "v1.0.0#bddb1e01"
+     }
+    }
+   },
+   "en_page": "nodes/prop.entire-order-growth-bound.en.md",
+   "en_html": true,
+   "region": "complex",
+   "regions": [
+    "complex"
+   ],
+   "cluster": "analysis.entire",
+   "layer": 27,
+   "tags": [
+    "整函数",
+    "增长阶",
+    "增长界"
+   ],
+   "statement": "设 $f$ 为整函数，阶为 $\\rho$，$M(r)$ 为圆周 $|z|=r$ 上的最大模。若 $\\rho<\\infty$，则每个 $s>\\rho$ 都使充分大的 $r$ 满足 $\\log^{+}M(r)\\le r^s$。反之，若存在 $C>0$ 与 $s>0$，使充分大的 $r$ 满足 $\\log^{+}M(r)\\le Cr^s$，则 $\\rho\\le s$。\n\n因此 $\\rho$ 等于允许此类增长界的正指数 $s$ 的下确界；若没有这样的正指数，约定下确界为 $\\infty$，此时 $\\rho=\\infty$。",
+   "notes": "这里保证的是严格大于阶 $\\rho$ 的指数；在临界指数 $s=\\rho$ 处不能据此断言同样的增长界。",
+   "refs": [
+    "Yum-Tong Siu, Weierstrass and Hadamard Factorization of Entire Functions, Harvard Math 213a (Fall 2024), p. 4（增长阶的等价定义）",
+    "R. Gardner, Complex Analysis notes, XI.2 The Genus and Order of an Entire Function, p. 5, Prop. XI.2.15 and Definition (2017 revision), https://faculty.etsu.edu/gardnerr/5510/notes/XI-2.pdf#page=5（最大模阶与型；常值情形采用本图 log+ 约定）"
    ]
   },
   {
@@ -132782,7 +132904,7 @@
    "statement": "设 $p : E \\to B$ 是覆叠映射，$p(e_{0}) = b_{0}$。\n\n**道路提升**：对任意道路 $\\alpha : [0, 1] \\to B$ 且 $\\alpha(0) = b_{0}$，存在**唯一**的道路\n\n$$\\tilde{\\alpha} : [0, 1] \\longrightarrow E,\\qquad \\tilde{\\alpha}(0) = e_{0},\\quad p \\circ \\tilde{\\alpha} = \\alpha.$$",
    "notes": "初始值决定所属片。不要求全空间或底空间连通；给定基点已排除空空间。方形同伦提升见 `thm.lifting`。",
    "refs": [
-    "A. Hatcher, Algebraic Topology, §1.3, Proposition 1.30 and its path-lifting consequences, p. 60"
+    "A. Hatcher, Algebraic Topology, §1.3, Proposition 1.30 and its path-lifting consequences, p. 60（实读原书印刷第60页，命题1.30后取参数空间为单点得到道路提升。本图由原提升引理的区间分段证明拆出，使用 Lebesgue 数、覆叠片逆映射和有限闭集粘合直接证明，不是原书该一句推论的逐字证明。 / Verified printed p. 60: path lifting follows from Proposition 1.30 by taking the parameter space to be a point. The graph proof extracts the interval-subdivision part of the previous lifting lemma and gives the direct Lebesgue-number, inverse-sheet and finite closed-pasting argument, not the book’s short deduction verbatim.）"
    ]
   },
   {
@@ -132830,7 +132952,7 @@
    "statement": "设 $p:(E,e_0)\\to(B,b_0)$ 为覆叠映射，则诱导同态 $p_*:\\pi_1(E,e_0)\\to\\pi_1(B,b_0)$ 为单射。不要求总空间或底空间道路连通。",
    "notes": "仅使用指定基点处的提升唯一性，不需遍历全空间各道路分支。总空间道路连通时纤维基数与子群指数的关系见 `prop.covering-index`。",
    "refs": [
-    "A. Hatcher, Algebraic Topology, §1.3, Propositions 1.31–1.32, p. 61"
+    "A. Hatcher, Algebraic Topology, §1.3, Propositions 1.31–1.32, p. 61（实读原书印刷第61页，命题1.31的单射证明提升零伦同伦至常值道路；命题1.32是底空间和覆叠空间均道路连通时的层数与子群指数结论，仅为相关背景。本图从原覆叠指数证明首段拆出并展开边界提升唯一性，采用命题1.31的论证思想，而不是声称1.32证明本条。 / Verified printed p. 61: Proposition 1.31 proves injectivity via lifting a null homotopy to a constant path; Proposition 1.32 concerns sheet count and subgroup index for coverings with path-connected base and total space and is related background only. The graph proof extracts the initial injectivity part of the previous covering-index proof and expands boundary-lift uniqueness, using the method of 1.31, not attributing this proof to 1.32.）"
    ]
   },
   {
@@ -135932,10 +136054,10 @@
    "orbitOf": "def.mobius",
    "title_en": "classification of Möbius transformations",
    "statement_en": "Let $T(z) = (az + b)/(cz + d)$ with $ad - bc \\ne 0$ and assume $T$ is not the identity. Write $\\tau := a + d$ and $\\Delta := ad - bc$. Then $T$ has one or two fixed points on $\\widehat{\\mathbb{C}}$ and is classified by $\\tau^{2}/\\Delta$, which depends only on $T$ and is invariant under conjugation.\n\n1. $\\tau^{2}/\\Delta \\in [0, 4)$. **Elliptic.** Two fixed points, and $T$ is conjugate to a rotation $w\\mapsto e^{i\\theta}w$ with $e^{i\\theta}\\ne1$.\n2. $\\tau^{2}/\\Delta = 4$. **Parabolic.** One fixed point, and $T$ is conjugate to the translation $w\\mapsto w+1$.\n3. $\\tau^{2}/\\Delta \\in (4, \\infty)$. **Hyperbolic.** Two fixed points, and $T$ is conjugate to $w\\mapsto\\lambda w$ with $\\lambda>0$ and $\\lambda\\ne1$.\n4. $\\tau^{2}/\\Delta \\in\\mathbb{C}\\setminus[0,\\infty)$. **Loxodromic.** Two fixed points, and $T$ is conjugate to $w\\mapsto\\lambda w$ with $|\\lambda|\\ne1$ and $\\lambda\\notin(0,\\infty)$.",
-   "notes_en": "The transformation $T$ corresponds to the matrix $\\begin{pmatrix} a & b \\\\ c & d\\end{pmatrix}$ up to a nonzero scalar. The expression $\\tau^{2}/\\Delta = (\\lambda_{1} + \\lambda_{2})^{2}/(\\lambda_{1}\\lambda_{2})$ is the function $\\lambda + 1/\\lambda + 2$ of the eigenvalue ratio $\\lambda=\\lambda_1/\\lambda_2$. Interchanging the two fixed points replaces $\\lambda$ by $1/\\lambda$.\n\nViewed as orientation-preserving isometries of hyperbolic three-space, the four kinds of fractional linear transformations of $\\widehat{\\mathbb{C}}$ correspond respectively to rotation about an axis, horocyclic motion, translation along an axis and translation combined with rotation. Some texts include hyperbolic transformations among the loxodromic ones.",
+   "notes_en": "The transformation $T$ corresponds to the matrix $\\begin{pmatrix} a & b \\\\ c & d\\end{pmatrix}$ up to a nonzero scalar. The expression $\\tau^{2}/\\Delta = (\\lambda_{1} + \\lambda_{2})^{2}/(\\lambda_{1}\\lambda_{2})$ is the function $\\lambda + 1/\\lambda + 2$ of the eigenvalue ratio $\\lambda=\\lambda_1/\\lambda_2$. Interchanging the two fixed points replaces $\\lambda$ by $1/\\lambda$.\n\nViewed as orientation-preserving isometries of hyperbolic three-space, the four kinds of fractional linear transformations of $\\widehat{\\mathbb{C}}$ correspond respectively to rotation about an axis, horocyclic motion, translation along an axis and translation combined with rotation. Some texts include hyperbolic transformations among the loxodromic ones.\n\nHere the four names are assigned by the conjugacy normal forms: nonidentity rotations, nontrivial translations, positive real dilations other than the identity, and dilations whose multipliers are neither of unit modulus nor positive real. Swapping the two fixed points replaces the multiplier by its reciprocal without changing the type. The ratio of the squared trace to the determinant is a conjugacy-invariant criterion for these four types, whose equivalence is proved here; the trace of an arbitrary matrix is not itself the definition.",
    "translations": {
     "en": {
-     "status": "reviewed",
+     "status": "draft",
      "version": "v1.0.0",
      "fields": [
       "statement",
@@ -135948,13 +136070,13 @@
      ],
      "fieldStatus": {
       "statement": "reviewed",
-      "notes": "reviewed",
+      "notes": "draft",
       "name": "derived"
      },
      "staleFields": [],
      "basedOn": {
       "statement": "v1.0.0#80ac05d8",
-      "notes": "v1.0.0#149361e3"
+      "notes": "v1.0.0#2d4ad524"
      }
     }
    },
@@ -135973,7 +136095,7 @@
     "不动点"
    ],
    "statement": "设 $T(z) = (az + b)/(cz + d)$，$ad - bc \\ne 0$，且 $T$ 不是恒等。记 $\\tau := a + d$、$\\Delta := ad - bc$。$T$ 在 $\\widehat{\\mathbb{C}}$ 上有一个或两个不动点，按 $\\tau^{2}/\\Delta$（它只依赖 $T$，且共轭不变）分类：\n\n1. $\\tau^{2}/\\Delta \\in [0, 4)$：**椭圆型** —— 两个不动点，$T$ 共轭于旋转 $w\\mapsto e^{i\\theta}w$（$e^{i\\theta}\\ne1$）；\n2. $\\tau^{2}/\\Delta = 4$：**抛物型** —— 只有一个不动点，$T$ 共轭于平移 $w\\mapsto w+1$；\n3. $\\tau^{2}/\\Delta \\in (4, \\infty)$：**双曲型** —— 两个不动点，$T$ 共轭于 $w\\mapsto\\lambda w$（$\\lambda>0$，$\\lambda\\ne1$）；\n4. $\\tau^{2}/\\Delta \\in\\mathbb{C}\\setminus[0,\\infty)$：**斜驶型** —— 两个不动点，$T$ 共轭于 $w\\mapsto\\lambda w$，其中 $|\\lambda|\\ne1$ 且 $\\lambda\\notin(0,\\infty)$。",
-   "notes": "与矩阵的联系：$T$ 对应矩阵 $\\begin{pmatrix} a & b \\\\ c & d\\end{pmatrix}$（差一个非零纯量），$\\tau^{2}/\\Delta = (\\lambda_{1} + \\lambda_{2})^{2}/(\\lambda_{1}\\lambda_{2})$ 是特征值比 $\\lambda=\\lambda_1/\\lambda_2$ 的函数 $\\lambda + 1/\\lambda + 2$。交换两个不动点的顺序会把 $\\lambda$ 换成 $1/\\lambda$。\n\n把 $\\widehat{\\mathbb{C}}$ 上的分式线性变换看成双曲三维空间的保向等距时，这四类分别是绕轴旋转、极限圆运动、沿轴平移、平移加旋转。斜驶型在有些书里把双曲型也包括在内。",
+   "notes": "与矩阵的联系：$T$ 对应矩阵 $\\begin{pmatrix} a & b \\\\ c & d\\end{pmatrix}$（差一个非零纯量），$\\tau^{2}/\\Delta = (\\lambda_{1} + \\lambda_{2})^{2}/(\\lambda_{1}\\lambda_{2})$ 是特征值比 $\\lambda=\\lambda_1/\\lambda_2$ 的函数 $\\lambda + 1/\\lambda + 2$。交换两个不动点的顺序会把 $\\lambda$ 换成 $1/\\lambda$。\n\n把 $\\widehat{\\mathbb{C}}$ 上的分式线性变换看成双曲三维空间的保向等距时，这四类分别是绕轴旋转、极限圆运动、沿轴平移、平移加旋转。斜驶型在有些书里把双曲型也包括在内。\n\n这里四类名称按共轭标准形约定：非恒等旋转、非平凡平移、正实伸缩且不是恒等、以及既不是单位模也不是正实的伸缩。交换两不动点使伸缩参数互为倒数，不改变这些类别。迹平方与行列式之比只是判别此四类的共轭不变量，等价性由本条证明得出，不把某个任意矩阵的迹本身当作定义。",
    "refs": [
     "Ahlfors, Complex Analysis (3rd ed.), Ch. 3 · Linear Transformations（分类部分）",
     "Beardon, The Geometry of Discrete Groups, Ch. 2",
@@ -135988,10 +136110,10 @@
    "orbitOf": "def.mobius",
    "title_en": "Möbius transformations form a group",
    "statement_en": "All Möbius transformations form a group under composition, denoted $\\operatorname{PGL}(2, \\mathbb{C})$, isomorphic to the group of invertible complex matrices of size $2 \\times 2$ modulo nonzero scalar matrices:\n$$\\mathrm{PGL}(2,\\mathbb C)=\\mathrm{GL}(2,\\mathbb C)/\\{\\lambda I:\\lambda\\in\\mathbb C^\\times\\}.$$\n\nIf $T(z)=(az+b)/(cz+d)$, then $T^{-1}(w)=(dw-b)/(-cw+a)$.",
-   "notes_en": "Studying holomorphy in local coordinates on the sphere further gives `thm.sphere-automorphisms`.",
+   "notes_en": "Studying holomorphy in local coordinates on the sphere further gives `thm.sphere-automorphisms`.\n\nThe isomorphism above realizes `def.projective-linear-group` when $n=2, K=\\mathbb C$ as a concrete transformation group; its kernel is computed in the proof of this proposition.",
    "translations": {
     "en": {
-     "status": "reviewed",
+     "status": "draft",
      "version": "v1.0.0",
      "fields": [
       "statement",
@@ -136004,13 +136126,13 @@
      ],
      "fieldStatus": {
       "statement": "reviewed",
-      "notes": "reviewed",
+      "notes": "draft",
       "name": "derived"
      },
      "staleFields": [],
      "basedOn": {
       "statement": "v1.0.0#75f71d77",
-      "notes": "v1.0.0#103d268e"
+      "notes": "v1.0.0#4e40fc23"
      }
     }
    },
@@ -136029,7 +136151,7 @@
     "自同构"
    ],
    "statement": "所有分式线性变换在复合下构成一个群，记作 $\\operatorname{PGL}(2, \\mathbb{C})$，它同构于 $2 \\times 2$ 可逆复矩阵群模去非零标量矩阵：\n$$\\mathrm{PGL}(2,\\mathbb C)=\\mathrm{GL}(2,\\mathbb C)/\\{\\lambda I:\\lambda\\in\\mathbb C^\\times\\}.$$\n\n若 $T(z)=(az+b)/(cz+d)$，则 $T^{-1}(w)=(dw-b)/(-cw+a)$。",
-   "notes": "在球面局部坐标中考察全纯性，可进一步得到 `thm.sphere-automorphisms`。",
+   "notes": "在球面局部坐标中考察全纯性，可进一步得到 `thm.sphere-automorphisms`。\n\n以上同构是 `def.projective-linear-group` 在 $n=2, K=\\mathbb C$ 时的具体变换实现；其核的计算由本条证明给出。",
    "refs": [
     "Ahlfors, Complex Analysis (3rd ed.), Ch. 3 · Linear Transformations",
     "J. Orloff, Complex Variables with Applications, MIT 18.04 (2018), §10.7, pp. 4–6"
@@ -136148,15 +136270,16 @@
   {
    "id": "prop.joukowski",
    "type": "proposition",
-   "label": "Joukowski 映射",
+   "label": "Joukowski 映射的性质",
    "title": "Joukowski 映射把单位圆外部映到裂平面",
-   "label_en": "the Joukowski map",
-   "title_en": "the Joukowski map",
-   "statement_en": "The Joukowski map $J(z)=\\tfrac12(z+1/z)$ is defined on $\\mathbb C\\setminus\\{0\\}$.\n\n1. The unit circle maps onto the segment $[-1,1]$. Each interior point of the segment has two preimages and each endpoint has one.\n2. The circle $|z|=r>1$ maps to an ellipse with foci $\\pm1$.\n3. Restricted to $|z|>1$, the map $J$ is a biholomorphism onto $\\mathbb C\\setminus[-1,1]$.",
+   "orbitOf": "def.joukowski",
+   "label_en": "Properties of the Joukowski map",
+   "title_en": "Joukowski map: images of circles and exterior biholomorphism",
+   "statement_en": "Let $J$ be the `def.joukowski`.\n\n1. The unit circle maps onto the segment $[-1,1]$. Each interior point of the segment has two preimages and each endpoint has one.\n2. The circle $|z|=r>1$ maps to an ellipse with foci $\\pm1$.\n3. Restricted to $|z|>1$, the map $J$ is a biholomorphism onto $\\mathbb C\\setminus[-1,1]$.",
    "notes_en": "Reciprocation gives $J(z)=J(1/z)$, precluding a single-valued inverse on the entire punctured plane. As $r$ decreases to $1$, the semiminor axis of the ellipse tends to zero.\n\nThe map also produces Joukowski airfoils. Choose a suitable off-center circle through $1$ enclosing $-1$. The image of the circle at the critical point $1$ can form a sharp trailing edge. Conformal maps preserve harmonicity, allowing a potential flow model outside a circle to be transferred to the exterior of the airfoil.",
    "translations": {
     "en": {
-     "status": "reviewed",
+     "status": "draft",
      "version": "v1.0.0",
      "fields": [
       "statement",
@@ -136168,13 +136291,13 @@
       "notes"
      ],
      "fieldStatus": {
-      "statement": "reviewed",
+      "statement": "draft",
       "notes": "reviewed",
       "name": "derived"
      },
      "staleFields": [],
      "basedOn": {
-      "statement": "v1.0.0#1ffc3770",
+      "statement": "v1.0.0#7c9229c2",
       "notes": "v1.0.0#4839e757"
      }
     }
@@ -136193,7 +136316,7 @@
     "共形映射",
     "机翼"
    ],
-   "statement": "Joukowski 映射 $J(z)=\\tfrac12(z+1/z)$ 定义在 $\\mathbb C\\setminus\\{0\\}$ 上。\n\n1. 单位圆映到线段 $[-1,1]$，线段内点各有两个原像，端点各有一个。\n2. 圆 $|z|=r>1$ 映到以 $\\pm1$ 为焦点的椭圆。\n3. 限制在 $|z|>1$ 时，$J$ 双全纯地映到 $\\mathbb C\\setminus[-1,1]$。",
+   "statement": "设 $J$ 为 `def.joukowski`。\n\n1. 单位圆映到线段 $[-1,1]$，线段内点各有两个原像，端点各有一个。\n2. 圆 $|z|=r>1$ 映到以 $\\pm1$ 为焦点的椭圆。\n3. 限制在 $|z|>1$ 时，$J$ 双全纯地映到 $\\mathbb C\\setminus[-1,1]$。",
    "notes": "倒数变换使 $J(z)=J(1/z)$，所以不能在整个穿孔平面上取单值逆映射。随 $r$ 下降到 $1$，椭圆短半轴趋于零。\n\n这一映射也用于构造 Joukowski 翼型。选取过 $1$、内部含 $-1$ 的适当偏心圆，圆周在临界点 $1$ 处的像可形成尖锐后缘。共形映射保持调和性，因而能把圆外的势流模型用于翼型外部。",
    "refs": [
     "University of South Carolina, MATH 552, Solution to Problem 6 Page 45, Joukowski mapping, https://people.math.sc.edu/howard/Classes/552/j.pdf"
@@ -136267,8 +136390,8 @@
    ],
    "label_en": "prime end",
    "title_en": "prime end",
-   "statement_en": "Let $\\Omega\\subset\\mathbb C$ be a simply connected domain other than the entire plane, and fix $z_0\\in\\Omega$. Boundaries, closures, and diameters are taken on the Riemann sphere. A **crosscut** $C$ is an open Jordan arc in $\\Omega$, that is, the image of an open interval under a homeomorphism onto its image in the domain. As the parameter approaches the two ends of the interval, the image point tends to two distinct boundary points, respectively. Require $\\Omega\\setminus C$ to have exactly two connected components. When $z_0\\notin C$, denote the component not containing $z_0$ by $U_C$.\n\nA sequence of crosscuts avoiding $z_0$, denoted $C_n$, is a **null chain** if their closures are pairwise disjoint, $U_{C_{n+1}}\\subseteq U_{C_n}$, and the spherical diameters of $C_n$ tend to zero. Two null chains are equivalent if every domain in either chain contains some domain in the other. A **prime end** is an equivalence class of null chains. Write $\\partial_p\\Omega$ for the set of prime ends.\n\nOn $\\overline\\Omega^p=\\Omega\\cup\\partial_p\\Omega$ retain the original open sets of $\\Omega$. For a null chain representing a prime end, take each $U_{C_n}$ together with all prime ends whose representative domains are eventually contained in $U_{C_n}$ as a basic neighborhood of that prime end. Its **impression** is defined by $\\bigcap_n\\overline{U_{C_n}}$.",
-   "notes_en": "Prime ends record the ways of approaching the boundary from within the domain. A boundary point on a slit may correspond to two prime ends. See `prop.prime-end-neighborhoods` for proof that the impression and the topological basis are independent of the choice of representative. Compactness is not part of the definition: by Carathéodory's prime end theorem, a normalized Riemann map extends to a homeomorphism from the prime end space to the closed unit disk. Thus the original domain is open and dense in this space, which is a compactification of the domain. This invokes the prime end theorem from the literature; it is not deduced merely from the neighborhood basis.\n\nIf $\\Omega$ is bounded and its boundary is a Jordan curve, by `thm.boundary-correspondence` the same Riemann map also extends to a homeomorphism from the usual closure $\\overline\\Omega$ to the closed unit disk. Composing one extension with the inverse of the other gives a homeomorphism between $\\overline\\Omega^p$ and $\\overline\\Omega$ fixing every point of $\\Omega$, so prime ends correspond bijectively to boundary points. This need not hold for a general simply connected domain, as the slit example at the start illustrates.",
+   "statement_en": "Let $\\Omega\\subset\\mathbb C$ be a simply connected domain other than the entire plane, and fix $z_0\\in\\Omega$. Boundaries, closures, and diameters are taken on the Riemann sphere. A **crosscut** $C$ is an open Jordan arc in $\\Omega$, that is, the image of an open interval under a homeomorphism onto its image in the domain. As the parameter approaches the two ends of the interval, the image point tends to two distinct boundary points, respectively. Require $\\Omega\\setminus C$ to have exactly two connected components. When $z_0\\notin C$, denote the component not containing $z_0$ by $U_C$.\n\nA sequence of crosscuts avoiding $z_0$, denoted $C_n$, is a **null chain** if their closures are pairwise disjoint, $U_{C_{n+1}}\\subseteq U_{C_n}$, and the spherical diameters of $C_n$ tend to zero. Two null chains are equivalent if every domain in either chain contains some domain in the other. A **prime end** is an equivalence class of null chains. Write $\\partial_p\\Omega$ for the set of prime ends.\n\nOn $\\overline\\Omega^p=\\Omega\\cup\\partial_p\\Omega$ retain the original open sets of $\\Omega$. For a null chain representing a prime end, take each $U_{C_n}$ together with all prime ends whose representative domains are eventually contained in $U_{C_n}$ as a basic neighborhood of that prime end. The **impression** of the prime end is defined as $\\bigcap_n\\overline{U_{C_n}}$.",
+   "notes_en": "Prime ends record the ways of approaching the boundary from within the domain. A boundary point on a slit may correspond to two prime ends. See `prop.prime-end-neighborhoods` for the verification that equivalence of null chains is an equivalence relation and for proof that the impression and the topological basis are independent of the choice of representative. Compactness is not part of the definition: by Carathéodory's prime end theorem, a normalized Riemann map extends to a homeomorphism from $\\overline\\Omega^p$ to the closed unit disk. Thus the original domain is open and dense in this space, which is a compactification of the domain. This invokes the prime end theorem from the literature; it is not deduced merely from the neighborhood basis.\n\nIf $\\Omega$ is bounded and its boundary is a Jordan curve, by `thm.boundary-correspondence` the same Riemann map also extends to a homeomorphism from the usual closure $\\overline\\Omega$ to the closed unit disk. Composing one extension with the inverse of the other gives a homeomorphism between $\\overline\\Omega^p$ and $\\overline\\Omega$ fixing every point of $\\Omega$, so prime ends correspond bijectively to boundary points. This need not hold for a general simply connected domain, as the slit example at the start illustrates.",
    "translations": {
     "en": {
      "status": "draft",
@@ -136290,7 +136413,7 @@
      "staleFields": [],
      "basedOn": {
       "statement": "v1.0.0#532fd53a",
-      "notes": "v1.0.0#02bb7d59"
+      "notes": "v1.0.0#99dbed7c"
      }
     }
    },
@@ -136310,7 +136433,7 @@
     "边界对应"
    ],
    "statement": "设 $\\Omega\\subset\\mathbb C$ 是不同于整个复平面的单连通区域，固定 $z_0\\in\\Omega$。边界、闭包及直径均在 Riemann 球面上考虑。**横截弧** $C$ 是位于 $\\Omega$ 内的开 Jordan 弧，即开区间在域内的同胚像，两端趋于不同的边界点，并要求 $\\Omega\\setminus C$ 恰有两个连通分支。当 $z_0\\notin C$ 时，记不含 $z_0$ 的一侧为 $U_C$。\n\n一列避开 $z_0$ 的横截弧 $C_n$ 称为**零链**，若它们的闭包两两不交，$U_{C_{n+1}}\\subseteq U_{C_n}$，且 $C_n$ 的球面直径趋于零。两条零链等价，若各自的每个区域都包含另一列的某个区域。**素端**是零链的等价类，素端全体记作 $\\partial_p\\Omega$。\n\n在 $\\overline\\Omega^p=\\Omega\\cup\\partial_p\\Omega$ 中保留 $\\Omega$ 原来的开集。对代表某素端的零链，把每个 $U_{C_n}$ 连同所有代表区域最终包含于 $U_{C_n}$ 的素端作为该素端的基本邻域。该素端的**印象**定义为 $\\bigcap_n\\overline{U_{C_n}}$。",
-   "notes": "素端记录了从域内接近边界的方式。同一个裂缝边界点可以对应两个素端。`prop.prime-end-neighborhoods` 证明印象和拓扑基与代表的选择无关。紧性不是定义：另由 Carathéodory 素端定理，归一化的 Riemann 映射延拓为素端空间到闭单位圆盘的同胚。因此原区域在其中开且稠密，这个空间是原区域的紧化。这里调用的是文献中的素端定理，并非由邻域基推出。\n\n若 $\\Omega$ 有界且边界是 Jordan 曲线，由 `thm.boundary-correspondence`，同一个 Riemann 映射还延拓为通常闭包 $\\overline\\Omega$ 到闭单位圆盘的同胚。把一个延拓与另一个延拓的逆复合，得到 $\\overline\\Omega^p$ 与 $\\overline\\Omega$ 之间保持 $\\Omega$ 中各点不动的同胚，因而素端与边界点一一对应。一般单连通区域未必如此，开头的裂缝就是例子。",
+   "notes": "素端记录了从域内接近边界的方式。同一个裂缝边界点可以对应两个素端。`prop.prime-end-neighborhoods` 验证零链等价确为等价关系，并证明印象和拓扑基与代表的选择无关。紧性不是定义：另由 Carathéodory 素端定理，归一化的 Riemann 映射延拓为 $\\overline\\Omega^p$ 到闭单位圆盘的同胚。因此原区域在其中开且稠密，这个空间是原区域的紧化。这里调用的是文献中的素端定理，并非由邻域基推出。\n\n若 $\\Omega$ 有界且边界是 Jordan 曲线，由 `thm.boundary-correspondence`，同一个 Riemann 映射还延拓为通常闭包 $\\overline\\Omega$ 到闭单位圆盘的同胚。把一个延拓与另一个延拓的逆复合，得到 $\\overline\\Omega^p$ 与 $\\overline\\Omega$ 之间保持 $\\Omega$ 中各点不动的同胚，因而素端与边界点一一对应。一般单连通区域未必如此，开头的裂缝就是例子。",
    "refs": [
     "I. Binder, C. Rojas, M. Yampolsky, Non-computable impressions of computable external rays of quadratic polynomials, §3, pp. 4–5（横截弧邻域、印象及 p. 5 的 Carathéodory Theorem，非下一条定量 Thm. 3.1），https://arxiv.org/pdf/1402.0440#page=5",
     "Pommerenke, Boundary Behaviour of Conformal Maps, Ch. 2 · prime ends"
@@ -136471,6 +136594,62 @@
    "notes": "Jordan 边界与弧的端点条件不可删。这里显式假设删去弧后恰有两个连通分支，应用时由圆盘中对应的分割直接验证。不声称任意短弧都围出直径趋零的小域。",
    "refs": [
     "J. B. Garnett and D. E. Marshall, Harmonic Measure, Cambridge University Press, Ch. I §3, Theorem 3.1 and (3.5)–(3.7)"
+   ]
+  },
+  {
+   "id": "def.joukowski",
+   "type": "definition",
+   "label": "Joukowski 映射",
+   "title": "Joukowski 映射",
+   "satellites": [
+    "prop.joukowski"
+   ],
+   "label_en": "Joukowski map",
+   "title_en": "Joukowski map",
+   "statement_en": "The Joukowski map $J(z)=\\tfrac12(z+1/z)$ is defined on $\\mathbb C\\setminus\\{0\\}$.",
+   "notes_en": "For the images of circles, the resulting ellipses, and biholomorphicity on the exterior of the unit circle, see `prop.joukowski`.",
+   "translations": {
+    "en": {
+     "status": "draft",
+     "version": "v1.0.0",
+     "fields": [
+      "statement",
+      "notes",
+      "name"
+     ],
+     "creative": [
+      "statement",
+      "notes"
+     ],
+     "fieldStatus": {
+      "statement": "draft",
+      "notes": "draft",
+      "name": "derived"
+     },
+     "staleFields": [],
+     "basedOn": {
+      "statement": "v1.0.0#6226a0a0",
+      "notes": "v1.0.0#c9666259"
+     }
+    }
+   },
+   "en_page": "nodes/def.joukowski.en.md",
+   "en_html": true,
+   "region": "complex",
+   "regions": [
+    "complex"
+   ],
+   "cluster": "analysis.mapping",
+   "layer": 20,
+   "tags": [
+    "定义",
+    "Joukowski",
+    "复变函数"
+   ],
+   "statement": "Joukowski 映射 $J(z)=\\tfrac12(z+1/z)$ 定义在 $\\mathbb C\\setminus\\{0\\}$ 上。",
+   "notes": "映射的圆周像、椭圆及圆外区域的双全纯性见 `prop.joukowski`。",
+   "refs": [
+    "University of South Carolina, MATH 552, Solution to Problem 6 Page 45, Joukowski mapping, https://people.math.sc.edu/howard/Classes/552/j.pdf（原节点的映射定义）"
    ]
   },
   {
@@ -148144,7 +148323,7 @@
    "statement": "在无边界光滑流形的余切丛 $T^*Q$ 上，`def.cotangent-tautological-one-form` 是光滑一形式。若 $\\xi=\\sum_i p_i\\,\\mathrm dq_i$，则\n$$\\lambda=\\sum_i p_i\\,\\mathrm dq_i.$$\n任一光滑一形式 $\\alpha:Q\\to T^*Q$ 都满足 $\\alpha^*\\lambda=\\alpha$。",
    "notes": "将一形式看作余切丛的光滑截面。这个恒等式用于 `prop.lagrangian-graph` 的图判据。",
    "refs": [
-    "Ana Cannas da Silva, Lectures on Symplectic Geometry, §§2.2–2.3, Proposition 3.4"
+    "Ana Cannas da Silva, Lectures on Symplectic Geometry, §§2.2–2.3, Proposition 3.4（既有结论参考，未核原书证明出处；本图从原余切丛标准辛形式证明的坐标及截面拉回段拆出，不涉及后续辛形式非退化性。 / Inherited reference for the result; the origin of the book proof is unverified. The graph proof extracts the coordinate and section-pullback parts of the earlier canonical cotangent symplectic-form proof, without using the subsequent nondegeneracy argument.）"
    ]
   },
   {
@@ -148198,7 +148377,7 @@
    "statement": "设 $(M,\\omega)$ 是辛流形，$X$ 是光滑向量场。其局部流保持辛形式，当且仅当 $\\mathrm d(\\iota_X\\omega)=0$。在此情形下，$X$ 在每点附近都是 Hamilton 向量场；在全流形上存在 Hamilton 函数当且仅当一形式 $\\iota_X\\omega$ 恰当。这里沿用 `def.hamiltonian-vector-field` 的符号约定 $\\iota_X\\omega=+dH$。",
    "notes": "例如在 $\\mathbb R^2/\\mathbb Z^2$ 上取 $\\omega=\\mathrm dx\\wedge\\mathrm dy$，则 $\\iota_{\\partial_y}\\omega=-\\mathrm dx$ 闭，但沿横向基本圈积分为 $-1$，所以不恰当。",
    "refs": [
-    "McDuff–Salamon, Introduction to Symplectic Topology, 3rd ed., §3.1, pp. 97–100",
+    "McDuff–Salamon, Introduction to Symplectic Topology, 3rd ed., §3.1, pp. 97–100（实读原书第97页命题3.1.5为闭流形上的光滑时变流，用拉回导数及 Cartan 恒等式；第99页定义 Hamilton 向量场为收缩形式恰当；第100页命题3.1.10(i)为 Hamilton 流在有定义处是辛同胚。本图从原 Hamilton 流证明的相关段拆出，采用局部流和 Poincaré 引理作局部化，并非原书同一命题或同一证明；da Silva 为既有参考，未重新核其原书证明。 / Verified p. 97, Proposition 3.1.5: a smooth time-dependent flow on a closed manifold, using the pullback derivative and Cartan identity; p. 99: Hamiltonian vector fields defined by exact contraction; p. 100, Proposition 3.1.10(i): Hamiltonian flow is a symplectomorphism wherever defined. The graph proof adapts the relevant part of the earlier Hamilton-flow proof to local flows and uses the Poincaré lemma; it is not the identical book theorem or proof. The da Silva reference is inherited and its proof origin was not reverified.）",
     "Ana Cannas da Silva, Lectures on Symplectic Geometry, §§18.1–18.3"
    ]
   },
@@ -148252,7 +148431,7 @@
    "statement": "每个紧 Hausdorff 空间都是正规空间。换言之，它满足 $T_1$，且任意两个不交闭集都有互不相交的开邻域。",
    "notes": "紧空间的每个开覆盖有有限子覆盖。该有限开覆盖本身是原覆盖的开加细；有限族局部有限，所以紧空间仿紧（`def.paracompact`）。再保留 Hausdorff 假设，即可直接应用 `thm.paracompact-hausdorff-normal` 得到正规性。通过这一特例证明与直接利用有限子覆盖分离闭集的原证明是两种论证。见 `imp.compact-hausdorff-normal-via-paracompact`。",
    "refs": [
-    "Le Stum, An introduction to condensed mathematics, Exercise 2.7, p. 43"
+    "Le Stum, An introduction to condensed mathematics, Exercise 2.7, p. 43（实读原书第43页习题2.7仅陈述紧 Hausdorff 空间正规，没有给出证明。本图新增证法由有限子覆盖推出仿紧，再用 Hausdorff 仿紧空间的正规性；原直接证明保留。 / Verified p. 43, Exercise 2.7 states normality of compact Hausdorff spaces without a solution. The new graph proof deduces paracompactness from a finite subcover and applies normality of Hausdorff paracompact spaces; the original direct proof remains.）"
    ]
   },
   {
@@ -151699,7 +151878,7 @@
    "statement": "固定可积函数，在频率增大时考察它与复指数的乘积积分。\n\n设 $f$ 在 $[a, b]$ 上 **Riemann 可积**。则\n\n$$\\lim_{|\\lambda| \\to \\infty} \\int_{a}^{b} f(x)\\, e^{i\\lambda x}\\, \\mathrm{d}x = 0 .$$\n\n取 $\\lambda$ 和 $-\\lambda$ 的指数积分的线性组合，可得正弦与余弦积分都趋于零。当 $a<b$ 时，再取 $\\lambda=-2\\pi n/(b-a)$ 并除以区间长度，即得 Fourier 系数 $\\hat f(n)\\to0$。",
    "notes": "Riemann–Lebesgue 引理说明 Fourier 系数趋于零，仅凭这种衰减还不能推出 Fourier 级数逐点收敛。与之不同，Lebesgue 判据（`thm.riemann-lebesgue-criterion`）刻画闭区间上的有界函数何时 Riemann 可积。\n\n有界性本身不足以保证 Riemann 积分存在。例如非退化区间上的 $\\mathbf1_{\\mathbb Q}$ 处处不连续，却在 Lebesgue 意义下几乎处处为零。\n\n一般 $L^1$ 函数的 Fourier 变换在无穷远处趋于零，见 `thm.riemann-lebesgue-l1`。若要比较函数与其 Fourier 变换的 $L^2$ 范数，Schwartz 函数情形见 `thm.plancherel-schwartz`。",
    "refs": [
-    "University of Washington, Riemann-Lebesgue Lemma (2006), Theorem 1, https://sites.math.washington.edu/~morrow/335_17/rl_lemma.pdf"
+    "University of Washington, Riemann-Lebesgue Lemma (2006), Theorem 1（这是既有结论参考，未核该讲义的原证明；原 Riemann 振荡积分证明保留，本图另一证法由实直线 L¹ 定理经零延拓、频率缩放得到。 / Inherited reference for the result, not a verified proof origin. The original Riemann oscillatory-integral proof remains; the graph’s alternate proof specializes the real-line L¹ theorem by zero extension and frequency rescaling.）, https://sites.math.washington.edu/~morrow/335_17/rl_lemma.pdf"
    ]
   },
   {
@@ -176022,10 +176201,10 @@
    "orbitOf": "def.p-adic-valuation",
    "label_en": "Laws of the p-adic valuation",
    "title_en": "Laws of the p-adic valuation",
-   "statement_en": "For rational numbers $x,y$, we have $\\operatorname{ord}_p(xy)=\\operatorname{ord}_p(x)+\\operatorname{ord}_p(y)$ and $\\operatorname{ord}_p(x+y)\\ge\\min\\{\\operatorname{ord}_p(x),\\operatorname{ord}_p(y)\\}$, with the usual conventions for $+\\infty$.",
+   "statement_en": "Fix a prime $p$. For rational numbers $x,y$, we have $\\operatorname{ord}_p(xy)=\\operatorname{ord}_p(x)+\\operatorname{ord}_p(y)$ and $\\operatorname{ord}_p(x+y)\\ge\\min\\{\\operatorname{ord}_p(x),\\operatorname{ord}_p(y)\\}$. Here $+\\infty$ is greater than every integer, and $a+(+\\infty)=(+\\infty)+a=+\\infty$ for $a\\in\\mathbb Z\\cup\\{+\\infty\\}$.",
    "translations": {
     "en": {
-     "status": "reviewed",
+     "status": "draft",
      "version": "v1.0.0",
      "fields": [
       "statement",
@@ -176035,12 +176214,12 @@
       "statement"
      ],
      "fieldStatus": {
-      "statement": "reviewed",
+      "statement": "draft",
       "name": "derived"
      },
      "staleFields": [],
      "basedOn": {
-      "statement": "v1.0.0#35eb905b"
+      "statement": "v1.0.0#c51cfecf"
      }
     }
    },
@@ -176053,7 +176232,7 @@
    "cluster": "number.basic",
    "layer": 21,
    "tags": [],
-   "statement": "对有理数 $x,y$，$\\operatorname{ord}_p(xy)=\\operatorname{ord}_p(x)+\\operatorname{ord}_p(y)$ 且 $\\operatorname{ord}_p(x+y)\\ge\\min\\{\\operatorname{ord}_p(x),\\operatorname{ord}_p(y)\\}$，采用 $+\\infty$ 的通常约定。",
+   "statement": "固定素数 $p$。对有理数 $x,y$，$\\operatorname{ord}_p(xy)=\\operatorname{ord}_p(x)+\\operatorname{ord}_p(y)$ 且 $\\operatorname{ord}_p(x+y)\\ge\\min\\{\\operatorname{ord}_p(x),\\operatorname{ord}_p(y)\\}$。这里约定 $+\\infty$ 大于每个整数，且对 $a\\in\\mathbb Z\\cup\\{+\\infty\\}$ 有 $a+(+\\infty)=(+\\infty)+a=+\\infty$。",
    "notes": "",
    "refs": [
     "A. Sutherland, MIT 18.095, Lecture 1 (IAP 2015), §1.2 Absolute values, Definition 1.16, p. 4",
@@ -180102,7 +180281,7 @@
    "statement": "设 $f\\in\\mathcal S(\\mathbb R)$（复值）。对 $\\delta>0$ 令 $K_\\delta(x)=\\delta^{-1/2}e^{-\\pi x^2/\\delta}$。则\n\n$$\\lim_{\\delta\\downarrow0}\\ \\sup_{x\\in\\mathbb R}\\bigl|(f*K_\\delta)(x)-f(x)\\bigr|=0 .$$",
    "notes": "",
    "refs": [
-    "E. M. Stein and R. Shakarchi, Fourier Analysis: An Introduction, Ch. 5, Corollary 1.7, p. 140"
+    "E. M. Stein and R. Shakarchi, Fourier Analysis: An Introduction, Ch. 5, Corollary 1.7, p. 140（实读原书第140页推论1.7直接证明 Schwartz 函数的高斯核一致逼近，利用有界性及一致连续性控制核尾。本图另一证法由 Schwartz 函数导数有界推出一致连续，再调用一般高斯近似恒等定理；不声称为原书同一证明。 / Verified p. 140, Corollary 1.7 directly proves uniform Gaussian approximation for Schwartz functions using boundedness, uniform continuity and a kernel-tail estimate. The graph’s alternate proof obtains uniform continuity from bounded derivatives and invokes the general Gaussian approximation theorem; it does not reproduce the book’s proof.）"
    ]
   },
   {
@@ -185740,7 +185919,7 @@
    "statement": "设 $f$ 是 $2\\pi$ 周期复值函数，实部、虚部在 $[0,2\\pi]$ 上均 Riemann 可积。给定 $\\varepsilon>0$，存在三角多项式 $T(x)=\\sum_{|k|\\le K}b_ke^{ikx}$，使\n$$\\|f-T\\|=\\left(\\frac1{2\\pi}\\int_0^{2\\pi}|f(x)-T(x)|^2\\,dx\\right)^{1/2}<\\varepsilon.$$",
    "notes": "",
    "refs": [
-    "E. M. Stein and R. Shakarchi, Fourier Analysis: An Introduction, Ch. 3, §1.2, proof of Theorem 1.1, pp. 78–79, and Ch. 2, Lemma 3.2, p. 47（先以连续函数作均方逼近，再以三角多项式作一致逼近。此处分别用阶梯函数插值与复 Stone–Weierstrass 定理实现）"
+    "E. M. Stein and R. Shakarchi, Fourier Analysis: An Introduction, Ch. 3, §1.2, proof of Theorem 1.1, pp. 78–79, and Ch. 2, Lemma 3.2, p. 47（先以连续函数作均方逼近，再以三角多项式作一致逼近。此处分别用阶梯函数插值与复 Stone–Weierstrass 定理实现）（实读原书第47页引理3.2给出有界 Riemann 可积函数的连续 L¹ 逼近，第79页由一致有界性得到 L² 逼近，再作三角多项式一致逼近。原直接 Darboux 论证保留，本图另一证法由 Riemann 与 Lebesgue 积分相等调用一般 L² 圆周稠密定理。 / Verified p. 47, Lemma 3.2 gives continuous L¹ approximation of bounded Riemann-integrable functions; p. 79 obtains L² approximation using a uniform bound, then uniform approximation by trigonometric polynomials. The original direct Darboux argument is retained; the graph’s alternate proof specializes the general L² circle-density theorem via equality of Riemann and Lebesgue integrals.）"
    ]
   },
   {
@@ -262772,13 +262951,13 @@
       "basedOn": "v1.0.0#05877bbb"
      },
      "proof": {
-      "en": "**Quasi-compactness criterion.** Use the precanonical topology on a small skeleton of the compact Hausdorff spaces within the bound. By the quasi-compactness criterion for pretoposes, $X$ is quasi-compact if and only if there is an epimorphism $\\underline S\\to X$. Take the free surjective cover $F=\\beta(S^{\\rm disc})\\to S$, where $|F|\\le 2^{2^{|S|}}<\\kappa$. A continuous surjection induces an epimorphism of sheaves, and composing gives the required cover. For the converse, just take $S=F$.\n\n**Representable objects are quasi-separated.** By `prop.condensation-sheaf`, $S\\mapsto\\underline S$ takes values in condensed sets and is fully faithful. Let $A,B$ be quasi-compact and map to $\\underline S$, and take representable surjective covers $\\underline P\\to A,\\ \\underline Q\\to B$. Then $\\underline{P\\times_S Q}\\to A\\times_{\\underline S} B$ is surjective on every free test space, because the two components can be lifted separately and the lifts still agree over $S$. By the epimorphism criterion and the first step, the target is quasi-compact.\n\n**Recovering the space from the kernel pair.** If $X$ is quasi-compact and quasi-separated, take $\\underline S\\twoheadrightarrow X$; its kernel pair $R\\hookrightarrow\\underline{S\\times S}$ is quasi-compact. Choose $\\underline T\\twoheadrightarrow R$, and let $D$ be the image of the induced continuous map $T\\to S\\times S$. By `prop.compact-hausdorff-closed-map` it is closed, and then by `prop.compact-basic-operations` it is compact. For any free test space $F$, $R(F)$ is the image of $C(F,T)$ in $C(F,S\\times S)$; by projectivity of free objects, since $T\\to D$ is surjective, this image also equals $C(F,D)$. A general test space can be covered surjectively by a free object, and both the fact that a continuous map lands in $D$ and the fact that a section belongs to the subsheaf can be checked along this cover (for the latter, injectivity makes the local sections compatible, and then the gluing of the sheaf applies). Hence $R=\\underline D$.\nEvaluating at the point shows that $D$ is an equivalence relation. Its quotient $S/D$ is again a compact Hausdorff space within the bound. By `prop.precanonical-preserves`, $S\\mapsto\\underline S$ preserves quotients by equivalence relations. By `prop.cond-epi-regular`, an epimorphism of condensed sets is the coequalizer of its own kernel pair, so $X\\cong\\underline{S/D}$.",
-      "status": "reviewed",
-      "basedOn": "v1.0.0#477c9a6a"
+      "en": "**Quasi-compactness criterion.** Use the precanonical topology on a small skeleton of the compact Hausdorff spaces within the bound. By part 3 of `prop.quasi-compact-properties`, $X$ is quasi-compact if and only if there is an epimorphism $\\underline S\\to X$. Take the free surjective cover $F=\\beta(S^{\\rm disc})\\to S$, where $|F|\\le 2^{2^{|S|}}<\\kappa$. A continuous surjection induces an epimorphism of sheaves, and composing gives the required cover. For the converse, just take $S=F$.\n\n**Representable objects are quasi-separated.** By `prop.condensation-sheaf`, $S\\mapsto\\underline S$ takes values in condensed sets and is fully faithful. Let $A,B$ be quasi-compact and map to $\\underline S$, and take representable epimorphic covers $\\underline P\\to A,\\ \\underline Q\\to B$. Then $\\underline{P\\times_S Q}\\to A\\times_{\\underline S} B$ is surjective on every free test space, because the two components can be lifted separately and the lifts still agree over $S$. By the epimorphism criterion in `prop.cond-epi` and the first step, the target is quasi-compact.\n\n**Recovering the space from the kernel pair.** If $X$ is quasi-compact and quasi-separated, take $\\underline S\\twoheadrightarrow X$; its kernel pair $R\\hookrightarrow\\underline{S\\times S}$ is quasi-compact. Choose $\\underline T\\twoheadrightarrow R$, and let $D$ be the image of the induced continuous map $T\\to S\\times S$. By `prop.compact-hausdorff-closed-map` it is closed, and then by `prop.compact-basic-operations` it is compact. For any free test space $F$, $R(F)$ is the image of $C(F,T)$ in $C(F,S\\times S)$; by projectivity of free objects, since $T\\to D$ is surjective, this image also equals $C(F,D)$. A general test space can be covered surjectively by a free object, and both the fact that a continuous map lands in $D$ and the fact that a section belongs to the subsheaf can be checked along this cover (for the latter, injectivity makes the local sections compatible, and then the gluing of the sheaf applies). Hence $R=\\underline D$.\nEvaluating at the point shows that $D$ is an equivalence relation. Its quotient $S/D$ is again a compact Hausdorff space within the bound. By `prop.precanonical-preserves`, $S\\mapsto\\underline S$ preserves quotients by equivalence relations. By `prop.cond-epi-regular`, an epimorphism of condensed sets is the coequalizer of its own kernel pair, so $X\\cong\\underline{S/D}$.",
+      "status": "draft",
+      "basedOn": "v1.0.0#67a520b1"
      },
      "note": null,
      "proofs": [],
-     "status": "reviewed"
+     "status": "draft"
     }
    },
    "sources": [
@@ -262800,7 +262979,7 @@
    ],
    "target": "thm.qcqs-chaus-equiv",
    "title": "将拟紧拟分离对象表示为紧空间的闭关系商",
-   "proof": "**拟紧判据。** 在界内紧 Hausdorff 空间的小骨架上使用预标准拓扑。由预拓扑斯的拟紧判据，$X$ 拟紧当且仅当有满态射 $\\underline S\\to X$。取自由满覆盖 $F=\\beta(S^{\\rm disc})\\to S$，其中 $|F|\\le 2^{2^{|S|}}<\\kappa$。连续满射诱导层满态射，复合即得所需覆盖。反向只须取 $S=F$。\n\n**可表示对象拟分离。** 由 `prop.condensation-sheaf`，$S\\mapsto\\underline S$ 取值于凝聚态集，且全忠实。设 $A,B$ 拟紧且映到 $\\underline S$，分别取可表示满覆盖 $\\underline P\\to A,\\ \\underline Q\\to B$。则 $\\underline{P\\times_S Q}\\to A\\times_{\\underline S} B$ 在每个自由测试空间上满，因为两分量可分别提升，提升后在 $S$ 上仍相等。由满态射判据和第一步，目标拟紧。\n\n**从核对恢复空间。** 若 $X$ 拟紧拟分离，取 $\\underline S\\twoheadrightarrow X$，其核对 $R\\hookrightarrow\\underline{S\\times S}$ 拟紧。选 $\\underline T\\twoheadrightarrow R$，记诱导的连续映射 $T\\to S\\times S$ 的像为 $D$。由 `prop.compact-hausdorff-closed-map` 它闭，再由 `prop.compact-basic-operations` 它紧。对任一自由测试空间 $F$，$R(F)$ 是 $C(F,T)$ 在 $C(F,S\\times S)$ 中的像；由自由对象的投射性，因 $T\\to D$ 满，该像也等于 $C(F,D)$。一般测试空间可由自由对象满覆盖；连续映射落在 $D$ 中及截面属于子层这两件事均可沿该覆盖检验（后者由单射保证局部截面相容，再用层的粘合）。故 $R=\\underline D$。\n在单点上取值可知 $D$ 是等价关系。其商 $S/D$ 仍为界内紧 Hausdorff 空间。由 `prop.precanonical-preserves`，$S\\mapsto\\underline S$ 保持等价关系的商。由 `prop.cond-epi-regular`，凝聚态集中的满态射是自身核对的余等化子，故 $X\\cong\\underline{S/D}$。",
+   "proof": "**拟紧判据。** 在界内紧 Hausdorff 空间的小骨架上使用预标准拓扑。由 `prop.quasi-compact-properties` 第 3 条，$X$ 拟紧当且仅当有满态射 $\\underline S\\to X$。取自由满覆盖 $F=\\beta(S^{\\rm disc})\\to S$，其中 $|F|\\le 2^{2^{|S|}}<\\kappa$。连续满射诱导层满态射，复合即得所需覆盖。反向只须取 $S=F$。\n\n**可表示对象拟分离。** 由 `prop.condensation-sheaf`，$S\\mapsto\\underline S$ 取值于凝聚态集，且全忠实。设 $A,B$ 拟紧且映到 $\\underline S$，分别取可表示满覆盖 $\\underline P\\to A,\\ \\underline Q\\to B$。则 $\\underline{P\\times_S Q}\\to A\\times_{\\underline S} B$ 在每个自由测试空间上满，因为两分量可分别提升，提升后在 $S$ 上仍相等。由 `prop.cond-epi` 的满态射判据和第一步，目标拟紧。\n\n**从核对恢复空间。** 若 $X$ 拟紧拟分离，取 $\\underline S\\twoheadrightarrow X$，其核对 $R\\hookrightarrow\\underline{S\\times S}$ 拟紧。选 $\\underline T\\twoheadrightarrow R$，记诱导的连续映射 $T\\to S\\times S$ 的像为 $D$。由 `prop.compact-hausdorff-closed-map` 它闭，再由 `prop.compact-basic-operations` 它紧。对任一自由测试空间 $F$，$R(F)$ 是 $C(F,T)$ 在 $C(F,S\\times S)$ 中的像；由自由对象的投射性，因 $T\\to D$ 满，该像也等于 $C(F,D)$。一般测试空间可由自由对象满覆盖；连续映射落在 $D$ 中及截面属于子层这两件事均可沿该覆盖检验（后者由单射保证局部截面相容，再用层的粘合）。故 $R=\\underline D$。\n在单点上取值可知 $D$ 是等价关系。其商 $S/D$ 仍为界内紧 Hausdorff 空间。由 `prop.precanonical-preserves`，$S\\mapsto\\underline S$ 保持等价关系的商。由 `prop.cond-epi-regular`，凝聚态集中的满态射是自身核对的余等化子，故 $X\\cong\\underline{S/D}$。",
    "note": ""
   },
   {
@@ -307755,6 +307934,69 @@
    "definition": "def.ring-unit",
    "usedBy": "prop.det-unit-invertible",
    "note": "在交换含幺环上，方阵可逆当且仅当其行列式为单位。"
+  },
+  {
+   "id": "dep.pgl-general-linear",
+   "kind": "definition",
+   "strength": "strong",
+   "translations": {
+    "en": {
+     "title": null,
+     "proof": null,
+     "note": {
+      "en": "Take the general linear group of `def.invertible-matrix`.",
+      "status": "draft",
+      "basedOn": "v1.0.0#46067e64"
+     },
+     "proofs": [],
+     "status": "draft"
+    }
+   },
+   "definition": "def.invertible-matrix",
+   "usedBy": "def.projective-linear-group",
+   "note": "取 `def.invertible-matrix` 的一般线性群。"
+  },
+  {
+   "id": "dep.pgl-normal-scalars",
+   "kind": "definition",
+   "strength": "strong",
+   "translations": {
+    "en": {
+     "title": null,
+     "proof": null,
+     "note": {
+      "en": "The nonzero scalar matrices form a central subgroup and hence a `def.normal-subgroup`.",
+      "status": "draft",
+      "basedOn": "v1.0.0#3f880bc2"
+     },
+     "proofs": [],
+     "status": "draft"
+    }
+   },
+   "definition": "def.normal-subgroup",
+   "usedBy": "def.projective-linear-group",
+   "note": "非零标量矩阵群为中心子群，因而是 `def.normal-subgroup`。"
+  },
+  {
+   "id": "dep.pgl-quotient",
+   "kind": "definition",
+   "strength": "strong",
+   "translations": {
+    "en": {
+     "title": null,
+     "proof": null,
+     "note": {
+      "en": "Take the `def.quotient-group` by the subgroup of nonzero scalar matrices.",
+      "status": "draft",
+      "basedOn": "v1.0.0#5a7d577c"
+     },
+     "proofs": [],
+     "status": "draft"
+    }
+   },
+   "definition": "def.quotient-group",
+   "usedBy": "def.projective-linear-group",
+   "note": "对非零标量矩阵群取 `def.quotient-group`。"
   },
   {
    "id": "dep.prime-for-eisenstein-criterion",
@@ -359292,13 +359534,13 @@
       "basedOn": "v1.0.0#268fe32a"
      },
      "proof": {
-      "en": "Let $g,h$ be the matrices of the two fundamental forms in the basis $r_u,r_v$. By `prop.surface-curvature-coordinates`, the matrix of the shape operator is $g^{-1}h$. For a nonzero column vector $a=(\\dot u,\\dot v)^{\\mathsf T}$, the tangent vector of the curve points in a principal direction if and only if there is $k$ with $ha=kga$. Since $g$ is positive definite, $ga\\ne0$, so such a $k$ exists if and only if $ga$ and $ha$ are collinear. Expanding the determinant,\n$$0=\\det(ga,ha)=(E\\dot u+F\\dot v)(M\\dot u+N\\dot v)\n -(F\\dot u+G\\dot v)(L\\dot u+M\\dot v),$$\nwhich is the differential equation of the lines of curvature.\n\nIf $F=M=0$, then $g^{-1}h$ is a diagonal matrix with diagonal entries $L/E,N/G$. Both coordinate directions are then principal directions.\n\nConversely, if both coordinate directions are principal directions, denote the corresponding principal curvatures by $k_u,k_v$. Since $W$ is self-adjoint,\n$$k_uF=\\langle W(r_u),r_v\\rangle=M=\\langle r_u,W(r_v)\\rangle=k_vF.$$\nAt a non-umbilic point, $r_u,r_v$ are linearly independent, so $k_u\\ne k_v$. Hence $F=0$, and then $M=0$.",
-      "status": "reviewed",
-      "basedOn": "v1.0.0#709406b8"
+      "en": "Let $g,h$ be the matrices of the two fundamental forms in the basis $r_u,r_v$. By `prop.surface-curvature-coordinates`, the matrix of the shape operator is $g^{-1}h$. For a nonzero column vector $a=(\\dot u,\\dot v)^{\\mathsf T}$, the tangent vector of the curve points in a principal direction if and only if there is $k$ with $ha=kga$. Since $g$ is positive definite, $ga\\ne0$, so such a $k$ exists if and only if $ga$ and $ha$ are collinear. Expanding the determinant,\n$$0=\\det(ga,ha)=(E\\dot u+F\\dot v)(M\\dot u+N\\dot v)\n -(F\\dot u+G\\dot v)(L\\dot u+M\\dot v),$$\nwhich is the differential equation of the lines of curvature.\n\nIf $F=M=0$, then $g^{-1}h$ is a diagonal matrix with diagonal entries $L/E,N/G$. Both coordinate directions are then principal directions.\n\nConversely, if both coordinate directions are principal directions, denote the corresponding principal curvatures by $k_u,k_v$. Since $W$ is self-adjoint,\n$$k_uF=\\langle W(r_u),r_v\\rangle=M=\\langle r_u,W(r_v)\\rangle=k_vF.$$\nIf $k_u=k_v=k$, then since $r_u,r_v$ are linearly independent and span the tangent plane, $W=k\\,\\mathrm{id}$ and the point is umbilic. Hence at a non-umbilic point $k_u\\ne k_v$, and $(k_u-k_v)F=0$ gives $F=0$; then $M=k_uF=0$.",
+      "status": "draft",
+      "basedOn": "v1.0.0#8d20b078"
      },
      "note": null,
      "proofs": [],
-     "status": "reviewed"
+     "status": "draft"
     }
    },
    "sources": [
@@ -359310,7 +359552,7 @@
    ],
    "target": "prop.curvature-lines",
    "title": "在参数基下写出主方向的特征方程",
-   "proof": "设 $g,h$ 是两基本形式在基 $r_u,r_v$ 下的矩阵。由 `prop.surface-curvature-coordinates`，形算子的矩阵为 $g^{-1}h$。对非零列向量 $a=(\\dot u,\\dot v)^{\\mathsf T}$，曲线切向量沿主方向当且仅当存在 $k$ 使 $ha=kga$。因 $g$ 正定，$ga\\ne0$，所以存在这样的 $k$ 当且仅当 $ga$ 与 $ha$ 共线。将行列式展开，\n$$0=\\det(ga,ha)=(E\\dot u+F\\dot v)(M\\dot u+N\\dot v)\n -(F\\dot u+G\\dot v)(L\\dot u+M\\dot v),$$\n即得曲率线的微分方程。\n\n若 $F=M=0$，则 $g^{-1}h$ 为对角矩阵，对角元为 $L/E,N/G$。这两个坐标方向都是主方向。\n\n反过来，若两条坐标方向都是主方向，记对应的主曲率为 $k_u,k_v$。由 $W$ 自伴，\n$$k_uF=\\langle W(r_u),r_v\\rangle=M=\\langle r_u,W(r_v)\\rangle=k_vF.$$\n在非脐点，$r_u,r_v$ 线性无关，故 $k_u\\ne k_v$。于是 $F=0$，继而 $M=0$。",
+   "proof": "设 $g,h$ 是两基本形式在基 $r_u,r_v$ 下的矩阵。由 `prop.surface-curvature-coordinates`，形算子的矩阵为 $g^{-1}h$。对非零列向量 $a=(\\dot u,\\dot v)^{\\mathsf T}$，曲线切向量沿主方向当且仅当存在 $k$ 使 $ha=kga$。因 $g$ 正定，$ga\\ne0$，所以存在这样的 $k$ 当且仅当 $ga$ 与 $ha$ 共线。将行列式展开，\n$$0=\\det(ga,ha)=(E\\dot u+F\\dot v)(M\\dot u+N\\dot v)\n -(F\\dot u+G\\dot v)(L\\dot u+M\\dot v),$$\n即得曲率线的微分方程。\n\n若 $F=M=0$，则 $g^{-1}h$ 为对角矩阵，对角元为 $L/E,N/G$。这两个坐标方向都是主方向。\n\n反过来，若两条坐标方向都是主方向，记对应的主曲率为 $k_u,k_v$。由 $W$ 自伴，\n$$k_uF=\\langle W(r_u),r_v\\rangle=M=\\langle r_u,W(r_v)\\rangle=k_vF.$$\n若 $k_u=k_v=k$，因 $r_u,r_v$ 线性无关并张成切平面，$W=k\\,\\mathrm{id}$，该点为脐点。故在非脐点 $k_u\\ne k_v$，由 $(k_u-k_v)F=0$ 得 $F=0$，继而 $M=k_uF=0$。",
    "note": ""
   },
   {
@@ -360055,13 +360297,13 @@
       "basedOn": "v1.0.0#70f81d65"
      },
      "proof": {
-      "en": "First, the domain and smoothness: given an initial velocity in the domain of the exponential map, the maximal geodesic is still defined at some time slightly later than time one. By the locally uniform existence time and smooth dependence on initial values in `prop.geodesic-existence`, subdivide the compact time interval from zero to time one into finitely many short intervals and choose, interval by interval, neighborhoods of initial values for the local solutions; continuous dependence ensures that nearby initial velocities still land in the next neighborhood of initial values on each short interval. Composing finitely many of these gives smooth dependence of the endpoint at time one on nearby initial velocities. Hence the domain is open, and the geodesic variation below is indeed defined and smooth.\n\nConsider $f(t,s)=\\exp_p(t(v+sw))$, where $0\\le t\\le1$ and $s$ is sufficiently small. Write $T=\\partial_t f$, $J=\\partial_s f$. By the scaling formula for initial velocities of geodesics (`prop.geodesic-existence`), each $t$-curve is the geodesic with initial velocity $v+sw$, of constant speed $\\|v+sw\\|$. By the formula of `prop.levi-civita-christoffel-formula`, $\\Gamma^k_{ij}=\\Gamma^k_{ji}$, so $\\nabla_tJ=\\nabla_sT$ (the mixed partial derivatives of the coordinates are also equal). Moreover $\\partial_k g_{ij}=\\Gamma^\\ell_{ki}g_{\\ell j}+\\Gamma^\\ell_{kj}g_{i\\ell}$, so differentiating inner products obeys the product rule. Combined with $\\nabla_t T=0$, this gives\n$$\\partial_t\\langle T,J\\rangle=\\langle T,\\nabla_tJ\\rangle=\\langle T,\\nabla_sT\\rangle=\\tfrac12\\partial_s\\|v+sw\\|^2.$$\nTaking $s=0$, the right-hand side equals $\\langle v,w\\rangle$. Since $J(0,0)=0$, integrating from $0$ to $1$, the left-hand side gives $\\langle(\\mathrm d\\exp_p)_v v,(\\mathrm d\\exp_p)_v w\\rangle$, exactly as required.\n\nIn normal coordinates on a two-dimensional surface write $x=\\rho u(\\theta)$, where $u=(\\cos\\theta,\\sin\\theta)$. The radial and angular coordinate vectors are the images of $u$ and $\\rho u'$, respectively, under the differential of the exponential map. In the identity above take $v=\\rho u$, $w=u$ and $v=\\rho u$, $w=\\rho u'$ respectively, divide by $\\rho>0$, and use $\\langle u,u\\rangle=1$, $\\langle u,u'\\rangle=0$: the radial length coefficient is $1$ and the cross term is zero. By `lem.normal-coord-euclidean`, in normal coordinates $g_{ij}(x)=\\delta_{ij}+O(|x|^2)$, so $G=\\rho^2g_x(u',u')=\\rho^2(1+O(\\rho^2))$, and hence $\\sqrt G=\\rho+O(\\rho^3)$.",
-      "status": "reviewed",
-      "basedOn": "v1.0.0#e20ac401"
+      "en": "First, the domain and smoothness: given an initial velocity in the domain of the exponential map, the maximal geodesic is still defined at some time slightly later than time one. By the locally uniform existence time and smooth dependence on initial values in `prop.geodesic-existence`, subdivide the compact time interval from zero to time one into finitely many short intervals and choose, interval by interval, neighborhoods of initial values for the local solutions; continuous dependence ensures that nearby initial velocities still land in the next neighborhood of initial values on each short interval. Composing finitely many of these gives smooth dependence of the endpoint at time one on nearby initial velocities. Hence the domain is open and the exponential map is smooth. By the scaling formula and uniqueness of maximal solutions in `prop.geodesic-existence`, if $v\\in\\operatorname{Dom}(\\exp_p)$ and $0\\le t\\le1$, then $tv\\in\\operatorname{Dom}(\\exp_p)$ and $\\exp_p(tv)=\\gamma_v(t)$ (zero initial velocity gives the constant solution). Thus the geodesic variation below is indeed defined and smooth.\n\nConsider $f(t,s)=\\exp_p(t(v+sw))$, where $0\\le t\\le1$ and $s$ is sufficiently small. Write $T=\\partial_t f$, $J=\\partial_s f$. By the scaling formula for initial velocities of geodesics (`prop.geodesic-existence`), each $t$-curve is the geodesic with initial velocity $v+sw$, of constant speed $\\|v+sw\\|$. By the formula of `prop.levi-civita-christoffel-formula`, $\\Gamma^k_{ij}=\\Gamma^k_{ji}$, so $\\nabla_tJ=\\nabla_sT$ (the mixed partial derivatives of the coordinates are also equal). Moreover $\\partial_k g_{ij}=\\Gamma^\\ell_{ki}g_{\\ell j}+\\Gamma^\\ell_{kj}g_{i\\ell}$, so differentiating inner products obeys the product rule. Combined with $\\nabla_t T=0$, this gives\n$$\\partial_t\\langle T,J\\rangle=\\langle T,\\nabla_tJ\\rangle=\\langle T,\\nabla_sT\\rangle=\\tfrac12\\partial_s\\|v+sw\\|^2.$$\nTaking $s=0$, the right-hand side equals $\\langle v,w\\rangle$. Since $J(0,0)=0$, integrating from $0$ to $1$, the left-hand side gives $\\langle(\\mathrm d\\exp_p)_v v,(\\mathrm d\\exp_p)_v w\\rangle$, exactly as required.\n\nIn normal coordinates on a two-dimensional surface write $x=\\rho u(\\theta)$, where $u=(\\cos\\theta,\\sin\\theta)$. The radial and angular coordinate vectors are the images of $u$ and $\\rho u'$, respectively, under the differential of the exponential map. In the identity above take $v=\\rho u$, $w=u$ and $v=\\rho u$, $w=\\rho u'$ respectively, divide by $\\rho>0$, and use $\\langle u,u\\rangle=1$, $\\langle u,u'\\rangle=0$: the radial length coefficient is $1$ and the cross term is zero. By `lem.normal-coord-euclidean`, in normal coordinates $g_{ij}(x)=\\delta_{ij}+O(|x|^2)$, so $G=\\rho^2g_x(u',u')=\\rho^2(1+O(\\rho^2))$, and hence $\\sqrt G=\\rho+O(\\rho^3)$.",
+      "status": "draft",
+      "basedOn": "v1.0.0#fcf0d7c2"
      },
      "note": null,
      "proofs": [],
-     "status": "reviewed"
+     "status": "draft"
     }
    },
    "sources": [
@@ -360072,7 +360314,7 @@
    ],
    "target": "lem.gauss-lemma",
    "title": "测地变分与法坐标下的度量展开",
-   "proof": "先说明定义域和光滑性：给定指数映射定义域内的初速度，极大测地线在时刻一稍后的一个时刻仍有定义。由 `prop.geodesic-existence` 的局部一致存在时间与初值光滑依赖，将从零到时刻一的紧时间段细分为有限个短区间，逐段选择局部解的初值邻域；连续依赖使附近初速度在每个短区间内仍落在下一初值邻域。有限复合得到时刻一端点对附近初速度的光滑依赖。因此定义域是开集，以下测地变分确实有定义且光滑。\n\n考虑 $f(t,s)=\\exp_p(t(v+sw))$，其中 $0\\le t\\le1$，$s$ 充分小。记 $T=\\partial_t f$，$J=\\partial_s f$。由测地线的初速度缩放公式（`prop.geodesic-existence`），各条 $t$ 曲线均为初速度 $v+sw$ 的测地线，速率恒为 $\\|v+sw\\|$。由 `prop.levi-civita-christoffel-formula` 的公式，$\\Gamma^k_{ij}=\\Gamma^k_{ji}$，故 $\\nabla_tJ=\\nabla_sT$（坐标的混合偏导也相等）。又 $\\partial_k g_{ij}=\\Gamma^\\ell_{ki}g_{\\ell j}+\\Gamma^\\ell_{kj}g_{i\\ell}$，所以内积求导满足乘积法则。结合 $\\nabla_t T=0$，有\n$$\\partial_t\\langle T,J\\rangle=\\langle T,\\nabla_tJ\\rangle=\\langle T,\\nabla_sT\\rangle=\\tfrac12\\partial_s\\|v+sw\\|^2.$$\n取 $s=0$，右边等于 $\\langle v,w\\rangle$。由于 $J(0,0)=0$，从 $0$ 积分至 $1$，左边得到 $\\langle(\\mathrm d\\exp_p)_v v,(\\mathrm d\\exp_p)_v w\\rangle$，正合所求。\n\n在二维曲面的法坐标写 $x=\\rho u(\\theta)$，其中 $u=(\\cos\\theta,\\sin\\theta)$。径向与角向的坐标向量分别是 $u$ 和 $\\rho u'$ 在指数映射微分下的像。上式分别取 $v=\\rho u$、$w=u$ 和 $v=\\rho u$、$w=\\rho u'$，除以 $\\rho>0$，由 $\\langle u,u\\rangle=1$、$\\langle u,u'\\rangle=0$ 得径向长度系数为 $1$，交叉项为零。由 `lem.normal-coord-euclidean`，法坐标下 $g_{ij}(x)=\\delta_{ij}+O(|x|^2)$，故 $G=\\rho^2g_x(u',u')=\\rho^2(1+O(\\rho^2))$，于是 $\\sqrt G=\\rho+O(\\rho^3)$。",
+   "proof": "先说明定义域和光滑性：给定指数映射定义域内的初速度，极大测地线在时刻一稍后的一个时刻仍有定义。由 `prop.geodesic-existence` 的局部一致存在时间与初值光滑依赖，将从零到时刻一的紧时间段细分为有限个短区间，逐段选择局部解的初值邻域；连续依赖使附近初速度在每个短区间内仍落在下一初值邻域。有限复合得到时刻一端点对附近初速度的光滑依赖。因此定义域是开集，指数映射光滑。由 `prop.geodesic-existence` 的缩放公式及极大解的唯一性，若 $v\\in\\operatorname{Dom}(\\exp_p)$ 且 $0\\le t\\le1$，则 $tv\\in\\operatorname{Dom}(\\exp_p)$ 且 $\\exp_p(tv)=\\gamma_v(t)$（零初速度给出常值解）。因此以下测地变分确实有定义且光滑。\n\n考虑 $f(t,s)=\\exp_p(t(v+sw))$，其中 $0\\le t\\le1$，$s$ 充分小。记 $T=\\partial_t f$，$J=\\partial_s f$。由测地线的初速度缩放公式（`prop.geodesic-existence`），各条 $t$ 曲线均为初速度 $v+sw$ 的测地线，速率恒为 $\\|v+sw\\|$。由 `prop.levi-civita-christoffel-formula` 的公式，$\\Gamma^k_{ij}=\\Gamma^k_{ji}$，故 $\\nabla_tJ=\\nabla_sT$（坐标的混合偏导也相等）。又 $\\partial_k g_{ij}=\\Gamma^\\ell_{ki}g_{\\ell j}+\\Gamma^\\ell_{kj}g_{i\\ell}$，所以内积求导满足乘积法则。结合 $\\nabla_t T=0$，有\n$$\\partial_t\\langle T,J\\rangle=\\langle T,\\nabla_tJ\\rangle=\\langle T,\\nabla_sT\\rangle=\\tfrac12\\partial_s\\|v+sw\\|^2.$$\n取 $s=0$，右边等于 $\\langle v,w\\rangle$。由于 $J(0,0)=0$，从 $0$ 积分至 $1$，左边得到 $\\langle(\\mathrm d\\exp_p)_v v,(\\mathrm d\\exp_p)_v w\\rangle$，正合所求。\n\n在二维曲面的法坐标写 $x=\\rho u(\\theta)$，其中 $u=(\\cos\\theta,\\sin\\theta)$。径向与角向的坐标向量分别是 $u$ 和 $\\rho u'$ 在指数映射微分下的像。上式分别取 $v=\\rho u$、$w=u$ 和 $v=\\rho u$、$w=\\rho u'$，除以 $\\rho>0$，由 $\\langle u,u\\rangle=1$、$\\langle u,u'\\rangle=0$ 得径向长度系数为 $1$，交叉项为零。由 `lem.normal-coord-euclidean`，法坐标下 $g_{ij}(x)=\\delta_{ij}+O(|x|^2)$，故 $G=\\rho^2g_x(u',u')=\\rho^2(1+O(\\rho^2))$，于是 $\\sqrt G=\\rho+O(\\rho^3)$。",
    "note": ""
   },
   {
@@ -364779,9 +365021,9 @@
       "basedOn": "v1.0.0#05cd2509"
      },
      "proof": {
-      "en": "For a removable singularity, $f$ is bounded near the center and extends to a holomorphic function by the removable singularity theorem. Uniqueness of Laurent coefficients shows that its Taylor expansion has no negative powers. Conversely, if the principal part is zero, the remaining power series converges throughout the disk, and by termwise differentiation for complex power series its sum is holomorphic on the disk and agrees with the original function on the punctured disk.\n\nIf $|f|\\to\\infty$, shrink the disk so that $f$ has no zeros. Then $1/f$ is holomorphic on the punctured disk (its difference quotient is the negative of the difference quotient of $f$ divided by the product of the function values at the two points) and tends to zero. By the removable singularity theorem it extends to the center with value zero. Factorization at a zero gives $1/f=(z-a)^m h$, where $m\\ge1$ and $h(a)\\ne0$. Since complex differentiability implies continuity, $h$ has no zeros near the center; similarly $\\psi=1/h$ is holomorphic there. Expanding $\\psi$ gives the lowest-degree term $\\psi(a)(z-a)^{-m}$. Conversely, if the least degree is $-m<0$, then $(z-a)^m f$ equals a convergent power series on the punctured disk. Its sum is holomorphic on the entire disk, with value $c_{-m}\\ne0$ at the center. By continuity its modulus is at least $|c_{-m}|/2$ near the center, so $|f|\\to\\infty$. All other cases are precisely essential singularities.",
+      "en": "For a removable singularity, $f$ is bounded near the center and extends to a holomorphic function by the removable singularity theorem. Uniqueness of Laurent coefficients shows that its Taylor expansion has no negative powers. Conversely, if the principal part is zero, the remaining power series converges throughout the disk, and by termwise differentiation for complex power series its sum is holomorphic on the disk and agrees with the original function on the punctured disk.\n\nIf $|f|\\to\\infty$, shrink the disk so that $f$ has no zeros. Then $1/f$ is holomorphic on the punctured disk (its difference quotient is the negative of the difference quotient of $f$ divided by the product of the function values at the two points) and tends to zero. By the removable singularity theorem it extends to the center with value zero. Factorization at a zero gives $1/f=(z-a)^m h$, where $m\\ge1$ and $h(a)\\ne0$. Since complex differentiability implies continuity, $h$ has no zeros near the center; similarly $\\psi=1/h$ is holomorphic there. Expanding $\\psi$ gives the lowest-degree term $\\psi(a)(z-a)^{-m}$. Conversely, if the least degree is $-m<0$, then $(z-a)^m f$ equals a convergent power series on the punctured disk. Its sum is holomorphic on the entire disk, with value $c_{-m}\\ne0$ at the center. By continuity its modulus is at least $|c_{-m}|/2$ near the center, so $|f|\\to\\infty$. Then $(z-a)^m f(z)\\to c_{-m}\\ne0$. If a positive integer $n$ also makes $(z-a)^n f(z)$ have a finite nonzero limit, then $(z-a)^{n-m}$ has a finite nonzero limit at $a$, which forces $n=m$; so the order of the pole exists, is unique and equals $m$. Conversely, if $f(z)=\\psi(z)/(z-a)^m$ with $\\psi(a)\\ne0$, then $(z-a)^m f(z)=\\psi(z)\\to\\psi(a)\\ne0$, so the order is again $m$. All other cases are precisely essential singularities.",
       "status": "draft",
-      "basedOn": "v1.0.0#25605265"
+      "basedOn": "v1.0.0#46541557"
      },
      "note": null,
      "proofs": [],
@@ -364798,7 +365040,7 @@
    ],
    "target": "prop.laurent-singularity",
    "title": "Laurent 主部判别孤立奇点",
-   "proof": "可去时 $f$ 在中心附近有界，由可去奇点定理补为全纯函数，其 Taylor 展开由 Laurent 系数唯一性知没有负幂。反过来，若主部为零，余下的幂级数在整个圆盘收敛，由复幂级数的逐项求导定理，其和在圆盘内全纯，且在去心圆盘上等于原函数。\n\n若 $|f|\\to\\infty$，则缩小圆盘可使 $f$ 无零点。此时 $1/f$ 在去心圆盘内全纯（差商为 $f$ 的差商除以两点函数值之积再取负），且趋于零，由可去奇点定理延拓到中心，取值为零。由零点分解，$1/f=(z-a)^m h$，其中 $m\\ge1$ 且 $h(a)\\ne0$。由复可微蕴含连续，$h$ 在中心附近无零点，同理 $\\psi=1/h$ 在此全纯。展开 $\\psi$ 即得最低次项 $\\psi(a)(z-a)^{-m}$。反过来，若最低次为 $-m<0$，则 $(z-a)^m f$ 在去心圆盘上等于一个收敛幂级数，其和在整个圆盘内全纯，中心值为 $c_{-m}\\ne0$。由连续性，其模在中心附近至少为 $|c_{-m}|/2$，所以 $|f|\\to\\infty$。其余情形恰好是本性奇点。",
+   "proof": "可去时 $f$ 在中心附近有界，由可去奇点定理补为全纯函数，其 Taylor 展开由 Laurent 系数唯一性知没有负幂。反过来，若主部为零，余下的幂级数在整个圆盘收敛，由复幂级数的逐项求导定理，其和在圆盘内全纯，且在去心圆盘上等于原函数。\n\n若 $|f|\\to\\infty$，则缩小圆盘可使 $f$ 无零点。此时 $1/f$ 在去心圆盘内全纯（差商为 $f$ 的差商除以两点函数值之积再取负），且趋于零，由可去奇点定理延拓到中心，取值为零。由零点分解，$1/f=(z-a)^m h$，其中 $m\\ge1$ 且 $h(a)\\ne0$。由复可微蕴含连续，$h$ 在中心附近无零点，同理 $\\psi=1/h$ 在此全纯。展开 $\\psi$ 即得最低次项 $\\psi(a)(z-a)^{-m}$。反过来，若最低次为 $-m<0$，则 $(z-a)^m f$ 在去心圆盘上等于一个收敛幂级数，其和在整个圆盘内全纯，中心值为 $c_{-m}\\ne0$。由连续性，其模在中心附近至少为 $|c_{-m}|/2$，所以 $|f|\\to\\infty$。此时 $(z-a)^m f(z)\\to c_{-m}\\ne0$。若正整数 $n$ 也使 $(z-a)^n f(z)$ 有非零有限极限，则 $(z-a)^{n-m}$ 在 $a$ 处有非零有限极限，只能 $n=m$，故极点的阶存在且唯一，等于 $m$。反过来，若 $f(z)=\\psi(z)/(z-a)^m$ 且 $\\psi(a)\\ne0$，则 $(z-a)^m f(z)=\\psi(z)\\to\\psi(a)\\ne0$，阶同样为 $m$。其余情形恰好是本性奇点。",
    "note": ""
   },
   {
@@ -368634,17 +368876,17 @@
      "title": null,
      "proof": null,
      "note": {
-      "en": "The Riemannian metric $g$ determines the coefficient $\\sqrt{\\det(g_{ij})}$ of the volume density. Orientation specifies a sign but cannot by itself fix the volume scale.",
-      "status": "reviewed",
-      "basedOn": "v1.0.0#3551a16e"
+      "en": "In positive dimension, the coefficient of the Riemannian volume form in a coordinate chart with orientation sign $\\varepsilon$ is $\\varepsilon\\sqrt{\\det(g_{ij})}$. The components of the Riemannian metric $g$ (`def.riemannian-metric`) determine its scale and the orientation supplies its sign; an ordinary volume form needs no metric.",
+      "status": "draft",
+      "basedOn": "v1.0.0#690f285b"
      },
      "proofs": [],
-     "status": "reviewed"
+     "status": "draft"
     }
    },
    "definition": "def.riemannian-metric",
    "usedBy": "def.volume-form",
-   "note": "黎曼度量 $g$ 决定体积密度的系数 $\\sqrt{\\det(g_{ij})}$。定向只规定正负，不能单独确定体积的尺度。"
+   "note": "正维时，黎曼体积形式在定向符号为 $\\varepsilon$ 的坐标卡中的系数为 $\\varepsilon\\sqrt{\\det(g_{ij})}$，其中尺度由黎曼度量 $g$（`def.riemannian-metric`）的分量确定，符号由定向给出；一般体积形式不需要度量。"
   },
   {
    "id": "dep.mf-orientable-volform-equiv",
@@ -379020,17 +379262,17 @@
      "title": null,
      "proof": null,
      "note": {
-      "en": "The induced metric $i^{\\ast}g$ pulls $g$ back along $\\mathrm{d}i$. The factor $\\sqrt{\\det(g_{ab})}$ is entirely determined by $g$, as in `def.volume-form`.",
-      "status": "reviewed",
-      "basedOn": "v1.0.0#008f1ad0"
+      "en": "The induced metric $i^{\\ast}g$ pulls $g$ back along $\\mathrm{d}i$. The factor $\\sqrt{\\det(g_{ab})}$ is given by the components $g_{ab}=g(\\mathrm di(\\partial_a),\\mathrm di(\\partial_b))$ of the induced metric, so it depends on both $g$ and $\\mathrm di$ (compare `def.volume-form`).",
+      "status": "draft",
+      "basedOn": "v1.0.0#b14bf21a"
      },
      "proofs": [],
-     "status": "reviewed"
+     "status": "draft"
     }
    },
    "definition": "def.riemannian-metric",
    "usedBy": "def.submanifold-volume",
-   "note": "诱导度量 $i^{\\ast}g$ 是把 $g$ 沿着 $\\mathrm{d}i$ 拉回；$\\sqrt{\\det(g_{ab})}$ 这个因子则完全来自 $g$（对照 `def.volume-form`）。"
+   "note": "诱导度量 $i^{\\ast}g$ 是把 $g$ 沿着 $\\mathrm{d}i$ 拉回；因子 $\\sqrt{\\det(g_{ab})}$ 由诱导度量的分量 $g_{ab}=g(\\mathrm di(\\partial_a),\\mathrm di(\\partial_b))$ 给出，同时依赖于 $g$ 与 $\\mathrm di$（对照 `def.volume-form`）。"
   },
   {
    "id": "dep.mf2-area-subvol",
@@ -384450,9 +384692,9 @@
       "basedOn": "v1.0.0#d6663311"
      },
      "proof": {
-      "en": "Let $m$ denote the multiplicity of the zero of $f$ at the origin (take $m=0$ when the value there is nonzero). Set $g(z)=f(z)/z^m$ and fill in its extended value at the origin. Take $\\rho<b<s$. By the limit superior of `def.entire-order`, for sufficiently large $t\\ge1$ we have $\\log^+M(t)\\le t^b$ (first bound the quotient involving the two positive logarithms by $b$, then exponentiate). Also $M_g(t)=M(t)/t^m$, so $\\log M_g(t)\\le\\log M(t)\\le t^b$. By `prop.zero-isolated`, the zeros of a nonzero entire function have no finite accumulation point. If a closed disk contained infinitely many distinct zeros, select a sequence of distinct ones, which by `thm.bolzano-weierstrass` has a convergent subsequence, a contradiction. Thus each closed disk contains only finitely many zeros, and one can choose in $(2R,3R)$ a radius $t$ with no zeros on the circle. Each nonzero zero of modulus at most $R$ contributes at least $\\log 2$ in Jensen's formula, whence\n$$n(R)\\log 2\\le\\log M_g(t)-\\log|g(0)|=O(R^b).$$\nIn particular, $n(R)=O(R^s)$. Group the zeros of modulus at least $1$ according to $2^j\\le|a_n|<2^{j+1}$. The contribution of group $j$ to the sum is at most $2^{-js}n(2^{j+1})=O(2^{-j(s-b)})$. There are only finitely many remaining nonzero zeros; summing the group bounds by `thm.geometric-series` establishes convergence of the series.",
+      "en": "Let $m$ denote the multiplicity of the zero of $f$ at the origin (take $m=0$ when the value there is nonzero). Set $g(z)=f(z)/z^m$ and fill in its extended value at the origin. Take $\\rho<b<s$. By `prop.entire-order-growth-bound`, for sufficiently large $t\\ge1$ we have $\\log^+M(t)\\le t^b$. Also $M_g(t)=M(t)/t^m$, so $\\log M_g(t)\\le\\log M(t)\\le t^b$. By `prop.zero-isolated`, the zeros of a nonzero entire function have no finite accumulation point. If a closed disk contained infinitely many distinct zeros, select a sequence of distinct ones, which by `thm.bolzano-weierstrass` has a convergent subsequence, a contradiction. Thus each closed disk contains only finitely many zeros, and one can choose in $(2R,3R)$ a radius $t$ with no zeros on the circle. Each nonzero zero of modulus at most $R$ contributes at least $\\log 2$ in Jensen's formula, whence\n$$n(R)\\log 2\\le\\log M_g(t)-\\log|g(0)|=O(R^b).$$\nIn particular, $n(R)=O(R^s)$. Group the zeros of modulus at least $1$ according to $2^j\\le|a_n|<2^{j+1}$. The contribution of group $j$ to the sum is at most $2^{-js}n(2^{j+1})=O(2^{-j(s-b)})$. There are only finitely many remaining nonzero zeros; summing the group bounds by `thm.geometric-series` establishes convergence of the series.",
       "status": "draft",
-      "basedOn": "v1.0.0#cf3bc923"
+      "basedOn": "v1.0.0#74f3cbca"
      },
      "note": null,
      "proofs": [],
@@ -384460,7 +384702,7 @@
     }
    },
    "sources": [
-    "def.entire-order",
+    "prop.entire-order-growth-bound",
     "prop.jensen",
     "prop.zero-isolated",
     "thm.bolzano-weierstrass",
@@ -384468,7 +384710,7 @@
    ],
    "target": "prop.entire-zero-count",
    "title": "由最大模的增长估计非零零点的个数",
-   "proof": "令 $m$ 为 $f$ 在原点的零点重数（原点非零时取 $m=0$），令 $g(z)=f(z)/z^m$ 并在原点补上延拓值。取 $\\rho<b<s$。由 `def.entire-order` 的上极限，充分大的 $t\\ge1$ 满足 $\\log^+M(t)\\le t^b$（先将两次正对数的商控制在 $b$ 以下，再取指数）。且 $M_g(t)=M(t)/t^m$，故 $\\log M_g(t)\\le\\log M(t)\\le t^b$。由 `prop.zero-isolated`，非恒零整函数的零点没有有限聚点。若某个闭圆盘有无穷多个不同零点，从中取互异点列，按 `thm.bolzano-weierstrass` 有收敛子列，矛盾。因此每个闭圆盘只含有限个零点，故可在 $(2R,3R)$ 中选一个圆周上没有零点的半径 $t$。每个模长不超过 $R$ 的非零零点在 Jensen 公式中至少贡献 $\\log 2$，于是\n$$n(R)\\log 2\\le\\log M_g(t)-\\log|g(0)|=O(R^b).$$\n特别地 $n(R)=O(R^s)$。把模长至少为 $1$ 的零点按 $2^j\\le|a_n|<2^{j+1}$ 分组，第 $j$ 组对和的贡献至多为 $2^{-js}n(2^{j+1})=O(2^{-j(s-b)})$。余下非零零点只有有限个，由 `thm.geometric-series` 对各组上界求和，故级数收敛。",
+   "proof": "令 $m$ 为 $f$ 在原点的零点重数（原点非零时取 $m=0$），令 $g(z)=f(z)/z^m$ 并在原点补上延拓值。取 $\\rho<b<s$。由 `prop.entire-order-growth-bound`，充分大的 $t\\ge1$ 满足 $\\log^+M(t)\\le t^b$。且 $M_g(t)=M(t)/t^m$，故 $\\log M_g(t)\\le\\log M(t)\\le t^b$。由 `prop.zero-isolated`，非恒零整函数的零点没有有限聚点。若某个闭圆盘有无穷多个不同零点，从中取互异点列，按 `thm.bolzano-weierstrass` 有收敛子列，矛盾。因此每个闭圆盘只含有限个零点，故可在 $(2R,3R)$ 中选一个圆周上没有零点的半径 $t$。每个模长不超过 $R$ 的非零零点在 Jensen 公式中至少贡献 $\\log 2$，于是\n$$n(R)\\log 2\\le\\log M_g(t)-\\log|g(0)|=O(R^b).$$\n特别地 $n(R)=O(R^s)$。把模长至少为 $1$ 的零点按 $2^j\\le|a_n|<2^{j+1}$ 分组，第 $j$ 组对和的贡献至多为 $2^{-js}n(2^{j+1})=O(2^{-j(s-b)})$。余下非零零点只有有限个，由 `thm.geometric-series` 对各组上界求和，故级数收敛。",
    "note": ""
   },
   {
@@ -384653,9 +384895,9 @@
       "basedOn": "v1.0.0#162b93ea"
      },
      "proof": {
-      "en": "**Fixing factor degrees.** Because $p=\\lfloor\\rho\\rfloor$, choose $p\\le\\rho<s<p+1$. By `prop.entire-zero-count`, $\\sum|a_n|^{-s}<\\infty$. Construct $\\Pi$ using `prop.canonical-product-growth`, obtaining $\\log^+|\\Pi(z)|=O(|z|^s)$. Put $g=f/z^m$, filling in the removable value at the origin. The multiplicities agree at each zero, so by `prop.zero-isolated` the numerator and denominator locally have factors with the same power, and the quotient $g/\\Pi$ extends to a nowhere-zero entire function. By `prop.holomorphic-log-criterion`, there exists an entire function $h$ such that $g=e^h\\Pi$.\n\n**Real-part bounds from product estimates.** Let $\\langle v\\rangle_R$ denote the average of $v(R\\,e^{i\\theta})$ with respect to $\\mathrm d\\theta/(2\\pi)$. Choose radii avoiding zeros and tending to infinity. Since $\\Pi(0)=1$, `prop.jensen` gives $\\langle\\log|\\Pi|\\rangle_R\\ge0$. Consequently the mean of the negative part of $\\log|\\Pi|$ is at most that of its positive part, which is $O(R^s)$. Also by `def.entire-order`, for sufficiently large $R\\ge1$, $\\log^+|g|\\le\\log^+|f|\\le R^s$. Set $u=\\operatorname{Re}h=\\log|g|-\\log|\\Pi|$; then $\\langle u^+\\rangle_R=O(R^s)$.\n\n**Eliminating higher-degree coefficients.** By `thm.taylor-complex`, $h(z)=\\sum_{k\\ge0}c_kz^k$ converges uniformly on each fixed circle. Using `prop.circle-exponential-orthogonality` to average $2u=h+\\overline h$ termwise gives $\\langle u\\rangle_R=\\operatorname{Re}c_0$, so $\\langle|u|\\rangle_R=2\\langle u^+\\rangle_R-\\operatorname{Re}c_0=O(R^s)$. For $k\\ge1$, multiply by $e^{-ik\\theta}$ and average; all conjugate terms have negative frequencies only, so\n$$c_kR^k=2\\langle u e^{-ik\\theta}\\rangle_R,\\qquad |c_k|\\le2R^{-k}\\langle |u|\\rangle_R.$$\nIf $k\\ge p+1$, then $s-k<0$. Letting $R\\to\\infty$ along the chosen radii gives $c_k=0$, i.e. $\\deg h\\le p$.",
+      "en": "**Fixing factor degrees.** Because $p=\\lfloor\\rho\\rfloor$, choose $p\\le\\rho<s<p+1$. By `prop.entire-zero-count`, $\\sum|a_n|^{-s}<\\infty$. Construct $\\Pi$ using `prop.canonical-product-growth`, obtaining $\\log^+|\\Pi(z)|=O(|z|^s)$. Put $g=f/z^m$, filling in the removable value at the origin. The multiplicities agree at each zero, so by `prop.zero-isolated` the numerator and denominator locally have factors with the same power, and the quotient $g/\\Pi$ extends to a nowhere-zero entire function. By `prop.holomorphic-log-criterion`, there exists an entire function $h$ such that $g=e^h\\Pi$.\n\n**Real-part bounds from product estimates.** Let $\\langle v\\rangle_R$ denote the average of $v(R\\,e^{i\\theta})$ with respect to $\\mathrm d\\theta/(2\\pi)$. Choose radii avoiding zeros and tending to infinity. Since $\\Pi(0)=1$, `prop.jensen` gives $\\langle\\log|\\Pi|\\rangle_R\\ge0$. Consequently the mean of the negative part of $\\log|\\Pi|$ is at most that of its positive part, which is $O(R^s)$. Also by `prop.entire-order-growth-bound`, for sufficiently large $R\\ge1$, $\\log^+|g|\\le\\log^+|f|\\le R^s$. Set $u=\\operatorname{Re}h=\\log|g|-\\log|\\Pi|$; then $\\langle u^+\\rangle_R=O(R^s)$.\n\n**Eliminating higher-degree coefficients.** By `thm.taylor-complex`, $h(z)=\\sum_{k\\ge0}c_kz^k$ converges uniformly on each fixed circle. Using `prop.circle-exponential-orthogonality` to average $2u=h+\\overline h$ termwise gives $\\langle u\\rangle_R=\\operatorname{Re}c_0$, so $\\langle|u|\\rangle_R=2\\langle u^+\\rangle_R-\\operatorname{Re}c_0=O(R^s)$. For $k\\ge1$, multiply by $e^{-ik\\theta}$ and average; all conjugate terms have negative frequencies only, so\n$$c_kR^k=2\\langle u e^{-ik\\theta}\\rangle_R,\\qquad |c_k|\\le2R^{-k}\\langle |u|\\rangle_R.$$\nIf $k\\ge p+1$, then $s-k<0$. Letting $R\\to\\infty$ along the chosen radii gives $c_k=0$, i.e. $\\deg h\\le p$.",
       "status": "draft",
-      "basedOn": "v1.0.0#f8e3dc8d"
+      "basedOn": "v1.0.0#488d60b8"
      },
      "note": {
       "en": "When taking radii tending to infinity it suffices to avoid circles containing zeros.",
@@ -384667,7 +384909,7 @@
     }
    },
    "sources": [
-    "def.entire-order",
+    "prop.entire-order-growth-bound",
     "prop.circle-exponential-orthogonality",
     "prop.entire-zero-count",
     "prop.canonical-product-growth",
@@ -384678,7 +384920,7 @@
    ],
    "target": "thm.hadamard-factorization",
    "title": "由零点计数与圆周均值控制指数多项式的次数",
-   "proof": "**固定因子次数。** 由于 $p=\\lfloor\\rho\\rfloor$，可取 $p\\le\\rho<s<p+1$。由 `prop.entire-zero-count`，$\\sum|a_n|^{-s}<\\infty$。用 `prop.canonical-product-growth` 构造 $\\Pi$，得到 $\\log^+|\\Pi(z)|=O(|z|^s)$。令 $g=f/z^m$，在原点填入可去值。零点重数逐一相同，由 `prop.zero-isolated`，在零点附近分子分母都能提取同一次幂的因子，故商 $g/\\Pi$ 延拓为无零点整函数。由 `prop.holomorphic-log-criterion`，存在整函数 $h$ 使 $g=e^h\\Pi$。\n\n**从乘积估计得到实部估计。** 用 $\\langle v\\rangle_R$ 表示 $v(R\\,e^{i\\theta})$ 关于 $\\mathrm d\\theta/(2\\pi)$ 的平均。取避开零点且趋于无穷的半径。因 $\\Pi(0)=1$，`prop.jensen` 给出 $\\langle\\log|\\Pi|\\rangle_R\\ge0$。所以 $\\log|\\Pi|$ 的负部平均不大于正部平均，是 $O(R^s)$。又由 `def.entire-order`，充分大的 $R\\ge1$ 上 $\\log^+|g|\\le\\log^+|f|\\le R^s$。令 $u=\\operatorname{Re}h=\\log|g|-\\log|\\Pi|$，则 $\\langle u^+\\rangle_R=O(R^s)$。\n\n**消去高次系数。** 由 `thm.taylor-complex`，$h(z)=\\sum_{k\\ge0}c_kz^k$ 在每个固定圆周上一致收敛。用 `prop.circle-exponential-orthogonality` 将 $2u=h+\\overline h$ 逐项平均，得 $\\langle u\\rangle_R=\\operatorname{Re}c_0$，所以 $\\langle|u|\\rangle_R=2\\langle u^+\\rangle_R-\\operatorname{Re}c_0=O(R^s)$。对 $k\\ge1$，乘以 $e^{-ik\\theta}$ 再平均，共轭项都只含负频率，故\n$$c_kR^k=2\\langle u e^{-ik\\theta}\\rangle_R,\\qquad |c_k|\\le2R^{-k}\\langle |u|\\rangle_R.$$\n若 $k\\ge p+1$，则 $s-k<0$。沿所选半径令 $R\\to\\infty$ 得 $c_k=0$，即 $\\deg h\\le p$。",
+   "proof": "**固定因子次数。** 由于 $p=\\lfloor\\rho\\rfloor$，可取 $p\\le\\rho<s<p+1$。由 `prop.entire-zero-count`，$\\sum|a_n|^{-s}<\\infty$。用 `prop.canonical-product-growth` 构造 $\\Pi$，得到 $\\log^+|\\Pi(z)|=O(|z|^s)$。令 $g=f/z^m$，在原点填入可去值。零点重数逐一相同，由 `prop.zero-isolated`，在零点附近分子分母都能提取同一次幂的因子，故商 $g/\\Pi$ 延拓为无零点整函数。由 `prop.holomorphic-log-criterion`，存在整函数 $h$ 使 $g=e^h\\Pi$。\n\n**从乘积估计得到实部估计。** 用 $\\langle v\\rangle_R$ 表示 $v(R\\,e^{i\\theta})$ 关于 $\\mathrm d\\theta/(2\\pi)$ 的平均。取避开零点且趋于无穷的半径。因 $\\Pi(0)=1$，`prop.jensen` 给出 $\\langle\\log|\\Pi|\\rangle_R\\ge0$。所以 $\\log|\\Pi|$ 的负部平均不大于正部平均，是 $O(R^s)$。又由 `prop.entire-order-growth-bound`，充分大的 $R\\ge1$ 上 $\\log^+|g|\\le\\log^+|f|\\le R^s$。令 $u=\\operatorname{Re}h=\\log|g|-\\log|\\Pi|$，则 $\\langle u^+\\rangle_R=O(R^s)$。\n\n**消去高次系数。** 由 `thm.taylor-complex`，$h(z)=\\sum_{k\\ge0}c_kz^k$ 在每个固定圆周上一致收敛。用 `prop.circle-exponential-orthogonality` 将 $2u=h+\\overline h$ 逐项平均，得 $\\langle u\\rangle_R=\\operatorname{Re}c_0$，所以 $\\langle|u|\\rangle_R=2\\langle u^+\\rangle_R-\\operatorname{Re}c_0=O(R^s)$。对 $k\\ge1$，乘以 $e^{-ik\\theta}$ 再平均，共轭项都只含负频率，故\n$$c_kR^k=2\\langle u e^{-ik\\theta}\\rangle_R,\\qquad |c_k|\\le2R^{-k}\\langle |u|\\rangle_R.$$\n若 $k\\ge p+1$，则 $s-k<0$。沿所选半径令 $R\\to\\infty$ 得 $c_k=0$，即 $\\deg h\\le p$。",
    "note": "取趋于无穷的半径时，只需避开含零点的圆周。"
   },
   {
@@ -385747,6 +385989,56 @@
    "definition": "def.compact",
    "usedBy": "prop.runge-domain-rational-approximation",
    "note": "逼近在紧集上取一致误差。"
+  },
+  {
+   "id": "imp.entire-order-growth-bound",
+   "kind": "implication",
+   "strength": "strong",
+   "translations": {
+    "en": {
+     "title": {
+      "en": "Growth bounds and the converse from the limit superior defining order",
+      "status": "draft",
+      "basedOn": "v1.0.0#a9dfc28a"
+     },
+     "proof": {
+      "en": "Let $\\rho<\\infty$ and $s>\\rho$. By the definition as a limit superior in `def.entire-order`, there exists $r_0>1$ such that for $r\\ge r_0$ one has $\\log^{+}\\log^{+}M(r)<s\\log r$. If $\\log^{+}M(r)\\le1$, then $\\log^{+}M(r)\\le r^s$; otherwise $\\log\\log^{+}M(r)<s\\log r$, and exponentiation gives $\\log^{+}M(r)<r^s$.\n\nConversely, suppose that for $r\\ge r_1>1$ one has $\\log^{+}M(r)\\le Cr^s$. By monotonicity of $\\log^{+}$, one obtains $\\log^{+}\\log^{+}M(r)\\le\\max(0,\\log C+s\\log r)$. Divide by $\\log r$ and let $r\\to\\infty$: the right-hand side tends to $s$, and taking the limit superior gives $\\rho\\le s$.\n\nLet $S$ be the set of positive exponents admitting such a growth bound. The first part (with $C=1$) gives $(\\rho,\\infty)\\subset S$ when $\\rho<\\infty$; the second gives $S\\subset[\\rho,\\infty)$, so $\\inf S=\\rho$. If $\\rho=\\infty$, the second part shows that $S$ is empty; conversely, if $S$ is empty, the first part excludes finite order, so the conclusion still holds by convention.",
+      "status": "draft",
+      "basedOn": "v1.0.0#96838a7f"
+     },
+     "note": null,
+     "proofs": [],
+     "status": "draft"
+    }
+   },
+   "sources": [
+    "def.entire-order"
+   ],
+   "target": "prop.entire-order-growth-bound",
+   "title": "由阶的上极限定义推出增长界及其逆命题",
+   "proof": "设 $\\rho<\\infty$ 且 $s>\\rho$。由 `def.entire-order` 的上极限定义，存在 $r_0>1$，使 $r\\ge r_0$ 时 $\\log^{+}\\log^{+}M(r)<s\\log r$。若 $\\log^{+}M(r)\\le1$，则 $\\log^{+}M(r)\\le r^s$；否则 $\\log\\log^{+}M(r)<s\\log r$，取指数仍得到 $\\log^{+}M(r)<r^s$。\n\n反之，设 $r\\ge r_1>1$ 时 $\\log^{+}M(r)\\le Cr^s$。由 $\\log^{+}$ 的单调性，$\\log^{+}\\log^{+}M(r)\\le\\max(0,\\log C+s\\log r)$。除以 $\\log r$ 再令 $r\\to\\infty$，右端趋于 $s$；取上极限得 $\\rho\\le s$。\n\n令 $S$ 为允许此类增长界的正指数集合。第一部分（取 $C=1$）说明当 $\\rho<\\infty$ 时 $(\\rho,\\infty)\\subset S$；第二部分说明 $S\\subset[\\rho,\\infty)$，从而 $\\inf S=\\rho$。若 $\\rho=\\infty$，第二部分说明 $S$ 为空；反之若 $S$ 为空，第一部分排除有限阶，故按约定结论仍成立。",
+   "note": ""
+  },
+  {
+   "id": "dep.limsup-filter-to-entire-order-growth-bound",
+   "kind": "definition",
+   "strength": "strong",
+   "translations": {
+    "en": {
+     "title": null,
+     "proof": null,
+     "note": {
+      "en": "The proof uses the fact that when a limit superior is below a given threshold, the values are eventually strictly below that threshold.",
+      "status": "draft",
+      "basedOn": "v1.0.0#abdb1594"
+     },
+     "proofs": [],
+     "status": "draft"
+    }
+   },
+   "definition": "def.limsup-filter",
+   "usedBy": "prop.entire-order-growth-bound",
+   "note": "证明使用上极限小于给定阈值时，最终严格小于该阈值的性质。"
   },
   {
    "id": "dep.product-path-homotopy",
@@ -394270,9 +394562,9 @@
       "basedOn": "v1.0.0#cdab6425"
      },
      "proof": {
-      "en": "Represent $z$ by the proportionality class of the nonzero column vector $(z,1)^{\\mathsf T}$, and $\\infty$ by the class of $(1,0)^{\\mathsf T}$. Every nonzero column vector corresponds to exactly one such point. An invertible matrix $A=\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}$ preserves nonzeroness and proportionality, hence acts on these points; the resulting map is precisely the Möbius transformation $T_A$.\n\nApplying two matrices in succession gives $T_A\\circ T_B=T_{AB}$. The identity matrix gives the identity map and $A^{-1}$ gives the inverse transformation. Removing the nonzero scalar $1/(ad-bc)$ gives the stated inverse formula.\n\nThus $A\\mapsto T_A$ is a surjective homomorphism onto the transformation group. If it fixes every point, fixing $0,\\infty$ gives $b=c=0$, and fixing $1$ further gives $a=d$. Conversely, any nonzero scalar matrix fixes every point. The first isomorphism theorem for groups gives the quotient-group representation.",
+      "en": "Represent $z$ by the proportionality class of the nonzero column vector $(z,1)^{\\mathsf T}$, and $\\infty$ by the class of $(1,0)^{\\mathsf T}$. Every nonzero column vector corresponds to exactly one such point. An invertible matrix $A=\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}$ preserves nonzeroness and proportionality, hence acts on these points; the resulting map is precisely the Möbius transformation $T_A$.\n\nApplying two matrices in succession gives $T_A\\circ T_B=T_{AB}$. The identity matrix gives the identity map and $A^{-1}$ gives the inverse transformation. Removing the nonzero scalar $1/(ad-bc)$ gives the stated inverse formula.\n\nThus $A\\mapsto T_A$ is a surjective homomorphism onto the transformation group. If it fixes every point, fixing $0,\\infty$ gives $b=c=0$, and fixing $1$ further gives $a=d$. Conversely, any nonzero scalar matrix fixes every point. The first isomorphism theorem for groups gives the quotient-group representation.\n\nBy `def.projective-linear-group`, the resulting quotient group is precisely $\\operatorname{PGL}_2(\\mathbb C)$.",
       "status": "draft",
-      "basedOn": "v1.0.0#32b4f886"
+      "basedOn": "v1.0.0#2b8ae86d"
      },
      "note": {
       "en": "The Möbius group acts sharply triply transitively on the extended complex plane. Specifying three distinct points and their three distinct images uniquely determines the transformation.",
@@ -394290,7 +394582,7 @@
    ],
    "target": "prop.mobius-group",
    "title": "用齐次坐标把复合化为矩阵乘法",
-   "proof": "将 $z$ 表示为非零列向量 $(z,1)^{\\mathsf T}$ 的比例类，将 $\\infty$ 表示为 $(1,0)^{\\mathsf T}$ 的比例类。任一非零列向量都恰对应一个这样的点。可逆矩阵 $A=\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}$ 保持非零性和比例关系，故作用于这些点，所得映射正是分式线性变换 $T_A$。\n\n依次作用两次得 $T_A\\circ T_B=T_{AB}$。单位矩阵给出恒等，$A^{-1}$ 给出逆变换。去掉其中的非零标量 $1/(ad-bc)$，便得到所述逆公式。\n\n于是 $A\\mapsto T_A$ 是到变换群的满同态。若它固定所有点，固定 $0,\\infty$ 意味着 $b=c=0$，再固定 $1$ 意味着 $a=d$。反过来非零标量矩阵固定每个点。由群的第一同构定理得到商群表示。",
+   "proof": "将 $z$ 表示为非零列向量 $(z,1)^{\\mathsf T}$ 的比例类，将 $\\infty$ 表示为 $(1,0)^{\\mathsf T}$ 的比例类。任一非零列向量都恰对应一个这样的点。可逆矩阵 $A=\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}$ 保持非零性和比例关系，故作用于这些点，所得映射正是分式线性变换 $T_A$。\n\n依次作用两次得 $T_A\\circ T_B=T_{AB}$。单位矩阵给出恒等，$A^{-1}$ 给出逆变换。去掉其中的非零标量 $1/(ad-bc)$，便得到所述逆公式。\n\n于是 $A\\mapsto T_A$ 是到变换群的满同态。若它固定所有点，固定 $0,\\infty$ 意味着 $b=c=0$，再固定 $1$ 意味着 $a=d$。反过来非零标量矩阵固定每个点。由群的第一同构定理得到商群表示。\n\n按 `def.projective-linear-group`，所得商群正是 $\\operatorname{PGL}_2(\\mathbb C)$。",
    "note": "Möbius 群在扩充复平面上严格三重可迁：指定三个相异点及其三个相异的像，就唯一确定一个变换。"
   },
   {
@@ -394735,6 +395027,69 @@
    "definition": "def.connected",
    "usedBy": "prop.jordan-small-arc-component",
    "note": "明确要求删去弧后恰有两个连通分支。"
+  },
+  {
+   "id": "dep.mobius-pgl-realization",
+   "kind": "definition",
+   "strength": "strong",
+   "translations": {
+    "en": {
+     "title": null,
+     "proof": null,
+     "note": {
+      "en": "Elements of the two-dimensional complex `def.projective-linear-group` are realized by Möbius transformations.",
+      "status": "draft",
+      "basedOn": "v1.0.0#fa65ef2d"
+     },
+     "proofs": [],
+     "status": "draft"
+    }
+   },
+   "definition": "def.projective-linear-group",
+   "usedBy": "prop.mobius-group",
+   "note": "复二维 `def.projective-linear-group` 的元素以分式线性变换实现。"
+  },
+  {
+   "id": "dep.joukowski-definition",
+   "kind": "definition",
+   "strength": "strong",
+   "translations": {
+    "en": {
+     "title": null,
+     "proof": null,
+     "note": {
+      "en": "The geometric and conformal properties concern the `def.joukowski`.",
+      "status": "draft",
+      "basedOn": "v1.0.0#26540184"
+     },
+     "proofs": [],
+     "status": "draft"
+    }
+   },
+   "definition": "def.joukowski",
+   "usedBy": "prop.joukowski",
+   "note": "以下几何及共形性质针对 `def.joukowski`。"
+  },
+  {
+   "id": "dep.joukowski-definition-complex",
+   "kind": "definition",
+   "strength": "strong",
+   "translations": {
+    "en": {
+     "title": null,
+     "proof": null,
+     "note": {
+      "en": "The map is defined on the punctured plane of `def.complex`.",
+      "status": "draft",
+      "basedOn": "v1.0.0#19fe4900"
+     },
+     "proofs": [],
+     "status": "draft"
+    }
+   },
+   "definition": "def.complex",
+   "usedBy": "def.joukowski",
+   "note": "映射定义在去掉原点的 `def.complex` 平面上。"
   },
   {
    "id": "dep.generalized-circle-for-stereographic-circle",
@@ -532114,7 +532469,7 @@
   {
    "a": "algebra.matrix",
    "b": "algebra.structures",
-   "count": 5,
+   "count": 7,
    "label": "",
    "explicit": false
   },
@@ -534886,7 +535241,7 @@
   {
    "a": "analysis.mapping",
    "b": "set.numbers",
-   "count": 7,
+   "count": 8,
    "label": "",
    "explicit": false
   },
@@ -535256,6 +535611,13 @@
   },
   {
    "a": "analysis.entire",
+   "b": "topology.convergence",
+   "count": 2,
+   "label": "",
+   "explicit": false
+  },
+  {
+   "a": "analysis.entire",
    "b": "analysis.series",
    "count": 7,
    "label": "",
@@ -535439,7 +535801,7 @@
   {
    "a": "algebra.matrix",
    "b": "analysis.mapping",
-   "count": 3,
+   "count": 4,
    "label": "",
    "explicit": false
   },

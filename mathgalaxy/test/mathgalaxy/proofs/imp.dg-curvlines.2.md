@@ -5,4 +5,4 @@
 
 反过来，若两条坐标方向都是主方向，记对应的主曲率为 $k_u,k_v$。由 $W$ 自伴，
 $$k_uF=\langle W(r_u),r_v\rangle=M=\langle r_u,W(r_v)\rangle=k_vF.$$
-在非脐点，$r_u,r_v$ 线性无关，故 $k_u\ne k_v$。于是 $F=0$，继而 $M=0$。
+若 $k_u=k_v=k$，因 $r_u,r_v$ 线性无关并张成切平面，$W=k\,\mathrm{id}$，该点为脐点。故在非脐点 $k_u\ne k_v$，由 $(k_u-k_v)F=0$ 得 $F=0$，继而 $M=k_uF=0$。

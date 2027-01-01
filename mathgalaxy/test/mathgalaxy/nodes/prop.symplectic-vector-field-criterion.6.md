@@ -2,5 +2,7 @@
 [在星图里打开](../#n=prop.symplectic-vector-field-criterion)　·　第 1 页 [nodes/prop.symplectic-vector-field-criterion.md](./prop.symplectic-vector-field-criterion.md)　·　上一页 [nodes/prop.symplectic-vector-field-criterion.5.md](./prop.symplectic-vector-field-criterion.5.md)
 
 ## 为什么成立（入边，证明在 proofs/）（续）
-- [`def.flow`](../nodes/def.flow.md) 流：用到了定义 流　[proofs/dep.symplectic-field-criterion-flow.md](../proofs/dep.symplectic-field-criterion-flow.md)
-- [`def.closed-form`](../nodes/def.closed-form.md) 闭形式：用到了定义 闭形式　[proofs/dep.symplectic-field-criterion-closed.md](../proofs/dep.symplectic-field-criterion-closed.md)
+- [`def.interior-product`](../nodes/def.interior-product.md) 内乘：用到了定义 内乘　[proofs/dep.hamilton-flow-interior-product.md](../proofs/dep.hamilton-flow-interior-product.md)
+- [`def.symplectic-manifold`](../nodes/def.symplectic-manifold.md) 辛流形：用到了定义 辛流形　[proofs/dep.symplectic-field-criterion-symplectic.md](../proofs/dep.symplectic-field-criterion-symplectic.md)
+
+> 续见 [nodes/prop.symplectic-vector-field-criterion.7.md](./prop.symplectic-vector-field-criterion.7.md)

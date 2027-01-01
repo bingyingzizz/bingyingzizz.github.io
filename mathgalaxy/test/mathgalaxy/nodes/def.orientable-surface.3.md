@@ -2,7 +2,8 @@
 [在星图里打开](../#n=def.orientable-surface)　·　第 1 页 [nodes/def.orientable-surface.md](./def.orientable-surface.md)　·　上一页 [nodes/def.orientable-surface.2.md](./def.orientable-surface.2.md)
 
 ## 陈述（续）
-若存在**连续**的单位法向量场 $n : S\to\mathbb{R}^{3}$（每点 $n(p)\perp T_{p}S$、$\lVert n(p)\rVert = 1$），称 $S$ **可定向**，$n$ 叫它的一个**定向**，$(S,n)$ 叫**定向曲面**。等价判据见 `prop.surface-orientation`。
-**例**：球面、环面、任何 $C^2$ 函数的图 $z=f(x,y)$、任何**整体坐标卡**（到像的同胚，且满足上述 $C^2$ 坐标卡条件）的像，都可定向 —— 但「单张参数化」不够：去掉边界的 Möbius 带的标准参数式 $r_{u} \times r_{v} \ne 0$ 仍然给出不可定向的像（$r(u+2\pi, -v) = r(u,v)$ 把反向识别回去了）。**Möbius 带**不可定向 —— 沿带子走一圈，法向会翻过来。
+先说清「曲面」在这里的意思：点集 $S\subseteq\mathbb{R}^{3}$ 叫**$C^2$ 嵌入曲面**，如果它被一族 $C^2$ 正则参数化 $r_{\alpha} : U_{\alpha}\to S$ 覆盖，每个参数化都是到曲面相对开子集的同胚，且重叠处的参数变换及其逆均为 $C^2$ 映射。这样的参数化族称为覆盖图册，其中每个参数化是一个坐标卡。点 $p\in S$ 处的切向量空间 $T_pS$ 取任一含 $p$ 的坐标卡在对应参数点的微分之像；重叠处参数变换的微分可逆，链式法则保证该像与坐标卡的选取无关（将它平移至像点即得切平面）。
+
+单张满足上述同胚条件的正则参数化的像（`def.regular-surface`）是特例，但球面、环面这类闭曲面必须用多张卡拼。
 
 > 续见 [nodes/def.orientable-surface.4.md](./def.orientable-surface.4.md)

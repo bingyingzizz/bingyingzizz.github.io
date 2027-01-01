@@ -3,5 +3,6 @@
 
 ## 参考文献与外部资料（续）
 
-refs: Engelking, General Topology, Theorem 4.4.1, pp. 280–281（分层构造部分，同一证明）；A. H. Stone, Paracompactness and Product Spaces, Bull. Amer. Math. Soc. 54 (1948), 977–982（分层构造部分，同一证明）；J. R. Munkres, Topology, 2nd ed., Lemma 39.2 and Theorem 41.4 (countably locally finite refinement and paracompactness)（分层构造部分，同一证明）；R. H. Bing, Metrization of Topological Spaces, Canad. J. Math. 3 (1951), Theorem 3, pp. 178–179 (discrete families)（分层构造部分，同一证明）
+refs: Engelking, General Topology, Theorem 4.4.1, pp. 280–281（既有相关结论参考，未核原书证明出处；本图证明从原度量空间仿紧证明的分层加细段拆出，不声称四部参考文献使用同一证明。 / Inherited reference for related results; original book or article proof origin unverified. Extracted from the layered-refinement part of the prior graph proof of metric paracompactness; no claim that the four references use the same proof.）
 
+> 续见 [nodes/prop.metric-sigma-discrete-refinement.7.md](./prop.metric-sigma-discrete-refinement.7.md)

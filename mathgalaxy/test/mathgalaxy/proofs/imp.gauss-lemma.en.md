@@ -1,4 +1,4 @@
-# imp.gauss-lemma · implication · reviewed translation
+# imp.gauss-lemma · implication · draft translation
 
 def.exponential-map + prop.geodesic-existence + prop.levi-civita-christoffel-formula + lem.normal-coord-euclidean ⇒ lem.gauss-lemma
 

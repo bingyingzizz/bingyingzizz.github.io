@@ -2,5 +2,10 @@
 [在星图里打开](../#n=prop.archimedean-ordered-field-rational-density)　·　第 1 页 [nodes/prop.archimedean-ordered-field-rational-density.md](./prop.archimedean-ordered-field-rational-density.md)　·　上一页 [nodes/prop.archimedean-ordered-field-rational-density.6.md](./prop.archimedean-ordered-field-rational-density.6.md)
 
 ## 它能推出什么 / 谁在用它（续）
-- ⇒ [`thm.p-series`](../nodes/thm.p-series.md) p-级数
-- ⇒ [`thm.parallelogram-inner-product`](../nodes/thm.parallelogram-inner-product.md) 平行四边形法则
+- ⇒ [`prop.measurable-level-sets`](../nodes/prop.measurable-level-sets.md) 实值与扩充实值函数的水平集判据
+- ⇒ [`lem.archimedean`](../nodes/lem.archimedean.md) Archimedes 性质
+- ⇒ [`thm.real-unique`](../nodes/thm.real-unique.md) 完备有序域的唯一性
+- ⇒ [`prop.integrable-examples`](../nodes/prop.integrable-examples.md) 哪些函数可积
+- ⇒ [`prop.real-power-laws`](../nodes/prop.real-power-laws.md) 实指数幂的良定义性与加法律
+
+> 续见 [nodes/prop.archimedean-ordered-field-rational-density.8.md](./prop.archimedean-ordered-field-rational-density.8.md)

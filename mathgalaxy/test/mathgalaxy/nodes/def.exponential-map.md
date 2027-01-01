@@ -11,12 +11,12 @@ layer 33 · 定义 · 内蕴几何 · 微分几何
 - [`def.geodesic`](../nodes/def.geodesic.md) 测地线：用到了定义 测地线　[proofs/dep.geodesic-exp.md](../proofs/dep.geodesic-exp.md)
 - [`def.tangent-space-manifold`](../nodes/def.tangent-space-manifold.md) 切空间：用到了定义 切空间　[proofs/dep.86-exp-tangent.md](../proofs/dep.86-exp-tangent.md)
 
-- …另有入边，续页见 [第 3 页](./def.exponential-map.3.md)
+- …另有入边，续页见 [第 4 页](./def.exponential-map.4.md)
 
 ## 它能推出什么 / 谁在用它
 - 被 [`lem.normal-coord-euclidean`](../nodes/lem.normal-coord-euclidean.md) 法坐标的欧氏性 用
 
-- …另有出边，续页见 [第 4 页](./def.exponential-map.4.md)
+- …另有出边，续页见 [第 5 页](./def.exponential-map.5.md)
 
 refs: do Carmo, Differential Geometry of Curves and Surfaces (1976), §4-6, pp. 284–287, Propositions 1–2 and normal coordinates
 

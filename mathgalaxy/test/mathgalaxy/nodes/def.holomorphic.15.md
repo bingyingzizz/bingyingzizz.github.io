@@ -8,7 +8,7 @@
 - 被 [`prop.runge-domain-rational-approximation`](../nodes/prop.runge-domain-rational-approximation.md) 区域外极点的有理逼近 用
 - 被 [`prop.holomorphic-mean-value`](../nodes/prop.holomorphic-mean-value.md) 全纯函数的平均值公式 用
 - 被 [`def.normal-family`](../nodes/def.normal-family.md) 正规族 用
-- ⇒ [`prop.joukowski`](../nodes/prop.joukowski.md) Joukowski 映射
+- ⇒ [`prop.joukowski`](../nodes/prop.joukowski.md) Joukowski 映射的性质
 - ⇒ [`lem.newman-tauberian`](../nodes/lem.newman-tauberian.md) Newman 解析定理
 
 > 续见 [nodes/def.holomorphic.16.md](./def.holomorphic.16.md)

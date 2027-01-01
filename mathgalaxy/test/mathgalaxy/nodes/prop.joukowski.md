@@ -1,9 +1,11 @@
-# Joukowski 映射　`prop.joukowski`
+# Joukowski 映射的性质　`prop.joukowski`
 Joukowski 映射把单位圆外部映到裂平面
 layer 37 · 命题 · 共形映射与正规族 · 复变函数
 [在星图里打开](../#n=prop.joukowski)　·　[节点索引](../index.md)
 
-Joukowski 映射 $J(z)=\tfrac12(z+1/z)$ 定义在 $\mathbb C\setminus\{0\}$ 上。
+所属主题 · [Joukowski 映射](./def.joukowski.md)
+
+设 $J$ 为 `def.joukowski`。
 
 1. 单位圆映到线段 $[-1,1]$，线段内点各有两个原像，端点各有一个。
 2. 圆 $|z|=r>1$ 映到以 $\pm1$ 为焦点的椭圆。

@@ -2,16 +2,9 @@
 English entry · root `../`
 [in graph](../#n=def.exponential-map)　·　[Chinese page (authoritative)](./def.exponential-map.md)
 
-For openness of the domain of the exponential map and smoothness of the map see the first part of `lem.gauss-lemma`. For existence of normal coordinates and smoothness of the local inverse see `lem.normal-coord-euclidean`.
+## Notes · **reviewed**
+Local existence does not ensure that the geodesic reaches time one. In the open Euclidean unit disk, the geodesic starting at the origin with initial velocity $(2,0)$ reaches the boundary outside the surface at $t=1/2$.
 
-## Incoming relations and proofs
+Even when all initial velocities are admissible, the endpoint need not determine the initial velocity uniquely. On the unit sphere, all initial velocities of length $\pi$ from a fixed point correspond to the same antipodal point.
 
-- [dep.geodesic-exp](../proofs/dep.geodesic-exp.en.md) · definition (reviewed)
-
-- [dep.86-exp-tangent](../proofs/dep.86-exp-tangent.en.md) · definition (draft)
-
-- [dep.86-exp-metric](../proofs/dep.86-exp-metric.en.md) · definition (draft)
-
-
-Cite: `def.exponential-map` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/def.exponential-map.en.6.md

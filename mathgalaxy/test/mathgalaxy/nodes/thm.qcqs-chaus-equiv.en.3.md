@@ -7,6 +7,6 @@ The equivalence is the instance of `thm.pretopos-qcqs` for compact Hausdorff spa
 
 ## Incoming relations and proofs
 
-- [imp.qcqs-chaus-equiv](../proofs/imp.qcqs-chaus-equiv.en.md) · implication (reviewed)
+- [imp.qcqs-chaus-equiv](../proofs/imp.qcqs-chaus-equiv.en.md) · implication (draft)
 
 > continued in nodes/thm.qcqs-chaus-equiv.en.4.md

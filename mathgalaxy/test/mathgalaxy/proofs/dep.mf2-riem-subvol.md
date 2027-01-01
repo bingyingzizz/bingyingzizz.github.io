@@ -3,4 +3,4 @@
 
 `def.riemannian-metric` Riemann 度量 → `def.submanifold-volume` 诱导体积
 
-诱导度量 $i^{\ast}g$ 是把 $g$ 沿着 $\mathrm{d}i$ 拉回；$\sqrt{\det(g_{ab})}$ 这个因子则完全来自 $g$（对照 `def.volume-form`）。
+诱导度量 $i^{\ast}g$ 是把 $g$ 沿着 $\mathrm{d}i$ 拉回；因子 $\sqrt{\det(g_{ab})}$ 由诱导度量的分量 $g_{ab}=g(\mathrm di(\partial_a),\mathrm di(\partial_b))$ 给出，同时依赖于 $g$ 与 $\mathrm di$（对照 `def.volume-form`）。

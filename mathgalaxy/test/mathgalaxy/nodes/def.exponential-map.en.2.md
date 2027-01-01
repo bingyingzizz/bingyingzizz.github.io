@@ -2,8 +2,8 @@
 English entry · root `../`
 [in graph](../#n=def.exponential-map)　·　[Chinese page (authoritative)](./def.exponential-map.md)
 
-Choose the local inverse of the exponential map near the origin. Choose an orthonormal basis $e_1,\ldots,e_n$ of the tangent space. The equation $\exp_p^{-1}(q)=\sum_i x^i e_i$ gives coordinates $(x^1,\ldots,x^n)$ that are called **normal coordinates**. On a two-dimensional surface, changing the Cartesian coordinates of the tangent plane into polar coordinates gives **geodesic polar coordinates**:
-$$q=\exp_p(\rho\cos\theta\,e_1+\rho\sin\theta\,e_2),\qquad 0<\rho<\varepsilon,\quad 0<\theta<2\pi.$$
-The radius is chosen sufficiently small, and the center and image of the ray along $e_1$ are omitted. Holding the angle fix
+## Statement · **draft**
+Let $S$ be a smooth $n$-dimensional Riemannian manifold, and let $p\in S$. For $v\in T_pS$, write $\gamma_v:I_v\to S$ for the maximal geodesic satisfying $\gamma_v(0)=p$ and $\dot\gamma_v(0)=v$. The **exponential map** takes the endpoint of this geodesic at time one:
+$$\operatorname{Dom}(\exp_p)=\{v\in T_pS:1\in I_v\},\qquad \exp_p(v)=\gamma_v(1),\qquad \exp_p(0)=p.$$
 
 > continued in nodes/def.exponential-map.en.3.md

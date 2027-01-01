@@ -7,9 +7,9 @@
 - 被 [`thm.runge`](../nodes/thm.runge.md) Runge 逼近定理 用
 - 被 [`prop.disk-automorphisms`](../nodes/prop.disk-automorphisms.md) 单位圆盘的全纯自同构 用
 - 被 [`def.symmetric-point`](../nodes/def.symmetric-point.md) 关于圆的对称点 用
-- 被 [`prop.joukowski`](../nodes/prop.joukowski.md) Joukowski 映射 用
+- 被 [`prop.joukowski`](../nodes/prop.joukowski.md) Joukowski 映射的性质 用
 - 被 [`def.riemann-sphere`](../nodes/def.riemann-sphere.md) 扩充复平面与球极投影 用
+- 被 [`def.joukowski`](../nodes/def.joukowski.md) Joukowski 映射 用
 - 被 [`prop.multiplicative-prime-powers`](../nodes/prop.multiplicative-prime-powers.md) 积性函数的素数幂取值 用
-- 被 [`def.dirichlet-convolution`](../nodes/def.dirichlet-convolution.md) Dirichlet 卷积 用
 
 > 续见 [nodes/def.complex.13.md](./def.complex.13.md)

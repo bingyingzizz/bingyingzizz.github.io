@@ -5,7 +5,7 @@ layer 30 · 定义 · 曲面论 · 微分几何
 
 相关性质与结果 · [主曲率的坐标计算](./prop.surface-curvature-coordinates.md)
 
-设定向曲面在一点的主曲率为 $k_1,k_2$。该点的**平均曲率**和**外蕴 Gauss 曲率**分别为
+设正则参数曲面的一支已选定单位法向 $n$，它在一点的主曲率为 $k_1,k_2$（`def.principal-curvature`）。该点的**平均曲率**和**外蕴 Gauss 曲率**分别为
 $$H=\frac{k_1+k_2}{2},\qquad K=k_1 k_2.$$
 $H\equiv0$ 的曲面称为极小曲面。
 
@@ -15,7 +15,7 @@ $H\equiv0$ 的曲面称为极小曲面。
 ## 它能推出什么 / 谁在用它
 - …另有出边，续页见 [第 3 页](./def.mean-curvature.3.md)
 
-refs: M. P. do Carmo, Differential Geometry of Curves and Surfaces (Prentice-Hall, 1976), §3-3, equation (5), p. 156, and §3-5, Proposition 1, p. 199；L. W. Tu, Differential Geometry: Connections, Curvature, and Characteristic Classes (GTM 275), §5.3, Corollary 5.7
+refs: M. P. do Carmo, Differential Geometry of Curves and Surfaces (Prentice-Hall, 1976), §3-3, equation (5), p. 156, and §3-5, Proposition 1, p. 199；L. W. Tu, Differential Geometry: Connections, Curvature, and Characteristic Classes (GTM 275), §3.1, pp. 18–19 (mean and Gaussian curvature); §5.3, Proposition 5.6, p. 33 and Corollary 5.7, p. 34
 
 > 说明见 `notes/def.mean-curvature.md`
 

@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>矩阵与行列式（Matrices and Determinants）· 星团 · 数学星图 MathGalaxy</title>
-<meta name="description" content="矩阵与行列式 / Matrices and Determinants：43 个概念。造出「把线性映射写成数字阵列」的整套工具：矩阵 → 选定基后的线性映射 ⟷ 矩阵 → 基变换与相似 → 初等变换与秩 → 线性方程组的解结构 → 行列式（交错多重线性的唯一刻画）→ 乘性 → Laplace 展开与 Cramer…">
+<meta name="description" content="矩阵与行列式 / Matrices and Determinants：44 个概念。造出「把线性映射写成数字阵列」的整套工具：矩阵 → 选定基后的线性映射 ⟷ 矩阵 → 基变换与相似 → 初等变换与秩 → 线性方程组的解结构 → 行列式（交错多重线性的唯一刻画）→ 乘性 → Laplace 展开与 Cramer…">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.matrix.html">
 <meta name="theme-color" content="#0b0e14">
 <link rel="stylesheet" href="../../assets/katex.min.css">
@@ -35,7 +35,7 @@
   <p class="eyebrow">抽象代数 · Abstract Algebra · 星团 cluster</p>
   <h1>矩阵与行列式 <span lang="en">Matrices and Determinants</span></h1>
   <p class="lede">造出「把线性映射写成数字阵列」的整套工具：矩阵 → 选定基后的线性映射 ⟷ 矩阵 → 基变换与相似 → 初等变换与秩 → 线性方程组的解结构 → **行列式**（交错多重线性的唯一刻画）→ 乘性 → Laplace 展开与 Cramer 法则。</p>
-  <p class="at-meta"><code>algebra.matrix</code> · 43 个概念 concepts · 25 个证明页 proof pages ·
+  <p class="at-meta"><code>algebra.matrix</code> · 44 个概念 concepts · 25 个证明页 proof pages ·
     <a href="../#c=algebra.matrix">在星图中打开 · open in map</a></p>
   <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
 </header>
@@ -200,6 +200,13 @@
   <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.elementary-action.html">初等矩阵如何作用在行与列上</a> + <a href="../nodes/def.column-space.html">列空间</a> + <a href="../nodes/def.reduced-row-echelon-form.html">行简化阶梯形</a> <a class="pf" href="../proofs/imp.rref-unique.html" title="证明 · proof">⊢</a></p>
   
   <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.reduced-row-echelon-form.html">行简化阶梯形</a> · <a href="../nodes/def.rank.html">秩</a> · <a href="../nodes/def.elementary-matrix.html">初等变换与初等矩阵</a> · <a href="../nodes/def.column-space.html">列空间</a></p>
+</li>
+<li class="an" id="def.projective-linear-group">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.projective-linear-group.html">射影线性群</a><span class="an-en" lang="en">Projective linear group</span><code>def.projective-linear-group</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 为域、<span class="mx">$n\ge1$</span> 为<a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ">整数</a>。由 <a class="pn-xlink" data-xlink="def.invertible-matrix" href="../nodes/def.invertible-matrix.html" title="可逆矩阵">可逆矩阵</a> 的一般线性群 <span class="mx">$\operatorname{GL}_n(K)$</span>，取非零标量矩阵组成的<a class="pn-xlink" data-xlink="def.subgroup" href="../nodes/def.subgroup.html" title="子群">子群</a> <span class="mx">$Z=\{\lambda I_n:\lambda\in K^\times\}$</span>。定义<strong>射影线性群</strong>为<a class="pn-xlink" data-xlink="def.quotient-group" href="../nodes/def.quotient-group.html" title="商群">商群</a></p><div class="mx mx-d">$$\operatorname{PGL}_n(K)=\operatorname{GL}_n(K)/Z.$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.invertible-matrix.html">可逆矩阵</a> · <a href="../nodes/def.normal-subgroup.html">正规子群</a> · <a href="../nodes/def.quotient-group.html">商群</a></p>
 </li>
 <li class="an" id="prop.alternating-sign">
   <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.alternating-sign.html">交错性与置换变号</a><span class="an-en" lang="en">Alternation and permutation signs</span><code>prop.alternating-sign</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
@@ -373,8 +380,8 @@
 <nav class="at-pn"><a href="algebra.solvable.html">← 合成列与可解群</a><a href="./">目录 Atlas</a><a href="algebra.polynomial.html">多项式与因式分解 →</a></nav>
 </main>
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>e5912d7a46</code> ·
-     3483 nodes / 14402 edges ·
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>353bf6d4d2</code> ·
+     3486 nodes / 14410 edges ·
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
   <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
      <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
