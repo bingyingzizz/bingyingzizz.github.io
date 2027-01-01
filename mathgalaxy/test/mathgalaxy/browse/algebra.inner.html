@@ -35,7 +35,7 @@
   <p class="eyebrow">抽象代数 · Abstract Algebra · 星团 cluster</p>
   <h1>内积空间与正交性 <span lang="en">Inner Product Spaces and Orthogonality</span></h1>
   <p class="lede">在向量空间上加一把「尺子」：内积 → 诱导范数与距离 → Cauchy–Schwarz → 正交与正交补 → **Gram–Schmidt** 与正交投影 → 伴随算子 → **谱定理**（实对称 / 复正规可正交对角化）→ 二次型与 Sylvester 判据 → 奇异值分解。</p>
-  <p class="at-meta"><code>algebra.inner</code> · 63 个概念 concepts · 47 个证明页 proof pages ·
+  <p class="at-meta"><code>algebra.inner</code> · 63 个概念 concepts · 46 个证明页 proof pages ·
     <a href="../#c=algebra.inner">在星图中打开 · open in map</a></p>
   <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
 </header>
@@ -344,7 +344,7 @@
 <li class="an" id="thm.spectral-matrix-real">
   <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.spectral-matrix-real.html">实对称矩阵谱定理</a><span class="an-en" lang="en">Real symmetric matrices and orthogonal diagonalization</span><code>thm.spectral-matrix-real</code><span class="lay" title="依赖深度 dependency depth">L39</span></div>
   <div class="an-stm"><p>对 <span class="mx">$A\in M_n(\mathbb R)$</span>，<a class="pn-xlink" data-xlink="def.hermitian-matrix" href="../nodes/def.hermitian-matrix.html" title="Hermite 矩阵与对称矩阵"><span class="mx">$A^{\mathsf T}=A$</span></a> 当且仅当存在<a class="pn-xlink" data-xlink="def.orthogonal-matrix" href="../nodes/def.orthogonal-matrix.html" title="正交矩阵">实正交矩阵</a> <span class="mx">$Q$</span> 使 <span class="mx">$Q^{\mathsf T}AQ$</span> 为实对角矩阵。</p></div>
-  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.schur-triangularization.html">Schur 三角化</a> + <a href="../nodes/prop.conjugate-transpose-laws.html">共轭转置的运算律</a> + <a href="../nodes/prop.transpose-laws.html">转置的运算律</a> <a class="pf" href="../proofs/imp.real-matrix-schur.html" title="证明 · proof">⊢</a> · <a href="../nodes/thm.spectral-theorem.html">谱定理（实对称）</a> + <a href="../nodes/thm.matrix-linear-map.html">线性映射 ⟷ 矩阵</a> + <a href="../nodes/def.self-adjoint-operator.html">自伴算子</a> + <a href="../nodes/def.orthogonal-matrix.html">正交矩阵</a> + <a href="../nodes/prop.transpose-laws.html">转置的运算律</a> <a class="pf" href="../proofs/imp.real-matrix-spectral-specialization.html" title="证明 · proof">⊢</a></p>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.schur-triangularization.html">Schur 三角化</a> + <a href="../nodes/prop.conjugate-transpose-laws.html">共轭转置的运算律</a> + <a href="../nodes/prop.transpose-laws.html">转置的运算律</a> <a class="pf" href="../proofs/imp.real-matrix-schur.html" title="证明 · proof">⊢</a></p>
   
   <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.hermitian-matrix.html">Hermite 矩阵与对称矩阵</a> · <a href="../nodes/def.orthogonal-matrix.html">正交矩阵</a></p>
 </li>
@@ -484,7 +484,7 @@
   <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.banach-algebra-spectrum.html">Banach 代数的谱</a> · <a href="../nodes/def.banach-spectral-radius.html">Banach 代数谱半径</a> · <a href="../nodes/def.spectral-radius.html">谱半径</a> · <a href="../nodes/def.matrix-norm.html">从属矩阵范数</a> · <a href="../nodes/def.banach-algebra.html">Banach 代数</a> · <a href="../nodes/def.determinant.html">行列式</a></p>
 </li>
 </ol>
-<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">47</span></h2>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">46</span></h2>
 <ul class="pf-list">
 <li data-kind="implication"><a class="pf-id" href="../proofs/imp.transpose-laws.html">imp.transpose-laws</a> <span class="pf-rel"><a href="../nodes/def.ring.html">环</a> <span class="op">+</span> <a href="../nodes/def.matrix-operations.html">矩阵的加法与乘法</a> <span class="op">+</span> <a href="../nodes/def.transpose.html">转置</a> <span class="op">+</span> <a href="../nodes/def.invertible-matrix.html">可逆矩阵</a> <span class="op">⟹</span> <a href="../nodes/prop.transpose-laws.html">转置的运算律</a></span></li>
 <li data-kind="implication"><a class="pf-id" href="../proofs/imp.svd-classification.html">imp.svd-classification</a> <span class="pf-rel"><a href="../nodes/thm.svd.html">奇异值分解</a> <span class="op">+</span> <a href="../nodes/prop.unitary-matrix-criteria.html">酉矩阵与正交矩阵的判据</a> <span class="op">+</span> <a href="../nodes/prop.conjugate-transpose-laws.html">共轭转置的运算律</a> <span class="op">⟹</span> <a href="../nodes/prop.svd-classification.html">奇异值与左右酉变换分类</a></span></li>
@@ -530,15 +530,14 @@
 <li data-kind="implication"><a class="pf-id" href="../proofs/imp.polar-decomposition.html">imp.polar-decomposition</a> <span class="pf-rel"><a href="../nodes/prop.positive-square-root.html">半正定平方根的存在与唯一性</a> <span class="op">+</span> <a href="../nodes/prop.orthogonal-splitting.html">有限维子空间的正交分解</a> <span class="op">+</span> <a href="../nodes/thm.vsbasis.html">基扩充定理</a> <span class="op">+</span> <a href="../nodes/thm.gram-schmidt.html">Gram–Schmidt 正交化</a> <span class="op">+</span> <a href="../nodes/prop.matrix-invertibility.html">方阵可逆的秩与核判据</a> <span class="op">⟹</span> <a href="../nodes/thm.polar-decomposition.html">极分解</a></span></li>
 <li data-kind="implication"><a class="pf-id" href="../proofs/imp.matrix-spectrum-comparison.html">imp.matrix-spectrum-comparison</a> <span class="pf-rel"><a href="../nodes/prop.operator-algebra.html">算子乘法的范数不等式</a> <span class="op">+</span> <a href="../nodes/thm.norm-equiv-finite-dim.html">有限维范数等价</a> <span class="op">+</span> <a href="../nodes/prop.det-invertible.html">行列式非零与可逆性</a> <span class="op">+</span> <a href="../nodes/thm.banach-spectrum-compact.html">Banach 代数的谱非空且紧</a> <span class="op">+</span> <a href="../nodes/def.spectral-radius.html">谱半径</a> <span class="op">+</span> <a href="../nodes/def.banach-spectral-radius.html">Banach 代数谱半径</a> <span class="op">⟹</span> <a href="../nodes/prop.matrix-spectrum-comparison.html">矩阵谱的特化</a></span></li>
 <li data-kind="derived"><a class="pf-id" href="../proofs/imp.matrix-spectral-radius-from-banach.html">imp.matrix-spectral-radius-from-banach</a> <span class="pf-rel"><a href="../nodes/thm.banach-spectral-radius.html">Banach 代数的谱半径公式</a> <span class="op">+</span> <a href="../nodes/prop.matrix-spectrum-comparison.html">矩阵谱的特化</a> <span class="op">+</span> <a href="../nodes/thm.norm-equiv-finite-dim.html">有限维范数等价</a> <span class="op">⟹</span> <a href="../nodes/thm.matrix-spectral-radius.html">谱半径公式</a></span></li>
-<li data-kind="implication"><a class="pf-id" href="../proofs/imp.real-matrix-spectral-specialization.html">imp.real-matrix-spectral-specialization</a> <span class="pf-rel"><a href="../nodes/thm.spectral-theorem.html">谱定理（实对称）</a> <span class="op">+</span> <a href="../nodes/thm.matrix-linear-map.html">线性映射 ⟷ 矩阵</a> <span class="op">+</span> <a href="../nodes/def.self-adjoint-operator.html">自伴算子</a> <span class="op">+</span> <a href="../nodes/def.orthogonal-matrix.html">正交矩阵</a> <span class="op">+</span> <a href="../nodes/prop.transpose-laws.html">转置的运算律</a> <span class="op">⟹</span> <a href="../nodes/thm.spectral-matrix-real.html">实对称矩阵谱定理</a></span></li>
 <li data-kind="implication"><a class="pf-id" href="../proofs/imp.plane-projection.html">imp.plane-projection</a> <span class="pf-rel"><a href="../nodes/def.orthogonal-projection.html">正交投影</a> <span class="op">+</span> <a href="../nodes/def.orthogonal-complement.html">正交补</a> <span class="op">⟹</span> <a href="../nodes/ex.plane-projection.html">到坐标平面的投影</a></span></li>
 <li data-kind="derived"><a class="pf-id" href="../proofs/dep.plane-ls.html">dep.plane-ls</a> <span class="pf-rel"><a href="../nodes/thm.least-squares.html">列满秩最小二乘</a> <span class="op">⟹</span> <a href="../nodes/ex.plane-projection.html">到坐标平面的投影</a></span></li>
 </ul></section>
 <nav class="at-pn"><a href="algebra.spectral.html">← 特征值与 Jordan 型</a><a href="./">目录 Atlas</a><a href="algebra.multilinear.html">多重线性与张量 →</a></nav>
 </main>
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>d6a7ba4e0a</code> ·
-     3443 nodes / 14273 edges ·
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>87046e279a</code> ·
+     3443 nodes / 14272 edges ·
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
   <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
      <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·

@@ -11,8 +11,8 @@
    "regions": 15,
    "clusters": 115,
    "nodes": 3443,
-   "edges": 14273,
-   "strong": 14219,
+   "edges": 14272,
+   "strong": 14218,
    "weak": 54,
    "derived": 85,
    "en_pages": 3443
@@ -403513,39 +403513,6 @@
    "definition": "def.orthogonal-matrix",
    "usedBy": "thm.polar-decomposition",
    "note": "实数域情形的换基为实正交矩阵。"
-  },
-  {
-   "id": "imp.real-matrix-spectral-specialization",
-   "kind": "implication",
-   "strength": "strong",
-   "translations": {
-    "en": {
-     "title": {
-      "en": "Specialization to self-adjoint operators on the standard inner product space",
-      "status": "draft",
-      "basedOn": "v1.0.0#e16adc2a"
-     },
-     "proof": {
-      "en": "For $A\\in M_n(\\mathbb R)$ equip $\\mathbb R^n$ with its standard inner product and use the matrix–linear map correspondence to take $T(x)=Ax$. If $A^{\\mathsf T}=A$, then $\\langle Tx,y\\rangle=x^{\\mathsf T}A^{\\mathsf T}y=x^{\\mathsf T}Ay=\\langle x,Ty\\rangle$, so $T$ is self-adjoint. By `thm.spectral-theorem`, there is an orthonormal eigenbasis $q_1,\\ldots,q_n$; let $Q$ have these vectors as columns and let $\\Lambda$ be the diagonal matrix of their real eigenvalues. From $AQ=Q\\Lambda$ and $Q^{\\mathsf T}Q=I$ we obtain $Q^{\\mathsf T}AQ=\\Lambda$.\n\nConversely, if $Q^{\\mathsf T}AQ=\\Lambda$ where $Q$ is real orthogonal and $\\Lambda$ is real diagonal, then $A=Q\\Lambda Q^{\\mathsf T}$. The transpose product law and $\\Lambda^{\\mathsf T}=\\Lambda$ imply $A^{\\mathsf T}=A$. In dimension zero, the empty basis and empty matrices make both sides trivially true.",
-      "status": "draft",
-      "basedOn": "v1.0.0#0a376290"
-     },
-     "note": null,
-     "proofs": [],
-     "status": "draft"
-    }
-   },
-   "sources": [
-    "thm.spectral-theorem",
-    "thm.matrix-linear-map",
-    "def.self-adjoint-operator",
-    "def.orthogonal-matrix",
-    "prop.transpose-laws"
-   ],
-   "target": "thm.spectral-matrix-real",
-   "title": "标准内积空间中的自伴算子特例",
-   "proof": "对 $A\\in M_n(\\mathbb R)$，在 $\\mathbb R^n$ 取标准内积，由矩阵与线性映射的对应取 $T(x)=Ax$。若 $A^{\\mathsf T}=A$，则 $\\langle Tx,y\\rangle=x^{\\mathsf T}A^{\\mathsf T}y=x^{\\mathsf T}Ay=\\langle x,Ty\\rangle$，故 $T$ 自伴。由 `thm.spectral-theorem`，存在标准正交特征基 $q_1,\\ldots,q_n$；令 $Q$ 以它们为列，$\\Lambda$ 为对应的实特征值对角阵。由 $AQ=Q\\Lambda$ 及 $Q^{\\mathsf T}Q=I$ 得 $Q^{\\mathsf T}AQ=\\Lambda$。\n\n反之，若 $Q^{\\mathsf T}AQ=\\Lambda$，其中 $Q$ 为实正交矩阵、$\\Lambda$ 为实对角阵，则 $A=Q\\Lambda Q^{\\mathsf T}$。由转置乘积规律及 $\\Lambda^{\\mathsf T}=\\Lambda$ 得 $A^{\\mathsf T}=A$。零维时空基、空矩阵使两边平凡成立。",
-   "note": ""
   },
   {
    "id": "imp.inertia-rank",
