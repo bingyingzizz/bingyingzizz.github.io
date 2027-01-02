@@ -8388,7 +8388,13 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       }
     }
     // Only during native mouse drag. No entries survive a foreground draw.
-    var panView=null,skiffBake=false;
+    var panView=null,skiffBake=false,pierLast=null;
+    function pierView(){
+      var r=pierLast,c=view.cam; pierLast=null;
+      if(!r||r.graph!==view.graph||r.ns!==view.graph.nodes||r.n!==r.ns.length||r.rev!==sigEpoch||
+         r.k!==c.k||r.x!==c.tx||r.y!==c.ty||r.w!==c.viewW||r.h!==c.viewH)return null;
+      return r.slice
+    }
     function panSet(){
       var c=view.cam;
       if(!c)return null;
@@ -9147,7 +9153,13 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       if (!staticHidden) paintStatic(geoms);   // 位图模式：静态层交给 DOM 图层
 
       var t1 = performance.now();
-      panView=panSet();try{paintDynamic()}finally{panView=null}
+      pierLast=null;panView=panSet();try{paintDynamic();
+        if(panView&&view.mousePanK===view.cam.k&&PAD_NODE>40){
+          var pc=view.cam;
+          pierLast={slice:panView,graph:view.graph,ns:view.graph.nodes,n:view.graph.nodes.length,rev:sigEpoch,
+            k:pc.k,x:pc.tx,y:pc.ty,w:W,h:H};
+        }
+      }finally{panView=null}
       prof.labels += performance.now() - t1;
       prof.frames++;
     }
@@ -10520,12 +10532,12 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
         var stroke = 'rgba(' + T.ring + ',' + (0.9 * alpha).toFixed(3) + ')';
         ctx.lineWidth = lw;
         ctx.strokeStyle = stroke;
-        ctx.strokeText(L.text, L.x, L.y);
+        if(!deckFrame)ctx.strokeText(L.text, L.x, L.y);
         var fill = (L.rank <= 1)
           ? U.rgba(MG.typeStyle(L.type).color, alpha)
           : U.rgba(T.ink, alpha);
         ctx.fillStyle = fill;
-        ctx.fillText(L.text, L.x, L.y);
+        if(deckFrame)deckAdd("r:"+L.id,L.text,L.x,L.y,font,lw,stroke,fill);else ctx.fillText(L.text, L.x, L.y);
         if (labelInk) labelInk.nodes.push(L.text, L.x, L.y, font, lw, stroke, fill);
         prof.labelCount++;
       });
@@ -10634,6 +10646,129 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
 
     /** 把离屏层按 (dx,dy) 贴回主画布。
         (dx,dy) = 当前机位 − 重算那一帧的机位；只贴屏幕上真正要的那一块。 */
+
+    // One existing full-DPR label surface. Rebuild placement, retain only isolated equal ink.
+    var deckFrame=null,deckStats={frames:0,incremental:0,proposed:0,paint:0,kept:0,fullReuse:0,inkConflict:0,clears:0,metrics:0,reset:0,reads:0,miss:0,restore:0,fault:0};
+    var deckFonts=0;
+    if(document.fonts&&document.fonts.addEventListener){
+      var deckInvalidate=function(){deckFonts++};
+      document.fonts.addEventListener("loading",deckInvalidate);
+      document.fonts.addEventListener("loadingdone",deckInvalidate);
+      document.fonts.addEventListener("loadingerror",deckInvalidate)
+    }
+    function deckPrior(c,sig){
+      var p=labelCache&&labelCache.deck,L=labLayer;
+      if(p&&p.source)p=p.source;
+      if(!p||!L||view.mousePanK!==c.k||p.k!==c.k||p.L!==L||p.d!==dpr||L.w!==W||L.h!==H||
+         p.sig!==sig||p.epoch!==deckFonts||!document.fonts||document.fonts.status!=="loaded")return null;
+      var dx=(c.tx-p.tx)*dpr,dy=(c.ty-p.ty)*dpr;
+      if(!Number.isSafeInteger(dx)||!Number.isSafeInteger(dy)||
+         Math.abs(p.x-dx-L.ox)>Math.min(L.ox*.9,W*dpr*.5)||Math.abs(p.y-dy-L.ox)>Math.min(L.ox*.9,H*dpr*.5))return null;
+      deckStats.reads++;
+      if(!labelLayerAlive()){deckStats.miss++;return null}
+      return p
+    }
+    function deckStart(L,g,c,sig,p){
+      if(!Number.isInteger(dpr)||!labelFast||labBad||labelInk||labelTraceOn||view.mousePanK!==c.k||!C.showLabels||
+         !document.fonts||document.fonts.status!=="loaded"||!document.fonts.addEventListener||
+         lodA.sectorName>.02||lodA.galaxyName>.02||lodA.clusterName>.02||
+         g.globalAlpha!==1||g.globalCompositeOperation!=="source-over"||g.filter!=="none"||
+         g.shadowBlur||g.shadowOffsetX||g.shadowOffsetY||g.getLineDash().length||
+         !(g.miterLimit>0)||g.miterLimit>10||g.fontStretch!=="normal"||g.fontVariantCaps!=="normal")return null;
+      var state=labelReadState(g).state;
+      for(var key of ["font","lineWidth","textBaseline","textAlign","strokeStyle","fillStyle"])delete state[key];
+      var context=JSON.stringify(state);
+      if(p&&p.context!==context)p=null;
+      return {L:L,x:p?p.x-(c.tx-p.tx)*dpr:L.ox,y:p?p.y-(c.ty-p.ty)*dpr:L.ox,
+        tx:c.tx,ty:c.ty,k:c.k,d:dpr,sig:sig,epoch:deckFonts,prev:p,rows:[],ids:Object.create(null),good:true,context:context}
+    }
+    function deckAdd(id,text,x,y,font,lw,stroke,fill){
+      var z=deckFrame,o=z.prev&&z.prev.ids[id],d=z.d,u=x*d+z.x,v=y*d+z.y;
+      var f=ctx.font,m=o&&o.f===f&&o.font===font&&o.text===text&&o.m;
+      if(!m){
+        deckStats.metrics++;
+        try{var b=ctx.measureText(text);
+          m=[b.actualBoundingBoxLeft,b.actualBoundingBoxAscent,b.actualBoundingBoxRight,b.actualBoundingBoxDescent]
+        }catch(_){m=null}
+      }
+      if(!m||!m.every(Number.isFinite)||!Number.isFinite(u+v+lw)||z.ids[id]){z.good=false;m=[0,0,0,0]}
+      var e=3+Math.ceil(lw*d*(ctx.lineJoin==="miter"?Math.max(1,ctx.miterLimit/2):1));
+      var a={id:id,text:text,x:x,y:y,font:font,f:f,lw:lw,stroke:stroke,fill:fill,m:m,u:u,v:v,
+        l:Math.floor(u-m[0]*d)-e,t:Math.floor(v-m[1]*d)-e,r:Math.ceil(u+m[2]*d)+e,b:Math.ceil(v+m[3]*d)+e};
+      z.ids[id]=a;z.rows.push(a)
+    }
+    function deckTouch(a,b){return a.l<b.r&&a.r>b.l&&a.t<b.b&&a.b>b.t}
+    function deckPaint(g,z,all,damage){
+      var d=z.d;
+      g.save();
+      try{
+        g.setTransform(1,0,0,1,0,0);
+        if(all)g.clearRect(0,0,z.L.cv.width,z.L.cv.height);
+        else if(damage.length){
+          g.beginPath();
+          for(var o of damage)g.rect(o.l,o.t,o.r-o.l,o.b-o.t);
+          g.clip();g.beginPath();
+          g.clearRect(0,0,z.L.cv.width,z.L.cv.height);deckStats.clears++
+        }
+        g.setTransform(d,0,0,d,z.x,z.y);
+        for(var a of z.rows){
+          if(!all&&a.keep&&!a.repaint){deckStats.kept++;continue}
+          g.font=a.font;g.lineWidth=a.lw;g.strokeStyle=a.stroke;
+          g.strokeText(a.text,a.x,a.y);g.fillStyle=a.fill;g.fillText(a.text,a.x,a.y);deckStats.paint++
+        }
+      }finally{g.restore()}
+    }
+    function deckCommit(g,z){
+      var p=z.prev,dirty=[],kept=[],i,j,a,o;
+      deckStats.frames++;deckStats.proposed+=z.rows.length;
+      if(p&&z.good){
+        for(a of z.rows){
+          o=p.ids[a.id];
+          if(o&&a.u===o.u&&a.v===o.v&&a.f===o.f&&a.font===o.font&&a.text===o.text&&
+             a.lw===o.lw&&a.stroke===o.stroke&&a.fill===o.fill&&a.l===o.l&&a.r===o.r&&a.t===o.t&&a.b===o.b){
+            a.keep=true;kept.push(a)
+          }else dirty.push(a)
+        }
+        for(o of p.rows)if(!z.ids[o.id]||!z.ids[o.id].keep)dirty.push(o);
+        // Order inversions matter only where conservative ink rectangles intersect.
+        for(i=0;i<p.rows.length;i++)p.rows[i].ord=i;
+        for(i=0;i<kept.length;i++)for(j=0;j<i;j++){
+          a=kept[i];o=kept[j];
+          if(p.ids[a.id].ord<p.ids[o.id].ord&&deckTouch(a,o)){dirty.push(a);dirty.push(o)}
+        }
+        // The source (not the logical last frame) remains authoritative for every hidden pixel.
+        var box={l:z.x-2,t:z.y-2,r:z.x+Math.ceil(W*z.d)+2,b:z.y+Math.ceil(H*z.d)+2};
+        var clean=true;
+        for(i=0;i<dirty.length;i++)if(deckTouch(box,dirty[i])){clean=false;break}
+        if(clean&&kept.length){
+          z.source=p;z.prev=null;
+          deckStats.incremental++;deckStats.fullReuse++;deckStats.kept+=kept.length;
+          return
+        }
+        deckStats.inkConflict++;
+        // Integer, nonzero-winding union. Paint each intersecting run exactly once in original order.
+        for(j=0;j<kept.length;j++){
+          a=kept[j];
+          for(i=0;i<dirty.length;i++)if(deckTouch(a,dirty[i])){a.repaint=true;break}
+        }
+      }
+      if(!kept.length){
+        z.x=z.y=z.L.ox;deckStats.reset++;
+        if(p)z.good=false;
+        deckPaint(g,z,true)
+      }else{deckStats.incremental++;deckPaint(g,z,false,dirty)}
+      z.prev=null
+    }
+    function deckRestore(cache){
+      var z=cache.deck,L=labLayer;
+      cache.deck=null;
+      if(z.epoch!==deckFonts||z.L!==L||!usableLabelContext(L))return false;
+      if(!z.source&&z.x===L.ox&&z.y===L.ox)return true;
+      if(!labelLayerAlive())return false;
+      z.x=z.y=L.ox;
+      try{deckPaint(L.g,z,true);deckStats.restore++;return stampLabelLayer()}catch(_){deckStats.fault++;return false}
+    }
+
     function blitLabels(dx, dy) {
       var L = labLayer;
       if (!L || !L.g) return;
@@ -10641,7 +10776,8 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       /* 源矩形：当前屏 (0,0) 在图层里是 (L.ox − dx*d, L.ox − dy*d)。
          ⚠️ |dx| 超过余量时源矩形会越界 —— 自动被裁掉（drawImage 会把目标按比例裁），
             所以 ② 的判据必须保证永远走不到那里（见 far）。 */
-      ctx.drawImage(L.cv, L.ox - dx * d, L.ox - dy * d, W * d, H * d, 0, 0, W, H);
+      var deck=labelCache&&labelCache.deck;
+      ctx.drawImage(L.cv, (deck?deck.x:L.ox) - dx * d, (deck?deck.y:L.ox) - dy * d, W * d, H * d, 0, 0, W, H);
     }
 
     /* ⭐⭐ Task 3D（2026-11-26）「缩放帧直画 + 懒物化」（PERFORMANCE.md §13）：
@@ -10813,6 +10949,11 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       var prevCam = labelPrevCam;
       labelPrevCam = { k: c.k, tx: c.tx, ty: c.ty };
       var sig = labelSig();
+      if(labelCache&&labelCache.deck&&(view.mousePanK!==c.k||labelCache.k!==c.k)){
+        if(labelCache.k===c.k&&labelCache.sig===sig&&labelCache.w===W&&labelCache.h===H&&labLayer&&labLayer.dpr===dpr){
+          if(!deckRestore(labelCache))labelCache=null
+        }else labelCache=null
+      }
       /* Task 3D：只有「这一帧 k 真的变了」才直画（⛔ 同 k 的平移 / 停住照旧走位图路） */
       if (labelFast && prevCam && prevCam.k !== c.k) {
         if (drawNamesLive(c, sig)) return;
@@ -10858,6 +10999,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
              （平板 roundRect、内存不足……），缓存绝不能还说自己「有效、可以回放」——
              否则下一帧会把一张画了一半/全空的层贴出去，而且之后每一帧都照贴，
              屏幕上就是「节点和线都在、文字整块消失」。 */
+      var priorDeck=deckPrior(c,sig);
       labelCache = null;
       var L = ensureLabelLayer();
       var g = usableLabelContext(L);
@@ -10867,7 +11009,8 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
         return;
       }
       g.setTransform(1, 0, 0, 1, 0, 0);
-      g.clearRect(0, 0, L.cv.width, L.cv.height);
+      var layerPlan=deckStart(L,g,c,sig,priorDeck);
+      if(!layerPlan)g.clearRect(0, 0, L.cv.width, L.cv.height);
       g.setTransform(dpr, 0, 0, dpr, L.ox, L.ox);
       labelBase = prof.labelCount;
       var before = prof.labelCount;
@@ -10876,12 +11019,15 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       var saveCtx = ctx;
       var ok = true;
       ctx = g;
+      deckFrame=layerPlan;
       try {
         drawNamesGroup();
+        deckFrame=null;
+        if(layerPlan)deckCommit(g,layerPlan);
       } catch (err) {
-        ok = false;
+        ok = false;deckStats.fault++;
       } finally {
-        ctx = saveCtx;
+        deckFrame=null;ctx = saveCtx;
       }
       if (!ok) {
         /* 这一趟废了：层是空的/画了一半，⛔ 绝不贴它。这一帧改成实时画，下一帧自然重试。 */
@@ -10903,6 +11049,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       prof.labelRecalc++;
       labelPathStat.rebuild++;
       labelPathStat.last = 'rebuild';
+      if(layerPlan&&layerPlan.good)labelCache.deck=layerPlan;
       blitLabels(0, 0);
     }
 
@@ -11331,12 +11478,12 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       var galeOn=!!(ink&&ink.valid&&lazy&&!miss&&galeAllowed);
       var run=-1;
       if(galeOn)gale.frames++;
-      function paintName(text,x,y,lw,stroke,fill){
+      function paintName(text,x,y,lw,stroke,fill,deckId){
         if (lw !== lastLW) { ctx.lineWidth = lw; lastLW = lw; }
         if (stroke !== lastStroke) { ctx.strokeStyle = stroke; lastStroke = stroke; }
-        ctx.strokeText(text,x,y);
+        if(!deckFrame)ctx.strokeText(text,x,y);
         if (fill !== lastFill) { ctx.fillStyle = fill; lastFill = fill; }
-        ctx.fillText(text,x,y)
+        if(deckFrame)deckAdd("n:"+deckId,text,x,y,rawFont,lw,stroke,fill);else ctx.fillText(text,x,y)
       }
       function closeRun(){
         if(run<0)return;
@@ -11484,7 +11631,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
         if (fast) {
           var lw = Math.max(3, fs * 0.34), stroke = 'rgba(' + T.ring + ',' + (0.9 * alpha).toFixed(3) + ')';
           var fill = U.rgba(T.ink, alpha);
-          if(run<0)paintName(text,x,y,lw,stroke,fill);else gale.queued++;
+          if(run<0)paintName(text,x,y,lw,stroke,fill,n.id);else gale.queued++;
           if (ink) ink.nodes.push(text, x, y, rawFont, lw, stroke, fill);   // 直画帧：留给懒物化
         } else {
           ctx.lineWidth = Math.max(3, fs * 0.34);
@@ -11965,7 +12112,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       screenOf: screenOf,
       labelsSettled: labelsSettled,
       primeNames: primeNames,
-      tackStats:tack,galeStats:gale,spurStats:spurStats,reefStats:reefStats,binMeter:binMeter,raftSnapshot:function(){return (function snapshot(MG,view){
+      deckStats:deckStats,pierView:pierView,tackStats:tack,galeStats:gale,spurStats:spurStats,reefStats:reefStats,binMeter:binMeter,raftSnapshot:function(){return (function snapshot(MG,view){
  const g=view.graph;
  return {
   nodes:g.nodes.map(n=>({id:n.id,type:n.type,x:n.x,y:n.y,cluster:n.cluster,clusterObj:n.clusterObj&&{parent:n.clusterObj.parent},
@@ -352548,7 +352695,7 @@ window.MG = window.MG || {};
    * 收集「当前视图」：屏幕内的点 + 这些点之间的线。
    * @param view 星图的 view 对象（graph / visible / isNodeVisible / cam）
    */
-  function collect(view, cam) {
+  function collect(view, cam, heads) {
     var W = cam.viewW, H = cam.viewH;
     var nodes = [], seen = Object.create(null);
     (view.graph.nodes || []).forEach(function (n) {
@@ -352561,6 +352708,7 @@ window.MG = window.MG || {};
     var edges = (view.visible || []).filter(function (e) {
       var ids = MG.graphUtil.edgeNodes(e);
       if (!ids.length) return false;
+      if(heads)(heads[ids[0]]||(heads[ids[0]]=[])).push(ids);
       for (var i = 0; i < ids.length; i++) if (!seen[ids[i]]) return false;
       return true;
     });
@@ -352857,7 +353005,51 @@ window.MG = window.MG || {};
   }
 
   MG.createExport = function (view, cam, nodeRadius) {
+    var pierRows=null,pierStats={build:0,full:0,shared:0,nodes:0,lists:0,possible:0,links:0};
+    function pierCount(frame,rev){
+      var g=view.graph,ns=g.nodes,es=view.visible,index=pierRows;
+      if(!index||index.graph!==g||index.ns!==ns||index.edges!==es||index.rev!==rev||
+         index.n!==ns.length||!es||index.len!==es.length||index.fn!==MG.graphUtil.edgeNodes){
+        var heads=Object.create(null),all=collect(view,cam,heads);
+        pierStats.full++;pierStats.build++;pierStats.links=es?es.length:0;
+        pierRows=es?{graph:g,ns:ns,edges:es,n:ns.length,len:es.length,fn:MG.graphUtil.edgeNodes,heads:heads,rev:rev}:null;
+        return {n:all.nodes.length,k:all.edges.length}
+      }
+      if(!frame||PAD!==40){
+        var c=collect(view,cam);pierStats.full++;
+        return {n:c.nodes.length,k:c.edges.length}
+      }
+      var ids=frame.ids,points=frame.points,W=cam.viewW,H=cam.viewH,seen=Object.create(null),n=0,ne=0;
+      var rows=[],i,j,x,y,id,p,group;
+      for(i=0;i<ids.length;i++){
+        j=ids[i];id=ns[j].id;p=points[j];x=p.x;y=p.y;
+        if(x < -PAD || x > W+PAD || y < -PAD || y > H+PAD)continue;
+        if(view.isNodeVisible&&!view.isNodeVisible(id))continue;
+        n++;if(seen[id])continue;
+        seen[id]=true;
+        if((group=index.heads[id]))rows.push(group)
+      }
+      var lists=0;
+      for(i=0;i<rows.length;i++){
+        group=rows[i];lists+=group.length;
+        edge:for(j=0;j<group.length;j++){
+          var ends=group[j];
+          for(var h=1;h<ends.length;h++)if(!seen[ends[h]])continue edge;
+          ne++
+        }
+      }
+      (view.graph.specializations || []).forEach(function (e) {
+      var f = view.focus;
+      if (seen[e.general] && seen[e.specific] && (view.topicIds || MG.config.exploreMode || MG.config.showAllEdges ||
+          (f && f.type === 'node' && (f.id === e.general || f.id === e.specific)))) ne++;
+    });
+    
+      pierStats.shared++;pierStats.nodes+=ids.length;pierStats.lists+=lists;pierStats.possible+=es.length;
+      return {n:n,k:ne}
+    }
+
     var api = {
+      pierCount:pierCount,pierStats:pierStats,
       collect: function () { return collect(view, cam); },
       json: function () { return toJSON(view, cam, versionOf()); },
       svg: function () { return toSVG(view, cam, versionOf(), nodeRadius); },
@@ -355681,12 +355873,12 @@ window.MG = window.MG || {};
         ',' + cam.viewW + ',' + cam.viewH;
     }
     /** 只改那一个标题的 textContent；数字没变就一个字符都不碰 */
-    function syncExportCount(force) {
+    function syncExportCount(force,heldPose) {
       if (!exporter || !legendEl) return;
       var el = document.getElementById('lg-ex-title');
       if (!el) return;                       // 图例折叠成壳 / 没渲染
-      var c = exporter.collect();
-      var n = c.nodes.length, k = c.edges.length;
+      var c = exporter.pierCount(heldPose?renderer.pierView():null,renderer.staticRev());
+      var n = c.n, k = c.k;
       if (!force && n === lastExCount.n && k === lastExCount.k) return;
       lastExCount = { n: n, k: k };
       el.textContent = tf('导出当前视图（{n} 点 / {k} 线）', { n: n, k: k });
@@ -355705,7 +355897,7 @@ window.MG = window.MG || {};
         var p = [cam.k, cam.tx, cam.ty, cam.viewW, cam.viewH].join(',');
         if (exCountTimer) { clearTimeout(exCountTimer); exCountTimer = 0; }
         exCountSig = sig;
-        if (p !== exPanPose) { exPanPose = p; syncExportCount(false); }
+        if (p !== exPanPose) { exPanPose = p; syncExportCount(false,true); }
         return;
       }
       exPanPose = '';
@@ -357222,6 +357414,7 @@ window.MG = window.MG || {};
 
     /* 方便在控制台里调试：MG.app.graph / MG.app.cam */
     MG.app = {
+      pierStats:exporter&&exporter.pierStats,
       view: view, cam: cam, renderer: renderer, search: search,
       visibility: vis,
       focusNode: focusNode, focusEdge: focusEdge, fitAll: fitAll, fitRegion: fitRegion,
