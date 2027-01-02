@@ -144,7 +144,7 @@ html, body {
 :focus-visible { outline: 2px solid var(--accent-line); outline-offset: 2px; }
 
 /* ---------- 画布（⛔ 引擎层：只定位，不改任何绘制） ---------- */
-#viewport { position: fixed; inset: 0; }
+#viewport { position: fixed; inset: 0; touch-action: none; overscroll-behavior: none; }
 #viewport canvas {
   position: absolute;
   inset: 0;
@@ -10538,6 +10538,8 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
           : U.rgba(T.ink, alpha);
         ctx.fillStyle = fill;
         if(deckFrame)deckAdd("r:"+L.id,L.text,L.x,L.y,font,lw,stroke,fill);else ctx.fillText(L.text, L.x, L.y);
+        if(nestTape){nestTape.ids.push("r:"+L.id);nestTape.nodes.push(L.text,L.x,L.y,font,lw,stroke,fill)}
+        if(labelInk&&labelInk.seed)labelInk.seed.ids.push("r:"+L.id);
         if (labelInk) labelInk.nodes.push(L.text, L.x, L.y, font, lw, stroke, fill);
         prof.labelCount++;
       });
@@ -10648,7 +10650,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
         (dx,dy) = 当前机位 − 重算那一帧的机位；只贴屏幕上真正要的那一块。 */
 
     // One existing full-DPR label surface. Rebuild placement, retain only isolated equal ink.
-    var deckFrame=null,deckStats={frames:0,incremental:0,proposed:0,paint:0,kept:0,fullReuse:0,inkConflict:0,clears:0,metrics:0,reset:0,reads:0,miss:0,restore:0,fault:0};
+    var deckFrame=null,deckStats={ring:0,segments:0,advance:0,frames:0,incremental:0,proposed:0,paint:0,kept:0,fullReuse:0,inkConflict:0,clears:0,metrics:0,reset:0,reads:0,miss:0,restore:0,fault:0};
     var deckFonts=0;
     if(document.fonts&&document.fonts.addEventListener){
       var deckInvalidate=function(){deckFonts++};
@@ -10656,20 +10658,315 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       document.fonts.addEventListener("loadingdone",deckInvalidate);
       document.fonts.addEventListener("loadingerror",deckInvalidate)
     }
+
+    // Idle metadata refers to the already painted, stamped pixels. It never draws or allocates another layer.
+    var nestTape=null,nestWork=null;
+    var nest={queue:0,complete:0,empty:0,stale:0,fault:0,slices:0,rows:0,hit:0,restored:0};
+    function nestOk(){
+      return typeof global.requestIdleCallback==='function'&&Number.isInteger(dpr)&&view.mousePanK==null&&
+        labelFast&&!labBad&&!labelTraceOn&&C.showLabels&&document.fonts&&document.fonts.status==='loaded'&&
+        document.fonts.addEventListener&&lodA.sectorName<=.02&&lodA.galaxyName<=.02&&lodA.clusterName<=.02
+    }
+    function nestQueue(cache,tape){
+      if(!cache||!tape||!cache.stamp||cache.deck||!nestOk()||!labLayer||!labLayer.g||tape.epoch!==deckFonts||
+          cache.count<=0||cache.count>1536||cache.count*7!==tape.nodes.length||cache.count!==tape.ids.length)return;
+      nestWork={cache:cache,t:tape,L:labLayer,i:0,z:null};
+      nest.queue++;
+      nestSchedule()
+    }
+    var nestPending=false;
+    function nestSchedule(){
+      if(nestPending)return;
+      nestPending=true;
+      try{global.requestIdleCallback(nestStep)}catch(_){nestPending=false;nestWork=null;nest.fault++}
+    }
+    function nestStep(time){
+      nestPending=false;
+      var w=nestWork;if(!w)return;
+      var cache=w.cache,t=w.t,L=w.L,g=L.g,c=view.cam;
+      nestWork=null;
+      if(labelCache!==cache||cache.directOnly||!cache.stamp||!nestOk()||labLayer!==L||!g||L.w!==W||L.h!==H||
+         L.dpr!==dpr||cache.sig!==labelSig()||cache.k!==c.k||cache.tx!==c.tx||cache.ty!==c.ty||
+         t.epoch!==deckFonts||g.isContextLost&&g.isContextLost()){nest.stale++;return}
+      try{
+        if(time.timeRemaining()<1){nestWork=w;nestSchedule();return}
+        var now=performance.now(),stop=Math.min(w.i+16,t.ids.length),z=w.z||(w.z=deckStart(L,g,c,cache.sig,null,true));
+        if(!z){nest.stale++;return}
+        nest.slices++;
+        g.save();
+        try{
+          g.setTransform(dpr,0,0,dpr,L.ox,L.ox);g.textAlign='center';g.textBaseline='top';
+          while(w.i<stop){
+            var i=w.i++,j=i*7,a=t.nodes,f=a[j+3];
+            g.font=f;
+            deckAdd(t.ids[i],a[j],a[j+1],a[j+2],f,a[j+4],a[j+5],a[j+6],z,g);
+            nest.rows++;
+            if(!z.good){nest.stale++;return}
+            if(performance.now()-now>=.8||time.timeRemaining()<.5)break
+          }
+        }finally{g.restore()}
+        if(w.i===t.ids.length){
+          if(cache===labelCache&&cache.stamp&&z.epoch===deckFonts&&z.good){
+            cache.seed=z;nest.complete++;sailPrepare(cache,z)
+          }
+        }else{nestWork=w;nestSchedule()}
+      }catch(_){nest.fault++}
+    }
+    function nestRest(cache,z,priorSail){
+      if(!nestOk()||!z.good||z.epoch!==deckFonts||cache.count!==z.rows.length)return;
+      var q=deckStart(z.L,z.L.g,cache,cache.sig,z,true);
+      if(!q||q.prev!==z)return;
+      q.x=q.y=z.L.ox;
+      var g=z.L.g,join=g.lineJoin==='miter'?Math.max(1,g.miterLimit/2):1;
+      for(var a of z.rows)bowProject(q,a,a.x,a.y,join);
+      q.prev=null;cache.seed=q;nest.restored++;sailPrepare(cache,q,priorSail)
+    }
+
+    // Cache the directed local conflict dependencies, not a second bitmap.
+    // All geometry is expressed at the origin of the existing stamped image.
+    var sail=null, bowStats={prepared:0,entries:0,pan:0,clean:0,patch:0,border:0,dirty:0,tests:0,
+      created:0,painted:0,measures:0,fail:0,stop:0,uncached:0,resumed:0,held:0,absent:0,edge:0,invalid:0,missKey:0,missStamp:0,missPan:0,missReserved:0,missDelta:0,missBudget:0,missSize:0};
+    // Edge hover is an overlay. Only a hover id that can affect a node rank or reservation invalidates the text surface.
+    function bowHover(){var h=view.hover;return h&&(h.type==='node'||view.graph.byId[h.id])?h.id:null}
+    function sailValid(s,c,sig){
+      return s&&s.cache===labelCache&&s.k===c.k&&s.epoch===deckFonts&&s.own===ownCache.set&&
+        s.L===labLayer&&s.L.g&&s.L.w===W&&s.L.h===H&&s.L.dpr===dpr&&s.sig===sig&&s.ns===view.graph.nodes&&
+        s.rev===sigEpoch&&s.hover===bowHover()&&!view.focus&&!view.topicIds&&
+        (!view.searchIds||!Object.keys(view.searchIds).length)&&!labelTraceOn&&labelFast&&!labBad&&
+        s.font===T.font&&s.color===T.ink&&s.stroke===T.ring&&s.fs===labelFont()&&
+        s.pad===C.node.labelPad&&s.offset===C.node.labelOffset&&s.tier===lodA.tier&&
+        lodA.nodeName===1&&lodA.trunkName===1&&lodA.clusterName<=.02&&lodA.sectorName<=.02&&lodA.galaxyName<=.02&&
+        document.fonts.status==='loaded'&&(!s.L.g.isContextLost||!s.L.g.isContextLost())
+    }
+    function sailWidth(s,g,t,font){
+      var key=textCacheKey(t,font),w=textWidth(key);
+      if(w!==undefined)return w;
+      bowStats.measures++;g.font=font;return g.measureText(t).width
+    }
+    function sailOn(s,a,x,y,g){
+      var b=nameOnScreenQuick(x,y,a.r,s.fs,s.k,true);
+      if(b>=0)return b;
+      if(a.rankWidth==null)a.rankWidth=sailWidth(s,g,a.text,s.face);
+      var h=a.rankWidth/2+s.pad;
+      return x+h>0&&x-h<W?1:0
+    }
+    function sailIntersect(u,v){return u.x0<v.x1&&u.x1>v.x0&&u.y0<v.y1&&u.y1>v.y0}
+    function sailLink(a,b){
+      var U=a.box,V=b.box;
+      if(!U||!V)return;
+      if(U.x0>V.x1+.001||U.x1<V.x0-.001||U.y0>V.y1+.001||U.y1<V.y0-.001)return;
+      // Near exact tangencies must be tested in screen coordinates after translation.
+      var near=Math.abs(U.x0-V.x1)<1e-6||Math.abs(U.x1-V.x0)<1e-6||
+        Math.abs(U.y0-V.y1)<1e-6||Math.abs(U.y1-V.y0)<1e-6;
+      if(near){a.owner.near=b.owner.near=true}
+      if(near||sailIntersect(U,V)){
+        if(!a.dot){a.owner.links.push(b);b.owner.affects.push(a.owner)}
+        if(!b.dot){b.owner.links.push(a);a.owner.affects.push(b.owner)}
+      }
+    }
+    function sailAdd(s,i,g,init){
+      var n=s.ns[i],p=n.x*s.k+s.tx,q=n.y*s.k+s.ty,r=nodeRadius(n),visible=nodeOk(n.id);
+      var a={i:i,n:n,x:p,y:q,text:n.labelShow||n.label,r:r,priority:labelPriority(n),links:[],affects:[],dirty:!init,active:init};
+      if(visible&&r>=8){
+        var h=r*Math.SQRT1_2;
+        a.dot={owner:a,dot:true,box:{x0:p-h,x1:p+h,y0:q-h,y1:q+h}}
+      }
+      var special=s.special&&s.special.id===n.id, old=s.seed.ids[(special?'r:':'n:')+n.id];
+      var eligible=visible&&(s.k>=C.node.labelMinZoomAll||isTrunk(n)||n.isHub||n.degree>=(s.tier>=3?3:5))&&
+        (labelMustDraw(n)||s.own[n.id]);
+      if(old&&init&&!special&&!eligible)throw Error('eligibility');
+      if(eligible&&!special){
+        var sz=n.trunk||n.isHub?1:(ownSizeMap[n.id]||1);
+        var fs=sz<.99?Math.round(Math.max(Math.min(s.fs,12),s.fs*sz)*10)/10:s.fs;
+        var font=fs===s.fs?s.base:s.face.replace(/(\d+(?:\.\d+)?)px/,fs+'px');
+        g.font=font;var w=sailWidth(s,g,a.text,g.font);
+        var spot=nameSpot(p,q,r,w,fs,s.k,true);
+        a.w=w;a.size=fs;
+        a.label={owner:a,dot:false,box:spot.box};
+        a.at=spot;a.font=font;a.accept=init&&!!old;
+        if(init&&old){if(old.text!==a.text||old.x!==spot.x||old.y!==spot.y)throw Error('seed');a.ink=old}
+      }
+      if(init)a.on=sailOn(s,a,p,q,g);
+      for(var b of s.list){
+        if(b.dot&&a.label)sailLink(a.label,b.dot);
+        if(b.label&&a.dot)sailLink(a.dot,b.label);
+        if(b.label&&a.label)sailLink(a.label,b.label)
+      }
+      s.all.set(i,a);s.list.push(a)
+    }
+    function sailOrder(a,b){return b.priority-a.priority||a.i-b.i}
+    function sailPrepare(cache,seed,resume){
+      if(resume&&resume.cache===cache&&seed&&sailValid(resume,view.cam,labelSig())&&
+          cache.tx===view.cam.tx&&cache.ty===view.cam.ty&&seed.rows.length===cache.count){
+        // deckRestore has already repainted the final pose. Keep world collision
+        // links for the next press, replacing just the canonical bitmap source.
+        resume.source=seed;cache.sailing=false;sail=resume;bowStats.resumed++;return
+      }
+      if(!seed||!nestOk()||view.focus||view.topicIds||!ownCache.set||!labelRank||!labelRank.exact||
+          !Number.isInteger(dpr)||reservedLabels.length>1||cache.count>=nodeNameBudget())return;
+      var L=seed.L,s={cache:cache,seed:seed,L:L,k:cache.k,tx:cache.tx,ty:cache.ty,sig:cache.sig,epoch:deckFonts,
+        rev:sigEpoch,ns:view.graph.nodes,own:ownCache.set,hover:bowHover(),fs:labelFont(),tier:lodA.tier,
+        font:T.font,pad:C.node.labelPad,offset:C.node.labelOffset,color:T.ink,stroke:T.ring,
+        list:[],all:new Map(),special:reservedLabels[0],source:seed,frame:0};
+      if(!sailValid(s,view.cam,labelSig()))return;
+      var todo=[],i=0;
+      binEach(true,function(n,j){if(inView(n.x*s.k+s.tx,n.y*s.k+s.ty,PAD_NODE))todo.push(j)},view.cam);
+      if(todo.length>900)return;
+      function next(time){
+        if(!sailValid(s,view.cam,labelSig())||view.mousePanK!=null||view.cam.tx!==s.tx||view.cam.ty!==s.ty)return;
+        var g=L.g,start=performance.now();
+        g.save();
+        try{
+          g.setTransform(dpr,0,0,dpr,L.ox,L.ox);g.textAlign='center';g.textBaseline='top';
+          if(!i){s.base='600 '+s.fs+'px '+T.font;g.font=s.base;s.face=g.font}
+          while(i<todo.length){
+            sailAdd(s,todo[i++],g,true);
+            if(performance.now()-start>.85||time.timeRemaining()<.5)break
+          }
+          if(i<todo.length){global.requestIdleCallback(next);return}
+          s.list.sort(sailOrder);
+          if(s.special)for(var a of s.list)if(a.label){
+            var u=a.label.box,v=s.special.box;
+            if(Math.min(Math.abs(u.x0-v.x1),Math.abs(u.x1-v.x0),Math.abs(u.y0-v.y1),Math.abs(u.y1-v.y0))<1e-6)a.near=true
+          }
+          if(s.list.filter(a=>a.accept).length+(s.special?1:0)!==seed.rows.length)return;
+          if(s.special&&!seed.ids['r:'+s.special.id])return;
+          sail=s;bowStats.prepared++
+        }catch(e){bowStats.why=String(e);bowStats.fail++}finally{g.restore()}
+      }
+      global.requestIdleCallback(next)
+    }
+    function sailFlag(a){
+      a.dirty=true;
+      for(var q of a.affects)q.dirty=true
+    }
+    function sailTaken(s,a,dx,dy){
+      var box=a.label.box;
+      if(s.special){var pt=panView.points[a.i];if(sailIntersect(nameSpot(pt.x,pt.y,a.r,a.w,a.size,s.k,true).box,reservedLabels[0].box))return true}
+      for(var link of a.links){
+        var b=link.owner;if(!b.active||(!link.dot&&!b.accept))continue;
+        if(b.on<a.on||b.on===a.on&&sailOrder(b,a)>=0)continue;
+        if(a.near){
+          var p=panView.points[a.i],v=panView.points[b.i];
+          var one=nameSpot(p.x,p.y,a.r,a.w,a.size,s.k,true).box,h=b.r*Math.SQRT1_2;
+          var two=link.dot?{x0:v.x-h,x1:v.x+h,y0:v.y-h,y1:v.y+h}:nameSpot(v.x,v.y,b.r,b.w,b.size,s.k,true).box;
+          if(!sailIntersect(one,two))continue
+        }
+        return true
+      }
+      return false
+    }
+    function sailInk(s,a,g){
+      if(a.ink)return a.ink;
+      var P=s.seed,z={rows:[],ids:Object.create(null),prev:null,x:s.L.ox,y:s.L.ox,d:dpr,good:true};
+      g.font=a.font;
+      deckAdd('n:'+a.n.id,a.text,a.at.x,a.at.y,a.font,Math.max(3,a.size*.34),
+        'rgba('+T.ring+','+(.9*.96).toFixed(3)+')',U.rgba(T.ink,.96),z,g);
+      if(!z.good)throw Error('bounds');
+      bowStats.created++;return a.ink=z.rows[0]
+    }
+
+
+    // Project in the same arithmetic order as deckAdd. Device translation of an
+    // old glyph and re-projection at the current camera can differ even at integer dx.
+    function bowProject(z,ink,x,y,join){
+      var u=x*z.d+z.x,v=y*z.d+z.y,m=ink.m,e=3+Math.ceil(ink.lw*z.d*join);
+      var a={id:ink.id,text:ink.text,x:x,y:y,font:ink.font,f:ink.f,lw:ink.lw,stroke:ink.stroke,fill:ink.fill,m:m,u:u,v:v,
+        l:Math.floor(u-m[0]*z.d)-e,t:Math.floor(v-m[1]*z.d)-e,r:Math.ceil(u+m[2]*z.d)+e,b:Math.ceil(v+m[3]*z.d)+e};
+      z.ids[a.id]=a;z.rows.push(a)
+    }
+    function sailReplay(c,sig){
+      var s=sail;if(!s||view.mousePanK!==c.k)return false;
+      if(!panView){bowStats.missPan++;return false}
+      var L=s.L,g=L.g,dx=c.tx-s.tx,dy=c.ty-s.ty;
+      if(!sailValid(s,c,sig)){bowStats.missKey++;return false}
+      if(reservedLabels.length!==(s.special?1:0)||s.special&&reservedLabels[0].id!==s.special.id){bowStats.missReserved++;return false}
+      var prev=s.source;
+      if(!Number.isSafeInteger(dx)||!Number.isSafeInteger(dy)||Math.abs(dx)+Math.abs(dy)>32768||
+         Math.abs(c.tx-prev.tx)>=W||Math.abs(c.ty-prev.ty)>=H){bowStats.missDelta++;return false}
+      if(!labelLayerAlive()){bowStats.missStamp++;return false}
+      var z={L:L,x:prev.x-(c.tx-prev.tx)*dpr,y:prev.y-(c.ty-prev.ty)*dpr,
+         tx:c.tx,ty:c.ty,k:c.k,d:dpr,sig:sig,epoch:deckFonts,prev:prev,rows:[],ids:Object.create(null),good:true,context:prev.context};
+      var dirty=[],kept=[],newItems=0,hit=0,accepted=0;
+      var join=g.lineJoin==='miter'?Math.max(1,g.miterLimit/2):1;
+      g.save();
+      try{
+        g.setTransform(dpr,0,0,dpr,L.ox,L.ox);g.textAlign='center';g.textBaseline='top';
+        for(var i of panView.ids)if(!s.all.has(i)){
+          if(s.list.length>=900){bowStats.missSize++;return false}
+          sailAdd(s,i,g,false);newItems++
+        }
+        if(newItems){s.list.sort(sailOrder);bowStats.entries+=newItems}
+        for(var a of s.list){
+          var pos=panView.points[a.i],live=!!pos;
+          if(live!==a.active){a.active=live;sailFlag(a);bowStats.border++}
+          if(!live)continue;
+          var on=sailOn(s,a,pos.x,pos.y,g);
+          if(a.on!==on){a.on=on;sailFlag(a);bowStats.border++}
+          if(a.near)a.dirty=true
+        }
+        if(s.special)bowProject(z,s.seed.ids['r:'+s.special.id],reservedLabels[0].x,reservedLabels[0].y,join);
+        for(var order=1;order>=0;order--)for(var a of s.list){
+          if(!a.active||a.on!==order||!a.label)continue;
+          if(a.dirty){
+            bowStats.tests++;
+            var take=!sailTaken(s,a,dx,dy);
+            if(a.accept!==take){a.accept=take;for(var b of a.affects)b.dirty=true}
+            a.dirty=false
+          }
+          if(!a.accept){hit++;continue}
+          if(++accepted>=nodeNameBudget()){bowStats.missBudget++;return false}
+          var pos=panView.points[a.i];
+          var spot=nameSpot(pos.x,pos.y,a.r,a.w,a.size,c.k,true);
+          bowProject(z,sailInk(s,a,g),spot.x,spot.y,join)
+        }
+        for(i=0;i<prev.rows.length;i++)prev.rows[i].ord=i;
+        for(var a of z.rows){
+          var o=prev.ids[a.id];
+          if(o&&a.u===o.u&&a.v===o.v&&a.f===o.f&&a.font===o.font&&a.text===o.text&&
+             a.lw===o.lw&&a.stroke===o.stroke&&a.fill===o.fill&&a.l===o.l&&a.r===o.r&&a.t===o.t&&a.b===o.b){
+            a.keep=true;kept.push(a)
+          }else dirty.push(a)
+        }
+        for(var o of prev.rows)if(!z.ids[o.id]||!z.ids[o.id].keep)dirty.push(o);
+        var high=-1;
+        for(i=0;i<kept.length;i++){
+          var a=kept[i],ord=prev.ids[a.id].ord;
+          if(ord<high)for(var j=0;j<i;j++){
+            var o=kept[j];if(ord<prev.ids[o.id].ord&&deckTouch(a,o))dirty.push(a,o)
+          }
+          high=Math.max(high,ord)
+        }
+        if(!kept.length){bowStats.missDelta++;return false}
+        var start=deckStats.paint;
+        bowFlush(g,z,prev,dirty,kept);
+        if(!z.good||!stampLabelLayer())throw Error('surface');
+        s.source=z.source||z;
+        var count=deckStats.paint-start;
+        if(count){bowStats.patch++;bowStats.painted+=count}else bowStats.clean++;
+        bowStats.dirty+=dirty.length
+      }finally{g.restore()}
+      var n=z.rows.length;
+      labelCache=s.cache={k:c.k,tx:c.tx,ty:c.ty,w:W,h:H,sig:sig,count:n,stamp:1,deck:z,sailing:true};
+      labelStat.drawn=accepted;labelStat.cutAvoid=hit;
+      bowStats.pan++;replayLabels(0,0);
+      return true
+    }
+
     function deckPrior(c,sig){
-      var p=labelCache&&labelCache.deck,L=labLayer;
+      var p=labelCache&&(labelCache.deck||labelCache.seed),L=labLayer;
       if(p&&p.source)p=p.source;
       if(!p||!L||view.mousePanK!==c.k||p.k!==c.k||p.L!==L||p.d!==dpr||L.w!==W||L.h!==H||
          p.sig!==sig||p.epoch!==deckFonts||!document.fonts||document.fonts.status!=="loaded")return null;
       var dx=(c.tx-p.tx)*dpr,dy=(c.ty-p.ty)*dpr;
       if(!Number.isSafeInteger(dx)||!Number.isSafeInteger(dy)||
-         Math.abs(p.x-dx-L.ox)>Math.min(L.ox*.9,W*dpr*.5)||Math.abs(p.y-dy-L.ox)>Math.min(L.ox*.9,H*dpr*.5))return null;
+         Math.abs(dx)>=W*dpr||Math.abs(dy)>=H*dpr||Math.abs(p.x-dx)>65536||Math.abs(p.y-dy)>65536||L.ox<8||!Number.isSafeInteger(W*dpr)||!Number.isSafeInteger(H*dpr))return null;
       deckStats.reads++;
-      if(!labelLayerAlive()){deckStats.miss++;return null}
+      if(!labelLayerAlive()){deckStats.miss++;return null}if(labelCache.seed===p)nest.hit++;
       return p
     }
-    function deckStart(L,g,c,sig,p){
-      if(!Number.isInteger(dpr)||!labelFast||labBad||labelInk||labelTraceOn||view.mousePanK!==c.k||!C.showLabels||
+    function deckStart(L,g,c,sig,p,idle){
+      if(!Number.isInteger(dpr)||!labelFast||labBad||labelInk||labelTraceOn||(!idle&&view.mousePanK!==c.k)||!C.showLabels||
          !document.fonts||document.fonts.status!=="loaded"||!document.fonts.addEventListener||
          lodA.sectorName>.02||lodA.galaxyName>.02||lodA.clusterName>.02||
          g.globalAlpha!==1||g.globalCompositeOperation!=="source-over"||g.filter!=="none"||
@@ -10682,17 +10979,18 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       return {L:L,x:p?p.x-(c.tx-p.tx)*dpr:L.ox,y:p?p.y-(c.ty-p.ty)*dpr:L.ox,
         tx:c.tx,ty:c.ty,k:c.k,d:dpr,sig:sig,epoch:deckFonts,prev:p,rows:[],ids:Object.create(null),good:true,context:context}
     }
-    function deckAdd(id,text,x,y,font,lw,stroke,fill){
-      var z=deckFrame,o=z.prev&&z.prev.ids[id],d=z.d,u=x*d+z.x,v=y*d+z.y;
-      var f=ctx.font,m=o&&o.f===f&&o.font===font&&o.text===text&&o.m;
+    function deckAdd(id,text,x,y,font,lw,stroke,fill,plan,brush){
+      var gc=brush||ctx;
+      var z=plan||deckFrame,o=z.prev&&z.prev.ids[id],d=z.d,u=x*d+z.x,v=y*d+z.y;
+      var f=gc.font,m=o&&o.f===f&&o.font===font&&o.text===text&&o.m;
       if(!m){
-        deckStats.metrics++;
-        try{var b=ctx.measureText(text);
+        if(!plan)deckStats.metrics++;
+        try{var b=gc.measureText(text);
           m=[b.actualBoundingBoxLeft,b.actualBoundingBoxAscent,b.actualBoundingBoxRight,b.actualBoundingBoxDescent]
         }catch(_){m=null}
       }
       if(!m||!m.every(Number.isFinite)||!Number.isFinite(u+v+lw)||z.ids[id]){z.good=false;m=[0,0,0,0]}
-      var e=3+Math.ceil(lw*d*(ctx.lineJoin==="miter"?Math.max(1,ctx.miterLimit/2):1));
+      var e=3+Math.ceil(lw*d*(gc.lineJoin==="miter"?Math.max(1,gc.miterLimit/2):1));
       var a={id:id,text:text,x:x,y:y,font:font,f:f,lw:lw,stroke:stroke,fill:fill,m:m,u:u,v:v,
         l:Math.floor(u-m[0]*d)-e,t:Math.floor(v-m[1]*d)-e,r:Math.ceil(u+m[2]*d)+e,b:Math.ceil(v+m[3]*d)+e};
       z.ids[id]=a;z.rows.push(a)
@@ -10718,6 +11016,87 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
         }
       }finally{g.restore()}
     }
+
+// Keep one existing padded label surface. Y=0..3 stays outside the address space (stamp at 1,1).
+// Physical view slices are pairwise disjoint even when both axes wrap.
+function ringRects(z,box,fn){
+ var w=z.L.cv.width,h=z.L.cv.height-4;
+ var ix=Math.floor(box.l/w),iy=Math.floor((box.t-4)/h);
+ for(var j=iy;j*h+4<box.b;j++)for(var i=ix;i*w<box.r;i++){
+   var l=Math.max(box.l,i*w),t=Math.max(box.t,j*h+4);
+   var r=Math.min(box.r,(i+1)*w),b=Math.min(box.b,(j+1)*h+4);
+   if(l<r&&t<b)fn(l,t,r,b,i*w,j*h)
+ }
+}
+function ringBlit(z){
+ var d=z.d;
+ ringRects(z,{l:z.x,t:z.y,r:z.x+W*d,b:z.y+H*d},function(l,t,r,b,u,v){
+   // No image scaling or source-rectangle resampling for a wrapped 2x atlas.
+   // Clip before translating the unscaled backing store. No destination pixel
+   // belongs to more than one rectangle; the stamp is never in the clips.
+   var sx=l-u,sy=t-v,dx=l-z.x,dy=t-z.y,w=r-l,h=b-t;
+   if(d===2&&typeof Path2D==='function'&&Path2D.prototype.rect&&
+       Number.isInteger(sx)&&Number.isInteger(sy)&&Number.isInteger(dx)&&Number.isInteger(dy)&&
+       Number.isInteger(w)&&Number.isInteger(h)){
+     var cut=new Path2D();cut.rect(dx,dy,w,h);
+     ctx.save();
+     try{
+       ctx.setTransform(1,0,0,1,0,0);
+       ctx.clip(cut);
+       ctx.imageSmoothingEnabled=false;
+       ctx.drawImage(z.L.cv,dx-sx,dy-sy);
+       deckStats.pixelSlices=(deckStats.pixelSlices||0)+1
+     }finally{ctx.restore()}
+   }else{
+   ctx.drawImage(z.L.cv,l-u,t-v,r-l,b-t,(l-z.x)/d,(t-z.y)/d,(r-l)/d,(b-t)/d);
+   }
+   deckStats.segments++
+ })
+}
+function ringPaint(g,z,p,dirty){
+ var w=z.L.cv.width,h=z.L.cv.height;
+ var prev=p.region||{l:0,t:4,r:w,b:h};
+ var box={l:z.x,t:z.y,r:z.x+W*z.d,b:z.y+H*z.d};
+ var next=prev;
+ if(box.l<prev.l||box.r>prev.r||box.t<prev.t||box.b>prev.b){
+   var pad=Math.min(48*z.d,z.L.ox-4);
+   next={l:box.l-pad,t:box.t-pad,r:box.r+pad,b:box.b+pad};
+   // Every newly exposed device pixel is dirty, including pixels with no current glyph.
+   if(next.l<prev.l)dirty.push({l:next.l,t:next.t,r:prev.l,b:next.b});
+   if(next.r>prev.r)dirty.push({l:prev.r,t:next.t,r:next.r,b:next.b});
+   if(next.t<prev.t)dirty.push({l:next.l,t:next.t,r:next.r,b:prev.t});
+   if(next.b>prev.b)dirty.push({l:next.l,t:prev.b,r:next.r,b:next.b});
+   deckStats.advance++
+ }
+ z.region=next;
+ var n=0;
+ ringRects(z,next,function(l,t,r,b,u,v){
+   var damage=[];
+   for(var o of dirty){
+     var a=Math.max(l,o.l),y=Math.max(t,o.t),c=Math.min(r,o.r),e=Math.min(b,o.b);
+     if(c>a&&e>y)damage.push({l:a,t:y,r:c,b:e})
+   }
+   if(!damage.length)return;
+   n++;
+   g.save();
+   try{
+     g.setTransform(1,0,0,1,0,0);g.beginPath();
+     for(var q of damage)g.rect(q.l-u,q.t-v,q.r-q.l,q.b-q.t);
+     g.clip();g.beginPath();g.clearRect(l-u,t-v,r-l,b-t);
+     g.setTransform(z.d,0,0,z.d,z.x-u,z.y-v);
+     for(var a of z.rows){
+       var need=false;for(var q of damage)if(deckTouch(a,q)){need=true;break}
+       if(!need)continue;
+       g.font=a.font;g.lineWidth=a.lw;g.strokeStyle=a.stroke;
+       g.strokeText(a.text,a.x,a.y);g.fillStyle=a.fill;g.fillText(a.text,a.x,a.y);
+       deckStats.paint++;a.written=true
+     }
+   }finally{g.restore()}
+ });
+ for(var a of z.rows)if(!a.written)deckStats.kept++;
+ if(n){deckStats.clears+=n;deckStats.inkConflict++}else deckStats.fullReuse++;
+ deckStats.incremental++;deckStats.ring++;z.prev=null
+}
     function deckCommit(g,z){
       var p=z.prev,dirty=[],kept=[],i,j,a,o;
       deckStats.frames++;deckStats.proposed+=z.rows.length;
@@ -10735,6 +11114,15 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
         for(i=0;i<kept.length;i++)for(j=0;j<i;j++){
           a=kept[i];o=kept[j];
           if(p.ids[a.id].ord<p.ids[o.id].ord&&deckTouch(a,o)){dirty.push(a);dirty.push(o)}
+        }
+        return bowFlush(g,z,p,dirty,kept)
+      }
+      return bowFlush(g,z,null,dirty,kept)
+    }
+    function bowFlush(g,z,p,dirty,kept){
+      var i,j,a,o;if(p){
+        if(kept.length&&(p.region||z.x<4||z.y<4||z.x+W*z.d>z.L.cv.width-4||z.y+H*z.d>z.L.cv.height-4)){
+          ringPaint(g,z,p,dirty);return
         }
         // The source (not the logical last frame) remains authoritative for every hidden pixel.
         var box={l:z.x-2,t:z.y-2,r:z.x+Math.ceil(W*z.d)+2,b:z.y+Math.ceil(H*z.d)+2};
@@ -10763,7 +11151,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       var z=cache.deck,L=labLayer;
       cache.deck=null;
       if(z.epoch!==deckFonts||z.L!==L||!usableLabelContext(L))return false;
-      if(!z.source&&z.x===L.ox&&z.y===L.ox)return true;
+      if(!z.region&&!z.source&&z.x===L.ox&&z.y===L.ox)return true;
       if(!labelLayerAlive())return false;
       z.x=z.y=L.ox;
       try{deckPaint(L.g,z,true);deckStats.restore++;return stampLabelLayer()}catch(_){deckStats.fault++;return false}
@@ -10777,6 +11165,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
          ⚠️ |dx| 超过余量时源矩形会越界 —— 自动被裁掉（drawImage 会把目标按比例裁），
             所以 ② 的判据必须保证永远走不到那里（见 far）。 */
       var deck=labelCache&&labelCache.deck;
+      if(deck&&deck.region&&dx===0&&dy===0){ringBlit(deck);return}
       ctx.drawImage(L.cv, (deck?deck.x:L.ox) - dx * d, (deck?deck.y:L.ox) - dy * d, W * d, H * d, 0, 0, W, H);
     }
 
@@ -10828,7 +11217,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       labelCache = null;                     // 原策略在 k 变了时也会扔掉旧缓存、重算
       labelBase = prof.labelCount;
       var before = prof.labelCount;
-      var rec = { start: labelReadState(g), struct: [], nodes: [], layer: L, valid: true, depth: 0 };
+      var rec = { start: labelReadState(g), struct: [], seed:nestOk()?{ids:[],epoch:deckFonts}:null,nodes: [], layer: L, valid: true, depth: 0 };
       var ok = false;
       ctx.save();
       try {
@@ -10867,7 +11256,9 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       catch (e) { ok = false; }
       labelPathStat.materializeMs += performance.now() - t0;
       if (!ok || !stampLabelLayer()) { labBad = true; return false; }
+      var rec=cache.record;
       cache.record = null; cache.directOnly = false; cache.stamp = 1; labBad = false;
+      if(rec&&rec.seed&&!rec.struct.length){rec.seed.nodes=rec.nodes;nestQueue(cache,rec.seed)}
       return true;
     }
 
@@ -10949,9 +11340,21 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       var prevCam = labelPrevCam;
       labelPrevCam = { k: c.k, tx: c.tx, ty: c.ty };
       var sig = labelSig();
+      var priorSail=null;
+      if(view.mousePanK===c.k){
+        bowStats.held++;
+        if(!sail)bowStats.absent++;
+        if(view.hover&&view.hover.type==='edge')bowStats.edge++;
+      }
+      if(sail){
+        try{if(sailReplay(c,sig))return}catch(e){bowStats.fail++;bowStats.why=String(e);labelCache=null}
+        if(view.mousePanK===c.k){bowStats.uncached++;sail=null}else if(sail.cache.sailing){bowStats.stop++;priorSail=sail}
+        if(sail&&(sail.cache!==labelCache||sail.cache.sailing||!sailValid(sail,c,sig))){bowStats.invalid++;sail=null}
+      }
+      // A sailing frame now contains the original current-camera deck, so use the unmodified Tern release.
       if(labelCache&&labelCache.deck&&(view.mousePanK!==c.k||labelCache.k!==c.k)){
         if(labelCache.k===c.k&&labelCache.sig===sig&&labelCache.w===W&&labelCache.h===H&&labLayer&&labLayer.dpr===dpr){
-          if(!deckRestore(labelCache))labelCache=null
+          var oldDeck=labelCache.deck;if(!deckRestore(labelCache))labelCache=null;else nestRest(labelCache,oldDeck,priorSail)
         }else labelCache=null
       }
       /* Task 3D：只有「这一帧 k 真的变了」才直画（⛔ 同 k 的平移 / 停住照旧走位图路） */
@@ -11019,7 +11422,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       var saveCtx = ctx;
       var ok = true;
       ctx = g;
-      deckFrame=layerPlan;
+      var tube=nestTape=!layerPlan&&nestOk()?{epoch:deckFonts,nodes:[],ids:[]}:null;deckFrame=layerPlan;
       try {
         drawNamesGroup();
         deckFrame=null;
@@ -11027,7 +11430,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       } catch (err) {
         ok = false;deckStats.fault++;
       } finally {
-        deckFrame=null;ctx = saveCtx;
+        nestTape=null;deckFrame=null;ctx = saveCtx;
       }
       if (!ok) {
         /* 这一趟废了：层是空的/画了一半，⛔ 绝不贴它。这一帧改成实时画，下一帧自然重试。 */
@@ -11049,7 +11452,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       prof.labelRecalc++;
       labelPathStat.rebuild++;
       labelPathStat.last = 'rebuild';
-      if(layerPlan&&layerPlan.good)labelCache.deck=layerPlan;
+      if(layerPlan&&layerPlan.good)labelCache.deck=layerPlan;else if(tube)nestQueue(labelCache,tube);
       blitLabels(0, 0);
     }
 
@@ -11632,6 +12035,8 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
           var lw = Math.max(3, fs * 0.34), stroke = 'rgba(' + T.ring + ',' + (0.9 * alpha).toFixed(3) + ')';
           var fill = U.rgba(T.ink, alpha);
           if(run<0)paintName(text,x,y,lw,stroke,fill,n.id);else gale.queued++;
+          if(nestTape){nestTape.ids.push("n:"+n.id);nestTape.nodes.push(text,x,y,rawFont,lw,stroke,fill)}
+          if(ink&&ink.seed)ink.seed.ids.push("n:"+n.id);
           if (ink) ink.nodes.push(text, x, y, rawFont, lw, stroke, fill);   // 直画帧：留给懒物化
         } else {
           ctx.lineWidth = Math.max(3, fs * 0.34);
@@ -12112,7 +12517,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       screenOf: screenOf,
       labelsSettled: labelsSettled,
       primeNames: primeNames,
-      deckStats:deckStats,pierView:pierView,tackStats:tack,galeStats:gale,spurStats:spurStats,reefStats:reefStats,binMeter:binMeter,raftSnapshot:function(){return (function snapshot(MG,view){
+      bowStats:bowStats,nestStats:nest,deckStats:deckStats,pierView:pierView,tackStats:tack,galeStats:gale,spurStats:spurStats,reefStats:reefStats,binMeter:binMeter,raftSnapshot:function(){return (function snapshot(MG,view){
  const g=view.graph;
  return {
   nodes:g.nodes.map(n=>({id:n.id,type:n.type,x:n.x,y:n.y,cluster:n.cluster,clusterObj:n.clusterObj&&{parent:n.clusterObj.parent},
