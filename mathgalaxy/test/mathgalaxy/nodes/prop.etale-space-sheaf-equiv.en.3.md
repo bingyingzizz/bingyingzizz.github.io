@@ -2,13 +2,6 @@
 English entry · root `../`
 [in graph](../#n=prop.etale-space-sheaf-equiv)　·　[Chinese page (authoritative)](./prop.etale-space-sheaf-equiv.md)
 
-## Notes · **reviewed**
-Different points in the same fiber represent distinct germs at one location. Continuously selecting a point over each point of an open subset records a section over that subset.
-
-## Incoming relations and proofs
-
-- [dep.s59-stalk-etale-space-sheaf-equiv](../proofs/dep.s59-stalk-etale-space-sheaf-equiv.en.md) · definition (reviewed)
-
-- [dep.etale-space-equiv-space](../proofs/dep.etale-space-equiv-space.en.md) · definition (draft)
+It sends a sheaf $F$ to the disjoint union of its stalks $E(F)=\coprod_{x\in X}F_x$, with the projection sending each germ $s_x$ to $x$ and each fiber discrete. A basis is formed by all $[U,s]=\{s_x:x\in U\}$ with $U$ open and $s\in F(U)$. The quasi-inverse sends $p:E\to X$ to its sheaf of continuous sections $U\mapsto\Gamma(U,E)$. Thus $\mathbf{Et}(X)$ is a Grothendieck topos.
 
 > continued in nodes/prop.etale-space-sheaf-equiv.en.4.md

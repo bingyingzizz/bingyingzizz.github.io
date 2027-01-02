@@ -2,6 +2,6 @@
 [在星图里打开](../#n=thm.dyckhoff)　·　第 1 页 [nodes/thm.dyckhoff.md](./thm.dyckhoff.md)　·　上一页 [nodes/thm.dyckhoff.2.md](./thm.dyckhoff.2.md)
 
 ## 为什么成立（入边，证明在 proofs/）（续）
- + [`prop.cech-section-vanishing`](../nodes/prop.cech-section-vanishing.md) 带截面的覆盖上 Čech 零调 + [`prop.filtered-exact`](../nodes/prop.filtered-exact.md) 滤过余极限正合 + [`prop.chaus-quotient-of-free`](../nodes/prop.chaus-quotient-of-free.md) 自由紧 Hausdorff 空间的商 + [`prop.free-chaus-clopen`](../nodes/prop.free-chaus-clopen.md) 自由紧空间的闭开子集与基数界 + [`prop.open-covering-covering`](../nodes/prop.open-covering-covering.md) 开覆盖给出覆盖：Stone 空间上零调 $\implies$ 逐茎算出 $R^qc_*A=0$　[proofs/imp.stone-constant-dyckhoff.md](../proofs/imp.stone-constant-dyckhoff.md)
+- [`lem.stone-constant-acyclic`](../nodes/lem.stone-constant-acyclic.md) Stone 上常系数零调 + [`thm.cartan-leray`](../nodes/thm.cartan-leray.md) Cartan–Leray 谱序列 + [`def.locally-compact-space`](../nodes/def.locally-compact-space.md) 局部紧空间 + [`def.sheaf-cohomology`](../nodes/def.sheaf-cohomology.md) 层上同调 + [`prop.topos-morphism-derived`](../nodes/prop.topos-morphism-derived.md) 拓扑斯态射的导出函子 + [`thm.leray-spectral-sequence`](../nodes/thm.leray-spectral-sequence.md) Leray 谱序列 + [`thm.cond-topos`](../nodes/thm.cond-topos.md) 固定规模下的凝聚态集范畴是拓扑斯 + [`prop.compact-fip`](../nodes/prop.compact-fip.md) 紧性的有限交判据
 
 > 续见 [nodes/thm.dyckhoff.4.md](./thm.dyckhoff.4.md)

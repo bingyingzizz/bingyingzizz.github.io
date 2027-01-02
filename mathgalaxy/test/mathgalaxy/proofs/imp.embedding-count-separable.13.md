@@ -3,6 +3,6 @@
 
 `lem.simple-embedding-count` 单扩张的嵌入个数 + `lem.minimal-polynomial-base-change` 扩大基域后的极小多项式 + `thm.tower-degree` 有限扩张的塔式次数公式 + `thm.finite-extension-characterization` 有限扩张的刻画 + `thm.poly-ufd` K[x] 是唯一分解整环 + `def.separable-element` 可分代数元 + `def.separable-extension` 可分扩张 + `def.separable-irreducible-polynomial` 可分不可约多项式 → `thm.embedding-count-separable` 嵌入个数与可分性
 
-**从 2 到 3。** 任取 $\alpha\in K$，将它放在生成元列表的最前面。对后续各层
+取等。由单扩张嵌入计数的等号判据，$\alpha$ 在 $F$ 上可分。因所取元素任意，$K/F$ 是可分
 
 > 续见 proofs/imp.embedding-count-separable.14.md

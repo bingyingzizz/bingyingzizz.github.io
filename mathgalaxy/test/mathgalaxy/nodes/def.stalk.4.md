@@ -7,6 +7,6 @@
 - ⇒ [`prop.closed-immersion-affine`](../nodes/prop.closed-immersion-affine.md) 闭浸入的仿射判据
 - 被 [`def.locally-ringed-space`](../nodes/def.locally-ringed-space.md) 局部环空间 用
 - ⇒ [`prop.skyscraper-stalks`](../nodes/prop.skyscraper-stalks.md) 天际线层的茎
-- ⇒ [`prop.etale-space-sheaf-equiv`](../nodes/prop.etale-space-sheaf-equiv.md) 层与局部同胚空间的等价
+- ⇒ [`prop.etale-space-sheaf-equiv`](../nodes/prop.etale-space-sheaf-equiv.md) 层与平展空间的等价
 - ⇒ [`prop.stalk-separated`](../nodes/prop.stalk-separated.md) 茎与分离预层
 - 被 [`def.tangent-space-with-boundary`](../nodes/def.tangent-space-with-boundary.md) 切空间（含边界点） 用

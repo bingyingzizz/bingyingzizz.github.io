@@ -9,5 +9,6 @@
 - ⇒ [`prop.cech-properties`](../nodes/prop.cech-properties.md) Čech 函子的性质
 - ⇒ [`prop.ind-representable-iff-left-exact`](../nodes/prop.ind-representable-iff-left-exact.md) ind-可表示即左正合
 - ⇒ [`prop.sheafify-equivalence`](../nodes/prop.sheafify-equivalence.md) 层化与等价关系交换
+- ⇒ [`prop.cond-slice-topos-morphism`](../nodes/prop.cond-slice-topos-morphism.md) Cond/X 到开集拓扑斯的态射
 
 > 续见 [nodes/prop.filtered-exact.7.md](./prop.filtered-exact.7.md)

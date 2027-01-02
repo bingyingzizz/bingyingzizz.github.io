@@ -3,6 +3,8 @@
 
 `lem.simple-embedding-count` 单扩张的嵌入个数 + `lem.minimal-polynomial-base-change` 扩大基域后的极小多项式 + `thm.tower-degree` 有限扩张的塔式次数公式 + `thm.finite-extension-characterization` 有限扩张的刻画 + `thm.poly-ufd` K[x] 是唯一分解整环 + `def.separable-element` 可分代数元 + `def.separable-extension` 可分扩张 + `def.separable-irreducible-polynomial` 可分不可约多项式 → `thm.embedding-count-separable` 嵌入个数与可分性
 
-入计数，每个 $\varphi$ 都有恰好 $[E_i:E_{i-1}]$ 个延拓，故上界取等。
+得
+$$[K:F]\le \#\operatorname{Hom}_F(F(\alpha),M) [K:F(\alpha)]\le [F(\alpha):F][K:F(\alpha)]=[K:F].$$
+故第一步也
 
 > 续见 proofs/imp.embedding-count-separable.13.md

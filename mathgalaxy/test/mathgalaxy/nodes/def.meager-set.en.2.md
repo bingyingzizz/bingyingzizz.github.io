@@ -1,4 +1,4 @@
-# meager and residual sets　`def.meager-set`
+# Meager and nonmeager sets　`def.meager-set`
 English entry · root `../`
 [in graph](../#n=def.meager-set)　·　[Chinese page (authoritative)](./def.meager-set.md)
 

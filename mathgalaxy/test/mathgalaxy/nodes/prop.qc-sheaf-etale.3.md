@@ -1,4 +1,4 @@
-# 拟紧层与紧的局部同胚空间　`prop.qc-sheaf-etale`　·　续页（第 3 页）
+# 拟紧层与紧的平展空间　`prop.qc-sheaf-etale`　·　续页（第 3 页）
 [在星图里打开](../#n=prop.qc-sheaf-etale)　·　第 1 页 [nodes/prop.qc-sheaf-etale.md](./prop.qc-sheaf-etale.md)　·　上一页 [nodes/prop.qc-sheaf-etale.2.md](./prop.qc-sheaf-etale.2.md)
 
 ## 为什么成立（入边，证明在 proofs/）（续）

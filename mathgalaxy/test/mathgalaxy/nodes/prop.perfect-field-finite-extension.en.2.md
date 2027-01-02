@@ -1,4 +1,4 @@
-# Finite extensions of perfect fields are perfect　`prop.perfect-field-finite-extension`
+# Finite extensions of perfect fields of positive characteristic are perfect　`prop.perfect-field-finite-extension`
 English entry · root `../`
 [in graph](../#n=prop.perfect-field-finite-extension)　·　[Chinese page (authoritative)](./prop.perfect-field-finite-extension.md)
 

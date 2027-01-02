@@ -1,8 +1,14 @@
-# Radical extensions and solvability by radicals　`def.radical-extension`
+# Radical extension　`def.radical-extension`
 English entry · root `../`
 [in graph](../#n=def.radical-extension)　·　[Chinese page (authoritative)](./def.radical-extension.md)
 
-## Statement · **reviewed**
-A field extension $E/F$ is called a **radical extension** if there is a radical tower with base $F$ and top field $E$. Equivalently, start from $F$ and at each step adjoin an element $\beta$ algebraic over the current field, requiring that some positive integral power of $\beta$ already belong to that field. After finitely many steps the resulting field must be exactly $E$.
+## Notes · **reviewed**
+A radical tower records the intermediate fields, whereas a radical extension specifies only the endpoints. An element may belong to the top field without generating it. See `def.radical-expression`. For the corresponding definition for polynomials, see `def.solvable-by-radicals`.
+
+## Incoming relations and proofs
+
+- [dep.generated-field-to-radical-extension](../proofs/dep.generated-field-to-radical-extension.en.md) · definition (reviewed)
+
+- [dep.algebraic-element-to-radical-extension](../proofs/dep.algebraic-element-to-radical-extension.en.md) · definition (reviewed)
 
 > continued in nodes/def.radical-extension.en.3.md

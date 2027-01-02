@@ -4,7 +4,7 @@
 ## 它能推出什么 / 谁在用它（续）
 - ⇒ [`prop.cond-epi`](../nodes/prop.cond-epi.md) 凝聚态集满态射的判据
 - ⇒ [`prop.cond-stone-cech-acyclic-criterion`](../nodes/prop.cond-stone-cech-acyclic-criterion.md) Stone 覆盖的凝聚态零调判据
-- ⇒ [`prop.qc-sheaf-etale`](../nodes/prop.qc-sheaf-etale.md) 拟紧层与紧的局部同胚空间
+- ⇒ [`prop.qc-sheaf-etale`](../nodes/prop.qc-sheaf-etale.md) 拟紧层与紧的平展空间
 - ⇒ [`thm.soft-sheaf-acyclic`](../nodes/thm.soft-sheaf-acyclic.md) 软层无环（Godement）
 - ⇒ [`prop.flabby-sheaf-acyclic`](../nodes/prop.flabby-sheaf-acyclic.md) 松弛层无环
 - ⇒ [`prop.sheaf-mono-epi-iso`](../nodes/prop.sheaf-mono-epi-iso.md) 层中单满即同构

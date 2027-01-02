@@ -6,7 +6,7 @@
 - 被 [`prop.sheaf-stalk-iso`](../nodes/prop.sheaf-stalk-iso.md) 茎判别层同构 用
 - 被 [`prop.stalk-of-sheafification`](../nodes/prop.stalk-of-sheafification.md) 层化不改变茎 用
 - 被 [`prop.topos-morphism-point`](../nodes/prop.topos-morphism-point.md) 点给出的拓扑斯态射 用
-- 被 [`prop.etale-space-sheaf-equiv`](../nodes/prop.etale-space-sheaf-equiv.md) 层与局部同胚空间的等价 用
+- 被 [`prop.etale-space-sheaf-equiv`](../nodes/prop.etale-space-sheaf-equiv.md) 层与平展空间的等价 用
 - 被 [`prop.skyscraper-stalks`](../nodes/prop.skyscraper-stalks.md) 天际线层的茎 用
 - ⇒ [`prop.sheaf-stalk-iso`](../nodes/prop.sheaf-stalk-iso.md) 茎判别层同构
 - ⇒ [`prop.stalk-of-sheafification`](../nodes/prop.stalk-of-sheafification.md) 层化不改变茎

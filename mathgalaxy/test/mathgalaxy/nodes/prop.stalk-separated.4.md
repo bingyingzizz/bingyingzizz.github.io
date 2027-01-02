@@ -5,4 +5,4 @@
 - ⇒ [`prop.godement-resolution-acyclic`](../nodes/prop.godement-resolution-acyclic.md) Godement 消解计算层上同调
 - ⇒ [`prop.closed-embedding-pushforward`](../nodes/prop.closed-embedding-pushforward.md) 闭嵌入的层推前
 - ⇒ [`thm.pushforward-enough-injectives`](../nodes/thm.pushforward-enough-injectives.md) 足够多内射层
-- ⇒ [`prop.etale-space-sheaf-equiv`](../nodes/prop.etale-space-sheaf-equiv.md) 层与局部同胚空间的等价
+- ⇒ [`prop.etale-space-sheaf-equiv`](../nodes/prop.etale-space-sheaf-equiv.md) 层与平展空间的等价

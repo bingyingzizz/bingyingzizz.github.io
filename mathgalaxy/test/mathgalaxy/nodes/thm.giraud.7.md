@@ -5,7 +5,7 @@
 - ⇒ [`prop.slice-shriek-z`](../nodes/prop.slice-shriek-z.md) 切片左伴随作用于常整数群层
 - ⇒ [`prop.abelian-slice-adjunction`](../nodes/prop.abelian-slice-adjunction.md) 切片上的正合左伴随
 - ⇒ [`prop.slice-shriek-projection`](../nodes/prop.slice-shriek-projection.md) 切片的投影公式
-- ⇒ [`prop.etale-space-sheaf-equiv`](../nodes/prop.etale-space-sheaf-equiv.md) 层与局部同胚空间的等价
+- ⇒ [`prop.etale-space-sheaf-equiv`](../nodes/prop.etale-space-sheaf-equiv.md) 层与平展空间的等价
 - ⇒ [`prop.free-sheaf-tensor`](../nodes/prop.free-sheaf-tensor.md) 自由对象的张量积
 - ⇒ [`thm.topos-abelian-grothendieck`](../nodes/thm.topos-abelian-grothendieck.md) 拓扑斯上的阿贝尔群是 Grothendieck 范畴
 - ⇒ [`prop.topos-morphism-derived`](../nodes/prop.topos-morphism-derived.md) 拓扑斯态射的导出函子

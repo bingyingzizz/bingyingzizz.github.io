@@ -1,4 +1,4 @@
-# 局部同胚空间　`def.etale-space`　·　续页（第 2 页）
+# 平展空间　`def.etale-space`　·　续页（第 2 页）
 [在星图里打开](../#n=def.etale-space)　·　第 1 页 [nodes/def.etale-space.md](./def.etale-space.md)
 
 ## 为什么成立（入边，证明在 proofs/）（续）

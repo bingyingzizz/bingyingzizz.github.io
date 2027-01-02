@@ -3,7 +3,7 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - 被 [`prop.locally-finite-closure`](../nodes/prop.locally-finite-closure.md) 局部有限族的闭包公式 用
-- 被 [`def.etale-space`](../nodes/def.etale-space.md) 局部同胚空间 用
+- 被 [`def.etale-space`](../nodes/def.etale-space.md) 平展空间 用
 - 被 [`def.discrete-family`](../nodes/def.discrete-family.md) 离散族 用
 - 被 [`def.refinement`](../nodes/def.refinement.md) 覆盖的加细 用
 - 被 [`def.first-countable`](../nodes/def.first-countable.md) 第一可数空间 用

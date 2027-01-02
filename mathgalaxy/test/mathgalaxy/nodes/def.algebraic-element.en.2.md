@@ -1,4 +1,4 @@
-# algebraic element　`def.algebraic-element`
+# Algebraic and transcendental elements　`def.algebraic-element`
 English entry · root `../`
 [in graph](../#n=def.algebraic-element)　·　[Chinese page (authoritative)](./def.algebraic-element.md)
 

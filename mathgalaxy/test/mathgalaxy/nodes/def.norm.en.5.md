@@ -1,4 +1,4 @@
-# norm and normed space　`def.norm`
+# Norm on a vector space　`def.norm`
 English entry · root `../`
 [in graph](../#n=def.norm)　·　[Chinese page (authoritative)](./def.norm.md)
 

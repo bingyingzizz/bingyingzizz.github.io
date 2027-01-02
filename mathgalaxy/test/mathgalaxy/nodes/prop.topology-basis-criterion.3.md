@@ -3,6 +3,6 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - ⇒ [`prop.product-continuity`](../nodes/prop.product-continuity.md) 积拓扑的坐标判据
-- ⇒ [`prop.etale-space-sheaf-equiv`](../nodes/prop.etale-space-sheaf-equiv.md) 层与局部同胚空间的等价
+- ⇒ [`prop.etale-space-sheaf-equiv`](../nodes/prop.etale-space-sheaf-equiv.md) 层与平展空间的等价
 - ⇒ [`prop.weak-star-net`](../nodes/prop.weak-star-net.md) 弱星收敛的判据
 - ⇒ [`prop.weak-first-countable`](../nodes/prop.weak-first-countable.md) 弱拓扑第一可数当且仅当空间有限维

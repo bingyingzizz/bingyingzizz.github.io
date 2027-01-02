@@ -3,7 +3,7 @@
 把导出函子开到层上：$H^{n}(X, M) = R^{n}\Gamma(X, M)$ → Čech 上同调（便宜的算法）→ Cartan–Leray 谱序列把它们接起来 → 无环层 → 拓扑斯态射的导出函子。
 中心天体 def.sheaf-cohomology　·　58 个节点　·　根 `../`　·　续页 `index/hom.sheafcoh.2.md`
 
-- def.etale-space　局部同胚空间　layer 7
+- def.etale-space　平展空间　layer 7
 - def.skyscraper-sheaf　阿贝尔群值天际线层　layer 14
 - def.sheaf-torsor　层挠集　layer 14
 - prop.skyscraper-stalks　天际线层的茎　layer 15

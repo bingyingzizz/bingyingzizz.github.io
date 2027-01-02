@@ -6,7 +6,7 @@
 - 被 [`def.sheaf-torsor`](../nodes/def.sheaf-torsor.md) 层挠集 用
 - ⇒ [`thm.soft-sheaf-acyclic`](../nodes/thm.soft-sheaf-acyclic.md) 软层无环（Godement）
 - ⇒ [`prop.flabby-sheaf-acyclic`](../nodes/prop.flabby-sheaf-acyclic.md) 松弛层无环
-- 被 [`prop.etale-space-sheaf-equiv`](../nodes/prop.etale-space-sheaf-equiv.md) 层与局部同胚空间的等价 用
+- 被 [`prop.etale-space-sheaf-equiv`](../nodes/prop.etale-space-sheaf-equiv.md) 层与平展空间的等价 用
 - 被 [`def.skyscraper-sheaf`](../nodes/def.skyscraper-sheaf.md) 阿贝尔群值天际线层 用
 - 被 [`def.etale-sheaf`](../nodes/def.etale-sheaf.md) 平展层 用
 - ⇒ [`prop.cech-properties`](../nodes/prop.cech-properties.md) Čech 函子的性质

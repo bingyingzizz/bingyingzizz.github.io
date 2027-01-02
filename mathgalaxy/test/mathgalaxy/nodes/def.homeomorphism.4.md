@@ -5,7 +5,7 @@
 - 被 [`prop.abhaus-strict-exact`](../nodes/prop.abhaus-strict-exact.md) Hausdorff 拓扑阿贝尔群的核与余核 用
 - 被 [`def.submersion-immersion`](../nodes/def.submersion-immersion.md) 浸入 / 淹没 / 嵌入 用
 - 被 [`def.closed-immersion`](../nodes/def.closed-immersion.md) 闭浸入 用
-- 被 [`def.etale-space`](../nodes/def.etale-space.md) 局部同胚空间 用
+- 被 [`def.etale-space`](../nodes/def.etale-space.md) 平展空间 用
 - 被 [`prop.metrizable-homeomorphism`](../nodes/prop.metrizable-homeomorphism.md) 可度量化的同胚判据 用
 - ⇒ [`prop.metrizable-homeomorphism`](../nodes/prop.metrizable-homeomorphism.md) 可度量化的同胚判据
 - 被 [`def.regular-curve`](../nodes/def.regular-curve.md) 正则曲线 用

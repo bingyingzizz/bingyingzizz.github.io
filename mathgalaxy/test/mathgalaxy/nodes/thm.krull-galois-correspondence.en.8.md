@@ -1,4 +1,4 @@
-# Closed subgroup correspondence for infinite Galois extensions　`thm.krull-galois-correspondence`
+# Closed subgroup correspondence for general Galois extensions　`thm.krull-galois-correspondence`
 English entry · root `../`
 [in graph](../#n=thm.krull-galois-correspondence)　·　[Chinese page (authoritative)](./thm.krull-galois-correspondence.md)
 

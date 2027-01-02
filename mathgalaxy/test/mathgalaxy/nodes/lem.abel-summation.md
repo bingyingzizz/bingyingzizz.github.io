@@ -1,5 +1,5 @@
 # Abel 求和（分部求和）　`lem.abel-summation`
-Abel 分部求和：有限和恒等式与 Dirichlet 判别法
+Abel 分部求和公式
 layer 22 · 引理 · 数项级数的敛散性 · 数学分析
 [在星图里打开](../#n=lem.abel-summation)　·　[节点索引](../index.md)
 

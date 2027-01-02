@@ -1,4 +1,4 @@
-# Abel and Dirichlet tests for uniform convergence　`thm.uniform-abel-dirichlet`
+# Abel's test for uniform convergence of a series of termwise products　`thm.uniform-abel-dirichlet`
 English entry · root `../`
 [in graph](../#n=thm.uniform-abel-dirichlet)　·　[Chinese page (authoritative)](./thm.uniform-abel-dirichlet.md)
 

@@ -52683,9 +52683,9 @@
    ],
    "label_en": "group object",
    "title_en": "group object",
-   "abstract_en": "A group object in a cartesian category is a monoid object equipped with an inversion morphism satisfying both the left and right inverse laws. These laws use only a terminal object and binary products. Morphisms of group objects preserve multiplication, unit and inversion. Imposing commutativity gives an abelian group object (see `def.abelian-group-object`). Examples in sets, groups, topological spaces and presheaves are given in `ex.ab-of-categories`; the condensed case is described in `def.condensed-abelian-group`.",
+   "abstract_en": "A group object in a cartesian category is a monoid object equipped with an inversion morphism satisfying both the left and right inverse laws. These laws use only a terminal object and binary products. Morphisms of group objects preserve multiplication, unit and inversion. Imposing commutativity gives an abelian group object (see `def.abelian-group-object`). Examples of these abelian objects in sets, groups, topological spaces and presheaves are given in `ex.ab-of-categories`. Condensed abelian groups are described in `def.condensed-abelian-group`.",
    "statement_en": "Let $G$ be a **monoid object** in a cartesian category $\\mathcal{C}$. If there exists a morphism\n\n$$\\iota : G \\longrightarrow G$$\n\nmaking the square below commute, **with both composites equal to** $G \\xrightarrow{!_G} 1 \\xrightarrow{\\varepsilon} G$ ($!_G$ is the unique morphism to the terminal object, and $\\varepsilon$ is the unit), then $G$ is a **group object** in $\\mathcal{C}$:\n\n$$\\begin{array}{ccc} G & \\xrightarrow{\\;(\\iota,\\ \\mathrm{id})\\;} & G \\times G \\\\[2pt] {\\scriptstyle (\\mathrm{id},\\ \\iota)}\\big\\downarrow & & \\big\\downarrow{\\scriptstyle \\mu} \\\\[2pt] G \\times G & \\xrightarrow[\\;\\mu\\;]{} & G \\end{array}$$\n\nMorphisms of group objects preserve multiplication, unit, and inversion.",
-   "notes_en": "Write $\\mathrm{Gr}(\\mathcal{C})$ for the category of group objects and structure-preserving morphisms. Imposing commutativity gives the notion of an abelian group object (see `def.abelian-group-object`).\n\nThese axioms require only a terminal object and binary products. For the interpretations in sets, groups, topological spaces, and presheaves, see `ex.ab-of-categories`. For the condensed case, see `def.condensed-abelian-group`.",
+   "notes_en": "Write $\\mathrm{Gr}(\\mathcal{C})$ for the category of group objects and structure-preserving morphisms. Imposing commutativity gives the notion of an abelian group object (see `def.abelian-group-object`).\n\nThese axioms require only a terminal object and binary products. For examples of abelian group objects in sets, groups, topological spaces, and presheaves, see `ex.ab-of-categories`. For condensed abelian groups, see `def.condensed-abelian-group`.",
    "translations": {
     "en": {
      "status": "draft",
@@ -52709,9 +52709,9 @@
      },
      "staleFields": [],
      "basedOn": {
-      "abstract": "v1.0.0#660a5f4a",
+      "abstract": "v1.0.0#36203e2f",
       "statement": "v1.0.0#57fdb9a2",
-      "notes": "v1.0.0#0ae57781"
+      "notes": "v1.0.0#0360465e"
      }
     }
    },
@@ -52731,7 +52731,7 @@
     "CondAb"
    ],
    "statement": "设 $G$ 是笛卡尔范畴 $\\mathcal{C}$ 里的一个**幺半群对象**。若存在态射\n\n$$\\iota : G \\longrightarrow G$$\n\n使下方方块交换、**且两条复合都等于** $G \\xrightarrow{!_G} 1 \\xrightarrow{\\varepsilon} G$（$!_G$ 到终对象唯一、$\\varepsilon$ 是幺元），则称 $G$ 是 $\\mathcal{C}$ 里的**群对象**：\n\n$$\\begin{array}{ccc} G & \\xrightarrow{\\;(\\iota,\\ \\mathrm{id})\\;} & G \\times G \\\\[2pt] {\\scriptstyle (\\mathrm{id},\\ \\iota)}\\big\\downarrow & & \\big\\downarrow{\\scriptstyle \\mu} \\\\[2pt] G \\times G & \\xrightarrow[\\;\\mu\\;]{} & G \\end{array}$$\n\n群对象之间的态射是保持乘法、单位和逆的态射。",
-   "notes": "记 $\\mathrm{Gr}(\\mathcal{C})$ 为群对象连同保结构态射构成的范畴。附加交换律得到 `def.abelian-group-object`。\n\n这些公理只用到终对象和二元积。集合、群、拓扑空间与预层中的具体解释见 `ex.ab-of-categories`，凝聚态情形见 `def.condensed-abelian-group`。",
+   "notes": "记 $\\mathrm{Gr}(\\mathcal{C})$ 为群对象连同保结构态射构成的范畴。附加交换律得到 `def.abelian-group-object`。\n\n这些公理只用到终对象和二元积。其中阿贝尔群对象在集合、群、拓扑空间与预层中的具体解释见 `ex.ab-of-categories`；凝聚态阿贝尔群见 `def.condensed-abelian-group`。",
    "refs": [
     "Bernard Le Stum, An introduction to condensed mathematics (2025), §1.4.4, Definition 1.4.10 and continuation, pp. 29–30"
    ]
@@ -59051,7 +59051,7 @@
    "statement": "设 $X$ 是**局部紧 Hausdorff** 空间，且每点都有基数 $<\\kappa$ 的紧邻域（$\\kappa$ 是 `def.condensed-set` 中固定的规模界；$\\mathbb{R}^{n}$、环面、流形等基数不超过连续统的空间都满足），$M$ 是**离散**阿贝尔群（看作常值凝聚态阿贝尔群）。则对一切 $n \\ge 0$\n\n$$H^{n}_{\\mathrm{cond}}(X,\\ M) \\cong H^{n}_{\\mathrm{sheaf}}(X,\\ M).$$",
    "notes": "比较中的离散系数条件影响零次截面。以通常拓扑的实数群为系数，闭区间上有非常值连续实函数；以离散实数群为系数，连续函数只能是常值。两者的差异不要求正次上同调非零。",
    "refs": [
-    "Le Stum, Proposition 8.1.4"
+    "Le Stum, Proposition 8.1.4, p.147 (An introduction to condensed mathematics, March 10, 2025)（原书有 Dyckhoff 的证明，使用 Leray 谱序列、紧邻域及 Stone 满射的 Čech 复形；本图按同一路线展开，显式说明规模界、局部常值函数的延拓及余极限步骤，并非逐字原书证明。 / The source contains Dyckhoff’s proof via the Leray spectral sequence, compact neighborhoods and the Čech complex of a Stone surjection. The graph expands this method, making the size bound, locally constant function extension and filtered-colimit step explicit; it does not reproduce the original proof verbatim.）"
    ]
   },
   {
@@ -70834,7 +70834,7 @@
    "notes_en": "The crystal condition requires the transition morphisms along arbitrary base changes to be isomorphisms. It ensures that the sheaf at the identity arrow determines all other realizations. Sheaves on the base space may also be described by local homeomorphisms; see `prop.etale-space-sheaf-equiv`.",
    "translations": {
     "en": {
-     "status": "reviewed",
+     "status": "draft",
      "version": "v1.0.0",
      "fields": [
       "statement",
@@ -70847,13 +70847,13 @@
      ],
      "fieldStatus": {
       "statement": "reviewed",
-      "notes": "reviewed",
+      "notes": "draft",
       "name": "derived"
      },
      "staleFields": [],
      "basedOn": {
       "statement": "v1.0.0#0497c66b",
-      "notes": "v1.0.0#55f94df2"
+      "notes": "v1.0.0#168ec658"
      }
     }
    },
@@ -70871,7 +70871,7 @@
     "拓扑空间上的层"
    ],
    "statement": "设 $X$ 为拓扑空间。在 $\\mathbf{Top}_{/X}$ 上取开覆盖拓扑，晶体层取值于集合。实化 $\\mathcal F\\mapsto\\mathcal F_X$（限制到 $X$ 的开集）给出晶体层范畴与 $X$ 上集合值层范畴的等价。",
-   "notes": "晶体条件要求沿任意基变换的过渡态射为同构。它使恒等箭头处的层足以恢复其余各处的层。基空间上的层还可以用局部同胚空间描述，见 `prop.etale-space-sheaf-equiv`。",
+   "notes": "晶体条件要求沿任意基变换的过渡态射为同构。它使恒等箭头处的层足以恢复其余各处的层。基空间上的层还可以用平展空间描述，见 `prop.etale-space-sheaf-equiv`。",
    "refs": [
     "B. Le Stum, An introduction to condensed mathematics (2025), Exercise 3.68, p. 85"
    ]
@@ -70879,15 +70879,15 @@
   {
    "id": "prop.qc-sheaf-etale",
    "type": "proposition",
-   "label": "拟紧层与紧的局部同胚空间",
-   "title": "$X$ 上的层拟紧 $\\iff$ 对应的局部同胚空间紧",
+   "label": "拟紧层与紧的平展空间",
+   "title": "$X$ 上的层拟紧 $\\iff$ 对应的平展空间紧",
    "label_en": "Quasi-Compact Sheaves",
    "title_en": "Quasi-Compact Sheaves and Compact Étale Spaces",
    "statement_en": "A sheaf on a topological space $X$ is **quasi-compact** (with respect to the **canonical topology** of the sheaf topos) $\\iff$ its corresponding **étale space** is **compact**.",
    "notes_en": "Compactness here means that every open cover has a finite subcover. No Hausdorff assumption is imposed.",
    "translations": {
     "en": {
-     "status": "reviewed",
+     "status": "draft",
      "version": "v1.0.0",
      "fields": [
       "statement",
@@ -70899,13 +70899,13 @@
       "notes"
      ],
      "fieldStatus": {
-      "statement": "reviewed",
+      "statement": "draft",
       "notes": "reviewed",
       "name": "derived"
      },
      "staleFields": [],
      "basedOn": {
-      "statement": "v1.0.0#c803ed46",
+      "statement": "v1.0.0#7b486bb0",
       "notes": "v1.0.0#0aaf254b"
      }
     }
@@ -70921,13 +70921,14 @@
    "tags": [
     "命题",
     "拟紧",
+    "平展空间",
     "espace étalé",
     "标准拓扑"
    ],
-   "statement": "拓扑空间 $X$ 上的层（相对于层拓扑斯的**标准拓扑**）**拟紧** $\\iff$ 与它对应的**局部同胚空间**是**紧**空间。",
+   "statement": "拓扑空间 $X$ 上的层（相对于层拓扑斯的**标准拓扑**）**拟紧** $\\iff$ 与它对应的**平展空间**是**紧**空间。",
    "notes": "这里的紧性指每个开覆盖有有限子覆盖，不要求空间是 Hausdorff 的。",
    "refs": [
-    "Le Stum, An introduction to condensed mathematics, Exercise 3.70"
+    "Le Stum, An introduction to condensed mathematics, Exercise 3.70, p.85 (March 10, 2025)（原书此处为习题陈述，未给解答；本图利用茎的联合满判据及开子空间覆盖与子层覆盖的对应直接证明。 / The source gives the exercise statement, not a solution here. The graph proves it using the stalkwise joint-epimorphism criterion and the correspondence between open covers and subsheaf covers.）"
    ]
   },
   {
@@ -77670,7 +77671,7 @@
    "id": "lem.abel-summation",
    "type": "lemma",
    "label": "Abel 求和（分部求和）",
-   "title": "Abel 分部求和：有限和恒等式与 Dirichlet 判别法",
+   "title": "Abel 分部求和公式",
    "satellites": [
     "lem.abel-summation-integral"
    ],
@@ -109891,8 +109892,8 @@
   {
    "id": "def.etale-space",
    "type": "definition",
-   "label": "局部同胚空间",
-   "title": "局部同胚空间（espace étalé）",
+   "label": "平展空间",
+   "title": "平展空间（espace étalé）",
    "distinctFrom": [
     "def.etale-sheaf"
    ],
@@ -109920,7 +109921,7 @@
      },
      "staleFields": [],
      "basedOn": {
-      "statement": "v1.0.0#0ce4a9cb",
+      "statement": "v1.0.0#403e9a95",
       "notes": "v1.0.0#84463a72"
      }
     }
@@ -109937,11 +109938,12 @@
    "tags": [
     "层论",
     "étalé 空间",
+    "平展空间",
     "espace étalé",
     "局部同胚",
     "étale space"
    ],
-   "statement": "设 $X$ 是拓扑空间。连续映射 $p:E\\to X$ 称为**局部同胚**，若每个 $e\\in E$ 都有开邻域 $V$，使 $p(V)$ 在 $X$ 中开，且 $p|_V:V\\to p(V)$ 是同胚。此时称 $(E,p)$ 为 $X$ 上的**局部同胚空间**。\n\n从 $(E,p)$ 到 $(E',p')$ 的态射是满足 $p'\\circ f=p$ 的连续映射 $f:E\\to E'$。这些对象与态射组成范畴 $\\mathbf{Et}(X)$。对开集 $U\\subseteq X$，$p$ 在 $U$ 上的**截面**是满足 $p(s(x))=x$（$x\\in U$）的连续映射 $s:U\\to E$。",
+   "statement": "设 $X$ 是拓扑空间。连续映射 $p:E\\to X$ 称为**局部同胚**，若每个 $e\\in E$ 都有开邻域 $V$，使 $p(V)$ 在 $X$ 中开，且 $p|_V:V\\to p(V)$ 是同胚。此时称 $(E,p)$ 为 $X$ 上的**平展空间**。\n\n从 $(E,p)$ 到 $(E',p')$ 的态射是满足 $p'\\circ f=p$ 的连续映射 $f:E\\to E'$。这些对象与态射组成范畴 $\\mathbf{Et}(X)$。对开集 $U\\subseteq X$，$p$ 在 $U$ 上的**截面**是满足 $p(s(x))=x$（$x\\in U$）的连续映射 $s:U\\to E$。",
    "notes": "例如开子集的包含映射、两份 $X$ 的不交并到 $X$ 的投影都是局部同胚。截面必须连续。对 $\\mathbb R\\times\\{0,1\\}\\to\\mathbb R$（第二因子离散），按有理数与无理数分别选取第二坐标 $1$ 和 $0$ 只给出集合论截面。\n\n集合值层与这类空间的对应见 `prop.etale-space-sheaf-equiv`。概形上的平展层见 `def.etale-sheaf`。",
    "refs": [
     "B. Le Stum, An introduction to condensed mathematics (2025), §1.1.3, Example 4, p. 14"
@@ -109950,15 +109952,15 @@
   {
    "id": "prop.etale-space-sheaf-equiv",
    "type": "proposition",
-   "label": "层与局部同胚空间的等价",
-   "title": "茎的并与连续截面给出的范畴等价",
+   "label": "层与平展空间的等价",
+   "title": "由茎的并与连续截面建立层与平展空间的等价",
    "label_en": "Equivalence of sheaves and étale spaces",
    "title_en": "Equivalence of categories given by disjoint unions of stalks and continuous sections",
    "statement_en": "Let $X$ be a topological space. There is an equivalence between the categories of sheaves of sets on $X$ and étale spaces:\n\n$$\\mathbf{Sh}(X)\\simeq\\mathbf{Et}(X).$$\n\nIt sends a sheaf $F$ to the disjoint union of its stalks $E(F)=\\coprod_{x\\in X}F_x$, with the projection sending each germ $s_x$ to $x$ and each fiber discrete. A basis is formed by all $[U,s]=\\{s_x:x\\in U\\}$ with $U$ open and $s\\in F(U)$. The quasi-inverse sends $p:E\\to X$ to its sheaf of continuous sections $U\\mapsto\\Gamma(U,E)$. Thus $\\mathbf{Et}(X)$ is a Grothendieck topos.",
    "notes_en": "Different points in the same fiber represent distinct germs at one location. Continuously selecting a point over each point of an open subset records a section over that subset.",
    "translations": {
     "en": {
-     "status": "reviewed",
+     "status": "draft",
      "version": "v1.0.0",
      "fields": [
       "statement",
@@ -109970,13 +109972,13 @@
       "notes"
      ],
      "fieldStatus": {
-      "statement": "reviewed",
+      "statement": "draft",
       "notes": "reviewed",
       "name": "derived"
      },
      "staleFields": [],
      "basedOn": {
-      "statement": "v1.0.0#faf66fd9",
+      "statement": "v1.0.0#9394e00b",
       "notes": "v1.0.0#8d244e22"
      }
     }
@@ -109993,11 +109995,12 @@
    "tags": [
     "层论",
     "局部同胚",
+    "平展空间",
     "espace étalé",
     "茎",
     "截面层"
    ],
-   "statement": "设 $X$ 是拓扑空间。$X$ 上的集合值层与局部同胚空间之间有范畴等价\n\n$$\\mathbf{Sh}(X)\\simeq\\mathbf{Et}(X).$$\n\n它将层 $F$ 送到茎的不交并 $E(F)=\\coprod_{x\\in X}F_x$，投影把芽 $s_x$ 送到 $x$，各纤维均带离散拓扑。拓扑基由所有 $[U,s]=\\{s_x:x\\in U\\}$ 组成，其中 $U$ 开且 $s\\in F(U)$。拟逆将 $p:E\\to X$ 送到连续截面层 $U\\mapsto\\Gamma(U,E)$。因此 $\\mathbf{Et}(X)$ 是 Grothendieck 拓扑斯。",
+   "statement": "设 $X$ 是拓扑空间。$X$ 上的集合值层与平展空间之间有范畴等价\n\n$$\\mathbf{Sh}(X)\\simeq\\mathbf{Et}(X).$$\n\n它将层 $F$ 送到茎的不交并 $E(F)=\\coprod_{x\\in X}F_x$，投影把芽 $s_x$ 送到 $x$，各纤维均带离散拓扑。拓扑基由所有 $[U,s]=\\{s_x:x\\in U\\}$ 组成，其中 $U$ 开且 $s\\in F(U)$。拟逆将 $p:E\\to X$ 送到连续截面层 $U\\mapsto\\Gamma(U,E)$。因此 $\\mathbf{Et}(X)$ 是 Grothendieck 拓扑斯。",
    "notes": "同一个纤维里的不同点表示同一位置上不同的芽。沿着一个开片连续地选点，正好记录该片上的一个截面。",
    "refs": [
     "B. Le Stum, An introduction to condensed mathematics (2025), Exercise 3.69, p. 85"
@@ -153554,8 +153557,8 @@
    "label": "范数",
    "title": "向量空间上的范数",
    "specialCaseOf": "def.seminorm",
-   "label_en": "norm and normed space",
-   "title_en": "norm and normed space",
+   "label_en": "Norm",
+   "title_en": "Norm on a vector space",
    "abstract_en": "Let $E$ be a vector space over $\\mathbb{K}$ ($\\mathbb{K} = \\mathbb{R}$ or $\\mathbb{C}$). A function $\\|\\cdot\\| : E \\to [0, +\\infty)$ is called a **norm** if\n\n1. $\\|x\\| = 0 \\iff x = 0$;\n2. $\\|\\lambda x\\| = |\\lambda|\\,\\|x\\|$;\n3. $\\|x + y\\| \\le \\|x\\| + \\|y\\|$.\n\nThat is, a norm is a positive definite seminorm.\nA norm gives the length of a vector, and the length of the difference of two vectors gives their distance. Conversely, for when a metric comes from a norm, see `prop.norm-induces-metric`. A vector space with a specified norm is called a `def.normed-space`. Relaxing the third axiom yields `def.quasi-norm`, retaining positive definiteness and absolute homogeneity.\n\nThe zero function on a nonzero vector space is a seminorm, but cannot distinguish different vectors. In function spaces, functions equal almost everywhere may still differ pointwise. `def.lp-norm` addresses this issue by taking equivalence classes. For a similar separation construction, see `prop.banach-ab-completion`.\n\n**Reverse triangle inequality and convexity of the norm.** From $\\|x\\|\\le\\|x-y\\|+\\|y\\|$ and the corresponding formula with $x,y$ interchanged, obtain $|\\|x\\|-\\|y\\||\\le\\|x-y\\|$. When $0\\le t\\le1$, the triangle inequality and absolute homogeneity give $\\|tx+(1-t)y\\|\\le t\\|x\\|+(1-t)\\|y\\|$.",
    "statement_en": "Let $E$ be a vector space over $\\mathbb{K}$ ($\\mathbb{K} = \\mathbb{R}$ or $\\mathbb{C}$). A function $\\|\\cdot\\| : E \\to [0, +\\infty)$ is called a **norm** if\n\n1. $\\|x\\| = 0 \\iff x = 0$;\n2. $\\|\\lambda x\\| = |\\lambda|\\,\\|x\\|$;\n3. $\\|x + y\\| \\le \\|x\\| + \\|y\\|$.\n\nThat is, a norm is a positive definite seminorm.",
    "notes_en": "A norm gives the length of a vector, and the length of the difference of two vectors gives their distance. Conversely, for when a metric comes from a norm, see `prop.norm-induces-metric`. A vector space with a specified norm is called a `def.normed-space`. Relaxing the third axiom yields `def.quasi-norm`, retaining positive definiteness and absolute homogeneity.\n\nThe zero function on a nonzero vector space is a seminorm, but cannot distinguish different vectors. In function spaces, functions equal almost everywhere may still differ pointwise. `def.lp-norm` addresses this issue by taking equivalence classes. For a similar separation construction, see `prop.banach-ab-completion`.\n\n**Reverse triangle inequality and convexity of the norm.** From $\\|x\\|\\le\\|x-y\\|+\\|y\\|$ and the corresponding formula with $x,y$ interchanged, obtain $|\\|x\\|-\\|y\\||\\le\\|x-y\\|$. When $0\\le t\\le1$, the triangle inequality and absolute homogeneity give $\\|tx+(1-t)y\\|\\le t\\|x\\|+(1-t)\\|y\\|$.",
@@ -158087,8 +158090,8 @@
    "type": "definition",
    "label": "第一纲 / 第二纲",
    "title": "第一纲集与第二纲集",
-   "label_en": "meager and residual sets",
-   "title_en": "meager and residual sets",
+   "label_en": "Meager and nonmeager sets",
+   "title_en": "Meager and nonmeager sets",
    "statement_en": "Let $X$ be a topological space. A subset $A \\subseteq X$ is called a **meager set** (a set of the first category) if $A$ is a union of countably many nowhere dense sets. A set that is not meager is called a set of the second category.",
    "notes_en": "On the real line, $\\mathbb Q$ is countable and dense but meager, since each singleton is nowhere dense. The middle-thirds Cantor set is uncountable and of Lebesgue measure zero; it is itself nowhere dense, hence also meager.\n\nThe ambient space must be specified when determining category. By the Baire category theorem, the complete metric space $[0,1]$ is of the second category in itself. Removing its rational points leaves a set that is still nonmeager and residual, since the complement is meager and the union of two meager sets is meager. In $\\mathbb R$, the same set is not residual, since its complement contains the nonmeager open interval $(1,2)$.\n\nA nonmeager set need not be dense. For example, on the real line $[0,1]\\cup\\{2\\}$ contains the open interval $(0,1)$ but is disjoint from $(2,3)$. A property holds for almost every point in the sense of category if the exceptional points form a meager set. This differs from almost everywhere in the sense of measure. The complement of a meager set is a `def.residual-set`.",
    "translations": {
@@ -163638,8 +163641,8 @@
    "cases": [
     "def.radical-expression"
    ],
-   "label_en": "algebraic element",
-   "title_en": "algebraic element",
+   "label_en": "Algebraic / transcendental",
+   "title_en": "Algebraic and transcendental elements",
    "statement_en": "Let $K/F$ be a field extension and let $\\alpha \\in K$. We say that $\\alpha$ is **algebraic** over $F$ if there exists a **nonzero** polynomial $f \\in F[x]$ such that\n\n$$f(\\alpha) = 0 ;$$\n\notherwise the element is **transcendental**.",
    "notes_en": "For the monic polynomial of least degree annihilating an algebraic element, see `def.algebraic-element-minimal-polynomial`. For the degree of a simple extension, see `thm.simple-algebraic-degree`.",
    "translations": {
@@ -182475,7 +182478,8 @@
    "type": "theorem",
    "label": "一致收敛的 Abel 判别法",
    "title": "函数项级数乘积项的 Abel 判别法",
-   "title_en": "Abel and Dirichlet tests for uniform convergence",
+   "label_en": "Uniform Abel test",
+   "title_en": "Abel's test for uniform convergence of a series of termwise products",
    "statement_en": "Let $X$ be a set and let $u_n,v_n:X\\to\\mathbb R$ for $n\\ge1$ be two sequences of real-valued functions. For each fixed $x\\in X$, suppose that $(v_n(x))_n$ is monotone, with the direction of monotonicity allowed to depend on $x$. If $\\sum u_n$ converges uniformly on $X$ and $(v_n)$ is uniformly bounded, meaning that some $K\\ge0$ satisfies $|v_n(x)|\\le K$ for all $n$ and $x$, then $\\sum u_nv_n$ converges uniformly on $X$.",
    "notes_en": "Uniform convergence of $\\sum u_n$ is essential in Abel's test. On a nonempty set $X$, take $u_n=1$ and $v_n=1$. Then $v_n$ is monotone and uniformly bounded, yet $\\sum u_nv_n$ diverges.\n\nIf only the partial sums of the original series are uniformly bounded but the monotone factors tend uniformly to zero, one can use `thm.uniform-dirichlet-test` instead.",
    "translations": {
@@ -183135,7 +183139,7 @@
    "label": "正特征完全域的有限扩张仍是完全域",
    "title": "正特征完全域的有限扩张仍是完全域",
    "orbitOf": "def.perfect-positive-char",
-   "title_en": "Finite extensions of perfect fields are perfect",
+   "title_en": "Finite extensions of perfect fields of positive characteristic are perfect",
    "statement_en": "Let $F$ be a perfect field of prime characteristic $p$ and let $E/F$ be a finite extension. Then $E$ is also a perfect field.",
    "translations": {
     "en": {
@@ -183389,7 +183393,7 @@
    "title": "有限扩张的嵌入数上界与分裂条件下的可分性判据",
    "label_en": "Embedding count and separability",
    "title_en": "Embedding count and separability",
-   "statement_en": "Let $K/F$ be a finite extension and let $M/F$ be an arbitrary extension. Let $\\operatorname{Hom}_F(K,M)$ denote the set of all maps that fix $F$ pointwise and are unital field homomorphisms $K\\to M$. We always have\n$$\\lvert\\operatorname{Hom}_F(K,M)\\rvert\\le [K:F].$$\n\nIf for every element of $K$ its minimal polynomial over $F$ splits in $M$, then the following conditions are equivalent.\n\n1. $K=F(\\alpha_1,\\ldots,\\alpha_n)$, where each $\\alpha_i$ is separable over $F$.\n2. $\\lvert\\operatorname{Hom}_F(K,M)\\rvert=[K:F]$.\n3. $K/F$ is a separable extension.",
+   "statement_en": "Let $K/F$ be a finite extension and let $M/F$ be an arbitrary extension. Let $\\operatorname{Hom}_F(K,M)$ denote the set of all maps that fix $F$ pointwise and are unital field homomorphisms $K\\to M$. We always have\n$$\\#\\operatorname{Hom}_F(K,M)\\le [K:F].$$\n\nIf for every element of $K$ its minimal polynomial over $F$ splits in $M$, then the following conditions are equivalent.\n\n1. $K=F(\\alpha_1,\\ldots,\\alpha_n)$, where each $\\alpha_i$ is separable over $F$.\n2. $\\#\\operatorname{Hom}_F(K,M)=[K:F]$.\n3. $K/F$ is a separable extension.",
    "notes_en": "The target field cannot be made smaller arbitrarily. For example, $\\mathbb C/\\mathbb R$ is separable, but no embedding fixes $\\mathbb R$ pointwise and maps $\\mathbb C\\to\\mathbb R$, because there is no possible image for $i$ in the field of real numbers.",
    "translations": {
     "en": {
@@ -183411,7 +183415,7 @@
      },
      "staleFields": [],
      "basedOn": {
-      "statement": "v1.0.0#78d856c4",
+      "statement": "v1.0.0#ecd1bb3a",
       "notes": "v1.0.0#3a32f11f"
      }
     }
@@ -183430,11 +183434,11 @@
     "可分扩张",
     "扩张次数"
    ],
-   "statement": "设 $K/F$ 是有限扩张，$M/F$ 是任意扩张。记 $\\operatorname{Hom}_F(K,M)$ 为逐点固定 $F$ 的含幺域同态 $K\\to M$ 的全体。总有\n$$\\lvert\\operatorname{Hom}_F(K,M)\\rvert\\le [K:F].$$\n\n若 $K$ 中每个元素在 $F$ 上的极小多项式都在 $M$ 中分裂，则下列条件等价。\n\n1. $K=F(\\alpha_1,\\ldots,\\alpha_n)$，其中各 $\\alpha_i$ 在 $F$ 上可分。\n2. $\\lvert\\operatorname{Hom}_F(K,M)\\rvert=[K:F]$。\n3. $K/F$ 是可分扩张。",
+   "statement": "设 $K/F$ 是有限扩张，$M/F$ 是任意扩张。记 $\\operatorname{Hom}_F(K,M)$ 为逐点固定 $F$ 的含幺域同态 $K\\to M$ 的全体。总有\n$$\\#\\operatorname{Hom}_F(K,M)\\le [K:F].$$\n\n若 $K$ 中每个元素在 $F$ 上的极小多项式都在 $M$ 中分裂，则下列条件等价。\n\n1. $K=F(\\alpha_1,\\ldots,\\alpha_n)$，其中各 $\\alpha_i$ 在 $F$ 上可分。\n2. $\\#\\operatorname{Hom}_F(K,M)=[K:F]$。\n3. $K/F$ 是可分扩张。",
    "notes": "目标域不能随意缩小。例如 $\\mathbb C/\\mathbb R$ 可分，但不存在逐点固定 $\\mathbb R$ 的嵌入 $\\mathbb C\\to\\mathbb R$，因为 $i$ 在实数域中没有可取的像。",
    "refs": [
-    "The Stacks Project, Fields, §9.12, Lemmas 9.12.9–9.12.11",
-    "J. S. Milne, Fields and Galois Theory (v5.10), Proposition 2.4 and Corollary 2.14, pp. 28–30"
+    "The Stacks Project, Fields, §9.12, Lemmas 9.12.9–9.12.11（原证以代数闭包为目标，采用逐层嵌入计数与把任取元素列为第一个生成元的可分性判据；本图按图内单扩张计数与塔式次数直接改写，处理任意目标域及分裂条件下的等号判据。 / The source works with an algebraic closure and counts embeddings along a tower, placing an arbitrary element first to test separability. The graph adapts these arguments using its simple-extension count and tower degree, treating arbitrary target fields and the equality criterion under the splitting assumption.）",
+    "J. S. Milne, Fields and Galois Theory (v5.10), Proposition 2.4 and Corollary 2.14, pp. 28–30（Prop. 2.4（p.28）给单扩张延拓与根的对应；Prop. 2.12（pp.29–30）逐层计数于分裂目标；Cor. 2.14（p.30）给任意目标域上界。本图分裂假设下的等价及任意目标域直接证明按图内命题组织。 / Proposition 2.4 (p.28) identifies extensions of a simple field embedding with roots; Proposition 2.12 (pp.29–30) counts iterated extensions into a splitting field; Corollary 2.14 (p.30) gives the upper bound for arbitrary target fields. The graph organizes a direct proof and the equivalence under its splitting assumption using its own preceding results.）"
    ]
   },
   {
@@ -191042,7 +191046,8 @@
    "cases": [
     "thm.galois-correspondence"
    ],
-   "title_en": "Closed subgroup correspondence for infinite Galois extensions",
+   "label_en": "Krull–Galois correspondence",
+   "title_en": "Closed subgroup correspondence for general Galois extensions",
    "statement_en": "Let $E/F$ be a normal separable algebraic extension, whose degree may be finite or infinite. Consider the profinite group $G=\\operatorname{Aut}_{F}(E)$ with the Krull topology. Then for an intermediate field $L$, $\\operatorname{Aut}_{L}(E)$ is a closed subgroup whose fixed field is $L$; for a subgroup $H$, $\\operatorname{Aut}_{E^H}(E)$ equals the closure of $H$. Hence intermediate fields correspond bijectively to closed subgroups, and the correspondence reverses inclusion.\n\nWrite $U=\\operatorname{Aut}_L(E)$. Then $U$ is an open subgroup if and only if $L/F$ is finite, and in this case $[G:U]=[L:F]$. If $E/L$ is finite, then $|U|=[E:L]$. Moreover, $U$ is a normal subgroup if and only if $L/F$ is normal, and in this case restriction induces a group isomorphism $G/U\\cong\\operatorname{Gal}(L/F)$.",
    "translations": {
     "en": {
@@ -192502,7 +192507,8 @@
    "satellites": [
     "prop.radical-extension-finite"
    ],
-   "title_en": "Radical extensions and solvability by radicals",
+   "label_en": "Radical extension",
+   "title_en": "Radical extension",
    "statement_en": "A field extension $E/F$ is called a **radical extension** if there is a radical tower with base $F$ and top field $E$. Equivalently, start from $F$ and at each step adjoin an element $\\beta$ algebraic over the current field, requiring that some positive integral power of $\\beta$ already belong to that field. After finitely many steps the resulting field must be exactly $E$.",
    "notes_en": "A radical tower records the intermediate fields, whereas a radical extension specifies only the endpoints. An element may belong to the top field without generating it. See `def.radical-expression`. For the corresponding definition for polynomials, see `def.solvable-by-radicals`.",
    "translations": {
@@ -234598,16 +234604,16 @@
      "proof": null,
      "note": {
       "en": "The étalé space is constructed as the disjoint union of the stalks at all points.",
-      "status": "reviewed",
-      "basedOn": "v1.0.0#5582abd4"
+      "status": "draft",
+      "basedOn": "v1.0.0#601697aa"
      },
      "proofs": [],
-     "status": "reviewed"
+     "status": "draft"
     }
    },
    "definition": "def.stalk",
    "usedBy": "prop.etale-space-sheaf-equiv",
-   "note": "局部同胚空间由各点的茎不交并构造。"
+   "note": "平展空间由各点的茎不交并构造。"
   },
   {
    "id": "dep.s59-stalk-skyscraper-stalks",
@@ -277426,6 +277432,19 @@
    "id": "dep.functor-pointwise-0",
    "kind": "definition",
    "strength": "strong",
+   "translations": {
+    "en": {
+     "title": null,
+     "proof": null,
+     "note": {
+      "en": "The statement concerns the given functor category.",
+      "status": "draft",
+      "basedOn": "v1.0.0#1535dfd1"
+     },
+     "proofs": [],
+     "status": "draft"
+    }
+   },
    "definition": "def.functor-category",
    "usedBy": "thm.functor-category-pointwise-limits",
    "note": "陈述的对象是给定的函子范畴。"
@@ -277434,6 +277453,19 @@
    "id": "dep.functor-pointwise-1",
    "kind": "definition",
    "strength": "strong",
+   "translations": {
+    "en": {
+     "title": null,
+     "proof": null,
+     "note": {
+      "en": "The universal properties of limits and colimits are used.",
+      "status": "draft",
+      "basedOn": "v1.0.0#d2a518a9"
+     },
+     "proofs": [],
+     "status": "draft"
+    }
+   },
    "definition": "def.limit",
    "usedBy": "thm.functor-category-pointwise-limits",
    "note": "使用极限及余极限的泛性质。"
@@ -277442,6 +277474,19 @@
    "id": "dep.functor-pointwise-2",
    "kind": "definition",
    "strength": "strong",
+   "translations": {
+    "en": {
+     "title": null,
+     "proof": null,
+     "note": {
+      "en": "The arrows in the diagram are natural transformations.",
+      "status": "draft",
+      "basedOn": "v1.0.0#bf36e1fb"
+     },
+     "proofs": [],
+     "status": "draft"
+    }
+   },
    "definition": "def.natural-transformation",
    "usedBy": "thm.functor-category-pointwise-limits",
    "note": "图中箭头为自然变换。"
@@ -284435,9 +284480,9 @@
      "title": null,
      "proof": null,
      "note": {
-      "en": "The objects on the geometric side are local homeomorphisms.",
+      "en": "The objects on the geometric side are étale spaces equipped with local-homeomorphism projections.",
       "status": "draft",
-      "basedOn": "v1.0.0#fcd32114"
+      "basedOn": "v1.0.0#b634661e"
      },
      "proofs": [],
      "status": "draft"
@@ -284445,7 +284490,7 @@
    },
    "definition": "def.etale-space",
    "usedBy": "prop.etale-space-sheaf-equiv",
-   "note": "几何一侧的对象是局部同胚。"
+   "note": "几何一侧的对象是带局部同胚投影的平展空间。"
   },
   {
    "id": "imp.constant-sheaf-adjunction",
@@ -284725,7 +284770,7 @@
      "note": {
       "en": "The comparison is between a sheaf and its corresponding étale space.",
       "status": "draft",
-      "basedOn": "v1.0.0#91f00992"
+      "basedOn": "v1.0.0#bc685508"
      },
      "proofs": [],
      "status": "draft"
@@ -284733,7 +284778,7 @@
    },
    "definition": "def.etale-space",
    "usedBy": "prop.qc-sheaf-etale",
-   "note": "比较的是层与其对应的局部同胚空间。"
+   "note": "比较的是层与其对应的平展空间。"
   },
   {
    "id": "dep.qc-etale-compact",
@@ -284764,13 +284809,13 @@
     "en": {
      "title": {
       "en": "Sheaf covers and open covers of étale spaces",
-      "status": "reviewed",
-      "basedOn": "v1.0.0#042df9e5"
+      "status": "draft",
+      "basedOn": "v1.0.0#4ed322eb"
      },
      "proof": {
       "en": "By `prop.etale-space-sheaf-equiv`, the sheaf category here is a topos. By `prop.topos-covering-epi`, canonical covering families are exactly jointly epic families. First take the map from the coproduct of the family to the target sheaf. A coproduct is the sheafification of the pointwise coproduct, whose sections locally come from a summand. Thus by `prop.sheaf-epi-criterion`, a family of sheaf morphisms is jointly epic if and only if jointly surjective on all stalks: local lifts give lifts of germs, and conversely representatives of lifted germs give local lifts of sections after shrinking neighborhoods. Stalks are precisely the fibers of the corresponding étale space. Maps between étale spaces over the base are open, since both source and target can be shrunk to open pieces on which the projections are homeomorphisms, where the map corresponds to inclusion of open subsets. Thus the images of a jointly epic family form an open cover. Conversely every open subspace is still étale over the base, and its inclusion corresponds to a subsheaf, so every open cover gives a jointly epic family. Both correspondences preserve whether subfamilies cover, making the finite-subcover conditions equivalent.",
       "status": "draft",
-      "basedOn": "v1.0.0#c5fb52d8"
+      "basedOn": "v1.0.0#bac7e420"
      },
      "note": null,
      "proofs": [],
@@ -284785,8 +284830,8 @@
     "prop.topos-covering-epi"
    ],
    "target": "prop.qc-sheaf-etale",
-   "title": "层覆盖与局部同胚空间的开覆盖",
-   "proof": "由 `prop.etale-space-sheaf-equiv`，这里的层范畴是拓扑斯。由 `prop.topos-covering-epi`，标准拓扑的覆盖族正是联合满族。先将族的余积映到目标层。余积是逐项余积的层化，其截面局部来自某一支。故由 `prop.sheaf-epi-criterion`，层态射族联合满当且仅当它在每个茎上联合满：局部提升给出芽的提升，反之选取提升芽的代表并缩小邻域即可局部提升截面。茎正是对应局部同胚的纤维。两个局部同胚之间在基底上的映射是开映射，因为可在源与目标同时缩小到投影为同胚的开片，此时映射对应开集的包含。因此联合满族的像构成开覆盖。反过来，每个开子空间到基底仍是局部同胚，其包含对应子层，故任一开覆盖都给出联合满族。两种对应都保留对子族是否覆盖的判定，有限子覆盖条件遂等价。",
+   "title": "层覆盖与平展空间的开覆盖",
+   "proof": "由 `prop.etale-space-sheaf-equiv`，这里的层范畴是拓扑斯。由 `prop.topos-covering-epi`，标准拓扑的覆盖族正是联合满族。先将族的余积映到目标层。余积是逐项余积的层化，其截面局部来自某一支。故由 `prop.sheaf-epi-criterion`，层态射族联合满当且仅当它在每个茎上联合满：局部提升给出芽的提升，反之选取提升芽的代表并缩小邻域即可局部提升截面。每个茎正是相应平展空间在该点的纤维。两个平展空间之间在基底上的映射是开映射，因为可在源与目标同时缩小到投影为同胚的开片，此时映射对应开集的包含。因此联合满族的像构成开覆盖。反过来，每个开子空间到基底仍是局部同胚，其包含对应子层，故任一开覆盖都给出联合满族。两种对应都保留对子族是否覆盖的判定，有限子覆盖条件遂等价。",
    "note": ""
   },
   {
@@ -315197,9 +315242,9 @@
      "title": null,
      "proof": null,
      "note": {
-      "en": "The underlying ring of the quotient algebra is the quotient ring, and the original scalar action descends.",
+      "en": "The underlying ring of the symmetric algebra is the quotient ring $T_R(M)/J$; the base ring remains $R$, and the original scalar action descends to the quotient.",
       "status": "draft",
-      "basedOn": "v1.0.0#dd1b9695"
+      "basedOn": "v1.0.0#3d64fef3"
      },
      "proofs": [],
      "status": "draft"
@@ -315207,7 +315252,7 @@
    },
    "definition": "def.quotient-ring",
    "usedBy": "def.symmetric-algebra-module",
-   "note": "代数商的底环是商环，原标量作用下降。"
+   "note": "对称代数的底层环是商环 $T_R(M)/J$，底环仍为 $R$，原标量作用下降到商上。"
   },
   {
    "id": "dep.ml14-symmetric-power-module-to-symmetric-algebra-components-universal",
@@ -347938,9 +347983,9 @@
      "title": null,
      "proof": null,
      "note": {
-      "en": "Hom denotes group-ring-linear maps.",
+      "en": "In the adjunction formula, Hom denotes group-ring-linear maps on the left ($\\operatorname{Hom}_{R[G]}$) and module homomorphisms over the base ring on the right ($\\operatorname{Hom}_R$).",
       "status": "draft",
-      "basedOn": "v1.0.0#02d3c3bd"
+      "basedOn": "v1.0.0#f61944e3"
      },
      "proofs": [],
      "status": "draft"
@@ -347948,7 +347993,7 @@
    },
    "definition": "def.module-hom",
    "usedBy": "prop.invariants-evaluation",
-   "note": "Hom 指群环线性映射。"
+   "note": "伴随式左端 Hom 指群环线性映射（$\\operatorname{Hom}_{R[G]}$），右端则指底环上的模同态（$\\operatorname{Hom}_R$）。"
   },
   {
    "id": "dep.hg81.009",
@@ -347959,9 +348004,9 @@
      "title": null,
      "proof": null,
      "note": {
-      "en": "The coefficient ring of Hom is the group ring.",
+      "en": "In the adjunction formula, the coefficient ring of Hom on the left ($\\operatorname{Hom}_{R[G]}$) is the group ring $R[G]$, whereas the coefficient ring on the right ($\\operatorname{Hom}_R$) is the base ring $R$.",
       "status": "draft",
-      "basedOn": "v1.0.0#2de237ba"
+      "basedOn": "v1.0.0#80faddf2"
      },
      "proofs": [],
      "status": "draft"
@@ -347969,7 +348014,7 @@
    },
    "definition": "def.group-ring",
    "usedBy": "prop.invariants-evaluation",
-   "note": "Hom 的系数是群环。"
+   "note": "伴随式中，左端 Hom（$\\operatorname{Hom}_{R[G]}$）的系数环是群环 $R[G]$，右端 Hom（$\\operatorname{Hom}_R$）的系数环是底环 $R$。"
   },
   {
    "id": "dep.hg81.010",
@@ -360063,9 +360108,9 @@
      "title": null,
      "proof": null,
      "note": {
-      "en": "The connection in the geodesic equation is determined by the Riemannian metric of the surface.",
+      "en": "The connection in the geodesic equation is determined by the Riemannian metric of the manifold.",
       "status": "draft",
-      "basedOn": "v1.0.0#1df171dc"
+      "basedOn": "v1.0.0#58640592"
      },
      "proofs": [],
      "status": "draft"
@@ -360073,7 +360118,7 @@
    },
    "definition": "def.riemannian-metric",
    "usedBy": "def.geodesic",
-   "note": "测地线方程中的联络由曲面的黎曼度量确定。"
+   "note": "测地线方程中的联络由该流形的黎曼度量确定。"
   },
   {
    "id": "dep.iff-isometry",
@@ -372478,9 +372523,9 @@
      "title": null,
      "proof": null,
      "note": {
-      "en": "The integral of a top-degree form is taken on the target manifold and that of its pullback on the source manifold, respectively.",
+      "en": "The integral of a top-degree form pulled back to the source manifold is taken over that manifold on the left-hand side; the integral of the original form over the target manifold, with the orientation sign, is on the right-hand side.",
       "status": "draft",
-      "basedOn": "v1.0.0#382db16d"
+      "basedOn": "v1.0.0#b914fd2e"
      },
      "proofs": [],
      "status": "draft"
@@ -372488,7 +372533,7 @@
    },
    "definition": "def.integral-form",
    "usedBy": "thm.change-of-variables-manifold",
-   "note": "两端分别在目标流形上积分顶次形式和在源流形上积分其拉回。"
+   "note": "顶次形式换元中，等式左边在源流形上积分拉回的顶次形式；右边在目标流形上积分原顶次形式，再按定向取符号。"
   },
   {
    "id": "dep.orientable-manifold-to-change-of-variables-manifold",
@@ -404423,9 +404468,9 @@
      "title": null,
      "proof": null,
      "note": {
-      "en": "The two sides of the commutation identity apply exterior differentiation on the target and source manifolds respectively.",
+      "en": "In the commutation identity, exterior differentiation acts on the pulled-back form on the source manifold on the left; on the right, it acts first on the original form on the target manifold, before pullback.",
       "status": "draft",
-      "basedOn": "v1.0.0#4f22a9cb"
+      "basedOn": "v1.0.0#90fbdf4f"
      },
      "proofs": [],
      "status": "draft"
@@ -404433,7 +404478,7 @@
    },
    "definition": "def.exterior-derivative-manifold",
    "usedBy": "prop.pullback-form-manifold",
-   "note": "交换公式的两侧分别在目标流形和源流形上应用外微分。"
+   "note": "交换公式中的外微分在左侧作用于源流形上的拉回形式，在右侧先作用于目标流形上的原形式，再作拉回。"
   },
   {
    "id": "dep.pullback-form-manifold-to-de-rham-pullback",
@@ -412347,9 +412392,9 @@
      "title": null,
      "proof": null,
      "note": {
-      "en": "Whether row interchanges can be avoided is determined by the determinants of the leading square submatrices of all orders.",
+      "en": "For an `def.invertible-matrix`, an LU factorization of the stated form exists without row interchanges if and only if the determinants of all leading principal square submatrices (leading principal minors) are nonzero. In such a factorization, each leading principal minor equals the product of the corresponding diagonal entries of the upper triangular factor.",
       "status": "draft",
-      "basedOn": "v1.0.0#bd48ab75"
+      "basedOn": "v1.0.0#d766b2c9"
      },
      "proofs": [],
      "status": "draft"
@@ -412357,7 +412402,7 @@
    },
    "definition": "def.determinant",
    "usedBy": "thm.lu-decomposition",
-   "note": "是否能免去换行由各阶左上角方阵的行列式决定。"
+   "note": "对`def.invertible-matrix`，不换行而作此 LU 分解的充要条件是左上角各阶方阵的行列式（顺序主子式）均非零。若已得这种分解，则各顺序主子式等于上三角因子相应对角元的乘积。"
   },
   {
    "id": "dep.conjugate-transpose-for-pseudoinverse",
@@ -436091,9 +436136,9 @@
      "title": null,
      "proof": null,
      "note": {
-      "en": "In a complete metric space, open balls successively shrink the intersection of dense open sets and control distances between the chosen centers.",
+      "en": "In the proof for a complete metric space, use the metric and triangle inequality to choose open balls successively, with each closure contained in the intersection of the preceding nonempty open set and the current dense open set and with radii tending to zero. Thus the centers form a Cauchy sequence.",
       "status": "draft",
-      "basedOn": "v1.0.0#33d4c974"
+      "basedOn": "v1.0.0#33575205"
      },
      "proofs": [],
      "status": "draft"
@@ -436101,7 +436146,7 @@
    },
    "definition": "def.metric-space",
    "usedBy": "thm.baire",
-   "note": "在完备度量空间中，可用开球依次缩小稠密开集的交，并控制所取球心之间的距离。"
+   "note": "在完备度量空间的证明中，利用距离和三角不等式逐步选取开球，使其闭包包含于上一步非空开集与当前稠密开集的交中，且半径趋于零，从而球心构成 Cauchy 列。"
   },
   {
    "id": "def-link.fa-complete-baire",
@@ -448883,7 +448928,7 @@
      "proof": {
       "en": "Write $A=M$. Let $c:\\mathrm{Cond}_{/X}\\to\\mathrm{Sh}(X)$ be the morphism of topoi given by viewing open subsets as condensed sets, with $c_*F(U)=F(U)$. More explicitly, the correspondence from open subsets to subterminal objects in the slice preserves finite intersections. By `prop.open-covering-covering`, an open cover induces a condensed cover, so the correspondence also preserves coverings. The inverse image regards the étalé space corresponding to a sheaf as a condensed set over $X$: it is obtained by gluing open charts of sections, identifying charts on the open subsets where they agree (again checked using finite closed refinements on compact test spaces). Thus maps from it to $F$ correspond exactly to sheaf maps into $c_*F$. This construction preserves finite limits because fiber products and equalizers of local homeomorphisms are computed by the corresponding limits of topological spaces, and the continuous mapping functor preserves limits. Thus inverse image of abelian sheaves is exact, and its right adjoint preserves injectives. For discrete $A$, $c_*\\underline{A}(U)$ consists of locally constant functions on $U$ with values in $A$: suppose $f$ is a function on $U$ continuous on all test spaces within the bound. For $x\\in U$, take a compact neighborhood contained in $U$ and within the bound (of cardinality $<\\kappa$), denoted by $W$. Then $W$ is itself a test space and $f|_W$ is continuous into discrete $A$, so $f$ is locally constant near $x$. Conversely, a locally constant function is plainly continuous. Thus $c_*\\underline{A}$ is the constant sheaf $A$.\n\n**It suffices to prove $R^qc_*\\underline{A}=0$ ($q>0$).** This is the sheafification of the presheaf $U\\mapsto H^q_{\\mathrm{cond}}(U,\\underline{A})$; its stalk at the point $x$ is the colimit over open neighborhoods. Since $X$ is locally compact Hausdorff and $x$ has a compact neighborhood within the bound (of cardinality $<\\kappa$), and compact sub-neighborhoods of such neighborhoods remain within the bound, the compact neighborhoods of $x$ within the bound and the open neighborhoods are cofinal in each other. Hence the stalk is $\\varinjlim_{V}H^q_{\\mathrm{cond}}(V,\\underline{A})$ (where $V$ ranges over the compact neighborhoods of $x$ within the bound).\n\n**A single compact neighborhood.** Fix a compact neighborhood $V_0$ within the bound together with a surjection from a Stone space $K$, namely $K\\twoheadrightarrow V_0$ (for example $K=\\beta(V_0^{\\mathrm{disc}})$; by the cardinality estimate for free compact Hausdorff spaces, $|K|\\le2^{2^{|V_0|}}<\\kappa$, so it stays within the bound). For every compact neighborhood $V\\subseteq V_0$, denote its inverse image by $K_V$ and put $K_n(V)=K_V\\times_V\\cdots\\times_VK_V$ (with $n+1$ factors); all these spaces are Stone spaces. By `lem.stone-constant-acyclic`, higher cohomology on each $K_n(V)$ vanishes, so the Cartan–Leray spectral sequence for the cover $K_V\\to V$ degenerates:\n$$H^q_{\\mathrm{cond}}(V,\\underline{A})\\cong H^q\\bigl(C(K_\\bullet(V),A)\\bigr).$$\n\n**Taking colimits.** The intersection of the compact neighborhoods of $x$ is $\\{x\\}$, so $\\bigcap_VK_n(V)=K_n(\\{x\\})$. A locally constant function on the intersection is constant on a relatively clopen neighborhood of each point. Realize these neighborhoods using clopen subsets of the ambient profinite space, take a finite subcover and successively remove the preceding subsets; this extends the function to their union. The equality locus of two extensions is a relatively open set containing the intersection. Every open neighborhood of the intersection contains some $K_n(V)$, since otherwise these closed sets and the complement of the neighborhood would have the finite intersection property, contradicting compactness. Therefore\n$$\\varinjlim_VC(K_n(V),A)=C(K_n(\\{x\\}),A).$$\nThe right-hand side is the Čech complex of the surjection $K_{\\{x\\}}\\to\\{x\\}$, which has a section, so the complex is exact in positive degrees. Filtered colimits of abelian groups are computed on underlying sets, preserve kernels by `prop.filtered-exact`, and preserve cokernels as left adjoints. Thus the stalk vanishes when $q>0$.\n\n**Conclusion.** The Leray spectral sequence\n$$E_2^{p,q}=H^p_{\\mathrm{sheaf}}(X,R^qc_*\\underline{A})\\Longrightarrow H^{p+q}_{\\mathrm{cond}}(X,\\underline{A})$$\ndegenerates, giving $H^n_{\\mathrm{cond}}(X,\\underline{A})\\cong H^n_{\\mathrm{sheaf}}(X,A)$. $\\blacksquare$",
       "status": "draft",
-      "basedOn": "v1.0.0#808d5461"
+      "basedOn": "v1.0.0#ffda8ee4"
      },
      "note": null,
      "proofs": [],
@@ -448907,7 +448952,7 @@
    ],
    "target": "thm.dyckhoff",
    "title": "Stone 空间上零调 $\\implies$ 逐茎算出 $R^qc_*A=0$",
-   "proof": "记 $A=M$。设 $c:\\mathrm{Cond}_{/X}\\to\\mathrm{Sh}(X)$ 是把开子集看作凝聚态集给出的拓扑斯态射，$c_*F(U)=F(U)$。具体地，开集到切片中子终对象的对应保有限交；由 `prop.open-covering-covering`，开覆盖诱导凝聚态覆盖，因而该对应也保覆盖。逆像把层对应的 étalé 空间看成 $X$ 上的凝聚态集：它由开截面图粘合而成，图之间在相等开集上识别（同样用紧测试空间的有限闭加细检验）。因此从它到 $F$ 的映射恰对应到 $c_*F$ 的层映射。此构造保有限极限，因为局部同胚的纤维积和等化子用拓扑空间中的相应极限计算，连续映射函子保极限。于是阿贝尔层逆像正合，右伴随保内射。对离散的 $A$，$c_*\\underline{A}(U)$ 是 $U$ 上局部常值的 $A$-值函数：设 $f$ 是 $U$ 上在一切界内测试空间上连续的函数，对 $x\\in U$ 取含于 $U$ 的界内（基数 $<\\kappa$）紧邻域 $W$，则 $W$ 本身是测试空间，$f|_W$ 连续到离散的 $A$，故 $f$ 在 $x$ 附近局部常值；反之局部常值函数显然连续。即 $c_*\\underline{A}$ 是常层 $A$。\n\n**只需证 $R^qc_*\\underline{A}=0$（$q>0$）。** 它是预层 $U\\mapsto H^q_{\\mathrm{cond}}(U,\\underline{A})$ 的层化；在点 $x$ 的茎是沿开邻域的余极限。$X$ 局部紧 Hausdorff，且 $x$ 有界内（基数 $<\\kappa$）的紧邻域；界内紧邻域的紧子邻域仍在界内，所以 $x$ 的界内紧邻域与开邻域互相共尾，故茎等于 $\\varinjlim_{V}H^q_{\\mathrm{cond}}(V,\\underline{A})$（$V$ 跑遍 $x$ 的界内紧邻域）。\n\n**单个紧邻域。** 固定界内紧邻域 $V_0$ 与 Stone 空间 $K$ 的满射 $K\\twoheadrightarrow V_0$（例如 $K=\\beta(V_0^{\\mathrm{disc}})$，由自由紧 Hausdorff 空间的基数估计知 $|K|\\le2^{2^{|V_0|}}<\\kappa$，仍在界内）。对每个紧邻域 $V\\subseteq V_0$ 记 $K_V$ 为原像，$K_n(V)=K_V\\times_V\\cdots\\times_VK_V$（$n+1$ 个因子），它们都是 Stone 空间。由 `lem.stone-constant-acyclic`，各 $K_n(V)$ 上的高次上同调为零，故覆盖 $K_V\\to V$ 的 Cartan–Leray 谱序列退化：\n$$H^q_{\\mathrm{cond}}(V,\\underline{A})\\cong H^q\\bigl(C(K_\\bullet(V),A)\\bigr).$$\n\n**取余极限。** $x$ 的紧邻域之交是 $\\{x\\}$，故 $\\bigcap_VK_n(V)=K_n(\\{x\\})$。交集上的局部常值函数在每一点附近的相对开闭集上常值。以环境射影有限空间中的开闭集实现这些邻域，取有限子覆盖并依次减去前面的集合，便可在它们的并上延拓。两个延拓的相等集是包含交集的相对开集。交集的每个开邻域必包含某个 $K_n(V)$，否则这些闭集与邻域的补集有有限交性质，违背紧性。因此\n$$\\varinjlim_VC(K_n(V),A)=C(K_n(\\{x\\}),A).$$\n右端是满射 $K_{\\{x\\}}\\to\\{x\\}$ 的 Čech 复形；该满射有截面，复形在正次数正合。阿贝尔群的滤过余极限在底集上计算，由 `prop.filtered-exact` 保持核，且作为左伴随保持余核，故茎在 $q>0$ 时为零。\n\n**结论。** Leray 谱序列\n$$E_2^{p,q}=H^p_{\\mathrm{sheaf}}(X,R^qc_*\\underline{A})\\Longrightarrow H^{p+q}_{\\mathrm{cond}}(X,\\underline{A})$$\n退化，给出 $H^n_{\\mathrm{cond}}(X,\\underline{A})\\cong H^n_{\\mathrm{sheaf}}(X,A)$。$\\blacksquare$",
+   "proof": "记 $A=M$。设 $c:\\mathrm{Cond}_{/X}\\to\\mathrm{Sh}(X)$ 是把开子集看作凝聚态集给出的拓扑斯态射，$c_*F(U)=F(U)$。具体地，开集到切片中子终对象的对应保有限交；由 `prop.open-covering-covering`，开覆盖诱导凝聚态覆盖，因而该对应也保覆盖。逆像把层对应的平展空间看成 $X$ 上的凝聚态集：它由开截面图粘合而成，图之间在相等开集上识别（同样用紧测试空间的有限闭加细检验）。因此从它到 $F$ 的映射恰对应到 $c_*F$ 的层映射。此构造保有限极限，因为局部同胚的纤维积和等化子用拓扑空间中的相应极限计算，连续映射函子保极限。于是阿贝尔层逆像正合，右伴随保内射。对离散的 $A$，$c_*\\underline{A}(U)$ 是 $U$ 上局部常值的 $A$-值函数：设 $f$ 是 $U$ 上在一切界内测试空间上连续的函数，对 $x\\in U$ 取含于 $U$ 的界内（基数 $<\\kappa$）紧邻域 $W$，则 $W$ 本身是测试空间，$f|_W$ 连续到离散的 $A$，故 $f$ 在 $x$ 附近局部常值；反之局部常值函数显然连续。即 $c_*\\underline{A}$ 是常层 $A$。\n\n**只需证 $R^qc_*\\underline{A}=0$（$q>0$）。** 它是预层 $U\\mapsto H^q_{\\mathrm{cond}}(U,\\underline{A})$ 的层化；在点 $x$ 的茎是沿开邻域的余极限。$X$ 局部紧 Hausdorff，且 $x$ 有界内（基数 $<\\kappa$）的紧邻域；界内紧邻域的紧子邻域仍在界内，所以 $x$ 的界内紧邻域与开邻域互相共尾，故茎等于 $\\varinjlim_{V}H^q_{\\mathrm{cond}}(V,\\underline{A})$（$V$ 跑遍 $x$ 的界内紧邻域）。\n\n**单个紧邻域。** 固定界内紧邻域 $V_0$ 与 Stone 空间 $K$ 的满射 $K\\twoheadrightarrow V_0$（例如 $K=\\beta(V_0^{\\mathrm{disc}})$，由自由紧 Hausdorff 空间的基数估计知 $|K|\\le2^{2^{|V_0|}}<\\kappa$，仍在界内）。对每个紧邻域 $V\\subseteq V_0$ 记 $K_V$ 为原像，$K_n(V)=K_V\\times_V\\cdots\\times_VK_V$（$n+1$ 个因子），它们都是 Stone 空间。由 `lem.stone-constant-acyclic`，各 $K_n(V)$ 上的高次上同调为零，故覆盖 $K_V\\to V$ 的 Cartan–Leray 谱序列退化：\n$$H^q_{\\mathrm{cond}}(V,\\underline{A})\\cong H^q\\bigl(C(K_\\bullet(V),A)\\bigr).$$\n\n**取余极限。** $x$ 的紧邻域之交是 $\\{x\\}$，故 $\\bigcap_VK_n(V)=K_n(\\{x\\})$。交集上的局部常值函数在每一点附近的相对开闭集上常值。以环境射影有限空间中的开闭集实现这些邻域，取有限子覆盖并依次减去前面的集合，便可在它们的并上延拓。两个延拓的相等集是包含交集的相对开集。交集的每个开邻域必包含某个 $K_n(V)$，否则这些闭集与邻域的补集有有限交性质，违背紧性。因此\n$$\\varinjlim_VC(K_n(V),A)=C(K_n(\\{x\\}),A).$$\n右端是满射 $K_{\\{x\\}}\\to\\{x\\}$ 的 Čech 复形；该满射有截面，复形在正次数正合。阿贝尔群的滤过余极限在底集上计算，由 `prop.filtered-exact` 保持核，且作为左伴随保持余核，故茎在 $q>0$ 时为零。\n\n**结论。** Leray 谱序列\n$$E_2^{p,q}=H^p_{\\mathrm{sheaf}}(X,R^qc_*\\underline{A})\\Longrightarrow H^{p+q}_{\\mathrm{cond}}(X,\\underline{A})$$\n退化，给出 $H^n_{\\mathrm{cond}}(X,\\underline{A})\\cong H^n_{\\mathrm{sheaf}}(X,A)$。$\\blacksquare$",
    "note": ""
   },
   {
@@ -451500,7 +451545,7 @@
      "note": {
       "en": "The category of étale spaces is equivalent to a sheaf category and is therefore a topos.",
       "status": "draft",
-      "basedOn": "v1.0.0#38e436c5"
+      "basedOn": "v1.0.0#98beaf8f"
      },
      "proofs": [],
      "status": "draft"
@@ -451508,7 +451553,7 @@
    },
    "definition": "def.topos",
    "usedBy": "prop.etale-space-sheaf-equiv",
-   "note": "局部同胚空间范畴等价于层范畴，因而是拓扑斯。"
+   "note": "平展空间范畴等价于层范畴，因而是拓扑斯。"
   },
   {
    "id": "dep.gap-crystalline-sheaf-equiv-crystalline-sheaf",
@@ -508029,14 +508074,14 @@
       "basedOn": "v1.0.0#9aa2f85f"
      },
      "proof": {
-      "en": "**An upper bound for an arbitrary target field.** By `thm.finite-extension-characterization`, choose finitely many generators $\\alpha_1,\\ldots,\\alpha_n$, and put $E_0=F$ and $E_i=F(\\alpha_1,\\ldots,\\alpha_i)$. By `lem.simple-embedding-count`, each $F$-embedding $\\varphi:E_{i-1}\\to M$ has at most $[E_i:E_{i-1}]$ extensions to $E_i$, and possibly none. Group the maps by their restriction to $E_{i-1}$. Starting from the unique inclusion map of the base field, the tower formula for degrees gives\n$$\\lvert\\operatorname{Hom}_F(K,M)\\rvert \\le \\prod_{i=1}^n [E_i:E_{i-1}] = [K:F].$$\n\n**From 1 to 2.** From now on, assume that each of the minimal polynomials splits in $M$, and first choose the generators in condition 1. Put $q=m_{\\alpha_i,E_{i-1}}$. By `lem.minimal-polynomial-base-change`, $q\\mid m_{\\alpha_i,F}$. Applying $\\varphi$ to the coefficients leaves the polynomial on the right unchanged, so $q^\\varphi$ divides a polynomial that splits in $M$ and has no repeated roots. By `thm.poly-ufd`, $q^\\varphi$ is also a constant times a product of distinct linear factors over $M$, and therefore has $\\deg q$ distinct roots. By the embedding count for simple extensions, each $\\varphi$ has exactly $[E_i:E_{i-1}]$ extensions, so equality holds in the upper bound.\n\n**From 2 to 3.** Take any $\\alpha\\in K$ and put it at the front of the list of generators. Using only the upper bound at each subsequent step gives\n$$[K:F]\\le \\lvert\\operatorname{Hom}_F(F(\\alpha),M)\\rvert [K:F(\\alpha)]\\le [F(\\alpha):F][K:F(\\alpha)]=[K:F].$$\nHence equality also holds at the first step. By the criterion for equality in the embedding count for simple extensions, $\\alpha$ is separable over $F$. Since the element was arbitrary, $K/F$ is a separable extension.\n\n**From 3 to 1.** If the extension is separable, then the finitely many generators chosen at the beginning are all separable over $F$.",
+      "en": "**An upper bound for an arbitrary target field.** By `thm.finite-extension-characterization`, choose finitely many generators $\\alpha_1,\\ldots,\\alpha_n$, and put $E_0=F$ and $E_i=F(\\alpha_1,\\ldots,\\alpha_i)$. By `lem.simple-embedding-count`, each $F$-embedding $\\varphi:E_{i-1}\\to M$ has at most $[E_i:E_{i-1}]$ extensions to $E_i$, and possibly none. Group the maps by their restriction to $E_{i-1}$. Starting from the unique inclusion map of the base field, the tower formula for degrees gives\n$$\\#\\operatorname{Hom}_F(K,M) \\le \\prod_{i=1}^n [E_i:E_{i-1}] = [K:F].$$\n\n**From 1 to 2.** From now on, assume that each of the minimal polynomials splits in $M$, and first choose the generators in condition 1. Put $q=m_{\\alpha_i,E_{i-1}}$. By `lem.minimal-polynomial-base-change`, $q\\mid m_{\\alpha_i,F}$. Applying $\\varphi$ to the coefficients leaves the polynomial on the right unchanged, so $q^\\varphi$ divides a polynomial that splits in $M$ and has no repeated roots. By `thm.poly-ufd`, $q^\\varphi$ is also a constant times a product of distinct linear factors over $M$, and therefore has $\\deg q$ distinct roots. By the embedding count for simple extensions, each $\\varphi$ has exactly $[E_i:E_{i-1}]$ extensions, so equality holds in the upper bound.\n\n**From 2 to 3.** Take any $\\alpha\\in K$ and put it at the front of the list of generators. Using only the upper bound at each subsequent step gives\n$$[K:F]\\le \\#\\operatorname{Hom}_F(F(\\alpha),M) [K:F(\\alpha)]\\le [F(\\alpha):F][K:F(\\alpha)]=[K:F].$$\nHence equality also holds at the first step. By the criterion for equality in the embedding count for simple extensions, $\\alpha$ is separable over $F$. Since the element was arbitrary, $K/F$ is a separable extension.\n\n**From 3 to 1.** If the extension is separable, then the finitely many generators chosen at the beginning are all separable over $F$.",
       "status": "draft",
-      "basedOn": "v1.0.0#e21a5b60"
+      "basedOn": "v1.0.0#fd6cf560"
      },
      "note": {
-      "en": "Let $K/F$ be a finite extension. For every extension field $M/F$, we have $\\lvert\\operatorname{Hom}_F(K,M)\\rvert\\le [K:F]$. If the minimal polynomial of every element of $K$ over $F$ splits in $M$, then the following three conditions are equivalent.\n\n1. $K$ is generated over $F$ by finitely many elements that are separable over $F$.\n2. $\\lvert\\operatorname{Hom}_F(K,M)\\rvert=[K:F]$.\n3. $K/F$ is a separable extension.",
+      "en": "Let $K/F$ be a finite extension. For every extension field $M/F$, we have $\\#\\operatorname{Hom}_F(K,M)\\le [K:F]$. If the minimal polynomial of every element of $K$ over $F$ splits in $M$, then the following three conditions are equivalent.\n\n1. $K$ is generated over $F$ by finitely many elements that are separable over $F$.\n2. $\\#\\operatorname{Hom}_F(K,M)=[K:F]$.\n3. $K/F$ is a separable extension.",
       "status": "draft",
-      "basedOn": "v1.0.0#76c5ee45"
+      "basedOn": "v1.0.0#08b0db01"
      },
      "proofs": [],
      "status": "draft"
@@ -508054,8 +508099,8 @@
    ],
    "target": "thm.embedding-count-separable",
    "title": "沿单生成塔计数，用首步的等号条件刻画可分性",
-   "proof": "**任意目标域的上界。** 由 `thm.finite-extension-characterization`，取有限生成元 $\\alpha_1,\\ldots,\\alpha_n$，记 $E_0=F$、$E_i=F(\\alpha_1,\\ldots,\\alpha_i)$。由 `lem.simple-embedding-count`，每个 $F$-嵌入 $\\varphi:E_{i-1}\\to M$ 至多有 $[E_i:E_{i-1}]$ 个延拓到 $E_i$，也可能一个都没有。由限制到 $E_{i-1}$ 的映射分组，从基域的唯一包含映射出发，用塔式次数公式得到\n$$\\lvert\\operatorname{Hom}_F(K,M)\\rvert \\le \\prod_{i=1}^n [E_i:E_{i-1}] = [K:F].$$\n\n**从 1 到 2。** 以下假设各极小多项式在 $M$ 中分裂，先选取条件 1 中的生成元。记 $q=m_{\\alpha_i,E_{i-1}}$。由 `lem.minimal-polynomial-base-change`，$q\\mid m_{\\alpha_i,F}$。对系数施以 $\\varphi$，右边的多项式不变，故 $q^\\varphi$ 整除一个在 $M$ 中分裂且无重根的多项式。由 `thm.poly-ufd`，$q^\\varphi$ 在 $M$ 中也是互异一次因子与常数的乘积，因而有 $\\deg q$ 个不同的根。按单扩张嵌入计数，每个 $\\varphi$ 都有恰好 $[E_i:E_{i-1}]$ 个延拓，故上界取等。\n\n**从 2 到 3。** 任取 $\\alpha\\in K$，将它放在生成元列表的最前面。对后续各层只使用上界，得\n$$[K:F]\\le \\lvert\\operatorname{Hom}_F(F(\\alpha),M)\\rvert [K:F(\\alpha)]\\le [F(\\alpha):F][K:F(\\alpha)]=[K:F].$$\n故第一步也取等。由单扩张嵌入计数的等号判据，$\\alpha$ 在 $F$ 上可分。因所取元素任意，$K/F$ 是可分扩张。\n\n**从 3 到 1。** 若扩张可分，则起初选取的有限生成元都在 $F$ 上可分。",
-   "note": "结论：设 $K/F$ 是有限扩张。对任意扩域 $M/F$，有 $\\lvert\\operatorname{Hom}_F(K,M)\\rvert\\le [K:F]$。若 $K$ 中每个元素在 $F$ 上的极小多项式都在 $M$ 中分裂，则以下三条等价。\n\n1. $K$ 在 $F$ 上由有限个在 $F$ 上可分的元素生成。\n2. $\\lvert\\operatorname{Hom}_F(K,M)\\rvert=[K:F]$。\n3. $K/F$ 是可分扩张。"
+   "proof": "**任意目标域的上界。** 由 `thm.finite-extension-characterization`，取有限生成元 $\\alpha_1,\\ldots,\\alpha_n$，记 $E_0=F$、$E_i=F(\\alpha_1,\\ldots,\\alpha_i)$。由 `lem.simple-embedding-count`，每个 $F$-嵌入 $\\varphi:E_{i-1}\\to M$ 至多有 $[E_i:E_{i-1}]$ 个延拓到 $E_i$，也可能一个都没有。由限制到 $E_{i-1}$ 的映射分组，从基域的唯一包含映射出发，用塔式次数公式得到\n$$\\#\\operatorname{Hom}_F(K,M) \\le \\prod_{i=1}^n [E_i:E_{i-1}] = [K:F].$$\n\n**从 1 到 2。** 以下假设各极小多项式在 $M$ 中分裂，先选取条件 1 中的生成元。记 $q=m_{\\alpha_i,E_{i-1}}$。由 `lem.minimal-polynomial-base-change`，$q\\mid m_{\\alpha_i,F}$。对系数施以 $\\varphi$，右边的多项式不变，故 $q^\\varphi$ 整除一个在 $M$ 中分裂且无重根的多项式。由 `thm.poly-ufd`，$q^\\varphi$ 在 $M$ 中也是互异一次因子与常数的乘积，因而有 $\\deg q$ 个不同的根。按单扩张嵌入计数，每个 $\\varphi$ 都有恰好 $[E_i:E_{i-1}]$ 个延拓，故上界取等。\n\n**从 2 到 3。** 任取 $\\alpha\\in K$，将它放在生成元列表的最前面。对后续各层只使用上界，得\n$$[K:F]\\le \\#\\operatorname{Hom}_F(F(\\alpha),M) [K:F(\\alpha)]\\le [F(\\alpha):F][K:F(\\alpha)]=[K:F].$$\n故第一步也取等。由单扩张嵌入计数的等号判据，$\\alpha$ 在 $F$ 上可分。因所取元素任意，$K/F$ 是可分扩张。\n\n**从 3 到 1。** 若扩张可分，则起初选取的有限生成元都在 $F$ 上可分。",
+   "note": "结论：设 $K/F$ 是有限扩张。对任意扩域 $M/F$，有 $\\#\\operatorname{Hom}_F(K,M)\\le [K:F]$。若 $K$ 中每个元素在 $F$ 上的极小多项式都在 $M$ 中分裂，则以下三条等价。\n\n1. $K$ 在 $F$ 上由有限个在 $F$ 上可分的元素生成。\n2. $\\#\\operatorname{Hom}_F(K,M)=[K:F]$。\n3. $K/F$ 是可分扩张。"
   },
   {
    "id": "def-link.separable-extension-separable-transitivity",
@@ -510114,7 +510159,7 @@
      "title": null,
      "proof": null,
      "note": {
-      "en": "Besides nontriviality of the absolute value and the strong triangle inequality, a local valued field requires local compactness of the induced topology.",
+      "en": "For this non-Archimedean example, besides verifying nontriviality of the absolute value and the strong triangle inequality, establishing that it is a local valued field requires verifying local compactness of the induced topology.",
       "status": "draft",
       "basedOn": "v1.0.0#62c85884"
      },

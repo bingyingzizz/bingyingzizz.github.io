@@ -1,9 +1,9 @@
-# 层与局部同胚空间的等价　`prop.etale-space-sheaf-equiv`
-茎的并与连续截面给出的范畴等价
+# 层与平展空间的等价　`prop.etale-space-sheaf-equiv`
+由茎的并与连续截面建立层与平展空间的等价
 layer 23 · 命题 · 层上同调 · 同调代数+拓扑学
 [在星图里打开](../#n=prop.etale-space-sheaf-equiv)　·　[节点索引](../index.md)
 
-设 $X$ 是拓扑空间。$X$ 上的集合值层与局部同胚空间之间有范畴等价
+设 $X$ 是拓扑空间。$X$ 上的集合值层与平展空间之间有范畴等价
 
 $$\mathbf{Sh}(X)\simeq\mathbf{Et}(X).$$
 

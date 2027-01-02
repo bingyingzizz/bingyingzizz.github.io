@@ -2,6 +2,7 @@
 [在星图里打开](../#n=def.limit)　·　第 1 页 [nodes/def.limit.md](./def.limit.md)　·　上一页 [nodes/def.limit.3.md](./def.limit.3.md)
 
 ## 主题与特例（续）
+- 进一步的特例 · [剩余类环](./def.zmodn.md)
 - 进一步的特例 · [商代数](./def.quotient-ralgebra.md)
 - 进一步的特例 · [商表示](./def.quotient-representation.md)
 - 进一步的特例 · [表示的直和](./def.direct-sum-representation.md)

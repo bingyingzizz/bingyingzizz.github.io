@@ -7,7 +7,7 @@
 - ⇒ [`prop.compact-basic-operations`](../nodes/prop.compact-basic-operations.md) 紧性的基本操作
 - 被 [`prop.compact-basic-operations`](../nodes/prop.compact-basic-operations.md) 紧性的基本操作 用
 - 被 [`prop.quotient-of-compact`](../nodes/prop.quotient-of-compact.md) 紧空间的商紧 用
-- 被 [`prop.qc-sheaf-etale`](../nodes/prop.qc-sheaf-etale.md) 拟紧层与紧的局部同胚空间 用
+- 被 [`prop.qc-sheaf-etale`](../nodes/prop.qc-sheaf-etale.md) 拟紧层与紧的平展空间 用
 - 被 [`cor.heine-borel`](../nodes/cor.heine-borel.md) 有界闭 ⟺ 紧（ℝⁿ） 用
 - ⇒ [`cor.heine-borel`](../nodes/cor.heine-borel.md) 有界闭 ⟺ 紧（ℝⁿ）
 - 被 [`thm.evt`](../nodes/thm.evt.md) 最值定理 用

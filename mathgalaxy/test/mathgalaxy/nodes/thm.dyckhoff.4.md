@@ -2,9 +2,6 @@
 [在星图里打开](../#n=thm.dyckhoff)　·　第 1 页 [nodes/thm.dyckhoff.md](./thm.dyckhoff.md)　·　上一页 [nodes/thm.dyckhoff.3.md](./thm.dyckhoff.3.md)
 
 ## 为什么成立（入边，证明在 proofs/）（续）
-- [`def.condensed-set`](../nodes/def.condensed-set.md) 凝聚态集：用到了定义 凝聚态集　[proofs/dep.dyckhoff-uses-condensed-set.md](../proofs/dep.dyckhoff-uses-condensed-set.md)
-- [`def.locally-compact-space`](../nodes/def.locally-compact-space.md) 局部紧空间：用到了定义 局部紧空间　[proofs/def-dep.dyckhoff-lc.md](../proofs/def-dep.dyckhoff-lc.md)
-- [`def.hausdorff`](../nodes/def.hausdorff.md) Hausdorff 空间：用到了定义 Hausdorff 空间　[proofs/def-dep.dyckhoff-hausdorff.md](../proofs/def-dep.dyckhoff-hausdorff.md)
-- [`def.sheaf-cohomology`](../nodes/def.sheaf-cohomology.md) 层上同调：用到了定义 层上同调　[proofs/def-dep.dyckhoff-sheafcoh.md](../proofs/def-dep.dyckhoff-sheafcoh.md)
+ + [`prop.cech-section-vanishing`](../nodes/prop.cech-section-vanishing.md) 带截面的覆盖上 Čech 零调 + [`prop.filtered-exact`](../nodes/prop.filtered-exact.md) 滤过余极限正合 + [`prop.chaus-quotient-of-free`](../nodes/prop.chaus-quotient-of-free.md) 自由紧 Hausdorff 空间的商 + [`prop.free-chaus-clopen`](../nodes/prop.free-chaus-clopen.md) 自由紧空间的闭开子集与基数界 + [`prop.open-covering-covering`](../nodes/prop.open-covering-covering.md) 开覆盖给出覆盖：Stone 空间上零调 $\implies$ 逐茎算出 $R^qc_*A=0$　[proofs/imp.stone-constant-dyckhoff.md](../proofs/imp.stone-constant-dyckhoff.md)
 
 > 续见 [nodes/thm.dyckhoff.5.md](./thm.dyckhoff.5.md)

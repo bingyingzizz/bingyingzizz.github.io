@@ -15,6 +15,6 @@
 - 进一步的特例 · [余核（范畴论）](./def.cokernel.md)
 - 进一步的特例 · [线性映射的核](./def.kernel-image-vs.md)
 - 进一步的特例 · [商空间](./def.quotient-vs.md)
-- 进一步的特例 · [剩余类环](./def.zmodn.md)
+- 进一步的特例 · [射影线性群](./def.projective-linear-group.md)
 
 > 续见 [nodes/def.limit.4.md](./def.limit.4.md)

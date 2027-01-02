@@ -3,7 +3,7 @@
 
 - thm.pretopos-qcqs　预拓扑斯由拓扑斯唯一确定　layer 24
 - prop.abelian-slice-adjunction　切片上的正合左伴随　layer 24
-- prop.qc-sheaf-etale　拟紧层与紧的局部同胚空间　layer 24
+- prop.qc-sheaf-etale　拟紧层与紧的平展空间　layer 24
 - prop.topos-subobject-classifier　Grothendieck 拓扑斯的子对象分类子　layer 25
 - prop.slice-shriek-z　切片左伴随作用于常整数群层　layer 25
 - prop.inverse-image-tensor　逆像的张量公式与直像的内 Hom 公式　layer 27

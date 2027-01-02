@@ -5,7 +5,7 @@ English entry · root `../`
 If for every element of $K$ its minimal polynomial over $F$ splits in $M$, then the following conditions are equivalent.
 
 1. $K=F(\alpha_1,\ldots,\alpha_n)$, where each $\alpha_i$ is separable over $F$.
-2. $\lvert\operatorname{Hom}_F(K,M)\rvert=[K:F]$.
+2. $\#\operatorname{Hom}_F(K,M)=[K:F]$.
 3. $K/F$ is a separable extension.
 
 ## Notes · **draft**

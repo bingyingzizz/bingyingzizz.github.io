@@ -6,5 +6,5 @@
 - ⇒ [`prop.canonical-sheaf-representability`](../nodes/prop.canonical-sheaf-representability.md) 拓扑斯上标准层的可表性
 - ⇒ [`prop.quasi-compact-properties`](../nodes/prop.quasi-compact-properties.md) 拟紧的性质
 - ⇒ [`prop.topos-sheaf-limits`](../nodes/prop.topos-sheaf-limits.md) 拓扑斯上的层即保极限的预层
-- ⇒ [`prop.qc-sheaf-etale`](../nodes/prop.qc-sheaf-etale.md) 拟紧层与紧的局部同胚空间
+- ⇒ [`prop.qc-sheaf-etale`](../nodes/prop.qc-sheaf-etale.md) 拟紧层与紧的平展空间
 - ⇒ [`prop.open-covering-covering`](../nodes/prop.open-covering-covering.md) 开覆盖给出覆盖

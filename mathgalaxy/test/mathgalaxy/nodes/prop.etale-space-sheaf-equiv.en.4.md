@@ -2,14 +2,13 @@
 English entry · root `../`
 [in graph](../#n=prop.etale-space-sheaf-equiv)　·　[Chinese page (authoritative)](./prop.etale-space-sheaf-equiv.md)
 
-- [dep.etale-space-equiv-sheaf](../proofs/dep.etale-space-equiv-sheaf.en.md) · definition (draft)
+## Notes · **reviewed**
+Different points in the same fiber represent distinct germs at one location. Continuously selecting a point over each point of an open subset records a section over that subset.
 
-- [dep.etale-space-equiv-equivalence](../proofs/dep.etale-space-equiv-equivalence.en.md) · definition (draft)
+## Incoming relations and proofs
 
-- [imp.etale-space-sheaf-equiv](../proofs/imp.etale-space-sheaf-equiv.en.md) · implication (draft)
+- [dep.s59-stalk-etale-space-sheaf-equiv](../proofs/dep.s59-stalk-etale-space-sheaf-equiv.en.md) · definition (draft)
 
-- [dep.gap-etale-space-sheaf-equiv-topos](../proofs/dep.gap-etale-space-sheaf-equiv-topos.en.md) · definition (draft)
+- [dep.etale-space-equiv-space](../proofs/dep.etale-space-equiv-space.en.md) · definition (draft)
 
-
-Cite: `prop.etale-space-sheaf-equiv` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/prop.etale-space-sheaf-equiv.en.5.md

@@ -3,7 +3,7 @@
 
 - lem.covering-free-acyclic　覆盖给出的自由复形零调　layer 23
 - prop.skyscraper-injective　天际线层是内射层　layer 23
-- prop.etale-space-sheaf-equiv　层与局部同胚空间的等价　layer 23
+- prop.etale-space-sheaf-equiv　层与平展空间的等价　layer 23
 - lem.cartan-eilenberg　Cartan–Eilenberg 分解　layer 24
 - prop.etale-sheaf-examples　平展层的例子　layer 24
 - def.sheaf-cohomology　层上同调　layer 25

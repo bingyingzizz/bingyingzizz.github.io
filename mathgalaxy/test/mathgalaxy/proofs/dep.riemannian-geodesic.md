@@ -3,4 +3,4 @@
 
 `def.riemannian-metric` Riemann 度量 → `def.geodesic` 测地线
 
-测地线方程中的联络由曲面的黎曼度量确定。
+测地线方程中的联络由该流形的黎曼度量确定。

@@ -3,4 +3,4 @@
 
 `def.quotient-ring` 商环 → `def.symmetric-algebra-module` 交换环上模的对称代数
 
-代数商的底环是商环，原标量作用下降。
+对称代数的底层环是商环 $T_R(M)/J$，底环仍为 $R$，原标量作用下降到商上。
